@@ -1,0 +1,93 @@
+{
+    "slug": "section-29a-arbitral-mandate-extension-south-bihar-power-guide",
+    "seo_title": "Which Court Extends an Arbitrator's Mandate Under S.29A?",
+    "title": "Which Court Can Extend an Arbitrator's Mandate Under Section 29A? The Supreme Court's South Bihar Power Ruling",
+    "meta_description": "Supreme Court: a High Court that appointed an arbitrator under Section 11 does not automatically get power to extend the mandate under Section 29A.",
+    "practice_area": "Arbitration & Dispute Resolution",
+    "format": "case-law explainer",
+    "intro": [
+        "A High Court that appointed an arbitrator under Section 11 of the Arbitration and Conciliation Act, 1996 does not, for that reason alone, become the court with power to extend the arbitrator's mandate under Section 29A. The Supreme Court made this point in South Bihar Power Distribution Company Ltd. v. India Power Corporation Ltd. (2026 INSC 1165, decided 28 October 2026), a bench of Justices Ujjal Bhuyan and Atul S. Chandurkar, which held that the power to extend a mandate sits with the 'Court' as defined for that purpose, ordinarily the principal civil court of original jurisdiction or the relevant High Court exercising ordinary original civil jurisdiction, and not with whichever High Court happened to make the Section 11 appointment.",
+        "The ruling matters because parties routinely assume that the same forum which appointed their arbitrator will also handle every later application connected with the arbitration, including a Section 29A extension once the twelve or eighteen month clock is running out. This note explains the holding as on 28 November 2026, in the context of the long-running dispute between South Bihar Power Distribution Company, India Power Corporation and the special purpose vehicle that became Vikriti Power, arising out of a 2013 distribution franchise arrangement."
+    ],
+    "sections": [
+        {
+            "heading": "What Section 29A actually requires",
+            "paragraphs": [
+                "Section 29A of the Arbitration and Conciliation Act, 1996 fixes a twelve month period from the completion of pleadings for a tribunal to make its award in most arbitrations, extendable by consent of the parties to a further six months. Once that eighteen month outer limit runs out without an award, the tribunal's mandate terminates unless a party applies to 'the Court' to extend it, and the provision lets the Court extend the mandate either before or after the expiry of the period specified, on cause shown.",
+                "The word 'Court' in Section 29A is not left to guesswork. Section 2(1)(e) of the Act defines it, for a domestic arbitration, as the principal civil court of original jurisdiction in a district, or the High Court where it has ordinary original civil jurisdiction in that matter, excluding any civil court of a grade inferior to such principal court and excluding any court of small causes. That definition governs Section 29A applications just as it governs most other references to 'the Court' in the Act, and it does not say anything about the court that exercised Section 11 powers earlier in the same dispute.",
+                "Section 11, by contrast, confers a narrower, largely administrative function on the High Court or the Supreme Court, which is to appoint an arbitrator where the parties' own mechanism has failed. A number of parties and even some benches had, before this ruling, proceeded on the assumption that whichever High Court exercised Section 11 power effectively retained supervisory control over the arbitration's timeline as well, including extension applications under Section 29A."
+            ]
+        },
+        {
+            "heading": "The South Bihar Power dispute and the Patna High Court's approach",
+            "paragraphs": [
+                "The underlying dispute traced back to a 2013 distribution franchise arrangement. The arbitrator had been appointed through proceedings before the Patna High Court under Section 11, and when the tribunal's mandate later needed extension, applications were filed and considered within that same High Court proceeding rather than before the principal civil court of original jurisdiction as defined in Section 2(1)(e).",
+                "The appellants challenged this, arguing that the High Court acting in a Section 11 capacity was not the 'Court' Section 29A speaks of, and that the extension ought to have gone before the appropriate principal civil court instead. The Supreme Court agreed with that reading of the statute: a High Court does not become the Section 29A court merely because it was the forum that appointed the arbitrator under Section 11, and the two provisions serve different functions with different defined fora.",
+                "At the same time, the Supreme Court did not treat this jurisdictional point as fatal to everything that had already happened in the arbitration. The Court noted that a Patna district commercial court had separately granted a further extension of the mandate on 23 March 2026, and it went on to hold that the appellant, South Bihar Power, had waived its objection to the composition of the three-member tribunal by participating in the proceedings without timely objection, and that the corporate entity could continue to pursue its claims in the arbitration."
+            ]
+        },
+        {
+            "heading": "Maintainability after the mandate has already expired",
+            "paragraphs": [
+                "A separate question that regularly arises alongside the 'which court' issue is timing: can an extension application be filed, or can a court act on one, after the eighteen month mandate has already lapsed and even after an award has, in fact, been rendered. The Supreme Court in South Bihar Power followed its earlier decision in Rohan Builders (India) Pvt. Ltd. v. Berger Paints India Ltd. (2024 SCC OnLine SC 2494, decided 12 September 2024), which had already settled that an application under Section 29A(4) to extend the tribunal's mandate remains maintainable even after the mandate has expired, reversing a line of authority, including from the Calcutta High Court, that had required the application to be filed before expiry.",
+                "Rohan Builders reasoned that Section 29A(4) itself contemplates the Court extending the mandate 'either prior to or after the expiry of the period so specified', language that would be redundant if an application always had to be filed before expiry. Two later Supreme Court decisions, Ajay Protech Pvt. Ltd. v. General Manager (January 2025) and C. Velusamy v. K. Indhera (February 2025, 2026 LiveLaw (SC) 105), have applied Rohan Builders and gone further to hold that an award made after the mandate's expiry does not automatically become void either, so long as an extension is eventually granted or the underlying delay is otherwise regularised.",
+                "Read together, South Bihar Power and Rohan Builders tell parties two separate things: do not assume the Section 11 court has continuing jurisdiction over the mandate's timeline, and do not assume that a missed eighteen month deadline forecloses the arbitration altogether. The two points cut in different directions procedurally, which is exactly why getting the forum right at the extension stage avoids a later challenge to the award on jurisdictional grounds."
+            ]
+        },
+        {
+            "heading": "Why parties get the forum wrong",
+            "paragraphs": [
+                "In practice, the confusion arises because the same lawyers and the same case file move from the Section 11 petition straight into monitoring the arbitration's progress, and an extension application often gets filed as a continuation of that same proceeding out of convenience, particularly where the High Court already has the background facts. Court registries do not always flag the distinction either, since both types of applications are filed under the same Arbitration and Conciliation Act and can look procedurally similar on the cause list.",
+                "The practical risk is not merely academic. If the wrong forum extends the mandate, a party that loses the arbitration has a ready-made ground to resist enforcement or to seek to set aside the award under Section 34, arguing that the tribunal continued to function without a validly extended mandate because the extending court lacked jurisdiction to grant it. South Bihar Power shows that this argument can succeed on the forum point even while the arbitration itself survives on other grounds, such as waiver, so the jurisdictional defect does not automatically unwind everything that followed.",
+                "This is also a reminder that Section 11 and Section 29A orders, though they arise from the same arbitration clause and the same underlying contract, are not interchangeable procedural tracks, and treating them as one continuous proceeding before one forum is a drafting and filing habit that the judgment specifically disapproves of."
+            ]
+        },
+        {
+            "heading": "What a party seeking an extension should do differently",
+            "paragraphs": [
+                "Before filing a Section 29A extension application, identify the 'Court' under Section 2(1)(e) for the specific arbitration: this will usually be the principal civil court of original jurisdiction over the subject matter and value of the dispute, within the district where the cause of action or the parties fall, unless the High Court itself has ordinary original civil jurisdiction over that category of suit, which only a small number of High Courts retain for commercial matters of sufficient value.",
+                "Where an arbitration has already seen a Section 11 order from a High Court, do not assume that the same High Court is the automatic forum for the later extension; check whether a commercial court or district court of appropriate pecuniary jurisdiction is in fact the Section 29A court for that dispute, and file there instead, well before the twelve or eighteen month period is due to run out so that the question of forum does not itself become a last-minute scramble.",
+                "If the deadline is missed before this is sorted out, Rohan Builders and its progeny mean the position is not hopeless: an extension application can still be filed and can still succeed after expiry, and an award rendered during the gap is not automatically void, but a party in that position should expect the other side to raise the forum question at the first opportunity, exactly as happened in South Bihar Power, and should be ready to show why the forum actually used had jurisdiction, including through any waiver by the other side's conduct."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "If a High Court appointed my arbitrator under Section 11, can I go back to the same High Court for a Section 29A extension?",
+            "a": "Not automatically. The Supreme Court in South Bihar Power Distribution Co. v. India Power Corporation (2026 INSC 1165) held that Section 11 appointment powers and Section 29A extension powers belong to different fora under the Act's own definitions, so a High Court does not become the Section 29A court merely because it handled the Section 11 petition. Check whether the High Court has ordinary original civil jurisdiction over the dispute; if not, the application goes to the principal civil court of original jurisdiction."
+        },
+        {
+            "q": "Who is 'the Court' for a Section 29A mandate extension application?",
+            "a": "Section 2(1)(e) of the Arbitration and Conciliation Act, 1996 defines it as the principal civil court of original jurisdiction in a district, or the relevant High Court where that High Court has ordinary original civil jurisdiction over the subject matter, excluding courts of a grade inferior to the principal civil court and excluding courts of small causes. The same definition applies across most of the Act, not only to Section 29A."
+        },
+        {
+            "q": "Can I still apply to extend the arbitrator's mandate after the eighteen months have already run out?",
+            "a": "Yes. The Supreme Court in Rohan Builders (India) Pvt. Ltd. v. Berger Paints India Ltd. (2024 SCC OnLine SC 2494) held that an application under Section 29A(4) remains maintainable even after the mandate has expired, since the provision itself allows extension before or after expiry. South Bihar Power Distribution followed this position in 2026."
+        },
+        {
+            "q": "Does an award made after the mandate expired but before an extension was granted automatically become void?",
+            "a": "Not automatically, according to later Supreme Court decisions applying Rohan Builders, including C. Velusamy v. K. Indhera (2026 LiveLaw (SC) 105). Whether such an award survives depends on the facts, including whether an extension is eventually granted by the correct court and whether any party raises a timely objection to the tribunal's continued functioning."
+        },
+        {
+            "q": "What happens if an extension was granted by the wrong court?",
+            "a": "A party resisting enforcement, or challenging the award under Section 34, can argue the tribunal lacked a validly extended mandate because the extending court had no jurisdiction to grant it. In South Bihar Power, this jurisdictional defect in the Patna High Court's extension order did not by itself unwind the arbitration, because the Supreme Court separately found a waiver of the objection to the tribunal's composition, but the point still had to be litigated up to the Supreme Court."
+        }
+    ],
+    "references": [
+        "Arbitration and Conciliation Act, 1996, Section 29A, on the twelve and eighteen month periods for an award and the power to extend before or after expiry",
+        "Arbitration and Conciliation Act, 1996, Section 2(1)(e), defining 'Court' for domestic arbitrations",
+        "Arbitration and Conciliation Act, 1996, Section 11, on court-assisted appointment of arbitrators",
+        "South Bihar Power Distribution Company Ltd. v. India Power Corporation Ltd. and Another, Supreme Court of India, 2026 INSC 1165, decided 28 October 2026",
+        "Rohan Builders (India) Pvt. Ltd. v. Berger Paints India Ltd., Supreme Court of India, 2024 SCC OnLine SC 2494, decided 12 September 2024",
+        "C. Velusamy v. K. Indhera, Supreme Court of India, 2026 LiveLaw (SC) 105, decided 3 February 2025, applying Rohan Builders"
+    ],
+    "sources": [
+        "https://www.livelawbiz.com/arbitration/supreme-court/high-court-cannot-extend-arbitrators-mandate-merely-because-it-appointed-arbitrator-supreme-court-556350",
+        "https://lawtrend.in/supreme-court-section-11-high-court-cannot-extend-arbitrator-mandate-section-29a/",
+        "https://taxguru.in/?p=1096231",
+        "https://www.supremecourtcases.com/south-bihar-power-distribution-company-ltd-v-india-power-corporation-ltd-and-another/",
+        "https://www.livelaw.in/supreme-court/s29a-arbitration-act-tribunals-mandate-can-be-extended-even-after-expiry-of-statutory-period-and-passing-of-award-supreme-court-556461",
+        "https://arbitrationblog.kluwerarbitration.com/2024/12/27/is-the-time-mandated-to-pass-an-arbitral-award-not-mandatory-anymore/"
+    ],
+    "verification_notes": "AUDIENCE: domestic. TARGET QUERY: which court can extend an arbitrator's mandate under Section 29A, can the Section 11 court do it. DEMAND EVIDENCE: the ruling was reported within days by LiveLaw Biz, Lawtrend, TaxGuru and SupremeToday with largely consistent headlines on the jurisdictional point, indicating active practitioner interest in the Section 11/Section 29A forum distinction; no search-volume data seen. Core holding (Section 11 court does not automatically become the Section 29A court; power lies with the Section 2(1)(e) 'Court'): confirmed from LiveLaw Biz and Lawtrend, both independently reporting the same jurisdictional holding, with TaxGuru and SupremeToday corroborating the case name, bench (Justices Ujjal Bhuyan and Atul S. Chandurkar) and the 28 October 2026/2026 INSC 1165 citation. SupremeToday's characterisation differed slightly, describing the principal civil court point in less categorical terms, so the section states the LiveLaw Biz/Lawtrend version of the holding and flags that reports differ in emphasis. Waiver finding on tribunal composition and the Patna district commercial court's 23 March 2026 extension: confirmed from Lawtrend and Courtbook, both reporting the same waiver outcome. Rohan Builders holding on post-expiry maintainability: confirmed from LiveLaw and the Kluwer Arbitration Blog, both describing the same Section 29A(4) reasoning; the citation 2024 SCC OnLine SC 2494 is the one used in later citing judgments (per the C. Velusamy reference seen in results), while one source (Casemine) also gave 2024 INSC 686 for the same case, so both citation forms exist in circulation but only the SCC OnLine form is stated in the references to avoid asserting an unconfirmed INSC number as primary. Ajay Protech and C. Velusamy follow-on holdings: confirmed from the Mondaq/JSA commentary and the LiveLaw PDF filename for C. Velusamy, both corroborating that Rohan Builders was applied and that a post-expiry award is not automatically void. Did not state the exact value or sector detail of the 2013 franchise arrangement beyond 'distribution franchise', since only TaxGuru's brief background note described it and a second source did not corroborate further commercial detail."
+}
