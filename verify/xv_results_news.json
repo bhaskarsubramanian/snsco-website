@@ -5559,5 +5559,15 @@
    "https://taxguru.in/?p=1100778"
   ],
   "note": "CORRECTION of an earlier PASS entry for this same file already in this results file: this update card duplicates live content. origin/main:legal-news/rbi-domestic-money-transfer-directions-2026-consolidated-framework.html is a full news article already published on the live site, dated 11 November 2026, covering the identical RBI/DPSS/2026-27/476 Domestic Money Transfer Directions, 2026 (same reference number, same date, same consolidation of the 2011/2024 circulars). The underlying facts in the update draft are themselves accurate (independently confirmed against the RBI notification and TaxGuru), but per the verification procedure's duplicate check, this is the same ruling/notification already covered on the live site and should be verdict FAIL with note 'duplicate of live content', not PASS. Flagging the discrepancy with the prior entry for the owner's review rather than deleting it."
+ },
+ {
+  "file": "_drafts/daily/news/82-calcutta-hc-murshidabad-waqf-kali-puja-enemy-property.json",
+  "verdict": "FAIL",
+  "claims_checked": 8,
+  "evidence": [
+   "https://lawchakra.in/high-court/calcutta-high-court/kali-puja-murshidabad/",
+   "https://lawbeat.in/news-updates/waqf-estate-opposes-kali-puja-on-land-recorded-as-enemy-property-calcutta-hc-asks-dm-to-decide-on-permission-1650511"
+  ],
+  "note": "Case name, citation (WPA 31681 of 2026), bench (Arjun Ray Mukherjee, J., vacation bench), decision date (6 Nov 2026) and the DM-referral outcome check out. But the party roles are inverted: both LawChakra and LawBeat report that petitioner Md Kabirul Islam is the Mutawalli of the Fazle Khoda Nawab Sujauddin Khan Jumma Masjid Waqf Estate, and that it is he (representing the Waqf Estate) who objected to the private respondents holding Kali Puja on the land -- not a case of the petitioner organising the puja and an outside Waqf Estate objecting to him, as the draft's entire narrative states. This flips who is doing what to whom throughout the body text, so the central premise is wrong."
  }
 ]
