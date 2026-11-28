@@ -2790,5 +2790,16 @@
   ],
   "note": "Section 241's attorney mechanism, Section 291(1)'s bond exception for Section 241 grants, Section 291(2)'s carve-back for Hindu/Muslim/Buddhist/Sikh/Jain estates (extending even to probate per clause (b)), the Repealing and Amending Act 2025's omission of Section 213 (20 Dec 2025 assent), and the apostille/consular-attestation/stamping requirements for a foreign power of attorney all confirmed with fresh sources. The named Delhi HC sole-beneficiary bond-waiver orders (Versha Charan, Vivek Mathur, relying on Sanjay Suri and Arvind Nanda) are real and dated as the draft implies. All 8 related_pages paths exist in origin/main:assets/search-index.json. One minor, non-central point: the 'at least one other 2026 order' directing a bond despite a probate grant most closely matches Hakam Rai Takkar, which is dated 3 November 2025, not 2026 - but the draft leaves this case unnamed and the surrounding text already frames the area as unsettled rather than resting any firm claim on this one example, so no fix is needed.",
   "fixes": []
+ },
+ {
+  "file": "_drafts/articles/149-adoption-india-domestic-intercountry-nri-article.json",
+  "verdict": "FAIL",
+  "claims_checked": 22,
+  "evidence": [
+   "https://www.livelaw.in/amp/top-stories/marriage-equality-case-no-right-for-queer-couples-to-adopt-children-supreme-court-holds-by-32-majority-240359",
+   "https://www.livelaw.in/amp/high-court/bombay-high-court/bombay-high-court-transferring-power-issue-adoption-orders-533014",
+   "https://www.livelaw.in/amp/high-court/delhi-high-court/cara-must-secure-foreign-clearances-for-inter-country-adoption-before-issuing-noc-delhi-high-court-531070"
+  ],
+  "note": "Independently confirmed duplicate of live content -- origin/main:assets/search-index.json already lists /blog/adoption-india-cara-jj-act-guide.html (Adopting a Child in India: The CARA Process Explained) and /blog/inter-country-adoption-nri-cara-hague-convention-guide.html (Inter-Country Adoption and Relocation), covering the same JJ Act/CARA/CARINGS process, District Magistrate shift, NRI/OCI parity and Hague Convention mechanics, including the same Gur Kaur case. Separately, the draft treats the constitutionality of CARA's bar on unmarried/live-in-couple joint adoption as an untested open question, when the Supreme Court already decided this 3:2 in Supriyo v Union of India, 2023 INSC 920 (17 Oct 2023), upholding Regulation 5(3) with then-CJI Chandrachud and Justice Kaul dissenting -- a directly on-point precedent omitted entirely. Most other individual claims (Nisha Pradeep Pandya v Union of India, Gur Kaur v Union of India, Shabnam Hashmi citation, CARA Regulations 2022 dates, Section 68(c), related_pages links) held up on independent verification, but the duplicate-content and missing-precedent issues are each independently sufficient for FAIL."
  }
 ]
