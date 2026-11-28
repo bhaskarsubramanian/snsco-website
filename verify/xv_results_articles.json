@@ -2859,5 +2859,44 @@
     "reason": "Same error repeated in the FAQ answer: it was the Supreme Court, not the NCDRC, that stayed the order."
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/147-mineral-royalty-state-tax-mada-mmdr-2026-article.json",
+  "verdict": "FIX",
+  "claims_checked": 26,
+  "evidence": [
+   "https://www.livelaw.in/top-stories/union-files-curative-petition-against-9-judge-bench-judgment-upholding-states-power-to-levy-tax-on-minerals-311333",
+   "https://www.scobserver.in/reports/states-permitted-to-collect-retrospective-tax-from-mine-leaseholders-for-transactions-made-after-april-2005/",
+   "https://prsindia.org/files/bills_acts/acts_states/tamil-nadu/2025/Act9of2025TN.pdf",
+   "https://www.livelaw.in/top-stories/parliament-passes-law-curbing-states-power-to-levy-tax-on-minerals-recover-past-dues-545610"
+  ],
+  "note": "The highest-risk facts check out cleanly: the 9-judge, 8:1, 25 July 2024 MADA ruling that royalty is not a tax (overruling India Cement), Justice Nagarathna's lone dissent, and the exact terms of the 14 August 2024 follow-up order (1 April 2005 floor, pre-25 July 2024 interest/penalty waiver, 12-year instalments from 1 April 2026) are all correct -- this is the area most prone to misreporting and the draft gets it right. Not a duplicate of the live site's shorter MADA explainer, which predates the 2026 Amendment Act, Section 9D, the curative petition and Jharkhand's cess law that this draft adds. Secondary errors found: the 2011 referral bench had three judges, not two; Tamil Nadu's mineral tax law was enacted (Act 9 of 2025, assented 20 Feb 2025) and is no longer a pending Bill, both in body text and the references list; the MADA citation mislabels the lead matter as arising from an SLP when it is captioned directly as a Civil Appeal; and one related_pages link is dead.",
+  "fixes": [
+   {
+    "find": "a two-judge bench in 2011 finally referred the whole question to a larger bench",
+    "replace": "a three-judge bench in 2011 finally referred the whole question to a larger bench",
+    "reason": "The 30 March 2011 referral was made by a three-judge bench (then-CJI Kapadia, Radhakrishnan and Swatanter Kumar JJ), not a two-judge bench."
+   },
+   {
+    "find": "Tamil Nadu and Karnataka followed with their own bills, the Tamil Nadu Mineral Bearing Land Tax Bill, 2024 and the Karnataka (Mineral Rights and Mineral Bearing Land) Tax Bill, 2024 among them",
+    "replace": "Tamil Nadu and Karnataka followed, Tamil Nadu enacting its Mineral Bearing Land Tax Act, 2024 (assented in February 2025 and now in force as Act 9 of 2025) and Karnataka passing its (Mineral Rights and Mineral Bearing Land) Tax Bill, 2024, which the Governor has reserved for presidential assent and which remained unassented as this article was written",
+    "reason": "Tamil Nadu's law is no longer a pending Bill; it was assented to on 20 February 2025 and published as Act 9 of 2025. Karnataka's bill genuinely remains unassented."
+   },
+   {
+    "find": "\"Tamil Nadu Mineral Bearing Land Tax Bill, 2024\",",
+    "replace": "\"Tamil Nadu Mineral Bearing Land Tax Act, 2024 (Act 9 of 2025, assented 20 February 2025)\",",
+    "reason": "Same correction applied to the references list, which still calls the enacted Tamil Nadu law a 'Bill, 2024'."
+   },
+   {
+    "find": "(Civil Appeal arising from SLP (C) No. 4056-4064 of 1999 and connected matters)",
+    "replace": "(Civil Appeal No. 4056-4064 of 1999 and connected matters)",
+    "reason": "The Supreme Court's own cause list and case trackers caption the lead MADA matter directly as Civil Appeal No. 4056-4064 of 1999, not as arising from an SLP of the same number."
+   },
+   {
+    "find": "    \"/articles/critical-strategic-minerals-exploration-licence-offshore-mining-article.html\",\n",
+    "replace": "",
+    "reason": "This related_pages entry does not exist in origin/main:assets/search-index.json and is a dead internal link; the other related_pages entries all exist."
+   }
+  ]
  }
 ]
