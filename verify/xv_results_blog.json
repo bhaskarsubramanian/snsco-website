@@ -4354,5 +4354,45 @@
    "https://www.scobserver.in/supreme-court-observer-law-reports-scolr/power-of-high-courts-in-granting-extension-under-arbitration-act/"
   ],
   "note": "Core holding (a High Court that appointed an arbitrator under Section 11 does not automatically become the Section 29A 'Court'; the power sits with the Section 2(1)(e) court), case name, citation (2026 INSC 1165), bench (Justices Ujjal Bhuyan and Atul S. Chandurkar) and decision date (28 Oct 2026) confirmed from four independent sources. The waiver finding on the three-member tribunal and the 23 March 2026 Patna district commercial court extension also confirmed. Rohan Builders citation/date and C. Velusamy v. K. Indhera (2026 LiveLaw (SC) 105, decided 3 Feb 2025) both check out against the source PDF filename despite one search summary misreading the year as 2026."
+ },
+ {
+  "file": "_drafts/daily/blog/102-gratuity-withheld-pending-state-appeal-against-acquittal-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelaw.in/top-stories/supreme-court-pending-appeal-against-acquittal-ground-withhold-retired-employees-gratuity-558644",
+   "https://lawtrend.in/supreme-court-gratuity-withheld-pending-appeal-against-acquittal/",
+   "https://www.verdictum.in/supreme-court/delhi-development-authority-v-rajender-kumar-sharma-2026-insc-1213-superannuated-employees-acquittal-1625948",
+   "https://www.thelawadvice.com/news/gratuity-cannot-be-withheld-merely-because-appeal-against-acquittal-is-pending"
+  ],
+  "note": "Core holding, case name, citation (2026 INSC 1213), decision date (16 Nov 2026) and bench (Justices Prashant Kumar Mishra and Shree Chandrashekhar) confirmed from multiple independent sources. The 'totally misplaced' quote on DDA's reliance on Bikram Chand Rana (2026 INSC 326) is verbatim confirmed, and the distinction drawn (Bikram Chand Rana involved pending departmental/criminal proceedings before any acquittal, unlike here) matches the reported reasoning. Section 4(6) forfeiture scheme and the Ajay Babu/Western Coal Fields conviction-requirement split are standard, uncontested doctrine."
+ },
+ {
+  "file": "_drafts/daily/blog/103-hindu-succession-act-overrides-custom-calcutta-hc-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 6,
+  "evidence": [
+   "https://livelaw.in/high-court/calcutta-high-court/more-enthused-to-write-social-history-than-judgment-calcutta-high-court-criticises-district-judge-for-ignoring-law-in-succession-case-554608",
+   "https://supremetoday.ai/calcutta-high-court-affirms-hindu-succession-act-overrides-customary-primogeniture-in-mankiary-estate-land-dispute-20261014083"
+  ],
+  "note": "Core holding (Section 4 of the Hindu Succession Act overrides the Mankiary estate's customary primogeniture rule), case name, SA 312 of 2009, judge (Justice Sugato Majumdar), reported date (14 Oct 2026) and the restored defect-of-parties finding are confirmed from two independent sources. However the draft quotes the court as saying the first appellate court was 'more enthused to write social history than judgment' in quotation marks as if verbatim; the actual reported phrasing is 'more enthused to compose a social history than to write a judgment'. The quote should be corrected to match the reported wording.",
+  "fixes": [
+   {
+    "find": "observing that the first appellate court appeared 'more enthused to write social history than judgment', and went on to hold",
+    "replace": "observing that the first appellate court appeared \"possibly was more enthused to compose a social history than to write a judgment,\" and went on to hold",
+    "reason": "The quoted phrase did not match the court's reported wording (LiveLaw: 'more enthused to compose a social history than to write a judgment')."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/blog/104-tenant-ownership-claim-unregistered-agreement-to-sell-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelaw.in/high-court/delhi-high-court/tenant-cannot-claim-ownership-on-basis-of-unexecuted-agreement-to-sell-delhi-high-court-538206",
+   "https://www.verdictum.in/delhi-high-court/ramesh-chandra-dubey-anr-v-nandlal-and-connected-matter-2026dhc5095-1616223",
+   "https://rawlaw.in/tenant-cannot-claim-ownership-or-protect-possession-under-section-53a-without-registered-agreement-to-sell-delhi-high-court/"
+  ],
+  "note": "Core holding (tenant of an East Delhi/Patparganj flat cannot claim ownership via an unexecuted/unsigned agreement to sell; appeals by father and son dismissed), neutral citation 2026:DHC:5095, and the bench (Justice Neena Bansal Krishna) confirmed from three independent sources. Section 53A/Section 17(1A) registration requirement (effective 24 Sept 2001) is settled, uncontested statutory text. The draft correctly declines to assert a specific case or citation for the pagri point given only single-source corroboration, consistent with the verification rule."
  }
 ]
