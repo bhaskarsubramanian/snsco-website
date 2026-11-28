@@ -2801,5 +2801,63 @@
    "https://www.livelaw.in/amp/high-court/delhi-high-court/cara-must-secure-foreign-clearances-for-inter-country-adoption-before-issuing-noc-delhi-high-court-531070"
   ],
   "note": "Independently confirmed duplicate of live content -- origin/main:assets/search-index.json already lists /blog/adoption-india-cara-jj-act-guide.html (Adopting a Child in India: The CARA Process Explained) and /blog/inter-country-adoption-nri-cara-hague-convention-guide.html (Inter-Country Adoption and Relocation), covering the same JJ Act/CARA/CARINGS process, District Magistrate shift, NRI/OCI parity and Hague Convention mechanics, including the same Gur Kaur case. Separately, the draft treats the constitutionality of CARA's bar on unmarried/live-in-couple joint adoption as an untested open question, when the Supreme Court already decided this 3:2 in Supriyo v Union of India, 2023 INSC 920 (17 Oct 2023), upholding Regulation 5(3) with then-CJI Chandrachud and Justice Kaul dissenting -- a directly on-point precedent omitted entirely. Most other individual claims (Nisha Pradeep Pandya v Union of India, Gur Kaur v Union of India, Shabnam Hashmi citation, CARA Regulations 2022 dates, Section 68(c), related_pages links) held up on independent verification, but the duplicate-content and missing-precedent issues are each independently sufficient for FAIL."
+ },
+ {
+  "file": "_drafts/articles/146-pre-packaged-insolvency-msme-2026-reform-article.json",
+  "verdict": "FIX",
+  "claims_checked": 27,
+  "evidence": [
+   "https://eparlib.sansad.in/bitstream/123456789/3015083/1/18_Finance_28.pdf",
+   "https://www.taxtmi.com/article/detailed?id=16231",
+   "https://navimumbai.icai.org/detail/40730.aspx",
+   "https://www.livelawbiz.com/ibbi/insolvency-and-bankruptcy-board-of-india-valuation-framework-pre-packaged-insolvency-resolution-process-regulations-535092"
+  ],
+  "note": "Core architecture (Chapter III-A w.e.f. 4 April 2021, Rs 10 lakh default floor, 120-day/90+30 split, 2025 MSME classification revision, Dec 2025 Standing Committee report, Section 54K, both 2024 NCLAT rulings on directory timeline, the 2026 Amendment Act and IBBI PPIRP Regulations amendments, and the appropriately hedged 'widened beyond MSME' caution) is well-corroborated and not a duplicate of the shorter live blog post on this topic. Two citation errors found: Section 54N termination continuity runs to Sections 66 and 67A, not Section 65 (appears twice, in body and FAQ); and the 66%-to-51% unrelated-financial-creditor threshold reduction sits in Section 54A(3), not 54A(2)(a)/(b), and is better corroborated across sources than the draft's own verification_notes claims.",
+  "fixes": [
+   {
+    "find": "or under the fraud provisions in Sections 65 and 67A, are to continue notwithstanding the termination",
+    "replace": "or under the fraud provisions in Sections 66 and 67A, are to continue notwithstanding the termination",
+    "reason": "Section 54N(1) ties termination continuity to Section 66 (fraudulent/wrongful trading) and Section 67A, not Section 65."
+   },
+   {
+    "find": "or under the fraud provisions in Sections 65 and 67A, will continue despite the termination",
+    "replace": "or under the fraud provisions in Sections 66 and 67A, will continue despite the termination",
+    "reason": "Same error repeated in the FAQ answer."
+   },
+   {
+    "find": "among the changes made to Section 54A(2)(a) and (b); at the time of writing, that specific figure rests on secondary commentary rather than a text we were able to confirm against the gazetted amendment itself",
+    "replace": "under Section 54A(3), a separate provision from the 2026 changes to Section 54A(2)(a) and (b) discussed above; this reduction is corroborated by more than one independent secondary source, though the exact figure could not be confirmed against the gazetted text itself",
+    "reason": "The 66%-to-51% unrelated-financial-creditor threshold sits in Section 54A(3), a different sub-section from the lookback and already-undergoing-CIRP conditions in 54A(2)(a)/(b); it is also corroborated by more than one source, not just one commentary as the draft states."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/articles/148-enforcing-consumer-commission-order-section-71-72-article.json",
+  "verdict": "FIX",
+  "claims_checked": 20,
+  "evidence": [
+   "https://indiankanoon.org/doc/111930127/",
+   "https://www.scconline.com/blog/post/2024/05/03/sc-issues-contempt-notice-two-ncdrc-members-ignoring-interim-protection-legal-news/",
+   "https://lawfoyer.in/periyammal-dead-through-lrs-ors-v-v-rajamani-anr-2025-3-s-c-r-540-2025-insc-329-2/",
+   "https://www.livelaw.in/consumer-cases/maharashtra-state-consumer-commission-convicts-sterling-constructions-partners-for-non-compliance-of-flat-possession-orders-545670"
+  ],
+  "note": "Core statutory mechanics (Sections 71, 72 penalty figures, 73, 69, the 41/51 pre-deposit provisos, the Section 27(1986)/Section 72(2019) distinction, and the general run of 2026 builder-jailing cases) are confirmed and accurate, and the piece is not a duplicate of live content. Two case-law passages are wrong: Periyammal v V. Rajamani (2025 SCC OnLine SC 507) was a civil-decree specific-performance execution case, not a consumer-commission matter, though its 6-month execution timeline is correctly said to have been applied by analogy; and the Ireo Grace Realtech sequence misattributes to the NCDRC (rather than the Supreme Court) the stay of the NCDRC's own order.",
+  "fixes": [
+   {
+    "find": "In 2025, the Supreme Court addressed the opposite problem, delay in execution itself, in Periyammal v V. Rajamani, 2025 SCC OnLine SC 507, arising from Civil Appeal Nos. 3640-3642 of 2025. Consumers had waited years after winning their original complaints only to find execution applications languishing before commissions with no fixed timetable for disposal.",
+    "replace": "In 2025, the Supreme Court addressed the opposite problem, delay in execution itself, in Periyammal v V. Rajamani, 2025 SCC OnLine SC 507 (Civil Appeal Nos. 3640-3642 of 2025). That case did not itself arise from a consumer complaint: it concerned execution of a decades-old civil decree for specific performance of a 1980 sale agreement, where the Supreme Court held that collusive, belated third-party obstruction could not defeat execution, and reiterated that executing courts must dispose of execution proceedings within six months, following its own earlier ruling in Rahul S. Shah v Jinendra Kumar Gandhi, (2021) 6 SCC 418. Consumer commissions and the Delhi High Court have since applied that six-month benchmark by analogy to execution petitions pending before them, even though Periyammal itself was never a consumer commission matter.",
+    "reason": "Periyammal v Rajamani was a civil court decree-execution case, not a consumer-commission matter; the draft misstates its own facts even though the later-applied 6-month timeline point is accurate."
+   },
+   {
+    "find": "The NCDRC itself subsequently stayed its own impugned order and the further execution proceedings, and the Supreme Court closed the contempt proceedings once that correction had been made.",
+    "replace": "The Supreme Court itself stayed the NCDRC's order and the further execution proceedings, and later closed the contempt proceedings after the two members' explanation.",
+    "reason": "Reporting indicates the Supreme Court, not the NCDRC, stayed the NCDRC's own order."
+   },
+   {
+    "find": "The Supreme Court issued a contempt notice to the two NCDRC members responsible, and the Commission then stayed its own order and the execution proceedings.",
+    "replace": "The Supreme Court issued a contempt notice to the two NCDRC members responsible and itself stayed the Commission's order and the execution proceedings.",
+    "reason": "Same error repeated in the FAQ answer: it was the Supreme Court, not the NCDRC, that stayed the order."
+   }
+  ]
  }
 ]
