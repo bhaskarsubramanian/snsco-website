@@ -2938,5 +2938,34 @@
       "https://www.legalserviceindia.com/legal/article-14645-case-analysis-m-s-madhusoodhanan-v-s-kerela-kaumudi-pvt-ltd-2003-117-comp-cas-19-sc-.html"
     ],
     "note": "V.B. Rangaraj (AIR 1992 SC 453, 28 Nov 1991), Shanti Prasad Jain v Kalinga Tubes (AIR 1965 SC 1535), World Phone India v WPI Group (Delhi HC, Muralidhar J, 15 Mar 2013, CO.A(SB) 102/2012), Dhanuka Agritech v Iotechworld (Delhi HC, Bansal J, 18 Sep 2025), Paul Deepak Rajaratnam v Surgeport Logistics (Delhi HC, Jasmeet Singh J, 28 Jul 2025, Section 27 holding) and M.S. Madhusoodhanan v Kerala Kaumudi (2003) are all independently confirmed on citation, bench, date and holding. The Madhusoodhanan distinction (individual-shareholder transfer agreement vs blanket class-wide restriction) matches commentary. The draft appropriately declines to assert Dhanuka Agritech's specific operative holding beyond the general Rangaraj-line framing, consistent with what the retrieved excerpt actually supports (one commentary flags a possible company-as-SHA-party exception from a separate Premier Hockey Development ruling that the draft does not address, but the draft does not make any claim this would contradict). Section 58(1) 'or otherwise' tension and the 2013 SEBI exemption are both appropriately sourced and hedged. All 5 related_pages exist on live/stage-final. BCI Rule 36: no marketing/results language found."
+  },
+  {
+    "file": "_drafts/articles/153-copyright-ownership-commissioned-employment-work-article.json",
+    "verdict": "FIX",
+    "claims_checked": 11,
+    "evidence": [
+      "https://indiankanoon.org/doc/116036320/",
+      "https://indiankanoon.org/doc/1434059",
+      "https://www.bananaip.com/intellepedia/exegesis-infotech-medimanage-copyright-ownership-software-case-review/",
+      "https://future.indiankanoon.org/doc/65776160/"
+    ],
+    "note": "Section 17/19/57 structure, V.T. Thomas v Malayala Manorama (AIR 1988 Kerala 291, cartoonist keeps character rights, newspaper keeps the strips made during employment), and Exegesis Infotech v Medimanage (MoU decisive) all confirmed. But the Pine Labs v Gemalto claim is overstated in three places: the actual Division Bench ruling (FAO(OS) 635 & 636/2009, 3 Aug 2011, Sikri & Kait JJ) was a prima facie finding on appeal from an interim injunction limited to Version 1.03 of the software, which held Sections 19(5)/19(6) are triggered by silence on duration/territory regardless of whether the MSA was an assignment or agreement to assign -- but the judgment itself (confirmed by direct retrieval) does not expressly declare that copyright reverted to Pine Labs after five years or state an expiry date; it set aside the single judge's vacation of the injunction and left the assignment question for trial. The draft states a final reversion holding that the primary source does not support.",
+    "fixes": [
+      {
+        "find": "a gap the Delhi High Court enforced against the commissioning party in Pine Labs Pvt Ltd v Gemalto Terminals India Pvt Ltd, allowing the copyright in commissioned software to revert to the original owner after five years.",
+        "replace": "a gap the Delhi High Court Division Bench treated as triggered, at the interim-injunction stage, in Pine Labs Pvt Ltd v Gemalto Terminals India Pvt Ltd, restoring an injunction in the original developer's favour over one version of the software without finally declaring the copyright had reverted, since the assignment question was left for trial.",
+        "reason": "The Division Bench's 3 Aug 2011 ruling (confirmed via Indian Kanoon) was a prima facie finding on an interim-injunction appeal, not a final declaration of reversion after five years; the operative order restored an injunction limited to Version 1.03 and left the assignment question for trial."
+      },
+      {
+        "find": "The Court held that Sections 19(5) and 19(6) applied regardless of whether the underlying document was a formal assignment or merely an agreement to assign, and on that basis held that the copyright had reverted to Pine Labs five years after the original assignment, since the governing document never said otherwise.",
+        "replace": "The Court held, at the prima facie stage of an appeal from an interim injunction, that Sections 19(5) and 19(6) applied regardless of whether the underlying document was a formal assignment or merely an agreement to assign because it specified no period or territory; on that basis it restored an injunction in Pine Labs' favour over one version of the software, without finally declaring that the copyright had reverted after five years and without stating an expiry date, since the assignment question itself was left for trial.",
+        "reason": "Same correction: the judgment (Indian Kanoon doc 116036320) is an interim, prima facie ruling, not a final holding of reversion."
+      },
+      {
+        "find": "The Delhi High Court applied these defaults in Pine Labs Pvt Ltd v Gemalto Terminals India Pvt Ltd, holding that a commissioned software assignment with no stated duration or territory reverted to the original owner after five years.",
+        "replace": "The Delhi High Court Division Bench applied these defaults, at the interim-injunction stage, in Pine Labs Pvt Ltd v Gemalto Terminals India Pvt Ltd, holding the defaults were triggered by a commissioned software assignment with no stated duration or territory and restoring an injunction in the original developer's favour, though without finally declaring the copyright had reverted, since the assignment question was left for trial.",
+        "reason": "Same correction applied to the FAQ answer."
+      }
+    ]
   }
 ]
