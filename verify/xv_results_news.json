@@ -5615,5 +5615,48 @@
       "https://www.goodreturns.in/news/sebi-settlement-rules-changed-new-formula-to-decide-amount-faster-route-for-cases-up-to-rs-10-lak-1540561.html"
     ],
     "note": "Notification date (8 Oct 2026), commencement (7 Nov 2026), Press Release No. 70/2026 (6 Nov 2026), replacement of the 2018 regulations, transition choice for pending applications, 90-day window, and the Rs 10 lakh fast-track threshold are all corroborated across multiple independently owned outlets. Matches draft."
+  },
+  {
+    "file": "_drafts/daily/updates/67-nclt-kolkata-anvil-investments-jbvnl-time-barred-arbitral-award.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.livelawbiz.com/nclt/nclt-dismisses-section-9-plea-against-jharkhand-bijli-vitran-nigam-over-13-year-old-supply-dues-558569",
+      "https://supremetoday.ai/nclt-rejects-time-barred-insolvency-plea-against-jbvnl-20261117048"
+    ],
+    "note": "C.P. (I.B)/196(KB)/2023, order dated 6 Nov 2026, claim of about Rs 8.39-8.40 crore on a Feb 2013 arbitral award from the Jharkhand Micro and Small Enterprises Facilitation Council for 2001-03 supply dues, limitation holding under Section 238A IBC, confirmed by two independently owned outlets. Matches draft; the draft's own caution about which court reviewed JBVNL's earlier challenge (Jharkhand High Court vs Ranchi) is moot since Ranchi is the seat of the Jharkhand High Court, not a conflict."
+  },
+  {
+    "file": "_drafts/daily/updates/68-nclat-no-ed-rbi-noc-needed-merger-scheme-no-fema-violation.json",
+    "verdict": "FIX",
+    "claims_checked": 6,
+    "evidence": [
+      "https://taxguru.in/corporate-law/merger-approval-cannot-conditional-unnecessary-rbi-ed-certifications-nclat-delhi.html",
+      "https://www.livelawbiz.com/company-law/no-noc-from-ed-rbi-needed-for-merger-schemes-without-fema-violations-nclat-558470",
+      "https://ibclaw.in/nclat-says-rbi-ed-certification-not-needed-for-merger-scheme-approval/"
+    ],
+    "note": "Case number, bench, appellants and the ED/RBI-NOC holding are confirmed (TaxGuru, IBC Law, and LiveLaw Biz all independently covered this, so the draft's claim of single-source coverage is also incorrect). But the order date is wrong: multiple independent sources date the NCLAT order to 4 November 2026 (matter heard 2 Nov 2026, against a 13 Oct 2026 NCLT order), not 14 November 2026; 14 Nov appears to be the date LiveLaw Biz uploaded the PDF, not the order date.",
+    "fixes": [
+      {
+        "find": "\"citation\": \"Company Appeal (AT) No. 410 of 2026, NCLAT New Delhi, order dated 14 November 2026\",",
+        "replace": "\"citation\": \"Company Appeal (AT) No. 410 of 2026, NCLAT New Delhi, order dated 4 November 2026\",",
+        "reason": "Order was passed 4 Nov 2026, not 14 Nov 2026 (confirmed by TaxGuru and other independent reports); 14 Nov is the PDF upload date on LiveLaw Biz."
+      },
+      {
+        "find": "\"decision_date\": \"2026-11-14\",",
+        "replace": "\"decision_date\": \"2026-11-04\",",
+        "reason": "Same date correction as above."
+      },
+      {
+        "find": "the 14 November 2026 order date",
+        "replace": "the 4 November 2026 order date",
+        "reason": "Same date correction as above."
+      },
+      {
+        "find": "Both sources are published through the same outlet, so this falls short of two fully independent publishers; no second, differently-owned outlet covering this specific order was found despite targeted searches in this run, though the order document itself is the primary record of the facts stated here.",
+        "replace": "Independent coverage of this order is also available from TaxGuru and IBC Law, confirming the case number, bench, and holding.",
+        "reason": "Independent second and third sources exist (TaxGuru, IBC Law); the draft's claim of single-outlet coverage was itself inaccurate."
+      }
+    ]
   }
 ]
