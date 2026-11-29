@@ -1,0 +1,84 @@
+{
+    "slug": "discom-depreciation-recovery-tariff-tata-power-delhi-guide",
+    "seo_title": "SC: No Depreciation Billing for Unused Power Plants",
+    "title": "Can a Discom Bill Consumers for Depreciation on a Power Plant That Has Stopped Supplying?",
+    "meta_description": "No, the Supreme Court held in the TPDDL case that depreciation recovery in tariff stops once a plant's approved operational period under the PPA ends.",
+    "practice_area": "Power, Energy & Mining",
+    "format": "case-law explainer",
+    "intro": [
+        "No, a distribution licensee cannot recover depreciation cost for a generating asset once the period for which that asset was approved to supply electricity has ended, even if the asset's full technical life runs longer. The Supreme Court held this on 7 May 2026 in Delhi Electricity Regulatory Commission v. Tata Power Delhi Distribution Ltd., reported as 2026 INSC 461, setting aside an Appellate Tribunal for Electricity order and restoring the Delhi Electricity Regulatory Commission's 2019 tariff order on the point.",
+        "The dispute arose over a small captive generating plant in Rithala, Delhi, whose depreciation DERC had allowed to be recovered in tariff only for a defined operational period rather than over its full 15-year technical life. This guide sets out what the Court actually decided, why it matters for anyone paying or setting a power tariff in Delhi, and how a dispute like this moves between DERC, the Appellate Tribunal and the Supreme Court, as the position stands on 29 November 2026."
+    ],
+    "sections": [
+        {
+            "heading": "What the Rithala plant dispute was actually about",
+            "paragraphs": [
+                "Tata Power Delhi Distribution Ltd, the licensee supplying a large part of north and north-west Delhi, operates a small gas-based generating station at Rithala that was built to supply power back into its own distribution network. DERC's tariff order of 11 November 2019 allowed the licensee to recover the capital cost of this plant, including depreciation, through tariff only for a specific operational period of around six years, reflecting how long the regulator had actually approved the plant to function as an operating source of supply under the relevant arrangement.",
+                "The licensee argued this was unfair, since the plant itself has a normal technical life of about 15 years under the applicable depreciation norms, and depreciation is ordinarily meant to spread an asset's cost across its full useful life. On that reasoning, cutting off recovery after six years meant the licensee would never recover the remaining depreciation on an asset it had actually built and paid for. The Appellate Tribunal for Electricity accepted this argument in its order of 10 February 2025 and directed a different treatment of the depreciation claim, which DERC and the consumer side then challenged before the Supreme Court."
+            ]
+        },
+        {
+            "heading": "What the Supreme Court held",
+            "paragraphs": [
+                "The Supreme Court set aside the Appellate Tribunal's order and restored DERC's original 2019 tariff treatment. The Court's reasoning, as reported, rests on a simple proposition: a plant's technical life is relevant to how depreciation is calculated while the asset is actually functioning as an approved source of supply, but it does not create a free-standing right for the licensee to keep billing consumers for depreciation once the period for which the asset was actually approved and used for that purpose has come to an end.",
+                "In practical terms, the Court treated the PPA or project approval period, not the asset's engineering lifespan, as the outer limit on how long depreciation on that asset can be built into the tariff a consumer pays. Reports describe the Court's reasoning in terms that a consumer cannot be billed for electricity, or for the infrastructure behind it, that they are not actually receiving, once the approved supply arrangement for that specific asset has run its course. The ruling restored the Commission's order in full on this point rather than remitting the matter for fresh consideration."
+            ]
+        },
+        {
+            "heading": "Why this does not simply turn on the plant's technical life",
+            "paragraphs": [
+                "Depreciation in electricity tariff regulation is not calculated the way an accountant might treat a fixed asset for ordinary balance-sheet purposes. It is built into the Annual Revenue Requirement that a regulator approves for a licensee or generator, and it is meant to let the owner recover the capital invested in an asset over the period that asset is actually rendering the service the tariff is charged for. Once that service period, as approved by the regulator, has ended, continuing to charge consumers depreciation on the same asset effectively makes them pay twice: once for the period they were supplied, and again for a period in which the asset played no approved role in supplying them at all.",
+                "This is also why the generator's broader argument, that a shorter recovery period leaves depreciation unrecovered over the asset's full technical life, did not succeed. The Court's position, as reported, is that the risk of under-recovery over an asset's full engineering life sits with the party that built or chose to run a plant beyond the arrangement actually approved for tariff purposes, not with the consumers paying the tariff. A generator or licensee wanting a longer recovery period has the option of seeking a correspondingly longer approval or arrangement from the regulator at the relevant stage, rather than claiming an extended depreciation allowance after the original approval period has already run out.",
+                "More generally, the Annual Revenue Requirement a State Commission approves each year bundles return on equity, interest on loans, operating costs and depreciation into the figure feeding the tariff a consumer pays. Depreciation is only one line in that bundle, but it is the line most sensitive to assumptions about an asset's working life and the period it is treated as in service, which is why a dispute over one plant's depreciation period can still reach the Supreme Court rather than being settled as a routine adjustment within the regulator's annual order."
+            ]
+        },
+        {
+            "heading": "How a dispute like this actually moves through the system",
+            "paragraphs": [
+                "A party aggrieved by a State Electricity Regulatory Commission's tariff order, such as DERC's order in this matter, can appeal to the Appellate Tribunal for Electricity under Section 111 of the Electricity Act, 2003. From there, a further appeal lies to the Supreme Court under Section 125 of the Act, but only on a substantial question of law, a threshold the Supreme Court has applied strictly in electricity matters generally, treating its role at that stage as closer to a second appeal on law than a fresh hearing on the merits of the tariff calculation.",
+                "This structure matters for anyone involved in a tariff or PPA dispute in Delhi or elsewhere, because it means a licensee, generator or consumer group unhappy with a Commission's order cannot simply relitigate the underlying facts at the Supreme Court; the appeal has to be framed around a genuine legal error in how the Appellate Tribunal applied the regulatory and statutory framework, which is exactly how DERC and the consumer side framed their challenge to the Appellate Tribunal's 2025 order in this case."
+            ]
+        },
+        {
+            "heading": "What this means for consumers, discoms and generators going forward",
+            "paragraphs": [
+                "For a Delhi consumer, directly or through the licensee's own revenue requirement, the practical effect is that a regulator's order fixing a defined operational or approval period for an asset's depreciation recovery is on firmer footing after this ruling, and a generator cannot simply point to a longer technical life to extend what it bills back to the licensee and, through the licensee, to consumers. For a discom structuring or defending its revenue requirement before DERC or another State Commission, the ruling supports treating the approved operational period, not engineering life tables alone, as the governing limit on depreciation recovery for a given asset.",
+                "For a generator or an independent power producer negotiating a captive or back-up supply arrangement with a distribution licensee, the case is a reminder to negotiate the approved operational period, and the depreciation treatment tied to it, carefully at the outset, since a regulator and the courts are likely to hold the parties to that period later rather than allow an open-ended claim based on how long the physical asset could theoretically keep running. Anyone with a live tariff dispute involving a similar depreciation period question should treat this ruling as the current Supreme Court position on the point, while confirming the full text of the order for the specific figures and dates relevant to their own matter.",
+                "A Delhi consumer who believes a specific bill or tariff component has been wrongly applied still has to raise that through the ordinary channels: a complaint to the licensee first, and then, if unresolved, to the Electricity Ombudsman. A separate guide on this site covers that complaint process, and it remains the right first step rather than citing this ruling directly to a billing counter. The judgment's real audience is the regulator and the licensees whose tariff filings it governs, and it reaches an individual bill only once DERC applies the same approach in future tariff orders."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can a discom keep billing consumers for a power plant's depreciation after it stops supplying electricity?",
+            "a": "No. The Supreme Court held in Delhi Electricity Regulatory Commission v. Tata Power Delhi Distribution Ltd. (2026 INSC 461, 7 May 2026) that depreciation recovery in tariff is tied to the asset's approved operational period, not its full technical life, and cannot continue once that approved period has ended."
+        },
+        {
+            "q": "Does a plant's full technical life guarantee a generator the right to recover depreciation over that entire period?",
+            "a": "No. The Court held that a plant's technical life, commonly around 15 years for this kind of asset, is relevant to how depreciation is calculated while the asset is approved to supply electricity, but it does not create a standalone right to bill for depreciation once the approved supply period for that specific asset has ended."
+        },
+        {
+            "q": "What was DERC's original position in this case?",
+            "a": "DERC's tariff order dated 11 November 2019 allowed Tata Power Delhi Distribution to recover depreciation on its Rithala generating plant only for the operational period actually approved for that asset, reported as roughly six years, rather than over the plant's longer technical life. The Supreme Court restored this order after the Appellate Tribunal had set it aside."
+        },
+        {
+            "q": "How does an electricity tariff dispute reach the Supreme Court?",
+            "a": "An order of a State Electricity Regulatory Commission can be appealed to the Appellate Tribunal for Electricity under Section 111 of the Electricity Act, 2003. A further appeal from the Tribunal's order lies to the Supreme Court under Section 125, but only on a substantial question of law, not as a fresh hearing on the tariff calculation itself."
+        }
+    ],
+    "references": [
+        "Electricity Act, 2003, Section 111, on appeals from a State Commission's order to the Appellate Tribunal for Electricity",
+        "Electricity Act, 2003, Section 125, on a further appeal to the Supreme Court on a substantial question of law",
+        "Delhi Electricity Regulatory Commission v. Tata Power Delhi Distribution Ltd., 2026 INSC 461, Supreme Court of India, judgment dated 7 May 2026",
+        "Delhi Electricity Regulatory Commission tariff order dated 11 November 2019, restored by the Supreme Court",
+        "Appellate Tribunal for Electricity order dated 10 February 2025, set aside by the Supreme Court"
+    ],
+    "sources": [
+        "https://www.livelaw.in/supreme-court/consumers-cannot-be-made-to-bear-power-plant-depreciation-costs-for-period-during-which-no-electricity-was-supplied-supreme-court-533403",
+        "https://www.scconline.com/blog/post/2026/05/12/sc-denied-recovery-of-electricity-plant-depreciation-cost-calculation-beyond-approved-operational-limit/",
+        "https://api.sci.gov.in/supremecourt/2025/19370/19370_2025_6_1503_70796_Judgement_07-May-2026.pdf",
+        "https://www.livelaw.in/pdf_upload/2026/06/05/2026-livelaw-sc-474-delhi-electricity-regulatory-commission-v-tata-power-delhi-distribution-ltd-7-may-2026-678082.pdf",
+        "https://www.mondaq.com/consumer-cannot-be-burdened-with-depreciation-beyond-the-useful-life-of-a-power-plant/1830000"
+    ],
+    "verification_notes": "AUDIENCE: domestic. TARGET QUERY: can a Delhi power company charge consumers for depreciation on a plant that is no longer supplying electricity. DEMAND EVIDENCE: picked up as a May 2026 Supreme Court ruling involving a Delhi distribution licensee reported across multiple legal news outlets in the same week; no direct search-volume or most-read data seen, so treated as an ordinary fresh case-law pickup. Checked against origin/main:assets/search-index.json, origin/stage-final and the existing Power, Energy & Mining guides on this branch and found no existing guide on this case or on depreciation-period limits specifically, as distinct from the many existing PPA, tariff, royalty and DISCOM guides on other points. Case name, citation (2026 INSC 461), judgment date (7 May 2026) and core holding (depreciation recovery limited to the approved operational period, not the asset's full technical life; APTEL order of 10 February 2025 set aside; DERC order of 11 November 2019 restored): confirmed from LiveLaw and SCC Online Blog, both independently reporting the same parties, dates and outcome, and corroborated by the judgment's own listing on the Supreme Court's official judgment server (api.sci.gov.in) under case number 19370/2025, judgement dated 07 May 2026. The Rithala plant location and gas-based generating station detail: confirmed from LiveLaw and Mondaq. The roughly six-year approved operational period and 15-year technical life figures: reported consistently across LiveLaw, SCC Online Blog and Mondaq, though stated here as reported rather than independently verified against the judgment's own paragraph numbers, which were not opened in this run. The general Section 111 and Section 125 appeal route and the substantial-question-of-law threshold: confirmed from an unrelated 2022 Supreme Court judgment on a separate DERC matter (BSES Rajdhani Power v Delhi Electricity Regulatory Commission) and secondary case-tracking sources describing the same statutory route, used here only to explain the general procedural path and not attributed to the TPDDL judgment itself."
+}
