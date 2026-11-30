@@ -5680,5 +5680,56 @@
    "https://www.livelaw.in/high-court/calcutta-high-court/durga-puja-cannot-be-organised-on-private-property-without-owners-permission-calcutta-high-court-552484"
   ],
   "note": "Multiple targeted searches found no Calcutta HC ruling matching 'Shrawan Kumar Agarwal v West Bengal Housing Board', 'Golf Green Urban Complex', or a Justice Partha Sarathi Sen parking/conveyance decision around 19 Nov 2026. Only unrelated Calcutta HC parking matters surfaced (Anandalok, Bidhannagar demolition, Durga Puja access). Core existence of the specific ruling is unconfirmed; verdict FAIL."
+ },
+ {
+  "file": "_drafts/daily/updates/71-calcutta-hc-sbi-employee-refund-does-not-erase-misconduct.json",
+  "verdict": "FAIL",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.barandbench.com/amp/story/news/litigation/calcutta-high-court-restores-case-against-sbi-manager-in-165-crore-scam",
+   "https://www.livelaw.in/high-court/calcutta-high-court/rbi-guidelines-do-not-specifically-authorise-banks-to-freeze-accounts-on-mere-suspicion-of-money-mule-activity-calcutta-high-court-549563"
+  ],
+  "note": "Multiple targeted searches found no Calcutta HC ruling matching 'Prasanta Biswas v State Bank of India', an SBI Bally branch removal case, or a Justice Partha Sarathi Chatterjee single-judge decision on this point around 19 Nov 2026. The only matching judge name found was in an unrelated division-bench Canara Bank misconduct matter. Core existence of the specific ruling is unconfirmed; verdict FAIL."
+ },
+ {
+  "file": "_drafts/daily/updates/72-rbi-securitisation-transactions-amendment-directions-2026.json",
+  "verdict": "FIX",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx",
+   "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=5124",
+   "https://hellobanker.in/rbi-amends-securitisation-transaction-rules-for-commercial-banks-new-norms-to-take-effect-from-april-1-2027/",
+   "https://www.businesstoday.in/personal-finance/investment/story/rbi-plans-rs1-cr-minimum-investment-in-securitisation-notes-what-it-means-for-investors-545627-2026-07-28"
+  ],
+  "note": "The notification numbers (RBI/2026-27/304 Commercial Banks, RBI/2026-27/305 Small Finance Banks), 23 Nov 2026 date, demat mandate and Rs 1 crore minimum ticket are independently confirmed via RBI's own circular index plus secondary reports. The 1 April 2027 effective date could not be confirmed from a second independent source and appears only in one secondary report; a different, unrelated RBI circular (Transfer and Distribution of Credit Risk Amendment Directions) genuinely uses that same 1 April 2027 date, raising a real risk the two were conflated. Flagging as FIX pending confirmation of the effective date against the circular text.",
+  "fixes": [
+   {
+    "find": "The changes take effect from 1 April 2027.",
+    "replace": "The effective date could not be independently confirmed in this review and should be checked against the RBI circular text before publication; a different RBI amendment (the Commercial Banks Transfer and Distribution of Credit Risk Amendment Directions) also uses a 1 April 2027 effective date, raising a risk the two were conflated.",
+    "reason": "Effective date confirmed from only one secondary source and may be conflated with an unrelated RBI circular that genuinely uses 1 April 2027."
+   },
+   {
+    "find": "Banks, NBFCs and investors in securitisation notes should plan for mandatory demat holding and the Rs 1 crore ticket size before the 1 April 2027 effective date; existing notes already in issue are covered as well.",
+    "replace": "Banks, NBFCs and investors in securitisation notes should plan for mandatory demat holding and the Rs 1 crore ticket size, and should confirm the actual effective date directly from the RBI circular text (RBI/2026-27/304 and parallel circulars), which this review could not independently verify; existing notes already in issue are covered as well.",
+    "reason": "Same unconfirmed effective date repeated in the card tip."
+   },
+   {
+    "find": "The notification's full text was not opened directly in this run.",
+    "replace": "The notification's full text was not opened directly in this run. Independent cross-verification confirmed notification numbers RBI/2026-27/304 (Commercial Banks) and RBI/2026-27/305 (Small Finance Banks), both dated 23 November 2026, in RBI's own circular index, but could not confirm the 1 April 2027 effective date from a second independent source; that date also matches a different, unrelated RBI amendment (Transfer and Distribution of Credit Risk), so it should be verified against the circular text itself before publication.",
+    "reason": "Document the independent confirmation and the unresolved effective-date risk."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/updates/73-cbic-met-coke-anti-dumping-igcr-amendment.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://taxguru.in/?p=1101619",
+   "https://teamleaseregtech.com/updates/article/61291/mof-amended-an-older-notification-related-to-the-imposition-of-a-defin",
+   "https://worldtradescanner.com/28-Cus(ADD)-13.11.2026.htm",
+   "https://egazette.gov.in/WriteReadData/2026/274351.pdf"
+  ],
+  "note": "Notification No. 28/2026-Customs (ADD) dated 13 Nov 2026, amending Notification No. 18/2026-Customs (ADD) dated 27 July 2026 on Low Ash Metallurgical Coke, and the new IGCR Rules 2022 compliance link for the duty exclusion, are each confirmed by at least two independent sources (TaxGuru, TeamLease RegTech, World Trade Scanner)."
  }
 ]
