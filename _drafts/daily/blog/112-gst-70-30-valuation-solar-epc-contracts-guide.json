@@ -1,0 +1,83 @@
+{
+  "slug": "gst-70-30-valuation-solar-epc-contracts-guide",
+  "title": "The 70:30 GST Split for Solar Power Contracts Was Never Mandatory Before 2019: Supreme Court",
+  "seo_title": "Solar EPC 70:30 GST Split Optional Before 2019: SC",
+  "meta_description": "The Supreme Court holds the 70:30 GST split for solar EPC contracts applies only from 1 January 2019, and was optional before that.",
+  "practice_area": "Tax Litigation",
+  "format": "case-law explainer",
+  "intro": [
+    "A GST demand built on forcing the 70:30 goods-to-services valuation split onto a solar power contract executed before 1 January 2019 cannot stand. The Supreme Court, in Sterling and Wilson Pvt. Ltd. v. Union of India, decided on 16 November 2026, held that Circular No. 163/19/2021-GST, issued under Section 168 of the Central Goods and Services Tax Act, 2017, only gives a taxpayer the option to adopt the 70:30 split for the earlier period, it does not make that split compulsory, and that the 70:30 formula itself, introduced by Notification No. 24/2018-Central Tax (Rate) with effect from 1 January 2019, operates prospectively and has no retrospective application to supplies executed before that date. The Court set aside a demand of about Rs 53.35 crore, including penalty, that the department had raised by invoking the extended limitation period under Section 74 of the CGST Act on the footing that the 70:30 ratio should have been applied all along.",
+    "The ruling will matter to any EPC contractor, solar developer or tax team still carrying an open assessment, show cause notice or appeal over how a solar power generating system contract executed in the years before the 2019 notification should be valued for GST, and it says something broader about how far a CBIC circular issued under Section 168 can be stretched by a tax officer. This guide sets out the background to the dispute, what the Court actually decided, and what it means for a live GST matter built on the same point."
+  ],
+  "sections": [
+    {
+      "heading": "Why 70:30 became a flashpoint for solar contracts",
+      "paragraphs": [
+        "A contract to design, supply equipment for, and commission a solar power generating system has always sat uneasily between two GST characterisations. Treated as a composite supply dominated by the supply of goods, specifically the solar panels, inverters and related equipment, much of the contract value attracts the lower goods rate that applied to solar equipment. Treated instead as a works contract, essentially a service of constructing an immovable installation, the entire value attracts the higher rate applicable to works contract services. Given the value difference between the two characterisations, contractors naturally structured and reported their supplies as goods-dominated wherever the facts supported it, and the department just as naturally pushed back.",
+        "To settle the recurring dispute, Notification No. 24/2018-Central Tax (Rate) introduced, with effect from 1 January 2019, a deemed valuation mechanism treating 70 per cent of the gross consideration for a solar power generating system contract as the value of goods and the remaining 30 per cent as the value of services, so that each portion could be taxed at its own applicable rate rather than litigating the goods-versus-works-contract question afresh on every contract. The CBIC subsequently issued Circular No. 163/19/2021-GST, which the department in this case treated as extending the same 70:30 approach backward to contracts executed before the notification came into force."
+      ]
+    },
+    {
+      "heading": "What the Supreme Court actually decided",
+      "paragraphs": [
+        "The Court held that Circular No. 163/19/2021-GST, properly read, used permissive language, stating that tax can be paid on a 70:30 basis for the earlier period, and that permissive language gives taxpayers a choice rather than imposing an obligation enforceable against them by the department. A circular issued under Section 168 binds officers administering the Act to the position the circular actually states, but it cannot be read more expansively than its own text simply because doing so would make life easier for the revenue authorities in a pending dispute.",
+        "On the separate and more fundamental point, the Court held that the 70:30 valuation method itself came into existence only with Notification No. 24/2018-Central Tax (Rate), effective from 1 January 2019, and that a notification introducing a specific valuation mechanism does not reach back and govern transactions completed before it existed, absent clear language saying so. Supplies executed before 1 January 2019 therefore fall to be valued under the general principles that applied at the time, not under a formula that had not yet been notified. On this footing, the Court set aside the demand of roughly Rs 53.35 crore, including the associated penalty, and held that invoking the extended limitation period under Section 74 of the CGST Act, which requires an allegation of fraud, wilful misstatement or suppression of facts, was not sustainable where the underlying demand rested on applying a later, prospective valuation method to an earlier period."
+      ]
+    },
+    {
+      "heading": "Why the Section 74 point mattered as much as the valuation question",
+      "paragraphs": [
+        "Section 74 allows the department to go back further than the ordinary limitation period and to impose a higher penalty, but only where it can show fraud, wilful misstatement or suppression of facts with intent to evade tax. A taxpayer who reported a transaction on a bona fide reading of the law as it stood at the time, and who is later told that a formula notified years afterward should have applied retrospectively, is not someone who concealed anything or misstated facts in the sense Section 74 requires. The Court's finding that the 70:30 formula was prospective did double duty here: it answered the valuation question on the merits, and it also undercut the department's attempt to use the extended limitation period, since there was nothing for the taxpayer to have wilfully misstated about a valuation rule that did not yet exist when the contract was executed and the returns were filed."
+      ]
+    },
+    {
+      "heading": "What this means for other composite-supply disputes",
+      "paragraphs": [
+        "The immediate holding is specific to solar power generating system contracts and the particular notification and circular involved, but the reasoning travels well beyond solar. Any sector where the department has issued a clarificatory circular on valuation or classification, and then sought to apply that clarification to periods before the clarification, or before the underlying notification, existed, should expect the same two-step scrutiny this judgment applied: first, whether the circular's own language is mandatory or merely permissive, and second, whether the valuation or classification mechanism being invoked was actually in force during the period under assessment. A circular that uses language such as 'may' or 'can' adopt a particular treatment is unlikely to survive being read as compulsory after this ruling, and officers relying on such language to raise a demand for an earlier period should expect that argument to be tested closely at the appellate stage.",
+        "Sectors where composite EPC-style contracts routinely raise the same goods-versus-works-contract tension, such as other renewable energy installations, telecom infrastructure and certain industrial projects, are the most obvious candidates for taxpayers to revisit pending or threatened demands in light of this ruling, particularly where the department has relied on a circular issued well after the contracts in question were executed."
+      ]
+    },
+    {
+      "heading": "What a taxpayer with an open demand on similar facts should do",
+      "paragraphs": [
+        "Where a show cause notice or an assessment order has applied the 70:30 split, or any comparable valuation mechanism, to a period before the underlying notification took effect, the taxpayer should examine the precise date the relevant notification came into force and compare it against the period under dispute, since the prospective-only finding in this ruling turns on exactly that comparison. Where the department has also invoked Section 74's extended limitation period, the taxpayer should separately examine whether the notice actually particularises fraud, wilful misstatement or suppression, as distinct from simply asserting that an interpretation later clarified by circular should have been followed from the outset, since this judgment indicates that the latter does not satisfy Section 74 on its own.",
+        "A taxpayer currently litigating a similar demand at the appellate or High Court stage would do well to place this ruling before that forum promptly rather than wait for it to be raised by the department or the bench, given how squarely it addresses both the valuation question and the limitation question that typically travel together in these disputes. Where a refund, rather than a defence against a demand, is in play, the same prospective-application reasoning cuts the other way and should be read carefully before a taxpayer assumes it can claim a refund for the earlier period on the basis that the 70:30 split, now treated as optional, should never have been applied at all; the ruling addresses compulsion, not a taxpayer's own voluntary adoption of the ratio for that period."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the 70:30 GST valuation split for solar contracts optional or mandatory?",
+      "a": "For the period before 1 January 2019, the Supreme Court has held it is optional, because the CBIC circular addressing that period uses permissive language. From 1 January 2019 onward, the formula was introduced by a specific notification and applies on its own terms, independent of the circular."
+    },
+    {
+      "q": "Can the GST department apply a valuation formula introduced by a later notification to an earlier period?",
+      "a": "Not according to this ruling. The Supreme Court held that a notification introducing a specific valuation mechanism, here with effect from 1 January 2019, operates prospectively and does not reach back to govern transactions completed before that date, absent clear retrospective language."
+    },
+    {
+      "q": "What does this ruling mean for the extended limitation period under Section 74 of the CGST Act?",
+      "a": "The Court held that applying a later clarificatory formula to an earlier bona fide filing does not amount to fraud, wilful misstatement or suppression of facts, so invoking Section 74's extended limitation and higher penalty on that basis alone is not sustainable."
+    },
+    {
+      "q": "Does a CBIC circular issued under Section 168 bind the taxpayer the same way it binds tax officers?",
+      "a": "A Section 168 circular binds officers to the position it actually states, but where the circular itself uses permissive rather than mandatory language, as the Court found here, it gives the taxpayer a choice rather than imposing an obligation that can be enforced against them."
+    },
+    {
+      "q": "Does this ruling apply to EPC contracts outside the solar sector?",
+      "a": "The specific holding concerns solar power generating system contracts and the particular notification and circular at issue, but the underlying reasoning on prospective application of valuation notifications and the limits of Section 74 is likely to be relevant to other composite-supply disputes involving similar facts."
+    }
+  ],
+  "references": [
+    "Central Goods and Services Tax Act, 2017, Section 168 (power to issue binding instructions and directions) and Section 74 (demand where fraud, wilful misstatement or suppression is alleged)",
+    "Notification No. 24/2018-Central Tax (Rate), introducing the 70:30 deemed valuation split for solar power generating system contracts with effect from 1 January 2019",
+    "Circular No. 163/19/2021-GST, on application of the 70:30 valuation ratio to solar power generating system contracts for the period before the notification",
+    "Sterling and Wilson Pvt. Ltd. v. Union of India, Supreme Court, decided 16 November 2026"
+  ],
+  "sources": [
+    "https://www.livelawbiz.com/gst/supreme-court/7030-gst-formula-for-solar-power-contracts-optional-for-pre-2019-supplies-supreme-court-558640",
+    "https://lawchakra.in/supreme-court/sterling-wilson-gst-demand/",
+    "https://lawtrend.in/?p=375104",
+    "https://courtbook.in/posts/7030-gst-formula-cannot-be-compulsorily-applied-retrospectively-to-solar-power-projects-before-january-2019-supreme-court"
+  ],
+  "verification_notes": "AUDIENCE: domestic, with relevance to foreign-invested solar and EPC developers operating in India through an Indian subsidiary or joint venture. TARGET QUERY: is the 70:30 GST split for solar contracts mandatory, GST valuation solar power EPC contract before 2019. DEMAND EVIDENCE: the 16 November 2026 ruling was reported independently by LiveLawBiz, LawChakra, LawTrend and Courtbook.in within days of the decision, and taxguru.in also carried commentary, indicating active practitioner interest; no search-volume data seen. The case name (Sterling and Wilson Pvt. Ltd. v. Union of India), the decision date (16 November 2026), the circular (163/19/2021-GST) and notification (24/2018-Central Tax (Rate), effective 1 January 2019) relied on, the holding that the circular's 70:30 language was optional and the notification operates prospectively, the quashing of the roughly Rs 53.35 crore demand, and the finding that invoking Section 74's extended limitation was not sustainable are each confirmed by at least two of LiveLawBiz, LawChakra, LawTrend and Courtbook.in independently stating the same facts. The underlying goods-versus-works-contract characterisation dispute for solar power generating system contracts, and the general commercial reason contractors preferred a goods-dominated characterisation, are described in general terms consistent with how all four sources frame the background, without attributing a specific percentage tax-rate differential to either characterisation, since no source in this research gave a verified current rate figure for either leg. No claim is made about whether Sterling and Wilson's own contract predated or straddled the 1 January 2019 date beyond what the sources state, and no other taxpayer or sector-specific figure is asserted beyond the Rs 53.35 crore demand figure that is consistently reported."
+}
