@@ -59,38 +59,13 @@ document.addEventListener('DOMContentLoaded', function() {
   tabPanels.forEach(function(p){ if(p.classList.contains('active')) hasActive=true; });
   if (!hasActive && tabBtns.length>0) activateTab(tabBtns[0].getAttribute('data-tab'));
 
-  /* CONTACT FORM */
-  var contactBtn=document.getElementById('contactBtn');
-  if (contactBtn) {
-    contactBtn.addEventListener('click', function() {
-      var n=(document.getElementById('f-name').value||'').trim();
-      var ph=(document.getElementById('f-phone').value||'').trim();
-      var em=(document.getElementById('f-email').value||'').trim();
-      var ar=(document.getElementById('f-area').value||'');
-      var ms=(document.getElementById('f-msg').value||'').trim();
-      if (!n||!em){ alert('Please fill in your name and email address.'); return; }
-      var sub=encodeURIComponent('Legal Enquiry from '+n+' - S&S Co. Website');
-      var bod=encodeURIComponent('Name: '+n+'\nPhone: '+ph+'\nEmail: '+em+'\nPractice Area: '+(ar||'Not specified')+'\n\nMessage:\n'+ms);
-      window.location.href=('mailto:'+'communications'+'@'+'snsco.in'+'?subject=')+sub+'&body='+bod;
+  /* FORMS: file-size check before submit (forms post to Netlify Forms) */
+  document.querySelectorAll('input[type=file][data-maxmb]').forEach(function(inp){
+    inp.addEventListener('change', function(){
+      var f=inp.files&&inp.files[0]; if(!f) return;
+      if (f.size>parseFloat(inp.getAttribute('data-maxmb'))*1048576){ alert('Please attach a file smaller than '+inp.getAttribute('data-maxmb')+' MB, or email it to communications@snsco.in.'); inp.value=''; }
     });
-  }
-
-  /* APPLY FORM */
-  var applyBtn=document.getElementById('applyBtn');
-  if (applyBtn) {
-    applyBtn.addEventListener('click', function() {
-      var n=(document.getElementById('ap-name').value||'').trim();
-      var ph=(document.getElementById('ap-phone').value||'').trim();
-      var em=(document.getElementById('ap-email').value||'').trim();
-      var role=(document.getElementById('ap-role').value||'');
-      var school=(document.getElementById('ap-school').value||'').trim();
-      var ms=(document.getElementById('ap-msg').value||'').trim();
-      if (!n||!em){ alert('Please fill in your name and email address.'); return; }
-      var sub=encodeURIComponent('Application: '+(role||'General')+' - '+n);
-      var bod=encodeURIComponent('Applicant: '+n+'\nPhone: '+ph+'\nEmail: '+em+'\nApplying For: '+(role||'Not specified')+'\nLaw School: '+(school||'Not specified')+'\n\nCover Note:\n'+ms);
-      window.location.href=('mailto:'+'communications'+'@'+'snsco.in'+'?subject=')+sub+'&body='+bod;
-    });
-  }
+  });
 
   /* EMAIL LINKS */
   document.querySelectorAll('.em-link').forEach(function(a){

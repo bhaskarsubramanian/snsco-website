@@ -1662,24 +1662,27 @@
       <h2 style="font-family:'Fraunces',serif;font-size:clamp(32px,4vw,50px);font-weight:300;color:#fff;line-height:1.1;margin-bottom:12px;">Apply <em style="font-style:italic;color:var(--gd2);">Now</em></h2>
       <p style="font-size:13.5px;color:rgba(255,255,255,.62);font-weight:300;line-height:1.8;">We welcome applications for internships and associate positions from motivated law students and advocates. Send us your details and we will be in touch.</p>
     </div>
-    <div style="background:rgba(255,255,255,.03);border:1px solid rgba(181,117,96,.15);padding:32px;">
+    <form name="apply" method="POST" action="/apply-received/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" style="background:rgba(255,255,255,.03);border:1px solid rgba(181,117,96,.15);padding:32px;">
+      <input type="hidden" name="form-name" value="apply"/>
+      <input type="hidden" name="subject" value="New application received - S&amp;S Co. website"/>
+      <p class="nl-hp" aria-hidden="true"><label>Leave this field empty: <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
         <div>
-          <label style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.62);display:block;margin-bottom:6px;">Full Name *</label>
-          <input id="ap-name" type="text" placeholder="Your full name" style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;transition:border-color .2s;"/>
+          <label style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.62);display:block;margin-bottom:6px;" for="ap-name">Full Name *</label>
+          <input id="ap-name" name="name" required maxlength="120" autocomplete="name" type="text" placeholder="Your full name" style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;transition:border-color .2s;"/>
         </div>
         <div>
           <label style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.62);display:block;margin-bottom:6px;" for="ap-phone">Phone</label>
-          <input id="ap-phone" type="tel" placeholder="+91 XXXXX XXXXX" style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;transition:border-color .2s;"/>
+          <input id="ap-phone" name="phone" maxlength="30" autocomplete="tel" type="tel" placeholder="+91 XXXXX XXXXX" style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;transition:border-color .2s;"/>
         </div>
       </div>
       <div style="margin-top:14px;">
         <label style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.62);display:block;margin-bottom:6px;" for="ap-email">Email Address *</label>
-        <input id="ap-email" type="email" placeholder="you@example.com" style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;transition:border-color .2s;"/>
+        <input id="ap-email" name="email" required maxlength="254" autocomplete="email" type="email" placeholder="you@example.com" style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;transition:border-color .2s;"/>
       </div>
       <div style="margin-top:14px;">
         <label style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.62);display:block;margin-bottom:6px;" for="ap-role">Applying For *</label>
-        <select id="ap-role" style="width:100%;background:rgba(0,35,70,.95);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;-webkit-appearance:none;">
+        <select id="ap-role" name="applying_for" required style="width:100%;background:rgba(0,35,70,.95);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;-webkit-appearance:none;">
           <option value="">Select opportunity</option>
           <option>Internship — Delhi Office</option>
           <option>Internship — Kolkata Office</option>
@@ -1689,15 +1692,19 @@
       </div>
       <div style="margin-top:14px;">
         <label style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.62);display:block;margin-bottom:6px;" for="ap-school">Law School / University</label>
-        <input id="ap-school" type="text" placeholder="Your law school or university" style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;transition:border-color .2s;"/>
+        <input id="ap-school" name="law_school" maxlength="200" type="text" placeholder="Your law school or university" style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;transition:border-color .2s;"/>
       </div>
       <div style="margin-top:14px;">
         <label style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.62);display:block;margin-bottom:6px;" for="ap-msg">Brief Note</label>
-        <textarea id="ap-msg" rows="3" placeholder="Tell us briefly about yourself and your areas of interest..." style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;resize:vertical;transition:border-color .2s;"></textarea>
+        <textarea id="ap-msg" name="note" maxlength="4000" rows="3" placeholder="Tell us briefly about yourself and your areas of interest..." style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:11px 13px;font-family:'Jost',sans-serif;font-size:13px;font-weight:300;outline:none;resize:vertical;transition:border-color .2s;"></textarea>
       </div>
-      <button id="applyBtn" style="margin-top:18px;width:100%;padding:14px;background:linear-gradient(135deg,var(--gd),var(--gd2));color:var(--nv);font-family:'Jost',sans-serif;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;border:none;cursor:pointer;">Submit Application →</button>
-      <p style="font-size:11px;color:rgba(255,255,255,.62);margin-top:10px;text-align:center;">Sent directly to <span style="color:rgba(255,255,255,.62);">communications&#64;snsco.in</span> · Confidential</p>
-    </div>
+            <div style="margin-top:14px;">
+        <label style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.62);display:block;margin-bottom:6px;" for="ap-cv">CV / Resume (PDF or Word, up to 5 MB)</label>
+        <input id="ap-cv" name="cv" type="file" accept=".pdf,.doc,.docx,application/pdf" data-maxmb="5" style="width:100%;color:rgba(255,255,255,.75);font-family:'Jost',sans-serif;font-size:12.5px;"/>
+      </div>
+      <button type="submit" style="margin-top:18px;width:100%;padding:14px;background:linear-gradient(135deg,var(--gd),var(--gd2));color:var(--nv);font-family:'Jost',sans-serif;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;border:none;cursor:pointer;">Submit Application →</button>
+      <p style="font-size:11px;color:rgba(255,255,255,.62);margin-top:10px;text-align:center;">Sent directly to the firm (communications&#64;snsco.in) · Confidential. If the form does not work, email your CV to communications&#64;snsco.in.</p>
+    </form>
   </div>
 </section>
 
@@ -1747,14 +1754,18 @@
 
   <div class="con-r">
     <h3 style="font-family:'Fraunces',serif;font-size:26px;font-weight:400;color:#fff;margin-bottom:24px;">Send a Message</h3>
+    <form name="contact" method="POST" action="/contact-received/" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="contact"/>
+    <input type="hidden" name="subject" value="Website enquiry - S&amp;S Co."/>
+    <p class="nl-hp" aria-hidden="true"><label>Leave this field empty: <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
     <div class="fi-row">
-      <div><label class="fi-lbl" for="f-name">Full Name</label><input type="text" class="fi" id="f-name" placeholder="Your full name"/></div>
-      <div><label class="fi-lbl" for="f-phone">Phone</label><input type="tel" class="fi" id="f-phone" placeholder="+91 XXXXX XXXXX"/></div>
+      <div><label class="fi-lbl" for="f-name">Full Name *</label><input type="text" class="fi" id="f-name" name="name" required maxlength="120" autocomplete="name" placeholder="Your full name"/></div>
+      <div><label class="fi-lbl" for="f-phone">Phone</label><input type="tel" class="fi" id="f-phone" name="phone" maxlength="30" autocomplete="tel" placeholder="+91 XXXXX XXXXX"/></div>
     </div>
-    <label class="fi-lbl" for="f-email">Email Address</label>
-    <input type="email" class="fi" id="f-email" placeholder="you@example.com"/>
+    <label class="fi-lbl" for="f-email">Email Address *</label>
+    <input type="email" class="fi" id="f-email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"/>
     <label class="fi-lbl" for="f-area">Practice Area</label>
-    <select class="fi fi-sel" id="f-area">
+    <select class="fi fi-sel" id="f-area" name="practice_area">
       <option value="">Select a practice area</option>
       <option>Arbitration &amp; Dispute Resolution</option>
       <option>Corporate &amp; Commercial Litigation</option>
@@ -1772,8 +1783,10 @@
       <option>Agricultural Industries</option>
     </select>
     <label class="fi-lbl" for="f-msg">Brief Description of Matter</label>
-    <textarea class="fi" id="f-msg" style="resize:vertical;min-height:90px;" placeholder="Please describe your legal matter briefly..."></textarea>
-    <button class="fi-sub" id="contactBtn">Send Enquiry →</button>
+    <textarea class="fi" id="f-msg" name="message" maxlength="4000" style="resize:vertical;min-height:90px;" placeholder="Please describe your legal matter briefly..."></textarea>
+    <button type="submit" class="fi-sub">Send Enquiry →</button>
+    <p style="font-size:11px;color:rgba(255,255,255,.62);margin-top:10px;">Your message is sent securely to the firm. If the form does not work, write to communications&#64;snsco.in.</p>
+    </form>
   </div>
 </section>
 
@@ -1837,6 +1850,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v7" defer></script>
+<script src="/assets/js/main.js?v8" defer></script>
 </body>
 </html>
