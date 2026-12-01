@@ -2967,5 +2967,92 @@
         "reason": "Same correction applied to the FAQ answer."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/154-up-model-building-regulations-2026-noida-greater-noida-article.json",
+    "verdict": "FIX",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.constructionworld.in/latest-construction-news/real-estate-news/noida-approves-rules-to-enable-taller-denser-development/100046",
+      "https://housing.com/news/noida-authority-changes-property-registration-rule-to-safeguard-homebuyers",
+      "https://www.millenniumpost.in/delhi/gnida-mandates-builder-buyer-agreement-registry-to-enhance-home-buyer-protection-584756",
+      "https://www.constructionworld.in/amp/latest-construction-news/real-estate-news/gnida-allows-partial-occupancy-for-stalled-noida-projects/81166"
+    ],
+    "note": "Cabinet approval, the Noida board's 224th-meeting FAR removal (3.5 cap, 45m-road group housing), the conflicting deemed-approval reporting, and the GNIDA partial-OC rehab policy are all corroborated, and the draft's own hedging on these matches the state of reporting. One factual error: the draft calls the Noida and Greater Noida 10%-payment-stage agreement 'bipartite' in both cities, but independent reporting (housing.com, India TV News, Square Yards, PropNewsTime, TheRealtyToday, HelloBanker, MillenniumPost) shows Noida's version is a tripartite agreement among builder, buyer and the Authority; Greater Noida's is bipartite at that stage, with the tripartite sub-lease deed coming only at possession.",
+    "fixes": [
+      {
+        "find": "that a builder register a bipartite agreement to sell once 10 percent of the flat's price is paid",
+        "replace": "that a builder register an agreement to sell once 10 percent of the flat's price is paid (reported as a tripartite agreement also signed by the Noida Authority in Noida's case, but as a bipartite agreement between builder and buyer in Greater Noida's case, with GNIDA joining only later at a tripartite sub-lease deed)",
+        "reason": "Noida's 10%-stage agreement is reported as tripartite (builder+buyer+Authority), not bipartite; Greater Noida's is bipartite at that stage."
+      },
+      {
+        "find": "builders in both cities have been required to actually register that bipartite agreement to sell once the 10 percent threshold is reached, rather than simply executing it privately",
+        "replace": "builders in both cities have been required to actually register that agreement to sell once the 10 percent threshold is reached, rather than simply executing it privately (reported as a tripartite agreement including the Noida Authority in Noida's case, and as a bipartite agreement between builder and buyer, with GNIDA joining only at the later tripartite sub-lease deed, in Greater Noida's case)",
+        "reason": "Same bipartite/tripartite distinction; the draft states both cities use a bipartite document, which is not accurate for Noida."
+      },
+      {
+        "find": "the requirement in both Noida and Greater Noida to register a bipartite agreement to sell once 10 percent of the price has been paid",
+        "replace": "the requirement in both Noida and Greater Noida to register an agreement to sell once 10 percent of the price has been paid (a tripartite agreement including the Authority in Noida's case, a bipartite agreement between builder and buyer in Greater Noida's case)",
+        "reason": "Same bipartite/tripartite distinction, repeated in the FAQ answer."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/articles/155-online-gaming-act-2025-supreme-court-challenge-article.json",
+    "verdict": "FIX",
+    "claims_checked": 8,
+    "evidence": [
+      "https://www.livelaw.in/top-stories/supreme-court-transfers-to-itself-petitions-in-high-courts-challenging-online-gaming-act-2025-303184",
+      "https://www.verdictum.in/supreme-court/state-of-tamil-nadu-v-junglee-games-india-pvt-ltd-2026-insc-594-banning-online-rummy-poker-betting-gambling-1614987",
+      "https://www.barandbench.com/news/litigation/supreme-court-to-decide-validity-of-online-gaming-law-transfers-cases-from-3-high-courts-to-itself",
+      "https://www.tribuneindia.com/news/india/supreme-court-transfers-online-gaming-law-challenges-from-high-courts-to-itself"
+    ],
+    "note": "The Act's number/dates, the Junglee Games citation/bench/date (2026 INSC 594, 27 May 2026, Pardiwala & Mahadevan JJ), the 1 May 2026 commencement, and the Satyanarayana/Lakshmanan case citations all check out against independent reporting. One confirmed, repeated date error: the Supreme Court's transfer of the central Act's own challenge to itself happened on 8 September 2025 (consistently reported by LiveLaw, Bar and Bench, Tribune, Deccan Herald, The News Minute and The Leaflet), not 8 September 2026 as the draft states five times (standfirst, a key point, two section paragraphs and a reference). This also flips part of the article's framing: the central Act's challenge was consolidated in the Supreme Court well BEFORE Junglee Games (May 2026), not 'a few months later' as the draft's 'Two Supreme Court Fronts' section has it.",
+    "fixes": [
+      {
+        "find": "Writ petitions challenging the Act were filed in the Delhi, Madhya Pradesh and Karnataka High Courts before it was even brought into force, and on 8 September 2026 the Supreme Court transferred all of them to itself to avoid the three High Courts reaching different answers.",
+        "replace": "Writ petitions challenging the Act were filed in the Delhi, Madhya Pradesh and Karnataka High Courts before it was even brought into force, and on 8 September 2025, within weeks of the Act receiving presidential assent and well before the Supreme Court decided Junglee Games, the Supreme Court transferred all of them to itself to avoid the three High Courts reaching different answers.",
+        "reason": "Independent reporting (LiveLaw, Bar and Bench, Tribune, Deccan Herald, The News Minute, The Leaflet) dates this transfer order to 8 September 2025, not 2026."
+      },
+      {
+        "find": "transferred from the Delhi, Madhya Pradesh and Karnataka High Courts to the Supreme Court on 8 September 2026 and led by the petition",
+        "replace": "transferred from the Delhi, Madhya Pradesh and Karnataka High Courts to the Supreme Court on 8 September 2025, well before the Junglee Games ruling, and led by the petition",
+        "reason": "Same date correction (8 September 2025, not 2026)."
+      },
+      {
+        "find": "The central Act's own challenge, consolidated in the Supreme Court only a few months later, now has to be argued against the backdrop of that May ruling",
+        "replace": "The central Act's own challenge had, in fact, already been consolidated in the Supreme Court the previous year, in September 2025, and now has to be argued against the backdrop of the May 2026 ruling",
+        "reason": "The transfer (8 September 2025) preceded, rather than followed, the May 2026 Junglee Games ruling; the draft's 'a few months later' framing has the sequence backwards because it relies on the incorrect 2026 transfer date."
+      },
+      {
+        "find": "On 8 September 2026, the Supreme Court allowed an application by the Union government to transfer all of these petitions to itself",
+        "replace": "On 8 September 2025, the Supreme Court allowed an application by the Union government to transfer all of these petitions to itself",
+        "reason": "Same date correction (8 September 2025, not 2026)."
+      },
+      {
+        "find": "Supreme Court of India order dated 8 September 2026 transferring writ petitions from the Delhi, Madhya Pradesh and Karnataka High Courts",
+        "replace": "Supreme Court of India order dated 8 September 2025 transferring writ petitions from the Delhi, Madhya Pradesh and Karnataka High Courts",
+        "reason": "Same date correction in the references list."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/articles/156-thika-tenancy-wblrtt-kolkata-article.json",
+    "verdict": "FIX",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelaw.in/law-firms/litigation/calcutta-high-court-wblrtt-cannot-be-bypassed-merely-by-alleging-wrongful-assumption-of-jurisdiction-under-thika-tenancy-act-536357",
+      "https://www.caseon.in/case/ambe-plywoods-pvt-ltd-anr-vs-the-office-of-the-controller-kolkata-thika-tenancy-ors",
+      "https://www.caseon.in/public/case/trimplex-investments-limited-vs-the-state-of-west-bengal-and-others",
+      "https://prsindia.org/files/bills_acts/acts_states/west-bengal/2001/2001WB32.pdf"
+    ],
+    "note": "Ambe Plywoods (WPA 8789 of 2026, decided 14 May 2026 by Justice Hiranmay Bhattacharyya, declining writ relief in favour of the Tribunal route) and Trimplex Investments (WPLRT 51 of 2026, dismissed as not maintainable on 9 June 2026) both check out, as do the 2001 Act's 1 March 2003 commencement, the Gouranga Talukder trespasser ruling (August 2026), and the L. Chandra Kumar citation. One citation error: the draft's references list cites the 1981 Act as '(West Bengal Act 2 of 1982)'; independent sources (PRS India, India Code, Courtkutchehry, LatestLaws) consistently give it as West Bengal Act 37 of 1981, enacted 2 November 1981.",
+    "fixes": [
+      {
+        "find": "(West Bengal Act 2 of 1982)",
+        "replace": "(West Bengal Act 37 of 1981)",
+        "reason": "The 1981 Act is consistently cited across primary and secondary sources as West Bengal Act 37 of 1981 (enacted 2 November 1981); 'West Bengal Act 2 of 1982' is not supported by any source found."
+      }
+    ]
   }
 ]
