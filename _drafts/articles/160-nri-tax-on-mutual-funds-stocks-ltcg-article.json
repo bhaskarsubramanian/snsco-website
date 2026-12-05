@@ -1,0 +1,175 @@
+{
+  "slug": "nri-tax-on-mutual-funds-stocks-ltcg-article",
+  "title": "NRI Tax on Mutual Funds and Stocks in India: Rates, TDS, Tribunal Rulings and DTAA Claims",
+  "subtitle": "NRI tax on mutual funds in India and NRI tax on stocks in India follow broadly the same capital gains structure that applies to resident investors, but the mechanics around them, the TDS that gets deducted before the money ever reaches the NRI, the dividend withholding rate, and a growing line of tribunal rulings holding that mutual fund units are not shares for treaty purposes, operate differently enough that treating the two investments as identical is where most NRI investors go wrong.",
+  "seo_title": "NRI Tax on Mutual Funds in India: LTCG, STCG and TDS",
+  "meta_description": "NRI tax on mutual funds and stocks: LTCG and STCG rates, TDS on redemption and dividends, set-off of losses, DTAA claims and ITAT rulings on mutual fund units.",
+  "practice_area": "Tax Litigation",
+  "authors": [
+    {
+      "name": "Bhaskar Subramanian",
+      "role": "Partner, S&S Co. Advocates & Solicitors"
+    },
+    {
+      "name": "Adv. Rahul Jangra",
+      "role": "Associate, S&S Co. Advocates & Solicitors"
+    }
+  ],
+  "author": "Bhaskar Subramanian, Adv. Rahul Jangra",
+  "author_role": "Bhaskar Subramanian, Partner, S&S Co. Advocates & Solicitors; Adv. Rahul Jangra, Associate, S&S Co. Advocates & Solicitors",
+  "as_on_date": "2026-12-05",
+  "standfirst": "NRI tax on stocks in India and NRI tax on mutual funds in India sit under the same capital gains framework a resident investor faces, equity holdings taxed on a twelve-month line between short-term and long-term, debt holdings taxed without that distinction after the 2023 reform, but an NRI experiences this framework through a withholding mechanism that deducts tax before the money is remitted, a dividend and distribution regime taxed separately from capital gains, and, for mutual fund units specifically, a developing line of Mumbai tribunal rulings holding that a unit is not a share for the purposes of several of India's tax treaties, a distinction that has produced genuine refunds for NRIs who claimed it and genuine disputes with the tax department for those who did not.",
+  "key_points": [
+    "Long-term capital gains on listed equity shares and equity-oriented mutual fund units, held for more than twelve months, are taxed at 12.5% above an annual exemption of Rs. 1.25 lakh for transfers on or after 23 July 2024, while short-term gains on the same instruments, held twelve months or less, are taxed at 20%, both rates up from the 10% and 15% that applied before that date.",
+    "Debt-oriented mutual funds no longer get a long-term capital gains concession regardless of how long the units are held: following the Finance Act, 2023 amendment inserting Section 50AA, gains on a specified mutual fund investing not more than 35% in equity shares of Indian companies are treated as short-term capital gains taxable at the investor's applicable rate, with no indexation benefit.",
+    "The payer, the mutual fund or the company, deducts TDS before paying an NRI investor: on capital gains at redemption, generally at rates matching the long-term or short-term rate applicable plus surcharge and cess, and on dividend or distribution income at 20% plus surcharge and cess under domestic law, unless the NRI furnishes a Tax Residency Certificate and Form 10F to claim a lower rate under an applicable Double Taxation Avoidance Agreement.",
+    "A line of rulings from the Mumbai bench of the Income Tax Appellate Tribunal, beginning with decisions on UTI units and continuing through the 2025 ruling in Anushka Sanjay Shah, has held that units of an Indian mutual fund are not 'shares' for the purposes of the capital gains article in certain tax treaties, including the India-Singapore DTAA, because a mutual fund is constituted as a trust under SEBI regulations rather than as a company, so gains on such units can fall instead under a residual article taxing the gain only in the investor's state of residence.",
+    "The India-Mauritius and India-Singapore treaties' 2016 protocols moved taxation of gains on shares of Indian companies largely onto India's domestic law for shares acquired on or after 1 April 2017, subject to grandfathering for shares acquired before that date and to a limitation-of-benefits test; these protocols govern an entity resident in Mauritius or Singapore rather than an individual NRI investing directly, and have limited relevance to an NRI who holds shares or units in their own name rather than through such an entity.",
+    "An NRI who believes TDS has been deducted at a rate higher than the tax actually due, whether because a treaty benefit was not applied at the time of deduction or because the deduction was made on the full redemption value rather than the real gain, can claim the excess back only by filing an Indian income tax return and claiming a refund, since the TDS mechanism itself does not correct for this; several reported tribunal rulings describe exactly this fact pattern, an NRI investor who paid tax at deduction and later recovered it on appeal."
+  ],
+  "sections": [
+    {
+      "heading": "The Same Framework, a Different Experience",
+      "paragraphs": [
+        "The Income-tax Act does not run a separate capital gains code for non-residents; an NRI selling listed shares or mutual fund units is taxed under the same Sections that apply to a resident investor, with the same twelve-month line dividing short-term from long-term gains on equity instruments and the same rates applying once that line is crossed. What differs for an NRI is not the rate structure itself but the mechanism through which the tax actually gets collected, and the layer of treaty and residency questions that sit on top of the domestic rules once a foreign jurisdiction is in the picture.",
+        "For a resident investor, tax on capital gains and on mutual fund distributions is typically settled at the time the annual return is filed, with modest TDS, if any, deducted along the way. For an NRI, TDS is deducted upfront, on the full redemption value for capital gains in many cases rather than on the real gain, and at a flat rate on dividend and distribution income regardless of the investor's actual tax bracket, which means an NRI investor routinely ends up having paid more tax at source than is genuinely due and has to recover the difference by filing a return, a step many NRIs skip, assuming the TDS already deducted is the final word on their Indian tax liability when it generally is not."
+      ]
+    },
+    {
+      "heading": "Equity Shares and Equity Mutual Funds: The Current Rates",
+      "paragraphs": [
+        "Gains on listed equity shares and on units of an equity-oriented mutual fund, broadly, a fund investing predominantly in equity, are long-term if the holding period exceeds twelve months and short-term if it does not. For a transfer on or after 23 July 2024, long-term capital gains on these instruments are taxed at 12.5%, with an annual exemption of Rs. 1.25 lakh that applies across an investor's total long-term gains on listed equity and equity fund units taken together rather than separately for each holding, and short-term gains are taxed at 20%. Both rates represent an increase from the position that applied before 23 July 2024, when long-term gains above Rs. 1 lakh were taxed at 10% and short-term gains at 15%; a sale that straddles that date has to be checked against the specific transfer date to determine which regime applies.",
+        "These rates sit under Sections generally still cited by their Income-tax Act, 1961 numbers, 112A for the long-term rate and 111A for the short-term rate, in most current commentary and in RBI and AMFI material, even though the Income-tax Act, 2025, which took effect from 1 April 2026, has renumbered a number of provisions as part of a general restructuring exercise the government has described as revenue-neutral rather than a substantive change in rates. The equity long-term capital gains provision appears to have been carried forward as Section 198 of the 2025 Act, corroborated by more than one source describing the renumbering; the exact new section number for the short-term provision was not confirmed to the same standard from the sources checked for this article, and a return for a tax year governed by the 2025 Act should be prepared with reference to the Act's own current section numbering rather than to the 1961 Act's numbers used for convenience in much of the surrounding commentary, including parts of this article."
+      ]
+    },
+    {
+      "heading": "Debt Mutual Funds: No More Long-Term Concession",
+      "paragraphs": [
+        "Debt-oriented mutual funds were brought onto a materially less favourable footing by the Finance Act, 2023, which inserted Section 50AA into the Income-tax Act, 1961. A specified mutual fund, defined broadly as one that invests not more than 35% of its total proceeds in equity shares of Indian companies, no longer gets any long-term capital gains treatment regardless of how long the units are actually held; gains on such a fund are deemed to be short-term capital gains and taxed at the investor's applicable slab rate, with no indexation benefit to reduce the taxable gain for inflation.",
+        "This change applies regardless of residential status, so an NRI holding units in what used to be described as a debt fund, and who might previously have expected a lower long-term rate with indexation after a three-year holding period under the pre-2023 regime, should check whether the specific fund falls within the Section 50AA definition before assuming any long-term benefit survives. Funds that retain a genuine equity allocation above the 35% threshold, including most hybrid and balanced advantage funds, continue to be assessed under the ordinary equity or non-equity rules depending on their actual asset allocation, so the practical answer depends on the specific scheme's portfolio composition rather than on how the fund happens to be marketed or named."
+      ]
+    },
+    {
+      "heading": "TDS on Capital Gains at Redemption",
+      "paragraphs": [
+        "When an NRI redeems mutual fund units or sells shares through a transaction where TDS applies, the deduction is generally calculated to match the capital gains rate structure: long-term gains attract TDS broadly at the 12.5% rate and short-term gains at the 20% rate described above, with surcharge and health and education cess added on top of either figure, pushing the effective deduction noticeably higher than the headline rate once those additions are included. A mutual fund house processing an NRI's redemption request typically deducts this TDS before crediting the net proceeds, calculating the gain itself from the fund's own records of the purchase cost and date, which is generally reliable for a straightforward redemption but can misstate the gain where the units were acquired in tranches, received by inheritance or gift, or transferred between accounts in a way the fund's own records do not fully capture.",
+        "Because this TDS is deducted on the department's own computation of the gain rather than on the investor's, an NRI who believes the actual gain is lower than what was taxed, for instance because the cost basis used was incorrect, or because a loss on another holding should have been set off against this gain, has no mechanism to correct the position at the point of deduction; the only route is to file an Indian income tax return for the relevant year, report the transaction correctly, and claim a refund of the excess TDS. An NRI who assumes the TDS deducted is simply the final tax, and who therefore never files a return, is very often leaving money on the table rather than avoiding a filing obligation."
+      ]
+    },
+    {
+      "heading": "Dividends and Distributions",
+      "paragraphs": [
+        "Dividend income from Indian shares, and income distributed by a mutual fund that is not itself a capital gain, are taxed separately from capital gains and, for an NRI, are generally subject to TDS at 20% under domestic law, plus applicable surcharge and cess, regardless of the investor's actual tax slab. This flat withholding frequently overtaxes an NRI whose total Indian income would otherwise fall in a lower bracket, since the deduction is not adjusted for the investor's overall tax position the way an employer's TDS on salary income is meant to be.",
+        "Where a Double Taxation Avoidance Agreement between India and the NRI's country of residence provides a lower withholding rate on dividends, commonly 10% to 15% depending on the specific treaty, the NRI can claim that lower rate at the time of deduction by furnishing a Tax Residency Certificate from the country of residence and the declaration in Form 10F to the payer before the dividend or distribution is paid, rather than paying the full 20% and claiming the difference back only when filing a return. Doing this correctly requires the paperwork to reach the payer, the company's registrar and transfer agent or the mutual fund's own operations team, before the relevant record date, which is a deadline NRIs who manage their own Indian portfolio from abroad frequently miss simply because the TRC renewal and Form 10F filing were not completed in time."
+      ]
+    },
+    {
+      "heading": "Set-Off and Carry Forward of Losses",
+      "paragraphs": [
+        "An NRI's capital losses on Indian shares and mutual fund units can be set off against capital gains in the same way a resident investor's losses can, subject to the Income-tax Act's own rules on what kind of loss can be set off against what kind of gain: broadly, long-term capital losses can only be set off against long-term capital gains, while short-term capital losses can be set off against either short-term or long-term gains. A loss that cannot be fully absorbed in the year it arises can be carried forward for up to eight assessment years and set off against capital gains in those later years, provided the loss was reported in a return filed within the due date for the year it arose, a condition that makes timely filing valuable to an NRI even in a year when, after set-off, no net tax is actually payable.",
+        "Because TDS is deducted at the time of each redemption without any awareness of losses the investor may have realised elsewhere in the same portfolio or in the same year, an NRI who has both gains and losses across different funds or shares during a year will, in practice, have had tax deducted on the gains in isolation, and can recover the overpayment that results from the set-off only by filing a return for the year and claiming the benefit there; the deduction mechanism itself has no way to net the two positions against each other automatically."
+      ]
+    },
+    {
+      "heading": "The Treaty Question: Shares Versus Mutual Fund Units",
+      "paragraphs": [
+        "A Double Taxation Avoidance Agreement generally allocates the right to tax capital gains between the two countries through its own capital gains article, and for shares of an Indian company, most of India's treaties either preserve India's right to tax the gain under its domestic law or, where an older grandfathering clause still applies, exempt gains on shares acquired before a cut-off date. The India-Mauritius and India-Singapore treaties, amended by protocols signed in 2016, moved to this domestic-law-based taxation for shares acquired on or after 1 April 2017, while continuing to exempt shares acquired before that date from Indian capital gains tax, subject to a limitation-of-benefits test that denies the exemption to an entity set up mainly to access the treaty rather than for a genuine business purpose. These protocols principally affect an entity resident in Mauritius or Singapore holding Indian shares through that entity; an individual NRI investing directly in their own name, from the United States, the United Kingdom, the UAE or elsewhere, is generally governed by whatever capital gains article that NRI's own country of residence has with India, which for most major NRI destination countries does not carry a Mauritius or Singapore-style exemption for Indian share gains.",
+        "Mutual fund units have produced a distinct and more favourable line of authority for NRIs specifically, because a unit is not, in company law or in the ordinary sense of the word, a share. A sequence of rulings from the Mumbai bench of the Income Tax Appellate Tribunal, building on an older line of decisions involving Unit Trust of India units, has held that a mutual fund unit does not fall within the term 'shares' as used in the capital gains article of certain treaties, since an Indian mutual fund is constituted as a trust under the Securities and Exchange Board of India's regulations rather than as a company with share capital, and the Companies Act itself does not treat a fund unit as a share. Where the applicable treaty's capital gains article taxes gains from shares specifically, but has no corresponding provision naming mutual fund units, the gain can instead fall under the treaty's residual article covering gains from the alienation of property not otherwise addressed, which, in treaties structured like the India-Singapore DTAA, generally allocates taxing rights to the investor's state of residence rather than to India as the source state.",
+        "The 2025 decision in Anushka Sanjay Shah v. ITO (IT), reported at (2025) 173 taxmann.com 570 (Mumbai Tribunal), applied this reasoning to hold that gains realised by a Singapore-resident individual on Indian mutual fund units fell outside India's taxing right under the treaty's residual article, following the reasoning in the earlier Satish Beharilal line of authority on UTI units. Reporting on a further 2026 ITAT Pune ruling describes the same reasoning being applied to allow a refund to another Singapore-based investor who had initially paid tax on the gain at the time of redemption. These rulings matter specifically to an NRI resident in a treaty jurisdiction whose capital gains article is structured this way; an NRI resident in a country whose treaty with India defines the relevant article more broadly, to cover gains from movable property generally rather than shares specifically, may not have the same argument available, and the tax officer's own position in several of these cases, treating fund units as equivalent to shares, shows the point remains actively contested rather than settled across every treaty and every assessment."
+      ]
+    },
+    {
+      "heading": "Claiming a Refund: What the NRI Actually Has to Do",
+      "paragraphs": [
+        "An NRI who has had TDS deducted at a rate higher than the tax genuinely due, whether because a treaty benefit was not applied at source, because the deduction was computed on the gross redemption value rather than the real gain, or because a loss elsewhere in the portfolio should have reduced the net taxable gain, can only recover the excess by filing an Indian income tax return for the relevant assessment year and claiming the refund in that return, supported by the Tax Residency Certificate, Form 10F, and the computation showing the actual tax due. The return has to be filed within the statutory time limit for the assessment year in question, and a refund claim made outside that window, or through a condonation of delay application where the deadline has already passed, faces a materially harder path than a return filed on time.",
+        "Several of the mutual fund treaty rulings discussed above arose in exactly this posture: an NRI investor who had tax deducted at redemption, filed a return claiming the treaty benefit and a refund, had the claim rejected or reduced at the assessment stage, and only secured the refund after an appeal to the Commissioner of Income Tax (Appeals) and, where that did not resolve the matter, to the Tribunal. An NRI who expects to rely on the mutual fund treaty argument discussed in this article should be prepared for the possibility that the claim will be resisted at the assessment stage even where the Tribunal's own precedent supports it, since an individual assessing officer is not bound by a Tribunal ruling in a different assessee's case in the same way a higher appellate authority's ruling would bind them, and a reasoned, well-documented claim at the return stage, including a copy of the relevant Tribunal decisions, gives the claim a materially stronger footing if it is challenged."
+      ]
+    },
+    {
+      "heading": "A Worked Illustration",
+      "paragraphs": [
+        "Consider an NRI resident in the United States who redeems equity mutual fund units in February 2027, having held them for three years, realising a long-term gain of Rs. 8 lakh, and who separately received a dividend of Rs. 2 lakh on directly held shares the same year. On the redemption, assuming no other long-term equity gains that year, Rs. 1.25 lakh is exempt and the remaining Rs. 6.75 lakh is taxed at 12.5%, producing a liability before surcharge and cess of roughly Rs. 84,375; the fund house, however, deducts TDS on the full gain as it computes it, generally at the same rate plus surcharge and cess, so the amount withheld at redemption should closely track the tax actually due in this example, since there is no treaty benefit or loss set-off to apply.",
+        "On the dividend, domestic law would deduct TDS at 20% plus surcharge and cess, or roughly Rs. 41,600 before any treaty relief, but the India-US DTAA generally permits a lower withholding rate on dividends; if the NRI had furnished a current Tax Residency Certificate and Form 10F to the company's registrar and transfer agent before the record date, the deduction could have been made at that lower treaty rate directly, leaving little or nothing to recover later. Having missed that step, the NRI's only route to the difference is to file an Indian income tax return for the year, claim the treaty rate retrospectively with the TRC and Form 10F attached to the return, and seek a refund of the excess TDS, a process that takes considerably longer than simply furnishing the paperwork at the outset would have, and that depends on the return being filed within the statutory deadline for the assessment year."
+      ]
+    },
+    {
+      "heading": "Practical Guidance for an NRI Investor",
+      "paragraphs": [
+        "Keep the Tax Residency Certificate and Form 10F current and lodge them with each payer, the mutual fund's operations desk and the company's registrar and transfer agent, well before a dividend record date or a planned redemption, rather than after tax has already been deducted at the higher domestic rate, since correcting an over-deduction after the fact means waiting for a refund rather than simply receiving the right amount at the outset.",
+        "Track the actual cost and acquisition date of every shareholding and every mutual fund folio independently of the payer's own records, particularly where units were acquired through a systematic investment plan, received by gift or inheritance, or transferred between demat accounts, since the payer's TDS computation at redemption will use whatever cost basis its own records show and will not necessarily reflect a more favourable, and equally accurate, figure the investor can establish independently.",
+        "File an Indian income tax return every year in which TDS has been deducted on capital gains or on dividend and distribution income, even where the investor's own calculation suggests no further tax is genuinely owed, both to claim any refund the TDS mechanism could not account for and to establish, and carry forward, any capital loss realised during the year; an NRI who holds a treaty-based argument along the lines of the mutual fund rulings discussed above should raise that claim explicitly in the return itself rather than waiting for an assessment query to raise it only in response."
+      ]
+    },
+    {
+      "heading": "What Remains Unsettled",
+      "paragraphs": [
+        "The Income-tax Act, 2025's exact section numbers for several of the provisions discussed in this article, the short-term capital gains rate on equity instruments in particular, were not confirmed to the two-independent-source standard this article otherwise applies, and a return prepared for a tax year governed by the 2025 Act should be checked against the Act's own official concordance table rather than against the 1961 Act numbering, 111A and 112A, used in most current secondary commentary and carried in parts of this article for continuity with that commentary. Separately, the mutual fund treaty line of authority discussed here rests principally on Mumbai bench decisions concerning the India-Singapore DTAA and its particular treaty structure; whether the same reasoning extends to every treaty India has with a major NRI destination country depends on how that specific treaty's capital gains and residual articles are worded, a question this article has not attempted to resolve for every treaty and that should be checked against the specific treaty text applicable to a given NRI's country of residence before the argument is relied upon."
+      ]
+    }
+  ],
+  "conclusion": [
+    "NRI tax on stocks and mutual funds in India runs on the same rate schedule a resident investor faces, but an NRI experiences it through a withholding system that collects tax upfront, often on an estimate of the gain rather than its true amount, and through a treaty layer that genuinely changes the outcome for certain investors, most clearly for mutual fund units held by residents of countries whose treaty with India allocates gains on property other than shares to the country of residence.",
+    "The investor's own task, in either case, is not passive. Keeping TRC and Form 10F current, tracking cost basis independently of the payer's own records, and filing a return every year TDS has been deducted, whether or not any further tax is genuinely owed, is what converts a system that over-collects by default into one that actually taxes an NRI correctly rather than merely taking whatever the withholding mechanism happened to compute."
+  ],
+  "faqs": [
+    {
+      "q": "What is the current LTCG tax rate for NRIs on mutual funds and shares?",
+      "a": "For listed equity shares and equity-oriented mutual fund units held more than twelve months, long-term capital gains are taxed at 12.5% above an annual exemption of Rs. 1.25 lakh, for transfers on or after 23 July 2024. Short-term gains, on holdings of twelve months or less, are taxed at 20%. Debt-oriented funds get no long-term concession at all under Section 50AA."
+    },
+    {
+      "q": "How much TDS is deducted when an NRI redeems mutual fund units?",
+      "a": "TDS is generally deducted at rates matching the applicable capital gains rate, roughly 12.5% for long-term and 20% for short-term gains, plus surcharge and cess, calculated by the fund house on its own record of the cost and holding period. If the actual gain, after accounting for the true cost basis or a loss elsewhere in the portfolio, is lower, the NRI can recover the excess only by filing an Indian tax return and claiming a refund."
+    },
+    {
+      "q": "Can an NRI claim a lower tax rate on dividends under a tax treaty?",
+      "a": "Yes. Domestic law sets dividend TDS at 20% plus surcharge and cess for an NRI, but a Double Taxation Avoidance Agreement with the NRI's country of residence may allow a lower rate, commonly 10% to 15%. To get the lower rate deducted at source, the NRI must furnish a Tax Residency Certificate and Form 10F to the payer before the dividend is paid, not after."
+    },
+    {
+      "q": "Why have some NRIs won refunds on mutual fund capital gains at the ITAT?",
+      "a": "Several Mumbai bench rulings, including the 2025 Anushka Sanjay Shah decision, held that mutual fund units are not 'shares' under certain treaties' capital gains articles, since Indian mutual funds are trusts, not companies. For an NRI resident in a country whose treaty (such as India-Singapore) has a residual article taxing other property only in the country of residence, this has meant the capital gain on mutual fund units was not taxable in India at all."
+    },
+    {
+      "q": "Does this treaty argument apply to gains on shares as well as mutual fund units?",
+      "a": "Not in the same way. Most of India's treaties preserve India's right to tax gains on shares of Indian companies under domestic law, or apply a share-specific grandfathering clause, as under the amended India-Mauritius and India-Singapore protocols. The 'units are not shares' argument is specific to mutual fund units precisely because a unit, unlike a share, has no company-law equivalent that the treaty's share article was written to cover."
+    },
+    {
+      "q": "Can an NRI set off a capital loss on one fund against a gain on another?",
+      "a": "Yes, subject to the Income-tax Act's own rules: long-term losses can only offset long-term gains, while short-term losses can offset either. Because TDS is deducted on each transaction separately without knowledge of gains or losses elsewhere, an NRI with both in the same year can only recover the benefit of the set-off by filing a return for that year."
+    }
+  ],
+  "references": [
+    "Income-tax Act, 1961, Sections 111A, 112A, 50AA and 195",
+    "Income-tax Act, 2025 (in force from 1 April 2026)",
+    "Finance (No. 2) Act, 2024, capital gains rate changes effective 23 July 2024",
+    "Finance Act, 2023, insertion of Section 50AA",
+    "Income-tax Rules, Form 10F and Rule 21AB on Tax Residency Certificate",
+    "India-Singapore Double Taxation Avoidance Agreement, Article 13",
+    "India-Mauritius Double Taxation Avoidance Agreement, Article 13, as amended by the 2016 Protocol",
+    "Anushka Sanjay Shah v. ITO (IT), (2025) 173 taxmann.com 570 (Mumbai Tribunal)",
+    "Satish Beharilal Raheja and related ITAT decisions on UTI units",
+    "KPMG Flash News, Anushka Sanjay Shah ruling summary",
+    "LiveLaw/StudyCafe/Taxscan reporting on ITAT rulings exempting NRI mutual fund capital gains under DTAA",
+    "Business Today, 22 October 2026, ITAT Pune ruling on Singapore-based investor's mutual fund refund",
+    "taxmann.com, mutual fund taxation in India: capital gains, holding periods, STT and stamp duty"
+  ],
+  "related_pages": [
+    "/articles/nri-stock-market-investment-fema-2026-reform-article.html"
+  ],
+  "sources": [
+    "https://www.in.kpmg.com/taxflashnews/KPMG-Flash-News-Anushka-Sanjay-Shah.pdf",
+    "https://www.angelone.in/news/investment/nris-get-tax-relief-on-mutual-fund-gains-under-itat-ruling",
+    "https://studycafe.in/no-tax-on-mutual-fund-itat-confirms-india-375465.html",
+    "https://www.taxtmi.com/caselaws?id=768482",
+    "https://www.businesstoday.in/personal-finance/story/nri-tax-singapore-based-indian-pays-rs1-70-lakh-by-mistake-wins-refund-after-itat-upholds-dtaa-claim-563077-2026-10-22",
+    "https://itatonline.org/digest/anushaka-sanjay-shahms-v-ito-it-mum-trib-www-itatonline-org",
+    "https://www.taxmann.com/post/blog/mutual-fund-taxation-in-india",
+    "https://www.outlookmoney.com/invest/mutual-funds/tax-reckoner-2026-27-how-mutual-fund-investments-will-be-taxed-after-budget",
+    "https://taxclue.in/blog/clause-198-ita-2025-ltcg-listed-equity",
+    "https://www.incometaxindia.gov.in/w/section-198-76",
+    "https://www.incometaxindia.gov.in/w/income-tax-act-2025-comes-into-force-from-1st-april-2026",
+    "https://www.taxmann.com/post/blog/india-singapore-dtaa-capital-gains-on-shares",
+    "https://www.nishithdesai.com/fileadmin/user_upload/pdfs/Research%20Articles/Five_areas_that_will_be_impacted_by_Mauritius_Protocol.pdf",
+    "https://www.businesstoday.in/nri/story/india-mauritius-tax-treaty-what-the-new-ppt-means-for-grandfathered-investments-and-capital-gains-563467-2026-10-25"
+  ],
+  "verification_notes": "AUDIENCE: NRI. TARGET QUERY: nri tax on mutual funds in india | nri tax on stocks in india | nri tax on ltcg. DEMAND EVIDENCE: owner-priority queue entry (articles.json, R14D) names these as Google search-suggestion phrases seen 5 Dec 2026; no search-volume tool was used. The 12.5%/20% equity LTCG/STCG rates and the Rs. 1.25 lakh exemption, effective for transfers on or after 23 July 2024, were corroborated across taxmann.com, outlookmoney.com and the Income Tax Department's own section-198 listing; the 112A-to-198 renumbering under the Income-tax Act, 2025 was corroborated across taxclue.in, studycaller.com and the Department's own page, while the corresponding renumbering of the short-term provision (111A) was not corroborated to the same standard and is flagged as unconfirmed in the article's 'What Remains Unsettled' section rather than stated as a specific new section number. Section 50AA's effect on debt mutual funds is corroborated across taxmann.com and outlookmoney.com/finnovate.in commentary consistent with the Finance Act, 2023 provision. The mutual fund treaty line of authority (units are not shares, residual article applies, India-Singapore DTAA) rests on the Anushka Sanjay Shah ruling, corroborated across KPMG's flash note, Angel One's and StudyCafe's reporting and the ITATonline digest entry, with the Satish Beharilal UTI-units precedent and the 2026 ITAT Pune follow-on refund drawn from the same cluster of secondary reporting; the full tribunal orders were not independently retrieved, and the article states the tribunal's holdings only to the level of detail the reporting supports, consistent with STRICT_VERIFICATION, while flagging that the Assessing Officer's contrary position shows the point is contested rather than settled. The Mauritius/Singapore 2016 protocol grandfathering position is corroborated across taxmann.com, nishithdesai.com and businesstoday.in, and the article states explicitly that this protocol-based position principally concerns entities resident in those jurisdictions rather than an individual NRI investing directly, since no source confirmed it operates the same way for a direct individual NRI holding. TDS mechanics on capital gains and dividends, and the need to file a return to recover any excess, were corroborated against general NRI tax-reckoner commentary (taxmann.com, outlookmoney.com) consistent with Sections 195 and 196 of the Income-tax Act. ANSWER_FIRST: the standfirst states directly, before background, that the rate structure is the same as for residents but the collection mechanism and treaty layer differ, which is the article's central point."
+}
