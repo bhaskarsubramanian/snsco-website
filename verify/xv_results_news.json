@@ -5892,5 +5892,45 @@
     "reason": "Avoids overstating that Customs' detention in this specific case was admittedly grounded in an FSSAI violation, which TaxGuru's reporting contradicts."
    }
   ]
+ },
+ {
+  "file": "_drafts/daily/updates/78-calcutta-hc-umen-chandra-roy-section-16-5-itc-notification-148-limitation.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.livelawbiz.com/gst/high-court/limitation-for-itc-rectification-cannot-override-statutory-entitlement-under-section-165-560285",
+   "https://taxguru.in/?p=1106925"
+  ],
+  "note": "Case name, bench (Bhattacharyya & Rai, Jalpaiguri), 26 Nov 2026 date, the Section 148-notification-cannot-override-Section 16(5) holding, and the 2017-18 to 2020-21/30 Nov 2021 window are confirmed by two independent searches corroborating LiveLawBiz and TaxGuru. Draft correctly leaves the citation/appeal number blank rather than inventing it (actually MAT 109 of 2026 per search, but acceptable that draft left it out rather than guessing)."
+ },
+ {
+  "file": "_drafts/daily/updates/79-delhi-hc-pratap-singh-mahinder-singh-mehrauli-joint-ownership-not-pleaded.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://lawtrend.in/delhi-high-court-trial-court-cannot-declare-joint-ownership-not-pleaded/",
+   "https://delhihighcourt.nic.in/app/showFileJudgment/59820112026RFA4882014_160041.pdf"
+  ],
+  "note": "Case numbers RFA 488/2014 and RFA 615/2014, Justice Amit Sharma, reserved 21 Aug 2026/pronounced 20 Nov 2026, Mehrauli property, and the joint-ownership-not-pleaded holding are all confirmed via Law Trend and the Delhi HC's own judgment record."
+ },
+ {
+  "file": "_drafts/daily/updates/80-sebi-gb-global-mandhana-industries-circular-trading-penalty-promoters-debarred.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.moneylife.in/article/sebi-slaps-206-crore-penalty-on-gb-globals-former-promoters-and-13-others-debars-purushottam-and-manish-mandhana-for-3-years/82316.html",
+   "https://www.oquilia.com/news/sebi-gb-global-mandhana-industries-order-debars-promoters-penalty"
+  ],
+  "note": "30 Nov 2026 order, Rs 2.06 crore total penalty, 3-year debarment of Purushottam and Manish Mandhana, and circular trading finding confirmed by Moneylife and Oquilia independently (also corroborated by the420.in). Draft appropriately hedges the disputed headcount/independent-directors figures rather than picking one source's number."
+ },
+ {
+  "file": "_drafts/daily/updates/81-delhi-hc-hero-investcorp-vm-lubricant-summary-judgment-trademark.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://delhihighcourt.nic.in/app/showFileJudgment/68706112026SC2432023_201053.pdf",
+   "https://manupatracademy.com/assets/pdf/legalpost/ipr-updates-nov-2026.pdf"
+  ],
+  "note": "Case number CS(COMM) 243/2023, Justice Tejas Karia, reserved 29 Oct/delivered 6 Nov 2026, HIRO/HERO marks, no appearance for defendant, and the combined Rs 8 lakh (Rs 3 lakh damages + Rs 5 lakh costs) figure independently corroborated by a Manupatra IPR digest reporting the same Rs 8 lakh total, consistent with the draft's figures taken directly from the judgment."
  }
 ]
