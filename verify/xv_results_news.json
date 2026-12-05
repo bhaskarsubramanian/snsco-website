@@ -919,8 +919,8 @@
   "note": "The core holding is confirmed: NHAI's Section 34 challenge succeeded in setting aside the Rs 911.13 crore termination payment component (tribunal used a Rs 1045.5 crore Total Project Cost figure exceeding the Rs 650 crore Article 48.1 cap), and that result was upheld on 28 September 2026. But the draft materially mischaracterises the 28 September event: independent sources (SupremeToday.ai, LiveLawBiz) show the 28 July 2026 order was a single-judge Section 34 ruling by Justice Sachin Datta, and KEPL's challenge to it was a Section 37 appeal heard and dismissed by a Division Bench of Justices Anil Kshetarpal and Shail Jain on 28 September 2026, not a reconsideration/recall request decided by 'the same court'. The neutral citation 2026:DHC:5961 (per Verdictum, discussing 'Court Restraint; Tribunal's Fidelity to Contract') attaches to the single judge's 28 July order, not the Division Bench's 28 September order.",
   "fixes": [
    {
-    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
-    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
+    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
+    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
     "reason": "The 28 September 2026 ruling was a Division Bench dismissing KEPL's Section 37 appeal, not the same court declining to recall its own order."
    },
    {
@@ -4845,7 +4845,7 @@
   "evidence": [
    "https://delhihighcourt.nic.in/app/showFileJudgment/75217112026ARBACOMM772026_195111.pdf"
   ],
-  "note": "Primary court order read directly in this run. Every fact in the draft \u2014 case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions \u2014 matches the order's text exactly."
+  "note": "Primary court order read directly in this run. Every fact in the draft — case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions — matches the order's text exactly."
  },
  {
   "file": "_drafts/daily/news/50-up-rera-two-thirds-consent-building-plan-changes-2026.json",
@@ -5839,5 +5839,58 @@
    "https://taxguru.in/rbi/rbi-introduces-single-access-route-foreign-investment-corporate-debt-securities.html"
   ],
   "note": "Confirmed independently: RBI circular dated 4 Dec 2026 (A.P. (DIR Series) Circular No. 31, RBI/2026-27/325, and RBI/FMRD/2026-27/481 FMRD.FMD.07/14.01.006/2026-27 per two separate TaxGuru reports, one reproducing the directions' own paragraph numbering) establishes the Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026, repealing the 7 Jan 2025 Master Direction. NRIs/OCIs and other non-resident individuals may invest in FPI-eligible corporate debt on repatriation basis without any investment limit and without FPI registration; FPIs get a Single Access Route with no 15% aggregate cap, no issue-wise limit, no minimum residual maturity requirement; VRR closed to new investment (existing commitments run to term). Corroborated in web search by Mondaq, Taxmann and other outlets reporting the same 4 Dec 2026 circular and Single Access Route change (taxmann.com and caclubindia.com could not be fetched directly, network-blocked in this session). AUDIENCE/TARGET QUERY/DEMAND EVIDENCE lines present and correctly formatted; seo_title (53 chars) within the 60-char limit. No duplicate found in origin/main:assets/search-index.json or legal-updates/index.html."
+ },
+ {
+  "file": "_drafts/daily/news/89-itat-delhi-ravindra-kumar-poa-wife-ownership-capital-gains-limitation.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.taxscan.in/income-tax/if-wifes-ownership-is-established-capital-gains-may-escape-tax-due-to-limitation-itat-invokes-s1501-remands-261-crore-addition-under-income-tax-act-read-order",
+   "https://taxguru.in/?p=1106021"
+  ],
+  "note": "Case name, forum, AY 2023-24, the Rs 2.61 crore figure, the POA/mistaken-PAN defence, the remand for verification of ownership, and the Section 150(1) invocation are confirmed independently by Taxscan and TaxGuru. Draft's own caveats about unverifiable exact order date and bench coram are appropriate."
+ },
+ {
+  "file": "_drafts/daily/news/90-delhi-hc-dunar-foods-nawazish-nawajish-trademark-cancellation.json",
+  "verdict": "PASS",
+  "claims_checked": 8,
+  "evidence": [
+   "https://www.livelawbiz.com/trademark/delhi-high-court-cancels-rival-rice-mark-for-dishonestly-adopting-dunar-nawazish-558944",
+   "https://www.livelawbiz.com/pdf_upload/2026/11/18/dunar-foods-712122.pdf"
+  ],
+  "note": "Case name, case number C.O. (COMM.IPD-TM) 158/2024, citation, judge, 2007 prior use, dishonest adoption finding, cancellation under Sections 9(2)(a)/11(3)(a), and dismissal of the cross-petition are consistent across two independent search queries and a primary order PDF was located at a specific URL confirming the order's existence. Could not independently reach SpicyIP (host not resolvable from this session) or locate the specific Indian Kanoon doc cited, so that part of the draft's sourcing claim is unconfirmed, though the core facts check out via LiveLaw Biz and the underlying order PDF."
+ },
+ {
+  "file": "_drafts/daily/news/91-noida-consumer-commission-jss-buildcon-flat-handover-loan-documents.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.businesstoday.in/personal-finance/story/noida-homebuyers-get-relief-as-consumer-court-orders-builder-to-hand-over-flat-within-30-days-568787-2026-11-20"
+  ],
+  "note": "Forum, builder name, bench (Anil Kumar Pundir, Anju Sharma), order date 7 Nov 2026, ex parte nature, builder's failure to supply loan documents, unfair-trade-practice/deficiency finding, 30-day handover direction and Rs 5,000 costs confirmed via Business Today across two independent search passes. Could not independently reach PropNewsTime or MSN (hosts not resolvable from this session) to corroborate beyond Business Today, but the draft itself already flags and excludes the disputed monetary figures appropriately."
+ },
+ {
+  "file": "_drafts/daily/news/92-calcutta-hc-maurya-food-products-customs-fssai-jurisdiction-areca-nuts.json",
+  "verdict": "FIX",
+  "claims_checked": 7,
+  "evidence": [
+   "https://taxguru.in/?p=1106903",
+   "https://supremetoday.ai/calcutta-high-court-remands-areca-nut-seizure-case-20261128059",
+   "https://www.livelawbiz.com/customs/high-court/customs-cannot-rely-on-first-test-report-without-recording-reasons-when-re-test-report-differs-560274",
+   "https://www.taxscan.in/top-stories/fssai-unsafe-tag-no-bar-to-release-calcutta-hc-releases-seized-areca-nuts-sets-deadline-for-customs-adjudication-1448753"
+  ],
+  "note": "Case, bench and the FSSAI-vs-Customs jurisdiction point are real, but the draft overstates the disposition as a clean final holding. Per TaxGuru's own reporting (one of the draft's two sources), the Division Bench remanded the matter and directed the authority to give the importer a hearing and decide the release application by 20 December 2026, rather than itself ordering release; TaxGuru also reports Customs' actual stated ground for refusal in this case was the goods' suspected Indonesian origin, not a formal FSSAI violation finding, which cuts against the article's framing that Customs was relying on an FSSAI violation to detain these specific goods.",
+  "fixes": [
+   {
+    "find": "that Customs had seized and was refusing to let go.",
+    "replace": "that Customs had seized and was refusing to let go. The Division Bench's order is a remand rather than a final release order: it set aside the single judge's refusal and directed the competent customs authority to give Maurya Food Products a hearing and decide the provisional release application by 20 December 2026.",
+    "reason": "TaxGuru reports the outcome as a remand with a 20 December 2026 decision deadline, not a direct grant of release; the draft omits this."
+   },
+   {
+    "find": "Food importers frequently find consignments held up by Customs on food safety grounds that are never actually referred to FSSAI for a decision.",
+    "replace": "Food importers sometimes find consignments held up by Customs citing a food-safety concern that is never actually referred to FSSAI for a decision. In this matter, however, TaxGuru's own report states that Customs' stated ground for refusing release was the goods' suspected foreign origin rather than a formal FSSAI finding, so the FSSAI-jurisdiction point is better read as a statement of principle the court made on remand than as resolving an admitted FSSAI-violation detention in this case.",
+    "reason": "Avoids overstating that Customs' detention in this specific case was admittedly grounded in an FSSAI violation, which TaxGuru's reporting contradicts."
+   }
+  ]
  }
 ]
