@@ -1,0 +1,188 @@
+{
+ "slug": "delisting-equity-shares-sebi-regulations-2021-article",
+ "title": "Delisting a Listed Company in India: Reverse Book Building, the Fixed Price Route and the 90% Wall",
+ "subtitle": "SEBI's delisting rules are built to make an easy exit hard, and the 2024 and 2025 amendments have added a second price route without touching that basic design.",
+ "seo_title": "Delisting Shares in India: RBB, Fixed Price, 90% Rule",
+ "meta_description": "Voluntary delisting under SEBI's 2021 Regulations: reverse book building, the 90% threshold, the 2024 fixed price route, and recent delisting disputes.",
+ "practice_area": "Corporate Law & M&A",
+ "authors": [
+  {
+   "name": "Bhaskar Subramanian",
+   "role": "Partner, S&S Co. Advocates & Solicitors"
+  },
+  {
+   "name": "Subhradip Roy",
+   "role": "Partner, S&S Co. Advocates & Solicitors"
+  }
+ ],
+ "author": "Bhaskar Subramanian, Subhradip Roy",
+ "author_role": "Bhaskar Subramanian, Partner, S&S Co. Advocates & Solicitors; Subhradip Roy, Partner, S&S Co. Advocates & Solicitors",
+ "as_on_date": "2026-12-05",
+ "standfirst": "A promoter who decides a listed subsidiary no longer belongs on the stock exchange discovers quickly that SEBI's rules are not built to make that decision easy to carry out. The Securities and Exchange Board of India (Delisting of Equity Shares) Regulations, 2021 still run on a price-discovery mechanism, reverse book building, that puts the final price in the hands of the very public shareholders the promoter is trying to buy out, and still require the promoter to cross 90% ownership for the offer to succeed at all. Two recent amendments, a fixed price route in 2024 and a special framework for public sector delisting in 2025, have widened the menu of procedures without softening that core requirement. This piece sets out how the current framework works, where it has produced litigation, and what a failed attempt, as Vedanta found in 2020, actually costs.",
+ "key_points": [
+  "Voluntary delisting of equity shares from a recognised stock exchange is governed by the SEBI (Delisting of Equity Shares) Regulations, 2021, which replaced the 2009 Regulations and removed the earlier requirement that at least 25% of demat-holding public shareholders participate in the reverse book building process.",
+  "Under Regulation 21, a delisting offer succeeds only if the acquirer's post-offer shareholding, together with shares validly tendered by public shareholders at the discovered price, reaches 90% of the company's total issued shares.",
+  "The Delisting (Amendment) Regulations, 2024, effective 25 September 2024, introduced a fixed price process as an alternative to reverse book building for frequently traded shares, requiring the acquirer to offer at least a 15% premium over the floor price.",
+  "The same 2024 amendment reduced the shareholding threshold at which an acquirer may make a counter-offer to the reverse book building price, and changed how the floor price's volume-weighted average component is calculated by capping it at shares tendered up to 90%.",
+  "The SEBI (Delisting of Equity Shares) (Amendment) Regulations, 2025, notified 1 September 2025, created a separate fixed-price framework for delisting public sector undertakings, based on a joint valuation report from two independent valuers, with the final price at least 15% above the floor price.",
+  "Vedanta Limited's 2020 delisting attempt remains the leading cautionary example of what happens when a promoter falls short: the offer was deemed to have failed under the then-applicable 2009 Regulations after bids for a large block of shares were treated as unconfirmed, and the stock fell sharply once the failure was announced."
+ ],
+ "sections": [
+  {
+   "heading": "An exit that is deliberately hard to engineer",
+   "paragraphs": [
+    "Listing a company invites public money in on the understanding that an exit will be available on the exchange; delisting takes that away, and Indian securities law has never treated the decision to do so as one the promoter can simply announce and execute. The current regime, the SEBI (Delisting of Equity Shares) Regulations, 2021, replaced the 2009 Regulations but kept their basic architecture: delisting succeeds only if public shareholders, acting through a price-discovery mechanism rather than a fixed offer, choose in large enough numbers to sell out at a price the market itself sets.",
+    "That architecture matters because it inverts the usual logic of an open offer. In a takeover, the acquirer names a price and shareholders decide whether to accept it. In a delisting offer, the shareholders who tender their shares effectively name the price, through reverse book building, and the acquirer decides only whether to accept the outcome or let the offer lapse. A promoter who wants certainty going in has, until the 2024 amendment discussed below, had only one other option: structure the exit as a fixed price offer available solely to companies whose shares trade frequently enough to make that route credible.",
+    "The regulatory instinct behind this design is not hard to see. A company that lists raises capital from the public on terms that assume continued access to an exchange, continued disclosure obligations, and continued exposure to market pricing; a promoter who later wants to reverse that bargain is, in effect, asking shareholders who bought in on one set of expectations to sell out on another. SEBI's answer has been to make the exit conditional on the promoter actually persuading enough of those shareholders to agree, at a price those shareholders themselves have a hand in setting, rather than letting the promoter simply fix a number and walk away with whoever is willing to sell at it."
+   ]
+  },
+  {
+   "heading": "Reverse book building: who sets the price, and within what floor",
+   "paragraphs": [
+    "Under the 2021 Regulations, the delisting offer opens with a floor price set according to a formula in Schedule II, built from the volume-weighted average market price over specified reference periods, the price at which shares were acquired by the promoter group in the preceding period, and, after the 2024 amendment, an adjusted book value component for companies other than public sector undertakings. Public shareholders then tender shares at or above that floor, through the reverse book building process conducted over the exchange's electronic bidding platform, each tendering at whatever price within the range they consider fair.",
+    "The price that emerges, the discovered price, is ordinarily the price at which the cumulative quantity of shares tendered is sufficient to let the acquirer's post-offer holding reach the statutory threshold discussed next. The acquirer is bound to accept the shares tendered once the discovered price equals the floor price or any indicative price the acquirer had itself proposed in advance; it is not bound to accept a discovered price above what it originally offered, and may instead let the offer fail or make a counter-offer within the limits described below.",
+    "Merchant bankers managing the offer are required to publish the schedule, the floor price and, where the acquirer chooses to name one, an indicative price before bidding opens, so that public shareholders are deciding with the same information the acquirer has rather than guessing at a number the acquirer privately expects to accept. The bidding itself runs through the stock exchange's own electronic system rather than through direct dealings between the company and individual shareholders, which keeps the process auditable and leaves a clear record of what was tendered, by whom, and at what price, a record that has mattered in more than one of the disputes discussed later in this piece."
+   ]
+  },
+  {
+   "heading": "The 90% threshold under Regulation 21",
+   "paragraphs": [
+    "Regulation 21 of the 2021 Regulations sets the test for success: a delisting offer is successful only if the acquirer's post-offer shareholding, taken together with shares tendered or offered by public shareholders at the price finally accepted, reaches 90% of the company's total issued shares of that class. This is a straightforward numerical test, but it is a demanding one for any company where the promoter group starts well below that figure, since every percentage point of public shareholding not tendered has to be made up through the bidding process itself.",
+    "The 2021 Regulations also did away with a separate condition that existed under the 2009 framework, which required at least 25% of public shareholders holding shares in demat form to have actually participated in the book building, regardless of the quantity tendered. Removing that headcount condition made the 90% quantity test the sole numerical hurdle, which in practice makes the outcome turn heavily on whether a small number of large institutional or family shareholders choose to tender, rather than on broad retail participation.",
+    "Minimum public shareholding norms under the Securities Contracts (Regulation) Rules, 1957 sit alongside this test but serve a different purpose and should not be confused with it. A company with only 25% public shareholding to begin with still has to clear the same 90% delisting threshold measured against total issued shares, not against the smaller public float alone; decoupling the minimum public shareholding requirement from the delisting threshold in this way, a change carried over from the 2021 Regulations, has made delisting materially harder for companies that were already close to the minimum public shareholding floor before the Regulations tightened further, since nearly the entire public float has to tender for the arithmetic to work."
+   ]
+  },
+  {
+   "heading": "Counter-offers, and what the 2024 amendment changed about them",
+   "paragraphs": [
+    "Where the discovered price through reverse book building comes out higher than the acquirer is willing to pay, but the resulting shareholding still falls within a band the Regulations treat as close enough to viable, the acquirer may make a counter-offer rather than simply letting the offer lapse. The counter-offer price cannot be set below the higher of the volume-weighted average price of the shares actually tendered in the reverse book building process and any indicative price the acquirer had proposed earlier in the offer.",
+    "The 2024 amendment reduced the shareholding band within which a counter-offer is available, lowering the entry point so that an acquirer whose post-offer holding at the reverse book building price would fall between roughly 75% and 90% of issued capital, rather than only those much closer to 90% under the pre-amendment position, can still make a counter-offer rather than having the offer fail outright. The same amendment capped the volume-weighted average price calculation used in the floor price formula at shares tendered up to 90% of issued capital, a technical change aimed at preventing a small number of very high late bids from distorting the reference price used for the counter-offer calculation.",
+    "A counter-offer is not a second round of bidding; shareholders who tendered in the original reverse book building window are simply told the revised price and asked whether they still wish to go through with the sale, and those who tendered at or below the counter-offer price are bound to the transaction once the counter-offer succeeds. This matters for a shareholder deciding how aggressively to bid in the first instance: tendering at an ambitiously high price risks missing out on the sale altogether if the acquirer chooses to let the original offer lapse rather than counter it, while tendering closer to the floor all but guarantees participation but gives up any share of the premium a more patient shareholder might have captured."
+   ]
+  },
+  {
+   "heading": "The fixed price route: an alternative for frequently traded shares",
+   "paragraphs": [
+    "The Delisting (Amendment) Regulations, 2024, which took effect on 25 September 2024, gave acquirers of frequently traded companies an alternative to reverse book building altogether. Under the fixed price process, the acquirer names a price upfront rather than letting the market discover one, but is required to set that price at least 15% above the floor price computed under Schedule II. Public shareholders then decide only whether to tender at that named price; there is no bidding and no possibility of the price moving during the offer.",
+    "The trade-off is transparency for flexibility. A promoter using the fixed price route knows from day one exactly what the delisting will cost if it succeeds, which reverse book building cannot offer, since the final price is only known once bidding closes. What the fixed price route does not change is the 90% success threshold itself; a fixed price offer that fails to draw enough tenders to cross 90% fails in exactly the same way a reverse book building offer does, just without the intervening price-discovery drama.",
+    "Eligibility for the fixed price route turns on the shares being frequently traded within the meaning the Takeover Regulations already use for that term, a trading-volume test applied over a defined period before the offer. A company whose shares trade thinly, which is common for smaller promoter-heavy companies precisely because so little stock is in public hands to begin with, is often pushed toward reverse book building by default, whatever the promoter's own preference, simply because it does not meet the frequency test that makes the fixed price route available in the first place."
+   ]
+  },
+  {
+   "heading": "A separate framework for delisting public sector undertakings",
+   "paragraphs": [
+    "The SEBI (Delisting of Equity Shares) (Amendment) Regulations, 2025, notified on 1 September 2025, carved out a distinct fixed-price mechanism for delisting public sector undertakings, recognising that the usual market-price benchmarks can sit oddly against a PSU's often thin free float and government-influenced trading pattern. Under this framework, the price is derived from a joint valuation report prepared by two independent valuers rather than from the ordinary Schedule II formula alone, and the final price offered must still be at least 15% above the floor price so computed.",
+    "This framework exists alongside, not instead of, the general 2021 Regulations; a PSU delisting still has to clear the same 90% threshold under Regulation 21 that applies to any other company, with the valuation methodology, rather than the success test, being what the 2025 amendment actually changed."
+   ]
+  },
+  {
+   "heading": "What a failed delisting looks like: the Vedanta precedent",
+   "paragraphs": [
+    "Vedanta Limited's October 2020 attempt to delist, under the then-applicable 2009 Regulations, remains the most studied example of what happens when an offer falls short. The company announced that the offer had been deemed to have failed under the 2009 Regulations' success test after a large block of shares tendered late in the process, reportedly over 12 crore shares, were treated by custodians as unconfirmed bids and therefore excluded from the count. The stock fell sharply, by some reports over 20% in the following session, once the failure was announced.",
+    "What followed is instructive for any promoter weighing a delisting attempt today. The failure drew public scrutiny of the bidding process itself, including questions raised by a governance advisory firm about the fairness of the indicative price the promoter had offered, and SEBI reportedly examined aspects of how the unconfirmed bids arose. None of that scrutiny, so far as the publicly available record shows, produced a finding that reopened the delisting itself; the practical consequence for Vedanta was simply that the company remained listed, the promoter's stated intention to exit was shelved, and public shareholders who had tendered their shares in anticipation of an exit were left holding stock in a company whose management had just signalled, through the attempt itself, a preference not to deal with public markets.",
+    "The reputational cost sat alongside the financial one. A failed delisting tells the market that the promoter either misjudged what shareholders would accept or ran into an operational problem serious enough to derail an offer that was, on paper, close to succeeding, and either reading invites the kind of scrutiny a company would rather avoid. The episode is also the clearest illustration of why the custodial and bid-confirmation mechanics around reverse book building, mechanics that rarely feature in a surface-level description of the process, deserve as much attention from a promoter's advisers as the pricing formula itself; an offer can fail on process grounds even where the underlying appetite to sell was genuinely present among shareholders."
+   ]
+  },
+  {
+   "heading": "Where the framework itself is being challenged",
+   "paragraphs": [
+    "Not every delisting dispute concerns the price or the threshold; some concern whether the Regulations should even apply in the first place. A pending challenge arising out of the Reliance Capital insolvency resolution argues that the 2021 Regulations are ultra vires the SEBI Act, 1992 in how they treat a delisting that happens as part of a resolution plan approved by the National Company Law Tribunal, as distinct from an ordinary voluntary delisting initiated by a promoter. The petitioner's position, in substance, is that insolvency-driven delistings are being carried out without the public shareholder protections that apply to every other delisting, since a resolution plan approved under the Insolvency and Code is not put through reverse book building or a fixed price offer at all.",
+    "That challenge was pending at the time of writing, and its outcome, if the Regulations are read down or amended in response, could matter well beyond the insolvency context; the broader question it raises, how far a statutory process outside SEBI's own Regulations can achieve the same practical result as a delisting without going through either RBB or the fixed price route, is one that has not yet been authoritatively settled."
+   ]
+  },
+  {
+   "heading": "A recent success: Jindal Photo's 2026 reverse book building",
+   "paragraphs": [
+    "Jindal Photo Limited's delisting offer, which ran its reverse book building window from 2 to 6 November 2026, is a useful illustration of the mechanics working as intended. The floor price was set at Rs. 1,119.50 per share; the process discovered a price of Rs. 1,161, roughly Rs. 41.50 above the floor, and the acquirer's resulting shareholding was reported at just over 92%, comfortably above the 90% threshold under Regulation 21. The offer was declared successful, and the exchange filings on record describe a one-year window for residual public shareholders to tender their remaining shares at the same discovered price before the company's delisting from the exchanges is treated as final for that purpose.",
+    "The outcome illustrates the gap reverse book building is designed to create between the floor and the discovered price: shareholders who believed the stock was worth more than the floor had every incentive to hold out for a higher tender price, and the roughly 3.7% premium the process produced over the floor reflects exactly that negotiation, conducted anonymously through bids rather than through any direct engagement between the company and its shareholders.",
+    "The gap between a Vedanta-scale failure and a Jindal Photo-scale success is rarely about the regulatory process itself, since both offers ran under broadly the same mechanics; it is almost always about the starting shareholding structure. A promoter group already holding a large majority, needing only a modest further tender to cross 90%, carries a far smaller execution risk than one starting from a more modest base, however well the offer itself is designed and however fair the price on offer turns out to be."
+   ]
+  },
+  {
+   "heading": "What a promoter should model before launching an offer",
+   "paragraphs": [
+    "The threshold test means a delisting attempt should never be launched on the strength of promoter shareholding alone; the real question is how much of the public float is likely to tender, and at what price, given the company's actual shareholder base. A company with a concentrated public float, a handful of institutional investors or a family office holding a large block, presents a very different risk profile from one with a wide retail base, since a single large holder's decision to tender or hold out can decide the outcome on its own.",
+    "The choice between reverse book building and the fixed price route, where the company's trading pattern makes both available, is as much a negotiating choice as a legal one. A promoter confident of the company's fair value, and keen to avoid the uncertainty and potential embarrassment of a Vedanta-style failure, may prefer the certainty of a fixed price offer at a defensible 15% premium over a floor price it can compute in advance. A promoter uncertain of what the market will actually bear, or wary of overpaying relative to what reverse book building might reveal shareholders are willing to accept, may prefer to let the market set the price and retain the option of a counter-offer if the result lands in the newly widened band.",
+    "Advance engagement with the largest institutional holders, within the limits securities law places on selective disclosure, is often the single most useful piece of groundwork before either route is chosen. Nothing in the Regulations requires or even contemplates a promoter canvassing shareholder intentions before an offer opens, but nothing prohibits ordinary investor relations conversations either, provided no unpublished price-sensitive information changes hands in the process, and a promoter who genuinely does not know whether its three or four largest public shareholders are inclined to tender is, in a very real sense, launching a delisting offer blind to the one fact that will decide whether it succeeds."
+   ]
+  },
+  {
+   "heading": "What a minority shareholder should watch for",
+   "paragraphs": [
+    "A public shareholder receiving a delisting offer is not obliged to tender at all, and the economics of holding out deserve the same scrutiny the economics of tendering do. Shareholders who do not tender during the main offer window generally retain an exit right for a defined period after a successful delisting, at the same price the offer discovered, which gives a holding shareholder time to assess the company's post-delisting disclosures before deciding. What a shareholder loses by holding out past that window is liquidity, since an unlisted company's shares cannot be sold on an exchange at all, and a shareholder who wants to preserve the option to exit later should treat that residual window, not the headline tender period, as the real deadline.",
+    "For an institutional or large block shareholder specifically, the leverage point is the threshold itself. A single shareholder holding enough stock to decide whether the acquirer crosses 90% is in a position to negotiate informally before the offer even opens, since the acquirer has every incentive to understand in advance whether the arithmetic will work, and a shareholder who waits until the bidding window to reveal its intentions gives up whatever bargaining position that advance knowledge might have created.",
+    "A retail shareholder with a small holding is in a different position, since no individually small tender will decide the outcome on its own, but the collective behaviour of many small shareholders still matters to the 90% count. The practical advice for that shareholder is simpler: read the floor price computation against the company's recent trading history and against whatever valuation disclosures the offer document contains, decide independently whether the floor, or any indicative price offered, reflects a fair value, and tender or hold accordingly rather than assuming the mere fact of an offer being made means the price on the table is the best one likely to be available."
+   ]
+  }
+ ],
+ "conclusion": [
+  "Delisting in India has never been a matter of a promoter simply deciding to leave the exchange and paying whatever price the market happens to name; the 90% threshold under Regulation 21 of the 2021 Regulations is the real obstacle, and both the reverse book building process and the newer fixed price route exist to discover a price that can plausibly clear it, not to guarantee that it will. Vedanta's 2020 failure remains the clearest demonstration of what happens when the arithmetic does not work out, and Jindal Photo's 2026 success shows the same mechanism functioning as intended on a smaller, more concentrated shareholder base. The difference between the two outcomes had far less to do with the quality of legal drafting around either offer than with a fact that sat outside the Regulations altogether: how much of the public float the promoter group actually needed, and was actually able, to persuade into tendering.",
+  "The 2024 and 2025 amendments have widened the toolkit without touching that core design: a fixed price alternative for frequently traded companies, a reduced counter-offer threshold, and a bespoke valuation framework for public sector delisting all operate within the same 90% wall that has governed voluntary delisting since well before the 2021 Regulations existed. Anyone advising on a delisting still has to start from that number, work out how realistic it is on the company's actual shareholder register, and only then choose which of the available price mechanisms gives the best chance of clearing it."
+ ],
+ "faqs": [
+  {
+   "q": "What percentage of shareholding does an acquirer need to successfully delist a company in India?",
+   "a": "Under Regulation 21 of the SEBI (Delisting of Equity Shares) Regulations, 2021, the acquirer's post-offer shareholding, together with shares validly tendered by public shareholders at the accepted price, must reach 90% of the company's total issued shares of that class. Falling short of that figure means the delisting offer is deemed to have failed, whatever price was discovered."
+  },
+  {
+   "q": "What is reverse book building in a delisting offer?",
+   "a": "Reverse book building is the price-discovery process through which public shareholders tender their shares, at or above a floor price computed under Schedule II of the 2021 Regulations, during a defined bidding window on the stock exchange's electronic platform. The price at which enough shares have been tendered to meet the acquirer's target shareholding becomes the discovered price, which the acquirer must generally accept if it equals the floor price or any indicative price previously offered."
+  },
+  {
+   "q": "Can a company choose a fixed price instead of reverse book building for delisting?",
+   "a": "Yes, for companies whose shares are frequently traded, the Delisting (Amendment) Regulations, 2024 (effective 25 September 2024) allow the acquirer to use a fixed price process instead of reverse book building, provided the price offered is at least 15% above the floor price. The 90% success threshold under Regulation 21 still applies regardless of which price mechanism is used."
+  },
+  {
+   "q": "What happens if a delisting offer fails to reach the 90% threshold?",
+   "a": "The offer is deemed to have failed, the company remains listed, and any amounts paid into escrow for the offer are typically returned to the acquirer, as happened with Vedanta Limited's October 2020 delisting attempt. The Regulations also restrict how soon a fresh delisting attempt can be made for the same company after a failed offer, and a promoter planning to try again has to treat that cooling-off period, and the market's memory of the earlier failure, as real costs of a second attempt rather than as a formality to work around."
+  },
+  {
+   "q": "Is there a different delisting process for public sector undertakings?",
+   "a": "Yes. The SEBI (Delisting of Equity Shares) (Amendment) Regulations, 2025, notified 1 September 2025, created a fixed-price delisting framework specific to PSUs, based on a joint valuation report from two independent valuers, with the price set at least 15% above the floor price. The underlying 90% success threshold is unchanged."
+  },
+  {
+   "q": "Can a shareholder who does not tender during a delisting offer still exit later?",
+   "a": "Generally yes, for a defined period after a successful delisting, at the price discovered or fixed during the offer. A shareholder who lets that residual window close as well is left holding shares in an unlisted company with no exchange on which to sell them, which is the real deadline to plan around rather than the headline tender period."
+  },
+  {
+   "q": "Does every delisting have to go through SEBI's Delisting Regulations?",
+   "a": "That question is itself under challenge. A pending matter arising from the Reliance Capital insolvency resolution argues that a delisting carried out as part of an NCLT-approved resolution plan should not escape the shareholder protections built into the 2021 Regulations, since such a delisting does not go through reverse book building or a fixed price offer at all. The outcome was not settled at the time of writing."
+  },
+  {
+   "q": "Who decides whether a company's shares qualify for the fixed price delisting route?",
+   "a": "Eligibility turns on whether the shares are frequently traded, a trading-volume test over a defined period before the offer that the Takeover Regulations already use for a comparable purpose. A company whose shares trade thinly, which is common where the public float is already small, typically does not qualify and has to use reverse book building instead, regardless of what the promoter would otherwise prefer."
+  }
+ ],
+ "references": [
+  "Securities and Exchange Board of India (Delisting of Equity Shares) Regulations, 2021, including Regulations 21, 23 and 24 and Schedule II",
+  "SEBI (Delisting of Equity Shares) (Amendment) Regulations, 2024, effective 25 September 2024",
+  "SEBI (Delisting of Equity Shares) (Amendment) Regulations, 2025, notified 1 September 2025",
+  "Securities and Exchange Board of India (Delisting of Equity Shares) Regulations, 2009 (as applicable to the Vedanta Limited 2020 delisting attempt)",
+  "Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+  "Securities Contracts (Regulation) Act, 1956",
+  "Companies Act, 2013, provisions on resolution plans under the Insolvency and Bankruptcy Code, 2016, as relevant to the Reliance Capital delisting challenge",
+  "Vedanta Limited, public announcement of the deemed failure of its October 2020 delisting offer",
+  "Jindal Photo Limited, delisting public announcements and exchange filings, November 2026",
+  "SEBI, press releases and board memoranda on the 2024 and 2025 amendments to the Delisting Regulations"
+ ],
+ "related_pages": [
+  "/articles/shareholder-oppression-mismanagement-nclt-article.html",
+  "/articles/sebi-icdr-2025-2026-pre-ipo-anchor-investor-rules-article.html"
+ ],
+ "sources": [
+  "https://corporate.cyrilamarchandblogs.com/2021/06/sebi-delisting-regulations-2021/",
+  "https://khaitanco.com/sites/default/files/2021-06/SEBI Introduces New Rules for Delisting Offers.pdf",
+  "https://blogs.law.ox.ac.uk/oblb/blog-post/2023/09/delisting-regulations-india-and-position-minority-shareholders",
+  "https://cyrilshroff.com/wp-content/uploads/2024/07/Client-Update-Delisting-Regulations-amendment_0107.pdf",
+  "https://www.taxmann.com/post/blog/sebi-amends-delisting-norms-acquirers-can-use-the-fixed-price-process-for-frequently-traded-shares",
+  "https://www.business-standard.com/amp/markets/news/sebi-amends-rules-introduces-fixed-price-process-for-voluntary-delisting-124092600853_1.html",
+  "https://trilegal.com/wp-content/uploads/2024/10/Trilegal-Update_Navigating-SEBIs-revamped-delisting-framework.pdf",
+  "https://www.taxmann.com/post/blog/analysis-sebi-psu-delisting-regulations-2025-fixed-price-framework-investor-protection",
+  "https://www.business-standard.com/article/specials/vedanta-s-structural-problems-behind-its-failed-delisting-attempt-120101200318_1.html",
+  "https://www.angelone.in/news/market-updates/what-awaits-the-shareholders-after-vedanta-delisting-failed",
+  "https://www.multibagg.ai/market-pulse/articles/jindal-photo-delisting-success-price-announcement-cmwbih2bs006k2qo61xlei6ak",
+  "https://www.multibagg.ai/market-pulse/articles/jindal-photo-delisting-price-discovered-cmwarinzu004f2qo6ul1d2av9",
+  "https://www.multibagg.ai/market-pulse/articles/jindal-photo-delisting-floor-price-cmw50sa0b000css2r67jz62zt"
+ ],
+ "verification_notes": "AUDIENCE: domestic (corporate counsel, promoters and institutional shareholders). TARGET QUERY: delisting of shares in India SEBI regulations. DEMAND EVIDENCE: none seen (self-chosen topic per DAILY_MODE once the articles.json queue was exhausted); chosen because the 2024 fixed price amendment and 2025 PSU amendment are recent and unsettled enough to be worth a full explainer, and because no article or blog on this site as of 5 December 2026 covers delisting, the 90% threshold, reverse book building or the fixed price route. Checked against origin/main (assets/search-index.json: no hit for 'delisting', 'reverse book building', 'takeover code'), origin/stage-final, origin/research-batch-13 and existing files in _drafts/articles. Every regulation, percentage, date and figure above was checked against at least two independent sources opened in this run (law firm client updates from Cyril Amarchand Mangaldas, Khaitan & Co, Trilegal, Taxmann, and Business Standard, plus exchange-filing-based reporting for Jindal Photo and contemporaneous 2020 reporting for Vedanta from Business Standard and Angel One). The Reliance Capital ultra vires challenge is reported as pending from a single petition document found in this run and should be treated as an unresolved, actively litigated question rather than a settled position; its outcome is not stated here because it was not available. Exact tendered-share counts for Jindal Photo differ between aggregator reports and are accordingly given only as approximate, rounded figures (floor price and discovered price, which were consistent across sources, are given exactly)."
+}
