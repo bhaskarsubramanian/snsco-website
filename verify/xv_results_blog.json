@@ -4590,5 +4590,23 @@
    "https://www.khaitanco.com/sites/default/files/2025-12/ERGO - Repealing and Amendment Act 2025 - 26 December 2025.pdf"
   ],
   "note": "Repealing and Amending Act 2025 omitting Section 213 (assent 20 Dec 2025, in force 21 Dec 2025), the Section 57/presidency-town geographic limitation and Hindu Wills Act 1870 origin, the Rakesh Kumar v UT of J&K ruling (J&K&L HC, decided 2 Sept 2026 by Justice Sanjay Dhar), and the genuinely unsettled pending-matters question are all confirmed across multiple independent law-firm and news sources. Draft appropriately hedges disputed points (exact commencement date, pending-matters effect, caveat window currency)."
+ },
+ {
+  "file": "_drafts/daily/blog/120-delhi-mcd-unauthorised-construction-notice-sealing-appeal-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 10,
+  "evidence": [
+   "https://delhihighcourt.nic.in/app/showFileJudgment/59214102025CW157572025_190749.pdf",
+   "https://delhihighcourt.nic.in/app/showFileJudgment/59212122025CW188792025_184110.pdf",
+   "https://www.casemine.com/in/column/section-345a-of-the-delhi-municipal-corporation-act,-1957:-scope,-limitations,-and-jurisprudential-evolution/view"
+  ],
+  "note": "Sections 343/344/345A mechanics, the 1985 insertion date, the Appellate Tribunal appeal chain (347A/347B/347D), and the Oct 2025 resumption of a Presiding Officer are all independently confirmed via primary Delhi HC order excerpts. However, a 12 December 2025 Delhi HC order found in this run records the ATMCD post as vacant AGAIN, with no appointment made after the Presiding Officer who resumed on 13 October 2025 left office -- the vacancy appears to have recurred rather than being durably resolved, which the draft's framing (resumption leading to courts relegating petitioners back) does not convey, even though its general caution to check current functioning is good practice.",
+  "fixes": [
+   {
+    "find": "Delhi High Court orders record a Presiding Officer resuming charge from 13 October 2025, after which the High Court began relegating petitioners back to the Tribunal, including directing a party to press a stay application there rather than continue the writ.",
+    "replace": "Delhi High Court orders record a Presiding Officer resuming charge from 13 October 2025, after which the High Court began relegating petitioners back to the Tribunal, including directing a party to press a stay application there rather than continue the writ. At least one later order, dated 12 December 2025, records the post as vacant again with no fresh appointment made, so the vacancy appears to have recurred rather than being durably resolved.",
+    "reason": "A 12 December 2025 Delhi HC order found in this run shows the Presiding Officer post vacant again shortly after the October 2025 resumption; omitting this risks readers assuming the problem was fixed for good."
+   }
+  ]
  }
 ]
