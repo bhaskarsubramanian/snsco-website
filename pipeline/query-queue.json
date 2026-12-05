@@ -10,6 +10,54 @@
  ],
  "queue": [
   {
+   "id": "nri-rental-income-tax-india-tds-guide",
+   "query": "I am an NRI renting out property in India: how is the rent taxed, what TDS must my tenant deduct, and can I send the money abroad?",
+   "practice_area": "Tax Litigation",
+   "format": "blog guide",
+   "angle": "Short answer first. Head of income and standard deduction, tenant duty to deduct TDS on rent paid to a non-resident (no threshold, rate, TAN position, forms and the current form numbers), lower deduction certificate, return filing and refund, DTAA position, NRO credit and remittance with the current remittance forms. Link, do not repeat, the NRI property sale guide and the 15CA/15CB guide. MAIN SEARCH PHRASE and related phrases (taken from Google search suggestions on 5 Dec 2026): nri tax on rental income in india | nri rental income tds | tds on rent paid to nri. SEO: the main search phrase given here goes first in seo_title (60 characters or fewer), in the slug, in the first sentence of the answer-first opening and in the meta description (70-155 characters); use the related phrases as natural H2/FAQ questions (no keyword stuffing); 4-6 FAQs; link 3-5 related live pages. Check every rate, limit, deadline and section as in force on the date of writing (December 2026).",
+   "verify": "Income-tax Act 2025 and 1961 provisions on income from house property and TDS on payments to non-residents; current rules and forms; FEMA remittance of current income",
+   "priority": "A",
+   "region": "GEN",
+   "owner_priority": true,
+   "round": 14
+  },
+  {
+   "id": "foreign-assets-disclosure-scheme-2026-nri-returning-guide",
+   "query": "What is the Foreign Assets Disclosure Scheme 2026, who can use it, and what is the last date?",
+   "practice_area": "Tax Litigation",
+   "format": "blog guide",
+   "angle": "FIRST confirm from official sources (Finance Act 2026, CBDT notification and FAQs) that the scheme exists, its exact name, window, deadline and status on the date of writing; if it has closed, say so plainly and explain the position afterwards; if it cannot be confirmed, drop the entry. Eligibility, assets covered, tax and fee payable, immunity and its limits, returning NRIs and former students or employees abroad, Schedule FA going forward, Black Money Act consequences. Link the live Black Money Act guide. MAIN SEARCH PHRASE and related phrases (taken from Google search suggestions on 5 Dec 2026): foreign assets disclosure scheme 2026 | foreign assets disclosure scheme last date | foreign assets disclosure in itr for nri. SEO: the main search phrase given here goes first in seo_title (60 characters or fewer), in the slug, in the first sentence of the answer-first opening and in the meta description (70-155 characters); use the related phrases as natural H2/FAQ questions (no keyword stuffing); 4-6 FAQs; link 3-5 related live pages. Check every rate, limit, deadline and section as in force on the date of writing (December 2026).",
+   "verify": "Finance Act 2026; CBDT notification, rules and FAQs; Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act 2015",
+   "priority": "A",
+   "region": "GEN",
+   "owner_priority": true,
+   "round": 14
+  },
+  {
+   "id": "oci-card-holder-rights-india-guide",
+   "query": "What can an OCI card holder do and not do in India: stay, work, bank account, PAN, Aadhaar, voting, government jobs and property?",
+   "practice_area": "Property & Civil Litigation",
+   "format": "blog guide",
+   "angle": "A yes/no table style answer for each question. Section 7B of the Citizenship Act and the current MHA notification on OCI rights, activities needing special permission, parity with NRIs, Aadhaar eligibility conditions, no vote or constitutional posts. Link, do not repeat, the OCI property rights and OCI renewal guides. MAIN SEARCH PHRASE and related phrases (taken from Google search suggestions on 5 Dec 2026): oci card holder can work in india | oci card holder can stay in india for how long | oci card holder can get aadhaar card. SEO: the main search phrase given here goes first in seo_title (60 characters or fewer), in the slug, in the first sentence of the answer-first opening and in the meta description (70-155 characters); use the related phrases as natural H2/FAQ questions (no keyword stuffing); 4-6 FAQs; link 3-5 related live pages. Check every rate, limit, deadline and section as in force on the date of writing (December 2026).",
+   "verify": "Citizenship Act 1955 Sections 7A-7D; MHA notification of 4 March 2021 and any later change; Aadhaar Act residency condition; FEMA rules for OCIs",
+   "priority": "A",
+   "region": "GEN",
+   "owner_priority": true,
+   "round": 14
+  },
+  {
+   "id": "foreign-company-tax-rate-india-2026-27-guide",
+   "query": "What is the tax rate for a foreign company in India for tax year 2026-27, and when is its income taxable in India at all?",
+   "practice_area": "Tax Litigation",
+   "format": "blog guide",
+   "angle": "Rate, surcharge slabs and cess with a worked effective-rate table; business connection, significant economic presence and permanent establishment in brief; separate rates for royalty, FTS, interest, dividend and capital gains; MAT position; return filing; DTAA override. Link, do not repeat, the permanent establishment and withholding articles. MAIN SEARCH PHRASE and related phrases (taken from Google search suggestions on 5 Dec 2026): foreign company tax rate in india | foreign company income tax rate in india | is dividend from foreign company taxable in india. SEO: the main search phrase given here goes first in seo_title (60 characters or fewer), in the slug, in the first sentence of the answer-first opening and in the meta description (70-155 characters); use the related phrases as natural H2/FAQ questions (no keyword stuffing); 4-6 FAQs; link 3-5 related live pages. Check every rate, limit, deadline and section as in force on the date of writing (December 2026).",
+   "verify": "Finance Act 2026 rates; Income-tax Act 2025 sections on non-resident and foreign company taxation; CBDT material",
+   "priority": "A",
+   "region": "GEN",
+   "owner_priority": true,
+   "round": 14
+  },
+  {
    "id": "nri-sale-inherited-gifted-property-capital-gains-tds-repatriation-guide",
    "query": "I am an NRI selling inherited or gifted property in India: how is capital gains tax worked out, how much TDS will the buyer deduct, and how do I get the money abroad?",
    "practice_area": "Tax Litigation",

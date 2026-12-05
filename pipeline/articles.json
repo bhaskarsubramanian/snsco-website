@@ -1,185 +1,229 @@
 {
-  "per_run": 3,
-  "roster": {
-    "Bhaskar Subramanian": "Partner, S&S Co. Advocates & Solicitors",
-    "Subhradip Roy": "Partner, S&S Co. Advocates & Solicitors",
-    "Adv. Anupam": "Senior Associate, S&S Co. Advocates & Solicitors",
-    "Adv. Rahul Jangra": "Associate, S&S Co. Advocates & Solicitors",
-    "Chandrayee Roy": "Associate, S&S Co. Advocates & Solicitors",
-    "Souvik Bose": "Associate, S&S Co. Advocates & Solicitors",
-    "Deba Prasad Guha": "Food Safety & Regulatory Expert, Advisory Panel, S&S Co. Advocates & Solicitors"
+ "per_run": 3,
+ "roster": {
+  "Bhaskar Subramanian": "Partner, S&S Co. Advocates & Solicitors",
+  "Subhradip Roy": "Partner, S&S Co. Advocates & Solicitors",
+  "Adv. Anupam": "Senior Associate, S&S Co. Advocates & Solicitors",
+  "Adv. Rahul Jangra": "Associate, S&S Co. Advocates & Solicitors",
+  "Chandrayee Roy": "Associate, S&S Co. Advocates & Solicitors",
+  "Souvik Bose": "Associate, S&S Co. Advocates & Solicitors",
+  "Deba Prasad Guha": "Food Safety & Regulatory Expert, Advisory Panel, S&S Co. Advocates & Solicitors"
+ },
+ "queue": [
+  {
+   "id": "R14A",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Subhradip Roy"
+   ],
+   "practice_area": "Corporate Law & M&A",
+   "owner_priority": true,
+   "round": 14,
+   "topic": "Setting up a wholly owned subsidiary in India as a foreign company: choice against branch or liaison office, FDI route and Press Note 3, name and incorporation steps, resident director, apostilled documents of the foreign parent, capital infusion and FEMA reporting, PAN, bank account, GST and first-year compliance, common causes of delay and dispute. Link, do not repeat, the branch/liaison comparison, resident director and exit pieces. MAIN SEARCH PHRASES (from Google search suggestions on 5 Dec 2026): foreign subsidiary company in india | foreign subsidiary registration india | foreign company registration in india. SEO: the main search phrase given here goes first in seo_title (60 characters or fewer), in the slug, in the first sentence of the answer-first opening and in the meta description (70-155 characters); use the related phrases as natural H2/FAQ questions (no keyword stuffing); 4-6 FAQs; link 3-5 related live pages. Check every rate, limit, deadline and section as in force on the date of writing (December 2026)."
   },
-  "queue": [
-    {
-      "id": "AI",
-      "authors": [
-        "Subhradip Roy",
-        "Souvik Bose"
-      ],
-      "practice_area": "Commercial Litigation",
-      "topic": "Forum map for civil and commercial disputes in Kolkata: Calcutta High Court original side versus appellate side, pecuniary and territorial jurisdiction, the Commercial Division and Commercial Courts Act 2015 in West Bengal, pre-institution mediation under Section 12A, City Civil Court and district courts, arbitration seat in Kolkata, execution of decrees. Do not repeat the existing Noida commercial-courts article; link it for comparison."
-    },
-    {
-      "id": "AJ",
-      "authors": [
-        "Bhaskar Subramanian",
-        "Adv. Anupam"
-      ],
-      "practice_area": "Property & Civil Litigation",
-      "topic": "Industrial and commercial plots in Noida and Greater Noida for businesses and investors: allotment and lease from NOIDA, GNIDA and YEIDA, lease deed terms, permission to mortgage and sublet, transfer and change of use, default and cancellation, remedies before the authority, High Court writ and civil court. Confirm current authority policies from official notices; leave out any figure that cannot be confirmed. Link the existing Noida real-estate and recovery articles."
-    },
-    {
-      "id": "AK",
-      "authors": [
-        "Adv. Rahul Jangra",
-        "Chandrayee Roy"
-      ],
-      "practice_area": "Property & Civil Litigation",
-      "topic": "Commercial premises leases in Kolkata and Noida: registration and stamp duty differences between West Bengal and Uttar Pradesh, lock-in and escalation, security deposit, unregistered leases and Section 107 Transfer of Property Act, eviction routes, arrears recovery, sub-letting, rent-law coverage. Link the existing UP/Delhi tenant guide; do not repeat it."
-    },
-    {
-      "id": "AL",
-      "authors": [
-        "Subhradip Roy",
-        "Adv. Rahul Jangra"
-      ],
-      "practice_area": "Property & Civil Litigation",
-      "topic": "Municipal and building-law remedies in Kolkata: Kolkata Municipal Corporation building plan sanction, unauthorised construction and demolition notices, hearing and appeal under the Kolkata Municipal Corporation Act 1980, Municipal Building Tribunal, writ jurisdiction of the Calcutta High Court against municipal action, neighbours' remedies and typical timelines. State only what can be confirmed from the Act and reported decisions."
-    },
-    {
-      "id": "AM",
-      "authors": [
-        "Subhradip Roy",
-        "Adv. Rahul Jangra"
-      ],
-      "practice_area": "Commercial Litigation",
-      "topic": "Arbitration practice in Kolkata: Section 9 interim relief, Section 11 appointment and Section 34 challenge in the Calcutta High Court, commercial division handling, deposit and stay of awards, execution, institutional and ad hoc arbitration with a Kolkata seat. Do not repeat the existing Noida and Delhi seat article; link it."
-    },
-    {
-      "id": "AN",
-      "authors": [
-        "Bhaskar Subramanian",
-        "Souvik Bose"
-      ],
-      "practice_area": "NRI Legal Services",
-      "topic": "Litigating in India as an NRI or against a defendant abroad: service of summons on parties abroad (Order 5 CPC, Hague Service route and letters rogatory), evidence on commission, video-conference hearings, appearing through a power of attorney holder and its limits, security for costs, limitation. Link the existing NRI power-of-attorney article; do not repeat it."
-    },
-    {
-      "id": "AO",
-      "authors": [
-        "Bhaskar Subramanian",
-        "Adv. Anupam"
-      ],
-      "practice_area": "NRI Legal Services",
-      "topic": "Enforcing Indian court decrees and money judgments in the UK, the USA and Canada: reciprocating territory status, registration routes, common-law enforcement, what Indian decree holders need to prepare, limits. Confirm the position from statutes and reported decisions. Do not repeat the existing article on enforcing foreign decrees in India."
-    },
-    {
-      "id": "AP",
-      "authors": [
-        "Bhaskar Subramanian",
-        "Chandrayee Roy"
-      ],
-      "practice_area": "NRI Legal Services",
-      "topic": "Child custody and cross-border parental disputes involving India and the USA, Canada or the UK: India is not a party to the Hague Child Abduction Convention, welfare principle, habeas corpus in the High Court and Supreme Court, mirror orders, foreign custody orders in Indian courts, travel and passport issues. Link the existing divorce and custody article; do not repeat it."
-    },
-    {
-      "id": "AQ",
-      "authors": [
-        "Bhaskar Subramanian",
-        "Souvik Bose"
-      ],
-      "practice_area": "NRI Legal Services",
-      "topic": "OCI, citizenship and renunciation: effect of acquiring foreign citizenship on Indian passport, surrender certificate, OCI rights and limits, effect on bank accounts, agricultural land, inheritance and voting; the legal position under the Citizenship Act 1955. Link the existing OCI property guide; do not repeat it."
-    },
-    {
-      "id": "AR",
-      "authors": [
-        "Chandrayee Roy",
-        "Adv. Anupam"
-      ],
-      "practice_area": "NRI Legal Services",
-      "topic": "EPF, PPF, gratuity and pension for NRIs and those leaving India: withdrawal rules, inoperative accounts, PPF on change of residency, taxation of interest, transfer abroad, claims by legal heirs. State only what can be confirmed from the schemes and statutes."
-    },
-    {
-      "id": "AS",
-      "authors": [
-        "Adv. Rahul Jangra",
-        "Subhradip Roy"
-      ],
-      "practice_area": "Employment & Labour",
-      "topic": "Non-compete, confidentiality, notice period and garden leave in Indian employment contracts: Section 27 Contract Act, enforceability during and after employment, injunctions, recovery of training bonds, notice-pay disputes, reported decisions."
-    },
-    {
-      "id": "AT",
-      "authors": [
-        "Chandrayee Roy",
-        "Subhradip Roy"
-      ],
-      "practice_area": "Employment & Labour",
-      "topic": "Workplace sexual harassment law for employers: POSH Act 2013, Internal Committee composition, inquiry procedure, timelines, annual report, penalties for non-compliance, employer duties for smaller workplaces and the Local Committee. Educational compliance explainer only."
-    },
-    {
-      "id": "AU",
-      "authors": [
-        "Adv. Rahul Jangra",
-        "Bhaskar Subramanian"
-      ],
-      "practice_area": "Property & Civil Litigation",
-      "topic": "Gift deeds, release deeds and family settlements: stamp duty and registration pitfalls, differences between West Bengal and Uttar Pradesh practice, when an unregistered family settlement is valid, challenges and limitation. Link the existing guide on revoking gift deeds; do not repeat it."
-    },
-    {
-      "id": "AV",
-      "authors": [
-        "Bhaskar Subramanian",
-        "Adv. Anupam"
-      ],
-      "practice_area": "Commercial Litigation",
-      "topic": "Specific performance and injunctions after the 2018 amendment to the Specific Relief Act: mandatory specific performance, readiness and willingness, time as essence, liquidated damages and Section 74 Contract Act, interim injunctions, substituted performance. Link the existing news and title articles; do not repeat them."
-    },
-    {
-      "id": "AW",
-      "authors": [
-        "Subhradip Roy",
-        "Souvik Bose"
-      ],
-      "practice_area": "Commercial Litigation",
-      "topic": "Civil and commercial litigation in Delhi: Delhi High Court original side, current pecuniary jurisdiction as notified, commercial division and district commercial courts, Section 12A pre-institution mediation, summary suits under Order 37, execution. Link the existing Noida commercial-courts article; do not repeat it."
-    },
-    {
-      "id": "AX",
-      "authors": [
-        "Bhaskar Subramanian",
-        "Adv. Rahul Jangra"
-      ],
-      "practice_area": "Property & Civil Litigation",
-      "topic": "DDA and L&DO leasehold property in Delhi: lease terms, conversion to freehold as currently notified, mutation, permission to sell, misuse and unearned increase, disputes before the Delhi High Court. Confirm current policy from official notices; leave out any figure that cannot be confirmed."
-    },
-    {
-      "id": "AY",
-      "authors": [
-        "Adv. Rahul Jangra",
-        "Chandrayee Roy"
-      ],
-      "practice_area": "Property & Civil Litigation",
-      "topic": "The Delhi Rent Control Act 1958: coverage and the rent threshold, grounds of eviction under Section 14, bona fide requirement, Section 25B summary procedure, revision to the High Court, premises outside the Act and the Transfer of Property Act route. Link the existing Delhi and UP tenant guide; do not repeat it."
-    },
-    {
-      "id": "AZ",
-      "authors": [
-        "Adv. Anupam",
-        "Subhradip Roy"
-      ],
-      "practice_area": "Property & Civil Litigation",
-      "topic": "Unauthorised construction, sealing and demolition in Delhi: Delhi Municipal Corporation Act 1957 stages, MCD notices, Appellate Tribunal MCD, DDA and Master Plan issues, writs in the Delhi High Court, regularisation and compounding, buyer and neighbour perspectives."
-    },
-    {
-      "id": "BA",
-      "authors": [
-        "Bhaskar Subramanian",
-        "Subhradip Roy"
-      ],
-      "practice_area": "Property & Civil Litigation",
-      "topic": "Where to sue in Delhi NCR: territorial jurisdiction when parties or property are in Delhi, Noida, Ghaziabad, Gurugram or Faridabad, CPC Sections 16 to 20, contractual jurisdiction clauses, commercial courts, arbitration seat, cheque cases, interim relief across State lines. Link the existing Noida and arbitration seat articles; do not repeat them."
-    }
-  ]
+  {
+   "id": "R14B",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Adv. Anupam"
+   ],
+   "practice_area": "Tax Litigation",
+   "owner_priority": true,
+   "round": 14,
+   "topic": "An NRI returning to India permanently: the legal and tax sequence before and after landing - residential status and RNOR (link the RNOR guide), re-designating NRE, NRO and FCNR accounts, RFC account, keeping foreign assets under Section 6(4) of FEMA, foreign retirement accounts relief, Schedule FA and the Black Money Act once ordinarily resident. MAIN SEARCH PHRASES (from Google search suggestions on 5 Dec 2026): nri returning to india permanently tax implications | nri returning to india from usa. SEO: the main search phrase given here goes first in seo_title (60 characters or fewer), in the slug, in the first sentence of the answer-first opening and in the meta description (70-155 characters); use the related phrases as natural H2/FAQ questions (no keyword stuffing); 4-6 FAQs; link 3-5 related live pages. Check every rate, limit, deadline and section as in force on the date of writing (December 2026)."
+  },
+  {
+   "id": "R14C",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Chandrayee Roy"
+   ],
+   "practice_area": "Real Estate & RERA",
+   "owner_priority": true,
+   "round": 14,
+   "topic": "An NRI or OCI buying a home in India: what FEMA permits and prohibits, permitted ways of paying, title and encumbrance checks, RERA checks for under-construction units, TDS the buyer must deduct, stamp duty and registration, signing through a power of attorney, and what goes wrong. Link, do not repeat, the foreign national, agricultural land and PoA pieces. MAIN SEARCH PHRASES (from Google search suggestions on 5 Dec 2026): nri can buy property in india | nri property purchase tds rate | nri power of attorney to buy property in india. SEO: the main search phrase given here goes first in seo_title (60 characters or fewer), in the slug, in the first sentence of the answer-first opening and in the meta description (70-155 characters); use the related phrases as natural H2/FAQ questions (no keyword stuffing); 4-6 FAQs; link 3-5 related live pages. Check every rate, limit, deadline and section as in force on the date of writing (December 2026)."
+  },
+  {
+   "id": "R14D",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Adv. Rahul Jangra"
+   ],
+   "practice_area": "Tax Litigation",
+   "owner_priority": true,
+   "round": 14,
+   "topic": "How NRIs are taxed on Indian shares and mutual funds: capital gains rates and holding periods as in force, TDS on redemption, dividends, set-off, DTAA claims including the capital gains article in major treaties and the tribunal rulings on mutual fund units, refunds and disputes. Link, do not repeat, the 2026 FEMA investment article. MAIN SEARCH PHRASES (from Google search suggestions on 5 Dec 2026): nri tax on mutual funds in india | nri tax on stocks in india | nri tax on ltcg. SEO: the main search phrase given here goes first in seo_title (60 characters or fewer), in the slug, in the first sentence of the answer-first opening and in the meta description (70-155 characters); use the related phrases as natural H2/FAQ questions (no keyword stuffing); 4-6 FAQs; link 3-5 related live pages. Check every rate, limit, deadline and section as in force on the date of writing (December 2026)."
+  },
+  {
+   "id": "AI",
+   "authors": [
+    "Subhradip Roy",
+    "Souvik Bose"
+   ],
+   "practice_area": "Commercial Litigation",
+   "topic": "Forum map for civil and commercial disputes in Kolkata: Calcutta High Court original side versus appellate side, pecuniary and territorial jurisdiction, the Commercial Division and Commercial Courts Act 2015 in West Bengal, pre-institution mediation under Section 12A, City Civil Court and district courts, arbitration seat in Kolkata, execution of decrees. Do not repeat the existing Noida commercial-courts article; link it for comparison."
+  },
+  {
+   "id": "AJ",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Adv. Anupam"
+   ],
+   "practice_area": "Property & Civil Litigation",
+   "topic": "Industrial and commercial plots in Noida and Greater Noida for businesses and investors: allotment and lease from NOIDA, GNIDA and YEIDA, lease deed terms, permission to mortgage and sublet, transfer and change of use, default and cancellation, remedies before the authority, High Court writ and civil court. Confirm current authority policies from official notices; leave out any figure that cannot be confirmed. Link the existing Noida real-estate and recovery articles."
+  },
+  {
+   "id": "AK",
+   "authors": [
+    "Adv. Rahul Jangra",
+    "Chandrayee Roy"
+   ],
+   "practice_area": "Property & Civil Litigation",
+   "topic": "Commercial premises leases in Kolkata and Noida: registration and stamp duty differences between West Bengal and Uttar Pradesh, lock-in and escalation, security deposit, unregistered leases and Section 107 Transfer of Property Act, eviction routes, arrears recovery, sub-letting, rent-law coverage. Link the existing UP/Delhi tenant guide; do not repeat it."
+  },
+  {
+   "id": "AL",
+   "authors": [
+    "Subhradip Roy",
+    "Adv. Rahul Jangra"
+   ],
+   "practice_area": "Property & Civil Litigation",
+   "topic": "Municipal and building-law remedies in Kolkata: Kolkata Municipal Corporation building plan sanction, unauthorised construction and demolition notices, hearing and appeal under the Kolkata Municipal Corporation Act 1980, Municipal Building Tribunal, writ jurisdiction of the Calcutta High Court against municipal action, neighbours' remedies and typical timelines. State only what can be confirmed from the Act and reported decisions."
+  },
+  {
+   "id": "AM",
+   "authors": [
+    "Subhradip Roy",
+    "Adv. Rahul Jangra"
+   ],
+   "practice_area": "Commercial Litigation",
+   "topic": "Arbitration practice in Kolkata: Section 9 interim relief, Section 11 appointment and Section 34 challenge in the Calcutta High Court, commercial division handling, deposit and stay of awards, execution, institutional and ad hoc arbitration with a Kolkata seat. Do not repeat the existing Noida and Delhi seat article; link it."
+  },
+  {
+   "id": "AN",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Souvik Bose"
+   ],
+   "practice_area": "NRI Legal Services",
+   "topic": "Litigating in India as an NRI or against a defendant abroad: service of summons on parties abroad (Order 5 CPC, Hague Service route and letters rogatory), evidence on commission, video-conference hearings, appearing through a power of attorney holder and its limits, security for costs, limitation. Link the existing NRI power-of-attorney article; do not repeat it."
+  },
+  {
+   "id": "AO",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Adv. Anupam"
+   ],
+   "practice_area": "NRI Legal Services",
+   "topic": "Enforcing Indian court decrees and money judgments in the UK, the USA and Canada: reciprocating territory status, registration routes, common-law enforcement, what Indian decree holders need to prepare, limits. Confirm the position from statutes and reported decisions. Do not repeat the existing article on enforcing foreign decrees in India."
+  },
+  {
+   "id": "AP",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Chandrayee Roy"
+   ],
+   "practice_area": "NRI Legal Services",
+   "topic": "Child custody and cross-border parental disputes involving India and the USA, Canada or the UK: India is not a party to the Hague Child Abduction Convention, welfare principle, habeas corpus in the High Court and Supreme Court, mirror orders, foreign custody orders in Indian courts, travel and passport issues. Link the existing divorce and custody article; do not repeat it."
+  },
+  {
+   "id": "AQ",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Souvik Bose"
+   ],
+   "practice_area": "NRI Legal Services",
+   "topic": "OCI, citizenship and renunciation: effect of acquiring foreign citizenship on Indian passport, surrender certificate, OCI rights and limits, effect on bank accounts, agricultural land, inheritance and voting; the legal position under the Citizenship Act 1955. Link the existing OCI property guide; do not repeat it."
+  },
+  {
+   "id": "AR",
+   "authors": [
+    "Chandrayee Roy",
+    "Adv. Anupam"
+   ],
+   "practice_area": "NRI Legal Services",
+   "topic": "EPF, PPF, gratuity and pension for NRIs and those leaving India: withdrawal rules, inoperative accounts, PPF on change of residency, taxation of interest, transfer abroad, claims by legal heirs. State only what can be confirmed from the schemes and statutes."
+  },
+  {
+   "id": "AS",
+   "authors": [
+    "Adv. Rahul Jangra",
+    "Subhradip Roy"
+   ],
+   "practice_area": "Employment & Labour",
+   "topic": "Non-compete, confidentiality, notice period and garden leave in Indian employment contracts: Section 27 Contract Act, enforceability during and after employment, injunctions, recovery of training bonds, notice-pay disputes, reported decisions."
+  },
+  {
+   "id": "AT",
+   "authors": [
+    "Chandrayee Roy",
+    "Subhradip Roy"
+   ],
+   "practice_area": "Employment & Labour",
+   "topic": "Workplace sexual harassment law for employers: POSH Act 2013, Internal Committee composition, inquiry procedure, timelines, annual report, penalties for non-compliance, employer duties for smaller workplaces and the Local Committee. Educational compliance explainer only."
+  },
+  {
+   "id": "AU",
+   "authors": [
+    "Adv. Rahul Jangra",
+    "Bhaskar Subramanian"
+   ],
+   "practice_area": "Property & Civil Litigation",
+   "topic": "Gift deeds, release deeds and family settlements: stamp duty and registration pitfalls, differences between West Bengal and Uttar Pradesh practice, when an unregistered family settlement is valid, challenges and limitation. Link the existing guide on revoking gift deeds; do not repeat it."
+  },
+  {
+   "id": "AV",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Adv. Anupam"
+   ],
+   "practice_area": "Commercial Litigation",
+   "topic": "Specific performance and injunctions after the 2018 amendment to the Specific Relief Act: mandatory specific performance, readiness and willingness, time as essence, liquidated damages and Section 74 Contract Act, interim injunctions, substituted performance. Link the existing news and title articles; do not repeat them."
+  },
+  {
+   "id": "AW",
+   "authors": [
+    "Subhradip Roy",
+    "Souvik Bose"
+   ],
+   "practice_area": "Commercial Litigation",
+   "topic": "Civil and commercial litigation in Delhi: Delhi High Court original side, current pecuniary jurisdiction as notified, commercial division and district commercial courts, Section 12A pre-institution mediation, summary suits under Order 37, execution. Link the existing Noida commercial-courts article; do not repeat it."
+  },
+  {
+   "id": "AX",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Adv. Rahul Jangra"
+   ],
+   "practice_area": "Property & Civil Litigation",
+   "topic": "DDA and L&DO leasehold property in Delhi: lease terms, conversion to freehold as currently notified, mutation, permission to sell, misuse and unearned increase, disputes before the Delhi High Court. Confirm current policy from official notices; leave out any figure that cannot be confirmed."
+  },
+  {
+   "id": "AY",
+   "authors": [
+    "Adv. Rahul Jangra",
+    "Chandrayee Roy"
+   ],
+   "practice_area": "Property & Civil Litigation",
+   "topic": "The Delhi Rent Control Act 1958: coverage and the rent threshold, grounds of eviction under Section 14, bona fide requirement, Section 25B summary procedure, revision to the High Court, premises outside the Act and the Transfer of Property Act route. Link the existing Delhi and UP tenant guide; do not repeat it."
+  },
+  {
+   "id": "AZ",
+   "authors": [
+    "Adv. Anupam",
+    "Subhradip Roy"
+   ],
+   "practice_area": "Property & Civil Litigation",
+   "topic": "Unauthorised construction, sealing and demolition in Delhi: Delhi Municipal Corporation Act 1957 stages, MCD notices, Appellate Tribunal MCD, DDA and Master Plan issues, writs in the Delhi High Court, regularisation and compounding, buyer and neighbour perspectives."
+  },
+  {
+   "id": "BA",
+   "authors": [
+    "Bhaskar Subramanian",
+    "Subhradip Roy"
+   ],
+   "practice_area": "Property & Civil Litigation",
+   "topic": "Where to sue in Delhi NCR: territorial jurisdiction when parties or property are in Delhi, Noida, Ghaziabad, Gurugram or Faridabad, CPC Sections 16 to 20, contractual jurisdiction clauses, commercial courts, arbitration seat, cheque cases, interim relief across State lines. Link the existing Noida and arbitration seat articles; do not repeat them."
+  }
+ ]
 }
