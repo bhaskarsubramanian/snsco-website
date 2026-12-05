@@ -1,0 +1,103 @@
+{
+    "slug": "nri-residential-status-182-120-day-deemed-resident-guide",
+    "seo_title": "NRI Residential Status: 182-Day and 120-Day Rules",
+    "title": "Resident, Non-Resident or RNOR: How Indian Tax Law Decides Your Residential Status",
+    "meta_description": "How the 182-day, 60-plus-365-day and 120-day tests under Section 6 decide if you are resident, NRI or RNOR, and when the deemed-resident rule applies.",
+    "practice_area": "Tax Litigation",
+    "format": "blog guide",
+    "intro": [
+        "Whether a person is a resident, a non-resident or resident but not ordinarily resident for an Indian tax year turns on Section 6 of the Income-tax Act, 1961: a person present in India for 182 days or more in the year is resident, as is a person present for 60 days or more in the year together with 365 days or more across the four years before it, subject to relaxations for Indian citizens and persons of Indian origin. A separate deeming rule can make a high-income Indian citizen resident even without a single day of physical presence, if that person is not taxed on the strength of residence anywhere else in the world.",
+        "This guide works through the basic tests, the relaxed tests that apply specifically to Indian citizens and persons of Indian origin, the deemed-resident rule, how all of this affects what gets taxed once residence is settled, and the one open question in this area that genuinely has no single settled answer. It states the position as it stands on 5 December 2026, under the Income-tax Act, 1961, which governs the year now closing (AY 2026-27 for FY 2025-26); the Income-tax Act, 2025 takes over from 1 April 2026 and carries these tests forward under renumbered sub-sections without changing their substance, on the material available in this run."
+    ],
+    "sections": [
+        {
+            "heading": "The two basic tests under Section 6(1)",
+            "paragraphs": [
+                "A person becomes resident in India for a tax year by satisfying either of two tests under Section 6(1). The first is simple: presence in India for 182 days or more during that year, counted on a standalone basis without reference to any other year. The second looks back further: presence in India for 60 days or more during the year itself, combined with presence of 365 days or more in the four years immediately before it. Meeting either test on its own is enough; a person does not need to satisfy both.",
+                "Failing both tests makes a person a non-resident for that year, whatever their citizenship, domicile or the length of time they have lived abroad. There is no separate statutory definition of 'NRI' as such; the Income-tax Act only defines resident and non-resident, and the term NRI is commercial and banking shorthand for a non-resident under this test who also happens to be an Indian citizen or person of Indian origin. A foreign national who fails both tests is equally a non-resident under the same Section 6(1), just not colloquially called an NRI."
+            ]
+        },
+        {
+            "heading": "Why the 60-day limb becomes a 120-day or 182-day limb for some people",
+            "paragraphs": [
+                "The 60-day limb of the second test is relaxed for two groups, and the relaxation is itself two-tiered. An Indian citizen or a person of Indian origin who comes on a visit to India has the 60-day figure replaced with 182 days, so such a visitor who otherwise stays under six months does not get pulled into residence merely by having spent more than 60 but less than 182 days here and 365 days in the preceding four years. The same wider relaxation historically applied, and still applies for those below the income threshold described next, to an Indian citizen who leaves India in that year for employment outside India or as a member of the crew of an Indian ship.",
+                "Since the Finance Act, 2020, that 182-day relaxation narrows to 120 days for an Indian citizen or person of Indian origin whose total income other than foreign-source income exceeds fifteen lakh rupees in the year. For such a person, the second test is satisfied at 120 days and 365 days across the preceding four years rather than at 182 days, meaning a longer visit to India now carries more tax risk than it used to for anyone in that income bracket. Below that income figure, the 182-day relaxation continues to apply undisturbed."
+            ]
+        },
+        {
+            "heading": "What happens between 120 and 182 days for a higher-income citizen",
+            "paragraphs": [
+                "A higher-income Indian citizen or person of Indian origin who stays 120 days or more but under 182 days, and who also has 365 days or more of presence in the preceding four years, does not escape residence altogether; the person becomes resident, but resident and not ordinarily resident rather than fully resident. This middle category, discussed further below, taxes Indian-source income in full but keeps most foreign income outside the Indian net, so the practical sting of crossing 120 days is considerably less sharp than crossing 182 days.",
+                "Below 120 days, and subject to the preceding-four-year condition, a higher-income citizen stays non-resident on this limb exactly as a lower-income citizen would below 182 days. The 120-day figure is not a new independent test with its own consequence; it is simply the point at which the second test's 60-day threshold starts to bite for this income group, in place of 182 days."
+            ]
+        },
+        {
+            "heading": "The deemed-resident rule: resident without setting foot in India",
+            "paragraphs": [
+                "Section 6(1A) adds a rule that does not depend on presence in India at all. An individual who is an Indian citizen, whose income other than foreign-source income exceeds fifteen lakh rupees in the year, and who is not liable to tax in any other country or territory by reason of domicile, residence or any similar criterion, is deemed to be resident in India for that year regardless of how many days, if any, were actually spent here. The provision targets citizens who have structured their affairs to be tax residents nowhere, commonly through domicile in a jurisdiction that does not tax on a residence basis, and denies them the benefit of being outside every tax net in the world.",
+                "The deeming rule is expressly subject to Section 6(1): a person who is already resident under the ordinary day-count tests is simply resident under those tests and the deeming provision has nothing further to add. Where the deeming rule does operate, the same person is automatically treated as resident but not ordinarily resident rather than fully resident, under a specific exception written into the not-ordinarily-resident definition for this category, so even a deemed resident keeps most foreign income outside the Indian tax base."
+            ]
+        },
+        {
+            "heading": "Resident and ordinarily resident, or only RNOR: why the difference matters",
+            "paragraphs": [
+                "Once a person is resident under any of the tests above, Section 6(6) asks a further question: is this person resident and ordinarily resident, or only resident but not ordinarily resident. A resident individual falls into the RNOR category if, in the ten years before the relevant year, the person was non-resident in nine of those ten years, or if, in the seven years before the relevant year, total presence in India was 729 days or less. Satisfying either limb is enough to stay in RNOR rather than full residence.",
+                "The distinction is not academic. A resident and ordinarily resident person is taxed in India on worldwide income, foreign bank interest, foreign rental income and foreign capital gains included. An RNOR is taxed on Indian-source income and on foreign income only to the extent it is derived from a business controlled from India or a profession set up in India; foreign salary, foreign investment income and foreign business income with no Indian control stay outside the Indian return. This is the provision that gives a returning NRI a multi-year window, typically two to three years depending on how long they were away, before their foreign income is fully taxed in India again."
+            ]
+        },
+        {
+            "heading": "How a day in India is actually counted: an open question",
+            "paragraphs": [
+                "Section 6 does not itself spell out whether the day of arrival, the day of departure, or both, count towards the day totals above, and this has produced genuinely conflicting answers rather than a single settled rule. An Authority for Advance Rulings decision from the mid-1990s counted both the day of arrival and the day of departure as full days of presence. More recent tribunal decisions, including rulings of the Delhi, Bangalore and Mumbai benches of the Income Tax Appellate Tribunal, have gone the other way and excluded the day of arrival from the count, reasoning in at least one case that a late-night arrival should not count as a full day under the computation principles found in the General Clauses Act.",
+                "Because tribunal decisions do not bind all taxpayers and the question has not been settled by the Supreme Court on the material available here, a person whose day count sits close to 60, 120 or 182 under one method and on the other side of the line under the other method is in a genuinely uncertain position, and should keep complete travel records, run the count both ways, and treat the closer of the two results as the one to plan around rather than assume the more favourable figure will hold up if questioned. The income-tax department's own online residential status calculator exists for a first check, but even that tool states its result must be verified against the Act before being relied on."
+            ]
+        },
+        {
+            "heading": "Do not confuse this with FEMA residence, or with the tax-residency-certificate question",
+            "paragraphs": [
+                "Residential status under the Income-tax Act is a separate question from residential status under the Foreign Exchange Management Act, which asks whether a person stayed in India for more than 182 days in the preceding financial year and applies its own set of exclusions tied to the purpose of a person's stay or departure, such as taking up employment abroad. A person can be non-resident for income-tax purposes and still resident under FEMA for part of a transition year, or the other way round, and the two statutes serve different purposes, one deciding what income is taxed in India and the other governing which cross-border transactions need FEMA approval. Treating the two as interchangeable is one of the more common mistakes made when a person is moving in or out of India partway through a year.",
+                "A non-resident who wants to claim a lower withholding rate or another benefit under a double taxation avoidance agreement with India separately has to produce a tax residency certificate from the country where that person is resident under the treaty, and supply any further prescribed particulars not already on that certificate through a self-declaration filed with the Indian tax authority. This sits alongside, and does not replace, the Section 6 residence analysis above; a person can be a non-resident under Section 6 and still need the certificate route to actually get the treaty rate applied at source."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "I am an Indian citizen working abroad and visited India for 150 days this year. Am I resident?",
+            "a": "Not automatically. If your non-foreign-source income is fifteen lakh rupees or less, the 182-day relaxation applies and 150 days alone does not make you resident. If that income exceeds fifteen lakh rupees, the threshold drops to 120 days, and 150 days with 365 days or more of presence in the preceding four years would make you resident, though only as resident but not ordinarily resident in most such cases."
+        },
+        {
+            "q": "Can I be treated as resident in India even if I did not visit India at all in the year?",
+            "a": "Yes, but only under the deemed-resident rule in Section 6(1A), and only if you are an Indian citizen with non-foreign-source income above fifteen lakh rupees who is not liable to tax in any other country by reason of domicile or residence. If you are genuinely tax resident somewhere else, this rule does not apply to you."
+        },
+        {
+            "q": "What is the practical benefit of being RNOR instead of fully resident?",
+            "a": "An RNOR's foreign income stays outside the Indian tax net unless it comes from a business controlled from India or a profession set up in India. A fully resident and ordinarily resident person is taxed in India on worldwide income. RNOR status typically applies for a limited number of years after a long stay abroad, based on your residence history in the preceding seven to ten years."
+        },
+        {
+            "q": "Does the day I land in India or the day I leave count towards my 182 or 120 days?",
+            "a": "This is genuinely unsettled. An older Authority for Advance Rulings ruling counted both days; more recent tribunal decisions have excluded the day of arrival. Keep exact travel records and calculate your day count both ways if you are close to a threshold, since the answer can change your residential status."
+        },
+        {
+            "q": "Is my residential status under FEMA the same as my residential status for income tax?",
+            "a": "No. FEMA uses its own test, based on presence of more than 182 days in the preceding financial year with separate exclusions, and serves a different purpose from the Income-tax Act's Section 6 tests. Treating the two as identical is a common and avoidable error, particularly in the year you move into or out of India."
+        }
+    ],
+    "references": [
+        "Income-tax Act, 1961, Section 6(1), basic tests of residence (182 days; 60 days with 365 days in the preceding four years) and the relaxation for Indian citizens and persons of Indian origin",
+        "Income-tax Act, 1961, Section 6(1A), inserted by the Finance Act, 2020, deemed-resident rule for an Indian citizen with non-foreign-source income above fifteen lakh rupees not liable to tax elsewhere",
+        "Income-tax Act, 1961, Section 6(6), definition of resident but not ordinarily resident (non-resident in nine of the preceding ten years, or presence of 729 days or less in the preceding seven years)",
+        "Foreign Exchange Management Act, 1999, Section 2(v), definition of person resident in India, contrasted with the Income-tax Act's residence tests",
+        "Income-tax Act, 2025, Section 6, carrying forward the residence tests from 1 April 2026 under renumbered sub-sections"
+    ],
+    "sources": [
+        "https://www.incometaxindia.gov.in/w/residential-status-in-india/residence-in-india-for-the-purpose-of-the-income-tax-act",
+        "https://www.incometaxindia.gov.in/w/section-6-66",
+        "https://incometaxindia.gov.in/w/section-6-253",
+        "https://www.taxmann.com/post/blog/residential-status-of-an-individual-section-6-182-day-test",
+        "https://www.taxmann.com/post/blog/rnor-deemed-resident-section-6-13-not-ordinarily-resident",
+        "https://www.taxmann.com/post/blog/day-of-arrival-to-be-excluded-while-counting-days-of-stay-in-india-for-the-purpose-of-residential-status-itat/",
+        "https://www.mondaq.com/india/financial-services/1826372/decoding-fema-residencywhy-the-182-day-requirement-cannot-be-read-in-isolation",
+        "https://razorpay.com/blog/form-10f-filing-guide/"
+    ],
+    "verification_notes": "AUDIENCE: NRI. TARGET QUERY: nri residential status 182 day 120 day rule / deemed resident india / resident not ordinarily resident. DEMAND EVIDENCE: owner-priority queue entry (pipeline/query-queue.json), owner_priority true; drafted first in this run ahead of all other entries per the 28 Nov 2026 OWNER PRIORITY instruction; no independent search-volume tool used. Checked against origin/main, origin/stage-final and the existing daily drafts first; no live or staged page sets out the Section 6 tests, the 120-day narrowing or the day-counting dispute together, so this is distinct from the narrower NRI TDS and property-sale guides already on the site, which are linked rather than repeated. Basic 182-day and 60-plus-365-day tests: confirmed from incometaxindia.gov.in's own residence page and the Income Tax Act, 2025 text hosted on the same department site, both stating the same two tests. 120-day narrowing for non-foreign-source income above fifteen lakh rupees, introduced by the Finance Act, 2020: confirmed from Taxmann's analysis of Section 6 and a second Taxguru-reflected description in the search results, both citing the same income figure and the same Finance Act. Deemed-resident rule under Section 6(1A) and its RNOR consequence: confirmed from Taxmann's RNOR and deemed-resident analysis and the Income Tax Department's own non-resident-benefits page, both describing the same fifteen-lakh threshold, the domicile/residence condition and the automatic RNOR treatment. RNOR definition (nine of ten years non-resident, or 729 days or less in seven years): confirmed from incometaxindia.gov.in's section pages and the Taxmann RNOR article, which state the same two limbs. Day-counting dispute: confirmed as genuinely unsettled from two independent tribunal-reporting sources (Taxmann's report of the arrival-day exclusion ruling and a second, separate case description in the same search results referencing the Authority for Advance Rulings' contrary 1995 ruling); stated as unsettled rather than resolved, consistent with the STRICT_VERIFICATION instruction to say plainly where the law is unsettled. FEMA Section 2(v) contrast: confirmed from a Mondaq commentary and a Taxmann FEMA explainer, both describing the preceding-financial-year test and warning against equating it with income-tax residence. Form 10F / tax residency certificate: kept deliberately brief, as the angle instructed, because the only source raising a renumbering to 'Form 41' was a single EY alert not corroborated by a second source in this run, so the renaming is not stated, only the underlying TRC-plus-self-declaration requirement, which is corroborated across Razorpay's filing guide and the Income Tax Department's own form-41/FAQ page. Did not state which Income-tax Act 2025 sub-section numbers replace Section 6(1), 6(1A) and 6(6), because sources in this run gave inconsistent numbering (6(5), 6(7) and 6(13) variously attributed to different 1961 provisions); the guide states only that the 2025 Act carries the tests forward without asserting a specific unverified sub-section mapping."
+}
