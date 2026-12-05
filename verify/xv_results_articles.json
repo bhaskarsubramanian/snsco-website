@@ -3078,5 +3078,17 @@
    "https://website.rbi.org.in/en/web/rbi/-/notifications/provisions-under-section-6-4-of-foreign-exchange-management-act-1999-clarifications-8685"
   ],
   "note": "The FEMA/tax dual-residence-test distinction, NRE/NRO/FCNR redesignation mechanics, Section 6(4) FEMA's scope (foreign currency, securities and immovable property acquired or inherited while non-resident, extending to income from such assets), Section 89A's three notified countries (United States, United Kingdom, Canada, per CBDT Notification No. 25/2022) and Form 10-EE mechanism, and the Finance (No. 2) Act, 2024 change raising the Black Money Act Section 42/43 penalty-exemption threshold from Rs 5 lakh to Rs 20 lakh effective 1 October 2024 (relief from penalty only, not from the Schedule FA disclosure obligation) are each independently confirmed by at least two sources. The draft's own flagged uncertainty about a 'fourth country' appearing on one Income Tax Department FAQ page is reconfirmed as correctly resolved: the operative CBDT notification and consistent secondary reporting both give only three countries, and the draft's choice to follow the narrower, notification-based list was the right call."
+ },
+ {
+  "file": "_drafts/articles/159-nri-can-buy-property-in-india-fema-rera-tds-article.json",
+  "verdict": "PASS",
+  "claims_checked": 9,
+  "evidence": [
+   "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=117",
+   "https://www.incometaxindia.gov.in/w/what-is-the-applicable-tds-rate-when-a-non-resident-sells-immovable-property-in-india-",
+   "https://www.icici.bank.in/nri-banking/nriedge/nri-articles/nris-selling-real-estate-in-india",
+   "https://www.businesstoday.in/personal-finance/tax/story/nri-property-tax-changes-budget-2024-ltcg-no-indexation-higher-tds-485974-2025-07-23"
+  ],
+  "note": "The FEMA exclusion for agricultural land, plantation property and farmhouses (purchase and gift barred, inheritance permitted), the banking-channel-only payment condition, RERA's Section 13 cap on advance payments (10% of cost before a registered agreement for sale), and the Section 195 TDS position (deduction on full consideration, no Rs 50 lakh threshold, 12.5% long-term rate without indexation for transfers on or after 23 July 2024 per the Finance (No. 2) Act, 2024) are each independently confirmed by at least two sources, including the RBI's own FAQ and the Income Tax Department's own page. The draft's flagged uncertainty over the repatriation 'two residential properties' cap is reconfirmed as a genuine, unresolved split in the sources: some tie the two-property allowance specifically to properties bought with foreign-sourced (NRE/FCNR) funds with NRO-funded sales otherwise capped at USD 1 million/year, while others state it as a general cap, exactly the conflict the article flags rather than resolves by assertion."
  }
 ]
