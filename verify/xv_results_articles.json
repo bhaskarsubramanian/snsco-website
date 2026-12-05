@@ -3186,5 +3186,24 @@
     "reason": "The Rules were notified and largely took effect on 13 March 2026; only the proportionate-cap/verification sub-rules were deferred to 1 April 2026, per Khaitan's and other law-firm summaries."
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/164-nhai-toll-concession-user-fee-termination-disputes-article.json",
+  "verdict": "FIX",
+  "claims_checked": 13,
+  "evidence": [
+   "https://www.onmanorama.com/news/kerala/2025/10/17/paliyekkara-toll-suspension-lifted-high-court.html",
+   "https://www.livelaw.in/high-court/kerala-high-court/paliyekkara-toll-collection-resumed-nhai-suspension-lifted-307229",
+   "https://www.livelawbiz.com/arbitration/delhi-hc-upholds-411-crore-awards-in-two-tamil-nadu-highway-projects-nhai-cant-avoid-termination-payment-541355",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=2159700"
+  ],
+  "note": "FASTag Annual Pass terms (G.S.R. 388(E), 17 June 2025, Rs 3,000, 200 trips/one year, effective 15 Aug 2025), the Rs 411 crore Delhi HC ruling (Rs 229.5cr + Rs 181.8cr, Trichy-Karaikudi and Dindigul-Theni projects, Section 37, PCC-based holding), and the Kerala HC suspension/Supreme Court dismissal of NHAI's and the concessionaire's appeals are all confirmed. However, the article states the Paliyekkara suspension's post-September-2025 status 'was not confirmed in this run' and leaves it as an open question -- but this is publicly reported and easily found: the Kerala High Court LIFTED the suspension on 17 October 2025, while barring implementation of a recently revised (higher) toll rate pending further orders. Given the article's 'as on' date is 5 December 2026, over a year after this resolution, presenting the suspension's status as unconfirmed/unresolved is a real and avoidable gap.",
+  "fixes": [
+   {
+    "find": "The Kerala High Court subsequently extended the suspension more than once as the underlying congestion persisted, including after reports of a service road collapse near Muringoor, and directed fresh traffic inspections before considering whether to lift it; the most recent extension in the sources reviewed for this piece is dated September 2025, after which the current status of the suspension was not confirmed in this run.",
+    "replace": "The Kerala High Court subsequently extended the suspension more than once as the underlying congestion persisted, including after reports of a service road collapse near Muringoor, and directed fresh traffic inspections before considering whether to lift it. The Court eventually lifted the suspension on 17 October 2025, once satisfied that repairs and traffic management had improved, but in the same order barred implementation of a toll rate increase NHAI had meanwhile notified, until further orders.",
+    "reason": "The suspension's outcome is publicly reported and should not be left as an open question for an article dated over a year later: the Kerala HC lifted it on 17 October 2025, with the toll-rate-hike bar as a condition."
+   }
+  ]
  }
 ]
