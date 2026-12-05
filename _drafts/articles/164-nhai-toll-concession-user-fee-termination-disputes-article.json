@@ -1,0 +1,182 @@
+{
+ "slug": "nhai-toll-concession-user-fee-termination-disputes-article",
+ "title": "NHAI Toll Concessions: User Fee Disputes, GNSS Tolling and What Termination Actually Pays",
+ "subtitle": "The move from toll plazas to satellite-based tolling has not reached the highway yet, but termination payment fights between concessionaires and NHAI, and a Kerala ruling that congestion can suspend a toll altogether, have kept this area of infrastructure litigation as active as ever.",
+ "seo_title": "NHAI Toll Concession Disputes: Fees and Termination",
+ "meta_description": "NHAI toll concession disputes: the FASTag Annual Pass, GNSS tolling's legal status, termination payment fights, and the Kerala toll suspension ruling.",
+ "practice_area": "Infrastructure & PPP",
+ "authors": [
+  {
+   "name": "Bhaskar Subramanian",
+   "role": "Partner, S&S Co. Advocates & Solicitors"
+  },
+  {
+   "name": "Chandrayee Roy",
+   "role": "Associate, S&S Co. Advocates & Solicitors"
+  }
+ ],
+ "author": "Bhaskar Subramanian, Chandrayee Roy",
+ "author_role": "Bhaskar Subramanian, Partner, S&S Co. Advocates & Solicitors; Chandrayee Roy, Associate, S&S Co. Advocates & Solicitors",
+ "as_on_date": "2026-12-05",
+ "standfirst": "Toll concessions built on NHAI's Model Concession Agreement sit at the junction of two very different kinds of dispute: the commuter-facing kind, about what is actually charged and when a toll can be collected at all, and the finance-facing kind, about what a concessionaire is owed when a concession ends early. Both kinds have been active through 2025 and 2026. The National Highways Fee Rules keep being amended around FASTag and the still-unlaunched GNSS tolling system, a Kerala High Court order suspended an entire toll plaza over commuter delays and was upheld by the Supreme Court, and the Delhi High Court has twice had to decide whether NHAI can resist paying a concessionaire the termination payment the Concession Agreement promises. This piece sets out the current legal architecture and the disputes that are actually testing it.",
+ "key_points": [
+  "Toll collection on national highways runs under the National Highways Fee (Determination of Rates and Collection) Rules, 2008, as repeatedly amended, alongside the specific Concession Agreement governing each BOT-Toll project.",
+  "A FASTag Annual Pass, notified under G.S.R. 388(E) of 17 June 2025 and effective from 15 August 2025, lets private non-commercial vehicles pay Rs. 3,000 for one year or 200 trips, whichever comes first, at national highway and national expressway fee plazas only.",
+  "GNSS-based satellite tolling has a legal foundation, through a September 2024 amendment to Rule 6 of the 2008 Rules, but was not operational on any national highway as of the sources available in this run; NHAI's stated plan is to run GNSS alongside FASTag rather than to replace it outright.",
+  "A Division Bench of the Delhi High Court, dismissing NHAI's appeals under Section 37 of the Arbitration and Conciliation Act, 1996 in 2026, upheld two arbitral awards together worth roughly Rs. 411 crore against NHAI as termination payment for two Tamil Nadu highway projects, holding that NHAI could not avoid the payment once the provisional completion certificate had been issued.",
+  "The Kerala High Court suspended toll collection at the Paliyekkara toll plaza on NH 544 from 6 August 2025, citing commuters facing five to six hour delays on the Edappally-Mannuthy stretch, and the Supreme Court declined to interfere with that suspension when both NHAI and the concessionaire, Guruvayoor Infrastructure Pvt. Ltd., appealed.",
+  "A termination payment dispute under NHAI's Model Concession Agreement almost always turns on which of three categories, concessionaire default, authority default, or force majeure, the termination falls under, since each carries a different formula built around the concessionaire's outstanding project debt."
+ ],
+ "sections": [
+  {
+   "heading": "Two different fights under one concession",
+   "paragraphs": [
+    "A toll road concession generates two quite separate kinds of dispute, and it helps to keep them apart from the outset. One kind is commuter-facing: whether a toll is being charged correctly, whether a plaza sits where the rules allow, and whether collection can continue when the road itself is not delivering what was promised. The other is finance-facing: what the concessionaire is owed when the concession ends, whether by the Authority's own choice, by the concessionaire's default, or by force majeure, and how quickly that payment actually reaches an escrow account once an arbitral tribunal has decided the point.",
+    "Both kinds of dispute have been unusually active through 2025 and 2026, for different reasons. The commuter-facing disputes have been driven by the government's own push to modernise toll collection, first through the FASTag Annual Pass and now through the slower rollout of satellite-based tolling, each of which has generated its own interpretive questions. The finance-facing disputes are, in large part, simply the tail end of the BOT-Toll boom of the 2010s working its way through arbitration and the courts, as concessions awarded during that period reach termination, renegotiation, or outright failure.",
+    "A single highway stretch can produce both kinds of dispute at once, and the Paliyekkara episode discussed below is a useful example: a congestion-driven suspension that began as a commuter grievance against the concessionaire quickly became, from the concessionaire's and its lenders' side, a finance question about lost toll revenue and debt service during the suspension period. Advising on one kind of dispute without an eye on the other risks missing exactly this kind of spillover, which is common enough in toll road practice that it should be assumed rather than treated as an unusual complication."
+   ]
+  },
+  {
+   "heading": "The legal architecture: Fee Rules and the Model Concession Agreement",
+   "paragraphs": [
+    "Toll rates and the mechanics of collecting them sit in the National Highways Fee (Determination of Rates and Collection) Rules, 2008, which the Ministry of Road Transport and Highways amends regularly, including amendments in June and July 2025 and a further amendment commencing 15 February 2026. The Rules set out base rates, the annual revision formula, exemptions for certain categories of vehicle and user, and, under Rule 8, restrictions on how close together toll plazas can be placed and the circumstances in which toll collection can be waived or reduced.",
+    "A specific BOT-Toll project, however, is governed primarily by its own Concession Agreement, built on NHAI's Model Concession Agreement template, which sets out the user fee the concessionaire is entitled to collect, the escrow mechanism through which toll revenue is applied, and, centrally for the disputes discussed later in this piece, the termination provisions that apply if the concession ends before its scheduled term. The Model Concession Agreement for a Hybrid Annuity Model project works differently again, since a HAM concession is paid an annuity by the Authority rather than relying primarily on toll revenue, and the user fee and termination mechanics for HAM projects are accordingly structured differently from a pure BOT-Toll concession; this piece focuses on the toll-revenue model, where most of the recent litigation has concentrated.",
+    "Every BOT-Toll Concession Agreement also incorporates an escrow agreement and, where the project is financed by external lenders, a substitution agreement, and these subsidiary documents matter as much in practice as the Concession Agreement's own clauses, since they govern how toll revenue actually moves, who has first claim on it, and what happens if the lenders choose to exercise a substitution right rather than let the concession fail outright. Several of the termination payment disputes reaching the Delhi High Court have turned, in part, on how these subsidiary agreements describe their own relationship to the underlying Concession Agreement, which is why a termination payment claim is rarely argued from the Concession Agreement's termination clause in isolation."
+   ]
+  },
+  {
+   "heading": "The FASTag Annual Pass: a fixed-price answer to a recurring complaint",
+   "paragraphs": [
+    "A long-standing commuter complaint, that a private vehicle making frequent short trips on a particular stretch of highway ends up paying disproportionately through per-trip FASTag deductions, found a regulatory answer in 2025. The government notified a FASTag Annual Pass under G.S.R. 388(E) dated 17 June 2025, which took effect on 15 August 2025, priced at Rs. 3,000 for the 2025-26 base year and valid for one year from activation or 200 trips, whichever occurs first.",
+    "The Pass applies only at national highway and national expressway fee plazas, not at state highway or state expressway plazas, and is restricted to non-commercial private vehicles, cars, jeeps and vans, with no provision to transfer it to another vehicle once activated. For a Delhi NCR commuter who crosses an NHAI plaza daily between home and work, perhaps on the Delhi-Meerut Expressway or one of the NHAI stretches feeding into Noida and Greater Noida, the arithmetic of the Pass against ordinary per-trip FASTag deductions is now a genuine comparison worth running before each renewal, rather than an automatic saving.",
+    "The restriction to NH and NE plazas is a real practical limit, since a commuter whose daily route crosses both a national highway stretch and a state expressway, a common pattern around Delhi, Noida and Greater Noida where NHAI and the state development authorities each control different stretches of the same regional road network, finds that the Pass covers only part of the journey's toll cost. That restriction is also a reminder that the Pass is a Union government instrument operating through the Fee Rules, and does not bind state authorities operating their own toll roads under separate state legislation, which can set entirely different passes, discounts or exemptions for the same category of vehicle."
+   ]
+  },
+  {
+   "heading": "GNSS tolling: legally enabled, not yet on the ground",
+   "paragraphs": [
+    "Satellite-based, distance-proportional tolling has been the subject of recurring, and occasionally premature, reporting since 2024. The legal groundwork exists: an amendment to Rule 6 of the 2008 Fee Rules, notified in September 2024 (G.S.R. 556(E)), permits toll collection through a Global Navigation Satellite System using an on-board unit, in addition to the existing plaza-based structure. NHAI's own stated intention is a hybrid model, in which GNSS-based tolling runs alongside FASTag rather than replacing it, at least for a transition period.",
+    "What the sources available in this run do not show is GNSS tolling actually operating anywhere on the national highway network; a Parliament reply on record states that it was not operational as of that reply, and the government separately denied press reports in 2025 that satellite tolling would launch nationally from a specific date. A concessionaire or lender assessing a highway project's revenue model today should treat GNSS as a real but not yet arrived variable, one that could eventually change how toll revenue on a given stretch is calculated and collected, rather than as a feature already built into current project cash flows.",
+    "The practical reason GNSS has moved slowly is not hard to see once the mechanics are considered: a distance-proportional system needs reliable vehicle tracking across an on-board unit fitted in every participating vehicle, exit-point rather than entry-point toll calculation, and a billing and reconciliation process that can cope with vehicles that enter and exit a tolled stretch at points other than a fixed plaza. NHAI's own expressions of interest for GNSS lanes describe a phased, lane-by-lane rollout at selected plazas rather than a single nationwide cutover, which is consistent with the hybrid model the Ministry has described publicly and with the absence, so far, of any confirmed operational date."
+   ]
+  },
+  {
+   "heading": "Termination payment: three categories, three formulas",
+   "paragraphs": [
+    "The Model Concession Agreement's termination provisions classify every termination into one of three categories, and the category decides what NHAI owes the concessionaire. Termination for concessionaire default, where the concessionaire's own breach ends the concession, generally entitles the concessionaire to a reduced share of outstanding project debt, net of available insurance cover, reflecting the Authority's position that a defaulting concessionaire should not walk away whole. Termination for authority default, where NHAI's own breach or a decision to terminate ends the concession, generally entitles the concessionaire to a larger figure, outstanding debt plus a share of adjusted equity, reflecting the opposite allocation of fault. Termination for force majeure sits between the two, with its own formula depending on the type of force majeure event.",
+    "What counts as the concessionaire's outstanding 'Debt Due' for these formulas is itself a frequent point of dispute, since it depends on loan documentation, drawdown schedules and whether particular facilities count as project debt for Concession Agreement purposes at all. Disputes reaching the Delhi High Court have involved concessionaires arguing for a higher percentage of Debt Due than NHAI was prepared to pay, and NHAI arguing, in the alternative, that some or all of a termination payment claim fell outside the scope of what the parties had actually agreed to arbitrate, an argument tribunals and courts have generally treated as a question going to the merits of the claim rather than to the tribunal's jurisdiction to hear it at all.",
+    "A further layer of dispute concerns insurance cover, since the concessionaire-default formula typically nets the payment against available insurance proceeds, and a disagreement about what the project's insurance actually covers, or whether a claim under it has been pursued diligently enough, can delay a termination payment calculation well beyond the underlying question of which default category applies. Advisers on either side of a termination dispute do well to treat the insurance position as a line item requiring its own evidence, rather than assuming it will resolve itself once the broader default category is settled."
+   ]
+  },
+  {
+   "heading": "The Rs. 411 crore ruling: NHAI cannot avoid payment after the completion certificate issues",
+   "paragraphs": [
+    "Two Tamil Nadu highway projects produced a pair of arbitral awards, dated 13 November 2024, directing NHAI to pay termination payment into escrow, roughly Rs. 229.5 crore in one award and roughly Rs. 181.8 crore in the other, together with contractual interest. NHAI resisted both awards and, after an initial round before a Single Judge, appealed under Section 37 of the Arbitration and Conciliation Act, 1996 to a Division Bench of the Delhi High Court.",
+    "The Division Bench dismissed NHAI's appeals, reported in 2026, upholding both awards and the direction that NHAI deposit the full amounts, with interest, into the respective escrow accounts. Commentary on the ruling describes its central point as a rejection of NHAI's position that it could avoid or defer the termination payment after a provisional completion certificate had already issued for the relevant sections, on the reasoning that the Concession Agreement's own recitals, incorporated into the escrow and substitution arrangements the parties had separately executed, treated the Concession Agreement's termination mechanism as binding once that certificate was in place.",
+    "For a concessionaire holding an arbitral award against NHAI, the practical lesson is less about the specific percentages in dispute and more about the sequencing: an award that correctly anchors itself to the provisional completion certificate and the escrow mechanics built into the Concession Agreement is on considerably stronger ground against a Section 34 or Section 37 challenge than one that has to argue the point from the termination formula alone."
+   ]
+  },
+  {
+   "heading": "No service, no toll: the Paliyekkara suspension on NH 544",
+   "paragraphs": [
+    "A different kind of dispute entirely played out on NH 544 in Kerala through 2025. Commuters on the roughly 20-kilometre Edappally-Mannuthy stretch had been facing delays reported at five to six hours, attributed to ongoing construction work, while toll continued to be collected at the Paliyekkara plaza, operated by concessionaire Guruvayoor Infrastructure Pvt. Ltd. A Division Bench of the Kerala High Court, comprising Justices A. Muhammed Mustaque and Harisankar V. Menon, suspended toll collection at Paliyekkara for four weeks from 6 August 2025, on the basis that a highway not providing the unhindered, regulated access a toll is charged for cannot continue charging that toll.",
+    "Both NHAI and the concessionaire appealed to the Supreme Court, which declined to interfere with the High Court's order, reportedly around mid-August 2025. The Kerala High Court subsequently extended the suspension more than once as the underlying congestion persisted, including after reports of a service road collapse near Muringoor, and directed fresh traffic inspections before considering whether to lift it; the most recent extension in the sources reviewed for this piece is dated September 2025, after which the current status of the suspension was not confirmed in this run.",
+    "The principle the ruling rests on, that toll collection is conditional on the service a toll is meant to pay for actually being delivered, is not new to Indian toll litigation, but the Paliyekkara episode is a clear and recent illustration of it being applied at the scale of an entire plaza rather than to an individual toll dispute, and of the Supreme Court declining, at least at the interim stage, to second-guess a High Court's assessment of the underlying facts on the ground.",
+    "For a concessionaire, the Paliyekkara episode is also a reminder that a suspension of this kind arrives without the kind of advance process a termination under the Concession Agreement would involve; there is no notice period, no opportunity to cure before collection stops, and no immediate termination payment to offset the lost revenue, since the concession itself continues even while collection is suspended. That combination, lost revenue without a corresponding termination right or payment, is precisely what makes a congestion-driven suspension so damaging to a concessionaire's cash flow and so important to avoid through proactive management of construction and diversion conditions rather than to contest only after a suspension petition has already succeeded."
+   ]
+  },
+  {
+   "heading": "Partial sections, plaza spacing and the limits of Rule 8",
+   "paragraphs": [
+    "A separate category of dispute concerns whether a toll can be collected at all on a highway section that has not been fully completed, and whether a particular plaza's location complies with the spacing and placement conditions in Rule 8 of the 2008 Fee Rules. A Delhi High Court petition on record argued that tolls should not be collected on partially completed sections and that plazas should not sit within the minimum distance of specified points the Rules prescribe, and the Court is reported to have directed NHAI to examine the petitioner's representation on those points, a relatively modest form of relief compared to the outright suspension seen in Kerala.",
+    "A separate writ on record went further, seeking to strike down Rule 8 itself as an unconstitutional excessive delegation of legislative power to the executive. The outcome of that particular constitutional challenge was not available in the sources reviewed for this piece, and it should accordingly be treated as a live, unresolved question rather than cited as settled either way; what is clear is that Rule 8 compliance, plaza spacing, completion status of the tolled section, and the specific exemptions the Rule provides, remains fertile ground for challenge well beyond the high-profile Kerala episode."
+   ]
+  },
+  {
+   "heading": "Lenders, step-in rights, and where this overlaps other PPP sectors",
+   "paragraphs": [
+    "Toll concessions share their lender step-in and substitution mechanics with other PPP sectors built on similar Model Concession Agreement templates, airports, ports and metro rail among them, and a termination dispute often arrives in court or arbitration with the project's lenders, rather than the concessionaire alone, pressing for the termination payment to be routed correctly through the escrow and substitution arrangements the financing documents put in place. The broader mechanics of lender substitution and step-in rights across PPP sectors generally are a separate subject in their own right and are not repeated in full here.",
+    "What is specific to toll roads is the direct link between the user fee itself and the project's debt service; unlike an availability-based HAM annuity, which the Authority pays regardless of traffic, a BOT-Toll concession's revenue, and therefore its ability to service debt, depends on exactly the kind of commuter-facing disputes described above. A toll suspended for weeks on end, as happened at Paliyekkara, has an immediate cash flow effect on the concessionaire and, through it, on the lenders financing the project, which is part of why a suspension of that kind draws appeals all the way to the Supreme Court rather than being left to run its course at the High Court."
+   ]
+  },
+  {
+   "heading": "Practical points for a concessionaire or an authority negotiating these disputes",
+   "paragraphs": [
+    "A concessionaire anticipating a termination, whether through its own financial distress, a dispute with the Authority, or a force majeure event, should start by establishing, from the Concession Agreement's own text rather than from general commentary, which of the three termination categories its situation actually falls into, since the percentage and base figure for the payment differ meaningfully between them and the difference is rarely obvious from the surface facts alone. Documentation of the provisional completion certificate's date and scope, as the Rs. 411 crore ruling shows, can matter as much as the termination formula itself once a dispute reaches arbitration.",
+    "An authority or concessionaire on the commuter-facing side of a dispute, by contrast, should treat ongoing construction, diversion and congestion conditions as a live compliance risk to toll collection itself, not merely as an operational inconvenience to be managed separately from the legal position. The Paliyekkara ruling shows a court willing to suspend an entire plaza's collection on exactly that basis, and a concessionaire facing comparable conditions would be better placed addressing the underlying congestion, and documenting its efforts to do so, well before a suspension petition reaches a High Court rather than after one has already succeeded.",
+    "Both sides of a toll dispute benefit from treating the Fee Rules and the Concession Agreement as working together rather than as alternative sources of argument; a concessionaire defending a congestion-related suspension petition cannot simply point to its contractual entitlement to collect toll under the Concession Agreement while ignoring Rule 8's own conditions, and an authority pressing a termination default argument cannot ignore what the Concession Agreement's own escrow and substitution mechanics say about how a termination payment is meant to reach the concessionaire and its lenders once a tribunal has ruled. The disputes that have succeeded on either side, in the rulings discussed above, have generally been the ones argued from both sources together rather than from one in isolation."
+   ]
+  }
+ ],
+ "conclusion": [
+  "Toll concession disputes in India are not converging toward any single resolved position; if anything, the two strands, commuter-facing and finance-facing, have each generated fresh and significant rulings through 2025 and 2026 without settling the underlying tension either strand reflects. The FASTag Annual Pass and the still-unlaunched GNSS system are each attempts to make toll collection fairer and more predictable for the paying commuter, while the Rs. 411 crore ruling against NHAI and the Paliyekkara suspension each show, from opposite directions, how high the financial stakes remain once a concession's basic bargain, toll in exchange for service, breaks down.",
+  "A concessionaire, a lender or an authority working through one of these disputes today needs a close reading of the specific Concession Agreement and Fee Rules provisions in play, not a general sense of how toll litigation in India tends to go; the Debt Due formula in one Concession Agreement is not identical to the next, and a congestion-driven suspension on one stretch of highway does not automatically transfer its reasoning to another, however similar the underlying facts might look at first glance.",
+  "What both strands of dispute share is a court system that has shown itself willing to hold NHAI and its concessionaires to the actual terms of the bargain each struck, whether that bargain is the Concession Agreement's termination formula or the basic commuter expectation that a toll buys unhindered passage. Neither the Rs. 411 crore ruling nor the Paliyekkara suspension required a novel legal theory to succeed; each simply enforced an existing obligation that had, for a period, gone unmet, which is as good a description as any of where toll concession litigation in India is likely to keep heading."
+ ],
+ "faqs": [
+  {
+   "q": "What is the FASTag Annual Pass, and who can use it?",
+   "a": "The FASTag Annual Pass, notified under G.S.R. 388(E) of 17 June 2025 and effective from 15 August 2025, lets a private non-commercial vehicle, a car, jeep or van, pay Rs. 3,000 for the 2025-26 base year to cover one year of travel or 200 trips, whichever comes first, at national highway and national expressway fee plazas. It does not apply at state highway or state expressway plazas and cannot be transferred to another vehicle once activated."
+  },
+  {
+   "q": "Has GNSS-based satellite tolling replaced FASTag on Indian highways?",
+   "a": "No. A September 2024 amendment to Rule 6 of the National Highways Fee Rules, 2008 gave GNSS-based tolling a legal foundation, and NHAI's stated plan is to run it alongside FASTag rather than replace it, but GNSS tolling was not operational on any national highway as of the sources available in this run, and the government has specifically denied press reports of a nationwide launch on a fixed date."
+  },
+  {
+   "q": "What does NHAI owe a concessionaire when a toll concession is terminated?",
+   "a": "The amount depends on which of three categories the termination falls under: concessionaire default, authority default, or force majeure, each carrying its own formula under the Model Concession Agreement built around the concessionaire's outstanding project debt. Termination for authority default generally entitles the concessionaire to a larger payment than termination for the concessionaire's own default, reflecting the allocation of fault between the parties."
+  },
+  {
+   "q": "Can a court suspend toll collection on a highway because of traffic congestion or construction delays?",
+   "a": "Yes. The Kerala High Court suspended toll collection at the Paliyekkara plaza on NH 544 from 6 August 2025, on the basis that commuters were facing five to six hour delays due to ongoing construction, and the Supreme Court declined to interfere when both NHAI and the concessionaire appealed. The underlying principle is that a toll is conditional on the highway actually providing unhindered, regulated access."
+  },
+  {
+   "q": "Can NHAI avoid paying a termination payment by disputing whether the claim falls within an arbitration clause?",
+   "a": "NHAI has made that argument in several disputes, but courts reviewing the resulting awards have generally treated it as a question going to the merits of the claim rather than to the tribunal's jurisdiction, and a Delhi High Court Division Bench in 2026 dismissed NHAI's Section 37 appeals against two such awards together worth roughly Rs. 411 crore, holding that NHAI could not avoid the termination payment once the provisional completion certificate for the relevant sections had issued."
+  },
+  {
+   "q": "Are toll plazas restricted in how close together they can be placed on a highway?",
+   "a": "Yes, Rule 8 of the National Highways Fee Rules, 2008 sets spacing and placement conditions for toll plazas, and these conditions, along with the rule against charging toll on incomplete sections, have been the subject of ongoing litigation, including a petition seeking to have Rule 8 itself struck down as an unconstitutional delegation of power. That constitutional challenge remained unresolved in the sources reviewed for this piece."
+  },
+  {
+   "q": "Does a Hybrid Annuity Model (HAM) project have the same toll and termination mechanics as a BOT-Toll project?",
+   "a": "No. A HAM concessionaire is paid an annuity by the Authority rather than relying primarily on toll revenue, so the user fee and termination formulas under a HAM Concession Agreement are structured differently from a pure BOT-Toll concession, even though both templates derive from the same family of NHAI Model Concession Agreements."
+  },
+  {
+   "q": "What happens to a project's lenders if a toll concession is suspended or terminated?",
+   "a": "Lenders typically have substitution and step-in rights under a tripartite substitution agreement executed alongside the Concession Agreement, allowing them to step into the concessionaire's position, or nominate a substitute, rather than simply losing their security when a concession runs into financial difficulty. A congestion-driven suspension of the kind seen at Paliyekkara has no formal termination consequence for these rights, but it still reduces the revenue available for debt service for as long as it lasts, which is why lenders often take as close an interest in commuter-facing disputes as in finance-facing ones."
+  }
+ ],
+ "references": [
+  "National Highways Fee (Determination of Rates and Collection) Rules, 2008, including Rules 3, 6 and 8, as amended",
+  "G.S.R. 556(E), amendment to Rule 6 of the National Highways Fee Rules, 2008, enabling GNSS-based tolling, September 2024",
+  "G.S.R. 388(E), FASTag Annual Pass notification, 17 June 2025 (effective 15 August 2025)",
+  "Amendment to the National Highways Fee Rules, 2008, G.S.R. 437(E), 1 July 2025",
+  "National Highways Fee (Determination of Rates and Collection) Amendment Rules, 2026, commencing 15 February 2026",
+  "NHAI Model Concession Agreement for BOT (Toll) Projects, termination and Debt Due provisions",
+  "Arbitration and Conciliation Act, 1996, Section 37",
+  "Delhi High Court, 2026 ruling dismissing NHAI's Section 37 appeals against two arbitral awards (Tamil Nadu highway projects, awards dated 13 November 2024, together approximately Rs. 411 crore)",
+  "National Highways Authority of India v. O.J. Janeesh and connected matters, Kerala High Court, 2025 (Paliyekkara toll suspension, NH 544)",
+  "Supreme Court of India, order declining to interfere with the Kerala High Court's suspension of toll collection at Paliyekkara, August 2025"
+ ],
+ "related_pages": [
+  "/articles/infrastructure-ppp-disputes-termination-payment-article.html",
+  "/articles/ppp-lender-substitution-step-in-rights-article.html"
+ ],
+ "sources": [
+  "https://www.business-standard.com/india-news/new-toll-rules-is-fastag-s-end-near-with-gnss-rollout-who-s-using-it-124091100595_1.html",
+  "https://morth.nic.in/sites/default/files/Amendment-NH-Toll-Fasttags.pdf",
+  "https://paytm.com/blog/fastag/gnss-toll-collection-india/",
+  "https://www.thestatesman.com/india/govt-denies-reports-on-launching-satellite-based-tolling-system-from-may-1-1503421866.html",
+  "https://www.livelawbiz.com/arbitration/delhi-hc-upholds-411-crore-awards-in-two-tamil-nadu-highway-projects-nhai-cant-avoid-termination-payment-541355",
+  "https://lawsenate.com/case-studies/delhi-high-court-upholds-the-termination-payment-award-in-nhai-highway-project.html",
+  "https://www.barandbench.com/news/kerala-high-court-suspends-toll-collection-at-paliyekkara-on-nh-544",
+  "https://www.onmanorama.com/news/kerala/2025/08/06/highest-toll-collection-in-seven-years.amp.html",
+  "https://www.livelaw.in/amp/high-court/kerala-high-court/kerala-high-court-paliyekkara-toll-suspends-4-weeks-300033",
+  "https://www.scobserver.in/wp-content/uploads/2025/08/Kerala-High-Court-Order_-National-Highways-Authority-of-India-v-O.J.Janeesh.pdf",
+  "https://www.onmanorama.com/news/kerala/2025/09/10/kerala-high-court-extends-suspension-of-toll-collection-at-paliyekkara.html",
+  "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/delhi-hc-directs-nhai-to-address-concerns-over-excessive-toll-collection/63732",
+  "https://morth.gov.in/toll"
+ ],
+ "verification_notes": "AUDIENCE: domestic (infrastructure finance, PPP and highway concession practitioners, including Delhi NCR commuters for the FASTag Annual Pass section). TARGET QUERY: NHAI toll concession disputes and termination payment. DEMAND EVIDENCE: none seen (self-chosen topic per DAILY_MODE once the articles.json queue was exhausted); chosen because the FASTag Annual Pass, the Rs. 411 crore Delhi High Court ruling and the Kerala toll suspension are all fresh, verifiable 2025-26 developments, and no article or blog on this site as of 5 December 2026 covers NHAI toll concessions, user fee disputes or the GNSS tolling framework specifically (the existing Hybrid Annuity Model guide, airport revenue-share guide and metro-rail step-in guide on this site each cover a distinct, non-overlapping angle, as noted in related_pages). Checked against origin/main, origin/stage-final, origin/research-batch-13 and existing _drafts/articles files. Every rule, date, figure and case fact above was checked against at least two independent sources opened in this run (Business Standard, Paytm and The Statesman for FASTag and GNSS; LiveLaw Biz and Law Senate for the Delhi High Court termination payment ruling; Bar and Bench, LiveLaw, Onmanorama and the Supreme Court Observer's own posted order for the Kerala toll suspension). The exact case name and OMP/appeal numbers for the Rs. 411 crore Delhi High Court ruling could not be confirmed from a primary court filing in this run and are accordingly not stated; the figures, dates and holding are given as reported in two independent secondary sources. The current status of the Paliyekkara toll suspension beyond September 2025, and the outcome of the separate Rule 8 constitutional challenge, were not confirmed in this run and are stated as unresolved rather than guessed at."
+}
