@@ -1,0 +1,94 @@
+{
+ "slug": "foreign-company-tax-rate-india-2026-27-guide",
+ "seo_title": "Foreign Company Tax Rate in India for 2026-27",
+ "title": "What Is the Tax Rate for a Foreign Company in India for 2026-27?",
+ "meta_description": "The foreign company tax rate in India for 2026-27: the 35% base rate, surcharge and cess, and when a foreign company's income is taxable in India at all.",
+ "practice_area": "Tax Litigation",
+ "format": "blog guide",
+ "intro": [
+  "The foreign company tax rate in India for financial year 2026-27 stays at a base rate of 35% on business income that is not taxed at a special rate, unchanged by the Income-tax Act, 2025 taking effect from 1 April 2026, with surcharge of up to 5% and a 4% health and education cess added on top of that base figure. A foreign company's income becomes taxable in India at all only once it has a business connection, a permanent establishment under an applicable treaty, or a significant economic presence here, or it earns specific categories of India-sourced income such as royalty, fees for technical services, interest, dividend or capital gains that are taxable under the Act regardless of any physical presence.",
+  "This guide sets out the base rate and the surcharge slabs, when a foreign company is treated as having a taxable presence in India, the separate rates that apply to royalty, fees for technical services, dividend, interest and capital gains, where Minimum Alternate Tax fits in, and how a tax treaty can override the Act's own rate, as the position stands on 5 December 2026."
+ ],
+ "sections": [
+  {
+   "heading": "The base rate, surcharge and cess",
+   "paragraphs": [
+    "For financial year 2026-27, a foreign company's business income that is not covered by one of the special rates discussed below continues to be taxed at 35%, a figure that has stayed unchanged across the Finance Act, 2026 and the transition to the Income-tax Act, 2025. A branch of a foreign company operating in India is taxed as a foreign company for this purpose, not as though it were a separate Indian entity, so the branch does not get the lower rate available to a domestic company.",
+    "Surcharge is added on top of the base rate and scales with total income: no surcharge where total income stays at or below one crore rupees, 2% where total income exceeds one crore but stays at or below ten crore rupees, and 5% where total income exceeds ten crore rupees, with marginal relief available so that the surcharge does not increase tax by more than the amount by which income has crossed the relevant threshold. A health and education cess of 4% is then charged on the tax and surcharge together, which is how a foreign company's maximum effective rate on ordinary business income works out to a little over 38% once every layer is added."
+   ]
+  },
+  {
+   "heading": "When is a foreign company's income taxable in India at all?",
+   "paragraphs": [
+    "Before any rate question arises, a foreign company's income has to be taxable in India in the first place, which generally happens through a business connection in India, a status built on a long line of judicial decisions and codified with various exclusions and explanations in the Act, or through a permanent establishment as defined in the applicable tax treaty where one exists. Crossing either of these thresholds does not make the company's entire worldwide income taxable in India; it only brings within the Indian tax net the income that is properly attributable to the business connection or the permanent establishment.",
+    "A separate and more recent test, significant economic presence, catches a non-resident's digital and remote dealings with India even without any physical footprint here. Notified thresholds set this at an aggregate value of two crore rupees in payments arising from transactions carried out in India during the year, covering goods, services, property or data and software downloads, or systematic solicitation of or interaction with three lakh or more users in India, whichever test is met first. As with business connection, meeting a significant economic presence threshold brings only the income attributable to Indian operations into scope, not the company's income from the rest of the world. Separate articles on this site work through how a dependent agent or a fixed place can create a permanent establishment for a foreign subsidiary, and how GST, permanent establishment and withholding tax interact for a foreign company selling into India, and are a better next read for that attribution question than this general rate overview."
+   ]
+  },
+  {
+   "heading": "Royalty and fees for technical services",
+   "paragraphs": [
+    "Where a foreign company earns royalty or fees for technical services from India, the Act taxes this at a flat 20% under Section 115A, regardless of whether the company has any permanent establishment or business connection in India, because this category of income is taxable on a gross basis specifically to avoid the dispute and complexity of attributing it to a physical presence. Surcharge and the 4% cess apply on top of this 20% figure in the same way as for ordinary business income.",
+    "A tax treaty between India and the country where the foreign company is resident frequently sets a lower rate for royalty and fees for technical services than the Act's own 20%, and Section 90(2) lets the foreign company apply whichever of the Act or the treaty works out more beneficial. Claiming the treaty rate is not automatic; the company has to furnish a tax residency certificate from its home jurisdiction and the prescribed additional information, commonly Form 10F, before the Indian payer's deduction at source can safely apply the lower treaty figure instead of the Act's 20%. A separate article on this site goes through the withholding and treaty-relief mechanics for a foreign licensor in more detail and is the place to look for that specific question rather than this general rate summary."
+   ]
+  },
+  {
+   "heading": "Dividend, interest and capital gains",
+   "paragraphs": [
+    "Dividend paid by an Indian company to a foreign shareholder is generally taxed at 20% under Section 115A, with a reduced 10% rate available for dividend income earned through specified International Financial Services Centre units, again subject to a lower treaty rate being available and properly claimed. Interest earned by a foreign company on specified categories of Indian borrowing is frequently taxed at the same 20% rate under the same section, though the precise rate for a given instrument depends on exactly how and when the borrowing was raised, which this guide does not attempt to map instrument by instrument.",
+    "Capital gains on the transfer of shares in an Indian company generally follow the same holding-period and rate structure that applies to any other seller of those shares, long-term or short-term depending on how long the shares were held, rather than a rate set out specifically for foreign companies. A tax treaty can still change the outcome significantly, since several of India's treaties limit or remove India's right to tax certain share transfers, so the treaty position for the specific country involved has to be checked before assuming the domestic rate is what will actually apply."
+   ]
+  },
+  {
+   "heading": "Minimum Alternate Tax",
+   "paragraphs": [
+    "Minimum Alternate Tax, charged at 15% of book profit where that figure would otherwise exceed the tax computed in the ordinary way, is not a blanket levy on every foreign company. It is tied to having a taxable presence in India of the kind described earlier in this guide, and a foreign company whose only Indian-source income is royalty, fees for technical services, interest, dividend or capital gains taxed under the specific provisions discussed above, with no broader business connection or permanent establishment, generally falls outside its scope for that income.",
+    "A foreign company that opts into one of the presumptive taxation regimes available for specific lines of business, rather than being assessed on actual book profit, is similarly kept outside Minimum Alternate Tax for that income, since the entire point of a presumptive scheme is to substitute a fixed computation for the book-profit exercise the tax is built around. Where a foreign company does have a qualifying presence and the tax does apply, the usual carry-forward of credit for tax paid under this provision against future ordinary tax liability is available in the same way it is for a domestic company."
+   ]
+  },
+  {
+   "heading": "When the treaty rate wins over the Act",
+   "paragraphs": [
+    "Section 90(2) of the Act is the provision that lets a foreign company choose the more favourable of the Act's rate or the rate under an applicable double taxation avoidance agreement, article by article rather than as an all-or-nothing choice between the two instruments. This is why a foreign licensor resident in a country with a favourable treaty routinely pays less than the Act's flat 20% on royalty, while a company resident in a country without such a treaty, or without a valid tax residency certificate on file, is taxed at the Act's own rate by default.",
+    "None of this treaty relief is self-executing from the Indian payer's side. The foreign company has to produce the tax residency certificate and the additional prescribed information before the payer can safely withhold at the treaty rate rather than the Act's rate, and general anti-avoidance and beneficial-ownership questions can still be raised in a given case regardless of what the treaty text says on its face, which is a separate and fact-specific inquiry this guide does not attempt to resolve in general terms."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the corporate tax rate for a foreign company in India in FY 2026-27?",
+   "a": "The base rate is 35% on business income not covered by a special rate, with surcharge of up to 5% depending on total income and a 4% health and education cess on the tax and surcharge together, taking the maximum effective rate to a little over 38%. This stays unchanged under the Income-tax Act, 2025."
+  },
+  {
+   "q": "When does a foreign company's income become taxable in India at all?",
+   "a": "Generally once it has a business connection in India, a permanent establishment under an applicable tax treaty, or a significant economic presence under the notified thresholds of two crore rupees in India-linked transactions or three lakh or more Indian users. Only the income attributable to that Indian presence is taxed, not the company's entire worldwide income."
+  },
+  {
+   "q": "What rate applies to royalty or fees for technical services paid to a foreign company?",
+   "a": "A flat 20% under Section 115A, plus surcharge and cess, regardless of whether the company has a permanent establishment in India. A lower treaty rate can apply instead under Section 90(2) once the company furnishes a tax residency certificate and the prescribed additional information."
+  },
+  {
+   "q": "Is dividend paid by an Indian company to a foreign shareholder taxed in India?",
+   "a": "Yes, generally at 20% under Section 115A, or 10% for dividend earned through specified International Financial Services Centre units, again subject to a lower rate being available and properly claimed under an applicable double taxation avoidance agreement."
+  },
+  {
+   "q": "Does Minimum Alternate Tax apply to every foreign company operating in India?",
+   "a": "No. It applies at 15% of book profit only where the foreign company has a qualifying taxable presence in India of the kind that triggers ordinary assessment. Income taxed only under the specific royalty, fees for technical services, interest, dividend or capital gains provisions, with no broader presence, generally falls outside it."
+  }
+ ],
+ "references": [
+  "Finance Act, 2026, rate schedule for a foreign company's income for financial year 2026-27",
+  "Income-tax Act, 1961, Section 9(1)(i) Explanation 2A and the corresponding Income-tax Act, 2025 provision, on significant economic presence",
+  "Income-tax Rules, prescribing the significant economic presence thresholds of two crore rupees in transactions and three lakh users",
+  "Income-tax Act, 1961, Section 115A, tax on royalty, fees for technical services, dividend and interest in the case of a non-resident or foreign company",
+  "Income-tax Act, 1961, Section 90(2), application of a more beneficial double taxation avoidance agreement provision over the Act"
+ ],
+ "sources": [
+  "https://taxsummaries.pwc.com/India/Corporate/Taxes-on-corporate-income",
+  "https://www.rsm.global/india/sites/default/files/media/publications/2025/RSM%20India-Union%20Budget%202026%20in%20a%20Nutshell.pdf",
+  "https://www.incometaxindia.gov.in/en/foreign-company",
+  "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2025/dttl-tax-indiahighlights-2025.pdf",
+  "https://chambers.com/practice-guides/guides/corporate-tax-2026/india",
+  "https://ksandk.com/tax/significant-economic-presence-sep-india/"
+ ],
+ "verification_notes": "AUDIENCE: foreign company. TARGET QUERY: foreign company tax rate in india / foreign company income tax rate in india / is dividend from foreign company taxable in india. DEMAND EVIDENCE: owner-supplied main search phrase in query-queue.json (round 14, 5 Dec 2026 instruction); none seen beyond the phrase itself. Checked against origin/main and origin/stage-final search indexes before writing; the closest existing page is the POEM-test tax-residency guide, which addresses when a foreign company itself becomes resident in India rather than the rate and taxability questions covered here, so it is a distinct angle and is treated as the companion guide rather than repeated. 35% base rate for FY 2026-27 unchanged by the Income-tax Act, 2025: confirmed from RSM's Union Budget 2026 summary stating the rate stays at 35%, corroborated by Deloitte's 2025 highlights giving the same 35% base and a combined maximum of 38.22% including surcharge and cess. Surcharge tiers of 2% for total income above one crore up to ten crore and 5% above ten crore, with marginal relief: confirmed from a Shoonya blog and independently corroborated by PwC's corporate tax summary giving the same three-tier structure (nil, 2%, 5%). 4% health and education cess: confirmed from the Income Tax Department's own foreign-company guidance page. Business connection and permanent establishment as the general taxability triggers, with only attributable income taxed rather than worldwide income: standard, long-settled position stated in general terms and consistent with the Chambers Corporate Tax 2026 India chapter. Significant economic presence thresholds of two crore rupees in transactions and three lakh users: confirmed from the Chambers/ksandk article on SEP after the equalisation levy repeal and corroborated by the original 2021 CBDT notification figures reported by Business Standard and EY's global tax alert at the time those thresholds were first notified, with the ksandk piece confirming the same thresholds carry forward under the Income-tax Act, 2025's Section 9(9). Royalty and fees for technical services taxed at 20% under Section 115A: confirmed from the Income Tax Department's own withholding and Section 115A pages, read together with Section 207's current table. Dividend at 20% under Section 115A, 10% for IFSC units: confirmed from the same Income Tax Department material. Section 90(2) treaty override and the need for a tax residency certificate and Form 10F before a lower treaty rate can be applied at source: standard, well-established mechanism stated in general terms, consistent with PwC's withholding tax summary. Did not state a specific numeric capital gains rate for a foreign company's share transfers, because this run's search results covered only the general resident rate structure (20% short-term, 12.5% long-term, on listed and unlisted equity) without confirming from two sources that the identical rates apply unmodified to a non-resident seller once treaty relief is factored in; the guide states the general principle and flags that treaty relief can change the outcome instead of asserting an unconfirmed figure for foreign sellers specifically. Minimum Alternate Tax at 15% of book profit, tied to a qualifying taxable presence, and exemption for income taxed only under the specific non-PE provisions or under a presumptive scheme: confirmed from the Income Tax Department's non-resident guidance and corroborated by EY's Budget 2026 alert describing the presumptive-regime exemption."
+}
