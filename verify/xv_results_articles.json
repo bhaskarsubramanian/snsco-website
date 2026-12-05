@@ -3167,5 +3167,24 @@
     "reason": "The FAQ incorrectly states the matter was unsettled at the time of writing; it was decided in December 2024."
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/163-open-access-cross-subsidy-surcharge-captive-power-article.json",
+  "verdict": "FIX",
+  "claims_checked": 15,
+  "evidence": [
+   "https://www.verdictum.in/court-updates/supreme-court/jaipur-vidyut-vitaran-nigam-limited-v-rajasthan-textile-mills-association-2025-insc-592-cross-subsidy-surcharges-1575763",
+   "https://www.livelaw.in/amp/supreme-court/railways-consumer-under-electricity-act-not-deemed-distribution-licensee-supreme-court-533465",
+   "https://www.khaitanco.com/sites/default/files/2026-03/ERGO_Electricity%20Amendment%20Rules%202026_20%20March%202026.pdf",
+   "https://www.pv-magazine-india.com/2026/03/31/reforming-captive-power-in-india-key-changes-under-the-electricity-amendment-rules-2026"
+  ],
+  "note": "Both Supreme Court rulings (Jaipur Vidyut Vitaran Nigam, 2025 INSC 592, 29 Apr 2025, Justices Oka and Masih; Indian Railways v WBSEDCL, 2026 INSC 464, 8 May 2026, Justices Datta and Sharma) are accurately described, including bench, holding and the rejection of reliance on the draft Amendment Bill. The 26%/51% captive thresholds and the 100% individual proportionate-entitlement cap are also correctly described. Two gaps found: (1) the article states the 2026 Rules are 'effective 1 April 2026' throughout, but the Rules were actually notified AND took effect 13 March 2026 (G.S.R. 186(E)), with only the specific proportionate-consumption-cap and verification sub-rules deferred to 1 April 2026 -- the article's blanket '1 April 2026' framing overstates how much of the rewrite was delayed. (2) At least one source describes a '26%-holder exemption' -- a captive user holding 26% or more ownership in the plant may be exempt from the proportionate-entitlement cap -- which the article's compliance-checklist discussion of the 100% cap does not mention at all, a potentially material omission for readers applying the cap.",
+  "fixes": [
+   {
+    "find": "That draft was superseded by the Electricity (Amendment) Rules, 2026, notified on 13 March 2026 and effective from 1 April 2026, which substituted Rule 3 in its entirety and set the individual cap at 100% of each user's proportionate entitlement rather than 110%.",
+    "replace": "That draft was superseded by the Electricity (Amendment) Rules, 2026, notified as G.S.R. 186(E) on 13 March 2026, which substituted Rule 3 in its entirety and set the individual cap at 100% of each user's proportionate entitlement rather than 110%. Most of the rewrite took effect from that same notification date; only the specific sub-rules governing the proportionate-consumption cap and its verification were deferred to 1 April 2026, so the common shorthand of describing the whole rewrite as '1 April 2026' understates how much of it was already in force from mid-March.",
+    "reason": "The Rules were notified and largely took effect on 13 March 2026; only the proportionate-cap/verification sub-rules were deferred to 1 April 2026, per Khaitan's and other law-firm summaries."
+   }
+  ]
  }
 ]
