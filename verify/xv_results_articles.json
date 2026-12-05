@@ -3138,5 +3138,34 @@
     "reason": "The article's central eligibility discussion omits a real, reported January 2025 expansion of scope covering appeals filed after the specified date for orders within the still-open appeal window."
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/162-delisting-equity-shares-sebi-regulations-2021-article.json",
+  "verdict": "FIX",
+  "claims_checked": 14,
+  "evidence": [
+   "https://www.livelaw.in/ibc-cases/delisting-regulations-of-sebi-would-not-be-applicable-to-delisting-of-equity-shares-resolution-plan-bombay-high-court-277672",
+   "https://www.taxmann.com/post/blog/delisting-of-equity-shares-under-approved-resolution-plan-would-be-governed-by-ibc-overrides-sebi-delisting-norms-hc",
+   "https://www.multibagg.ai/market-pulse/articles/jindal-photo-delisting-price-discovered-cmwarinzu004f2qo6ul1d2av9",
+   "https://www.business-standard.com/amp/article/companies/vedanta-says-delisting-offer-deemed-to-have-failed-120101000767_1.html"
+  ],
+  "note": "The core 90% threshold/Regulation 21 mechanics, the 2024 fixed-price route (25 Sept 2024, 15% premium), the 2025 PSU framework (1 Sept 2025), the Vedanta 2020 failure, and the Jindal Photo 2026 figures (floor Rs 1,119.50, discovered Rs 1,161, ~92.10% holding, 2-6 Nov 2026 window) are all independently confirmed and accurate. HOWEVER, the article's 'Where the framework itself is being challenged' section and a related FAQ are wrong: the Reliance Capital ultra vires challenge to Regulation 3(2)(b)(i) was NOT pending at the time of writing. The Bombay High Court decided it in Harsh Mehta v SEBI on 2 December 2024 -- a full two years before this article's 5 December 2026 'as on' date -- rejecting the challenge and holding the Regulation is not ultra vires and that the IBC overrides the Delisting Regulations for resolution-plan delistings. Presenting settled law as an open, pending question is a significant 'as on' error for an article built around current status.",
+  "fixes": [
+   {
+    "find": "A pending challenge arising out of the Reliance Capital insolvency resolution argues that the 2021 Regulations are ultra vires the SEBI Act, 1992 in how they treat a delisting that happens as part of a resolution plan approved by the National Company Law Tribunal, as distinct from an ordinary voluntary delisting initiated by a promoter. The petitioner's position, in substance, is that insolvency-driven delistings are being carried out without the public shareholder protections that apply to every other delisting, since a resolution plan approved under the Insolvency and Code is not put through reverse book building or a fixed price offer at all.",
+    "replace": "A challenge arising out of the Reliance Capital insolvency resolution argued that the 2021 Regulations are ultra vires the SEBI Act, 1992 in how they treat a delisting that happens as part of a resolution plan approved by the National Company Law Tribunal, as distinct from an ordinary voluntary delisting initiated by a promoter. The petitioner's position, in substance, was that insolvency-driven delistings are being carried out without the public shareholder protections that apply to every other delisting, since a resolution plan approved under the Insolvency and Bankruptcy Code is not put through reverse book building or a fixed price offer at all. The Bombay High Court rejected this challenge in Harsh Mehta v Securities and Exchange Board of India on 2 December 2024, holding that Regulation 3(2)(b)(i) of the 2021 Regulations, which excludes IBC resolution-plan delistings from the ordinary delisting framework, is not ultra vires the SEBI Act and that the IBC, as later and overriding legislation, prevails over the SEBI Act's delisting protections in this context.",
+    "reason": "The challenge was decided by the Bombay High Court on 2 December 2024, two years before this article's stated 'as on' date; it was not pending at the time of writing."
+   },
+   {
+    "find": "That challenge was pending at the time of writing, and its outcome, if the Regulations are read down or amended in response, could matter well beyond the insolvency context; the broader question it raises, how far a statutory process outside SEBI's own Regulations can achieve the same practical result as a delisting without going through either RBB or the fixed price route, is one that has not yet been authoritatively settled.",
+    "replace": "That ruling, at least at the Bombay High Court level, settles the question in favour of SEBI's framework as drafted: an IBC-approved resolution plan can achieve delisting without going through either RBB or the fixed price route, and the public-shareholder protections built into the ordinary Regulations do not apply to that route. No source reviewed in this run points to an appeal to the Supreme Court, so this should be treated as the current position rather than as open, though a reader with a live matter should confirm there has been no later appellate development.",
+    "reason": "Corrects the claim that the matter remains unsettled; the Bombay HC decided it in December 2024."
+   },
+   {
+    "find": "That question is itself under challenge. A pending matter arising from the Reliance Capital insolvency resolution argues that a delisting carried out as part of an NCLT-approved resolution plan should not escape the shareholder protections built into the 2021 Regulations, since such a delisting does not go through reverse book building or a fixed price offer at all. The outcome was not settled at the time of writing.",
+    "replace": "That question was litigated and resolved against the challenger. In Harsh Mehta v SEBI, the Bombay High Court held on 2 December 2024 that a delisting carried out as part of an NCLT-approved resolution plan validly escapes the shareholder protections built into the 2021 Regulations, since Regulation 3(2)(b)(i) excludes such delistings and the IBC overrides the Delisting Regulations in this context. No later appeal was found in the sources reviewed for this article.",
+    "reason": "The FAQ incorrectly states the matter was unsettled at the time of writing; it was decided in December 2024."
+   }
+  ]
  }
 ]
