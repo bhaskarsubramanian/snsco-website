@@ -1339,7 +1339,7 @@
   "note": "Core holding (2026 INSC 464, 8 May 2026, Datta & Sharma JJ, Railways is a consumer not a deemed distribution licensee, twin test of operating a distribution system AND supplying third-party consumers) confirmed. But the guide's specific 'roughly Rs 1,600 crore' outstanding-dues figure, stated as the amount flowing from this West Bengal case, is not supported: the only source giving that figure attributes it to dues owed to Bihar discoms NBPDCL/SBPDCL, a different dispute, and a separate enforcement order (MERC) fixed a different figure (Rs 3,351 crore) for Maharashtra's MSEDCL. The amount in this case was left to be computed, not fixed by the Court, so citing a specific aggregate figure for this judgment is unsupported.",
   "fixes": [
    {
-    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly \u20b91,600 crore. The case is reported as 2026 INSC 464.",
+    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly ₹1,600 crore. The case is reported as 2026 INSC 464.",
     "replace": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, with Railways given a reasonable opportunity to respond to that computation before payment falls due. The case is reported as 2026 INSC 464.",
     "reason": "The specific 'roughly Rs 1,600 crore' figure could not be confirmed as belonging to this case; the only source found for that figure attributes it to a different Railways surcharge dispute involving Bihar discoms, and the Court itself left the amount to be computed rather than fixing a sum."
    }
@@ -4542,6 +4542,41 @@
     "find": "It applies at 15% of book profit only where the foreign company has a qualifying taxable presence",
     "replace": "It applies at 14% of book profit only where the foreign company has a qualifying taxable presence",
     "reason": "Matches the corrected MAT rate; the FAQ answer should not repeat the superseded 15% figure."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/blog/117-nri-residential-status-182-120-day-deemed-resident-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 9,
+  "evidence": [
+   "https://www.incometaxindia.gov.in/w/section-6-66",
+   "https://www.taxmann.com/post/blog/rnor-deemed-resident-section-6-13-not-ordinarily-resident",
+   "https://www.taxmann.com/post/blog/day-of-arrival-to-be-excluded-while-counting-days-of-stay-in-india-for-the-purpose-of-residential-status-itat/"
+  ],
+  "note": "182-day/60+365-day tests, the Finance Act 2020 120-day narrowing above Rs 15 lakh non-foreign income, Section 6(1A) deemed-resident rule, RNOR definition (9 of 10 years / 729 days in 7 years), and the genuinely unsettled arrival-day-counting dispute (multiple ITAT benches excluding the arrival day, contrary AAR authority) are all independently confirmed. The draft's deliberate refusal to state specific Income-tax Act 2025 sub-section numbers is well-justified: my own searches returned inconsistent renumbering (6(5)/6(7) vs 6(7)/6(13)) matching the draft's stated reason for omitting them. SEO fields within length limits."
+ },
+ {
+  "file": "_drafts/daily/blog/118-nri-buyer-builder-delay-rera-complaint-power-of-attorney-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 10,
+  "evidence": [
+   "https://www.legitquest.com/case/jugraj-singh-anr-v-jaswant-singh-ors/3dc9",
+   "https://www.latestlaws.com/adr/case-analysis/no-presumption-under-evidence-act-for-power-of-attorney-executed-before-notaries-in-foreign-countries-without-notification-as-a-reciprocating-country-under-notaries-act-1952-228255/",
+   "https://api.sci.gov.in/supremecourt/2019/9796/9796_2019_34_1502_24555_Judgement_02-Nov-2020.pdf",
+   "https://ksandk.com/md/newsletter/newtech-promoters-and-developers-vs-state-of-u-p/"
+  ],
+  "note": "Newtech Promoters (2021) and Imperia Structures v Anil Patni (2020) are both accurately described. However, the draft's citation 'Jaswant Singh v State of Haryana' for the foreign-notary power-of-attorney holding is wrong: the actual Supreme Court case is Jugraj Singh & Anr v Jaswant Singh & Ors (1970), where Jaswant Singh was the respondent, not the case name, and it had nothing to do with 'State of Haryana'. More importantly, the draft states the Section 85 presumption for foreign-notarised PoAs without qualification, but a 2025 Kerala High Court ruling holds that presumption depends on reciprocity between India and the foreign country under Section 14 of the Notaries Act, 1952, and that no presumption arises absent reciprocity -- a material qualification the draft omits entirely for a guide whose core advice turns on this point.",
+  "fixes": [
+   {
+    "find": "The Supreme Court held in Jaswant Singh that a power of attorney notarised abroad before a foreign notary public can still attract this presumption, since the term notary public in Section 85 is not confined to notaries appointed under India's own Notaries Act.",
+    "replace": "The Supreme Court held in Jugraj Singh v Jaswant Singh (1970) that a power of attorney notarised abroad before a foreign notary public can still attract this presumption, since the term notary public in Section 85 is not confined to notaries appointed under India's own Notaries Act. A more recent Kerala High Court ruling has held that this presumption depends on reciprocity between India and the foreign country under Section 14 of the Notaries Act, 1952, and that no presumption arises in its absence, so the position is not uniformly favourable for every country and should be checked for the specific country involved.",
+    "reason": "Wrong case name/parties (not 'v State of Haryana'), and the draft omits a material later qualification (reciprocity requirement) that changes the practical advice."
+   },
+   {
+    "find": "Jaswant Singh v State of Haryana, Supreme Court, 1970s, on a foreign-notarised power of attorney attracting the Section 85 presumption",
+    "replace": "Jugraj Singh v Jaswant Singh, Supreme Court, 1970, on a foreign-notarised power of attorney attracting the Section 85 presumption, qualified by later rulings (e.g. a Kerala High Court decision) requiring reciprocity under Section 14 of the Notaries Act, 1952",
+    "reason": "Corrects the case citation and flags the reciprocity qualification."
    }
   ]
  }
