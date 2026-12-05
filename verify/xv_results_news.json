@@ -919,8 +919,8 @@
   "note": "The core holding is confirmed: NHAI's Section 34 challenge succeeded in setting aside the Rs 911.13 crore termination payment component (tribunal used a Rs 1045.5 crore Total Project Cost figure exceeding the Rs 650 crore Article 48.1 cap), and that result was upheld on 28 September 2026. But the draft materially mischaracterises the 28 September event: independent sources (SupremeToday.ai, LiveLawBiz) show the 28 July 2026 order was a single-judge Section 34 ruling by Justice Sachin Datta, and KEPL's challenge to it was a Section 37 appeal heard and dismissed by a Division Bench of Justices Anil Kshetarpal and Shail Jain on 28 September 2026, not a reconsideration/recall request decided by 'the same court'. The neutral citation 2026:DHC:5961 (per Verdictum, discussing 'Court Restraint; Tribunal's Fidelity to Contract') attaches to the single judge's 28 July order, not the Division Bench's 28 September order.",
   "fixes": [
    {
-    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
-    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
+    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
+    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
     "reason": "The 28 September 2026 ruling was a Division Bench dismissing KEPL's Section 37 appeal, not the same court declining to recall its own order."
    },
    {
@@ -4845,7 +4845,7 @@
   "evidence": [
    "https://delhihighcourt.nic.in/app/showFileJudgment/75217112026ARBACOMM772026_195111.pdf"
   ],
-  "note": "Primary court order read directly in this run. Every fact in the draft — case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions — matches the order's text exactly."
+  "note": "Primary court order read directly in this run. Every fact in the draft \u2014 case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions \u2014 matches the order's text exactly."
  },
  {
   "file": "_drafts/daily/news/50-up-rera-two-thirds-consent-building-plan-changes-2026.json",
@@ -5731,5 +5731,103 @@
    "https://egazette.gov.in/WriteReadData/2026/274351.pdf"
   ],
   "note": "Notification No. 28/2026-Customs (ADD) dated 13 Nov 2026, amending Notification No. 18/2026-Customs (ADD) dated 27 July 2026 on Low Ash Metallurgical Coke, and the new IGCR Rules 2022 compliance link for the duty exclusion, are each confirmed by at least two independent sources (TaxGuru, TeamLease RegTech, World Trade Scanner)."
+ },
+ {
+  "file": "_drafts/daily/news/85-bombay-hc-le-shark-apparel-anil-shah-foreign-trademark-goodwill.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.barandbench.com/news/bombay-high-court-recognises-mumbai-traders-rights-over-le-shark-trademark-rejects-uk-companys-claim",
+   "https://www.livelawbiz.com/trademark/foreign-trademark-use-cannot-confer-rights-in-india-without-goodwill-in-indian-market-bombay-high-court-560321",
+   "https://blog.primelegal.in/?p=61403",
+   "https://supremetoday.ai/bombay-high-court-restores-le-shark-trademark-20261128061"
+  ],
+  "note": "Case name, citation (Commercial Appeal (L) No. 40525 of 2025), bench (Dangre and Chavan JJ), 25 Nov 2026 decision date, and the core holding (no evidence of trans-border reputation reaching India before Shah's 1987 application; rectification petition dismissed; registration restored; stay declined) are independently confirmed across Bar and Bench, LiveLaw Biz, Prime Legal and a fourth aggregator. One source frames the appellants as 'Le Shark India and Le Shark Global LLP' alongside Anil Shah, not mentioned in the draft, but this does not touch the central holding. The draft's decision to omit the disputed 'mark on the register for ~38 years' figure, given conflicting source reports, is reconfirmed correct here."
+ },
+ {
+  "file": "_drafts/daily/news/86-delhi-hc-splash-international-liaison-office-not-foreign-company.json",
+  "verdict": "FIX",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelawbiz.com/company-law/high-court/delhi-high-court-foreign-liaison-office-not-foreign-company-companies-act-unless-it-conducts-business-in-india-560802",
+   "https://delhihighcourt.nic.in/app/showFileJudgment/58730112026CW99972023_183711.pdf"
+  ],
+  "note": "Core holding, case number (W.P.(C) 9997/2023), 30 Nov 2026 decision date, Section 2(42) conjunctive-test reasoning, the FC-1 filing point and the WASH in Schools detail are confirmed by both LiveLaw Biz's report and the Delhi High Court's own judgment record. The judge's identity is confirmable and the draft under-states it: both independent sources identify the single judge as Justice Sachin Datta, rather than leaving it as an unnamed 'Single Judge'.",
+  "fixes": [
+   {
+    "find": "\"bench\": \"Single Judge\"",
+    "replace": "\"bench\": \"Single Judge (Justice Sachin Datta)\"",
+    "reason": "The deciding judge is confirmable from the Delhi High Court's own judgment record and LiveLaw Biz's report as Justice Sachin Datta; no need to leave this unnamed."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/news/87-cbdt-notification-157-2026-reit-invit-spv-dividend-tds-exemption.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.angelone.in/news/personal-finance/government-exempts-specified-reit-and-invit-dividend-distributions-from-tds",
+   "https://taxguru.in/income-tax/notification-157-2026-reit-invit-dividend-tds-controls-tax-year-2026-27.html",
+   "https://www.caclubindia.com/notice_circulars/income-tax-notification-no-157-2026-no-tds-on-business-trust-income-from-spv-dividends-where-spv-opted-u-s-200-11747.asp",
+   "https://a2ztaxcorp.net/cbdt-notifies-non-deduction-of-tds-on-dividend-income-distributed-by-business-trusts-to-unit-holders-under-section-3931-of-the-income-tax-act-2025/"
+  ],
+  "note": "Notification number, S.O. 6485(E), 30 Nov 2026 date, the Section 393(1) Table Sl. No. 4(ii) removal, the Section 200 SPV-election condition and the Taxation and Other Laws (Amendment) Act, 2026/Schedule V statutory basis are confirmed across multiple independent outlets, including CA Club India and A2Z Taxcorp, which state the SPV-opted condition directly, confirming the draft's framing over the lone outlier source (noted in the draft itself) suggesting the condition was removed. The scope limits (interest, rental pass-through, capital gains remain taxable) are also independently confirmed."
+ },
+ {
+  "file": "_drafts/daily/news/88-epfo-central-board-trustees-pf-withdrawal-reforms-november-2026.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://labour.gov.in/sites/default/files/pib2178522.pdf",
+   "https://www.deccanherald.com/india/explained-major-overhaul-of-pf-withdrawals-4225245",
+   "https://newskarnataka.com/finance/epfo-approves-90-pf-withdrawal-limit/20112026/",
+   "https://www.moneylife.in/article/epfo-approves-systematic-withdrawal-plan-allowing-retirees-to-draw-pf-savings-in-instalments/82248.html"
+  ],
+  "note": "19 Nov 2026, 240th CBT meeting chaired by Mansukh Mandaviya, the 90% pre-retirement withdrawal ceiling (confirmed by NewsKarnataka as up from 75%, before age 55), the cut in minimum retained balance from 25% to 10%, the final-settlement wait cut from 12 to 2 months, the new Systematic Withdrawal Plan, and the caveat that these are approvals in principle pending formal notification are all independently confirmed, including by the Ministry of Labour's own PIB press release."
+ },
+ {
+  "file": "_drafts/daily/updates/74-delhi-hc-tigerfire-sanawar-never-give-in-injunction-vacated.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.livelawbiz.com/trademark/use-of-schools-registered-motto-as-motivational-slogan-not-trademark-infringement-delhi-high-court-560611",
+   "https://supremetoday.ai/delhi-high-court-vacates-injunction-against-tigerfire-vodka-motto-20261201016",
+   "https://delhihighcourt.nic.in/app/showFileJudgment/JIS23112026SC2462026_150153.pdf"
+  ],
+  "note": "Case caption, CS(COMM) 246/2026, the 23 Nov 2026 vacating order, the slogan-vs-trademark finding (phrase used beside the house mark TIGERFIRE), the school's Class 16/41 registrations not covering alcohol, and the direction to maintain sales accounts and file periodic affidavits are confirmed by LiveLaw Biz and SupremeToday independently, consistent with the draft. The decision was authored by Justice Jyoti Singh (not named in the draft, which has no bench field for this card format); this is additional confirmation, not a contradiction."
+ },
+ {
+  "file": "_drafts/daily/updates/75-gstat-expedia-india-export-of-services-not-intermediary.json",
+  "verdict": "FIX",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelawbiz.com/gstat/services-provided-to-overseas-group-entities-not-intermediary-services-qualify-as-export-557987",
+   "https://www.taxscan.in/gst/indian-subsidiary-and-foreign-parent-are-separate-legal-entities-for-export-of-services-assessment-gstat",
+   "https://www.taxheal.com/and-anil-kumar-gupta-technical-member-6.html"
+  ],
+  "note": "The core holding (Expedia India's support/software services to overseas group companies are exports, not intermediary services; separate legal identity of subsidiary and parent; Principal Bench jurisdiction under Section 109(5) because place of supply was in issue) is confirmed by LiveLaw Biz and Taxscan independently, consistent with the draft. However, the decision date is wrong: the draft used the LiveLaw PDF's upload-path date (10 November 2026) as a proxy and flagged this as uncertain in its own verification_notes, but two independent sources (LiveLaw Biz's report text and a Taxheal copy of the order) both state the order was actually passed on 30 October 2026, with 10 November 2026 only the PDF upload date.",
+  "fixes": [
+   {
+    "find": "\"decision_date\": \"2026-11-10\"",
+    "replace": "\"decision_date\": \"2026-10-30\"",
+    "reason": "LiveLaw Biz's report text and a Taxheal copy of the order both give 30 October 2026 as the order date; 10 November 2026 is only the date the PDF was uploaded to LiveLaw's site."
+   },
+   {
+    "find": "2026 LLBiz GSTAT(DEL) 82, order on or about 10 November 2026",
+    "replace": "2026 LLBiz GSTAT(DEL) 82, order dated 30 October 2026",
+    "reason": "Corrects the order date to match the confirmed decision date."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/updates/76-krera-century-real-estate-resale-value-refund-with-interest.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.livelawbiz.com/rera/higher-flat-value-at-resale-cannot-be-ignored-to-deny-original-buyers-a-refund-with-interest-karnataka-rera-559806",
+   "https://taxguru.in/corporate-law/apartment-resale-not-bar-refund-interest-rera.html",
+   "https://www.legitquest.com/case/shekhar-camarushy-sasikala-camarushy-v-century-real-estate-holdings-private-limited/79CDF4"
+  ],
+  "note": "Parties (Pandey v. Century Real Estate Holdings), the 2013 booking, the resale of the flat under a resale clause, the core holding that resale value (not the original sale price) governs the refund calculation, and joint liability of the developer and subsequent purchaser are confirmed by both LiveLaw Biz and TaxGuru. The two sources do give conflicting net payout figures (one implying a further sum due, the other a near-zero net balance after an earlier partial payment), which the draft correctly identified as irreconcilable from the reporting and handled by omitting any rupee figure; that hedge is reconfirmed as the right call here."
  }
 ]
