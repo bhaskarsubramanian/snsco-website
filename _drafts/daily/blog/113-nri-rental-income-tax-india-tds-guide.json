@@ -1,0 +1,94 @@
+{
+ "slug": "nri-rental-income-tax-india-tds-guide",
+ "seo_title": "NRI Tax on Rental Income in India: TDS Rules",
+ "title": "NRI Tax on Rental Income in India: How Much TDS Your Tenant Must Deduct",
+ "meta_description": "NRI tax on rental income in India: how the rent is taxed, the TDS your tenant deducts under Section 195, and how to get a lower deduction certificate.",
+ "practice_area": "Tax Litigation",
+ "format": "blog guide",
+ "intro": [
+  "Rent earned by an NRI on a flat or house in India is taxed in India as income from house property under the Income-tax Act, 1961, whatever country the owner lives in, and the tenant paying that rent must deduct tax at source on the entire payment under Section 195, because unlike a resident landlord there is no monthly threshold below which an NRI landlord's rent escapes deduction altogether. A tenant who pays rent to an NRI without a Tax Deduction Account Number, or who deducts too little without a certificate from the tax department authorising a lower rate, can be treated as a defaulter and made liable for the shortfall along with interest.",
+  "This guide sets out how the rent itself is taxed, what the tenant must deduct and file, how the NRI landlord can bring that deduction down to the real tax liability instead of the standard rate, and how the net rent can be sent abroad, as the position stands on 5 December 2026. The Income-tax Act, 2025 took effect from 1 April 2026 and is expected to carry these provisions forward under new section numbers and form names; where secondary sources disagree on the new numbering, this guide keeps to the 1961 Act's section references and flags where a fresh check on the income-tax portal is the safer course."
+ ],
+ "sections": [
+  {
+   "heading": "How the rent is taxed before any TDS comes off",
+   "paragraphs": [
+    "Rent received on an Indian property is computed under the head income from house property regardless of who owns it. Municipal taxes actually paid during the year are deducted from the annual rent to arrive at the net annual value, and a flat standard deduction of 30% of that net annual value is then allowed under Section 24(a), without any need to produce receipts for repairs or maintenance. Where the property was bought with a loan, interest paid on that loan is deducted separately under the same section, subject to the usual conditions on a let-out property.",
+    "What remains after these deductions is added to the NRI's other income that is taxable in India and charged at the slab rates applicable to a non-resident for the relevant assessment year, with no special concessional rate reserved for rental income as such. This is the number that actually matters for the landlord's own tax bill. The TDS the tenant deducts, discussed next, is calculated on an entirely different base and routinely comes out well above this real figure, which is the whole reason the lower deduction certificate exists."
+   ]
+  },
+  {
+   "heading": "Why the tenant deducts tax on the whole rent, not the taxable portion",
+   "paragraphs": [
+    "Section 195 requires anyone paying a non-resident an amount chargeable to tax in India to deduct tax at source before handing over the payment, and for rent this means deduction on the gross rent paid each month, not on the net annual value left after the 30% deduction and interest. A resident landlord's tenant only has to deduct tax under Section 194-IB once rent crosses fifty thousand rupees a month, and even then at a modest 2%. None of that threshold or concessional rate applies where the landlord is an NRI. Tax comes off from the first payment, at a base rate of 30% plus surcharge where applicable and a 4% health and education cess, an effective rate well above what the landlord's own computation in the previous section would show as owing.",
+    "This gap between the TDS rate and the landlord's real liability is deliberate, not a drafting oversight. Parliament has structured Section 195 on the assumption that the person paying a non-resident usually has no reliable way to verify that non-resident's actual taxable income, so the law asks for a safe, high deduction up front and leaves the landlord to recover the excess, either through the certificate route described below or by filing a return and claiming a refund."
+   ]
+  },
+  {
+   "heading": "Getting a certificate for a lower or nil deduction",
+   "paragraphs": [
+    "An NRI landlord who expects the standard TDS to exceed the real tax due on the rent can apply to the jurisdictional Assessing Officer, International Taxation, under Section 197 for a certificate authorising the tenant to deduct at a lower rate, or at nil, based on an actual computation of income rather than the gross rent. The application is filed online with the landlord's own estimate of rental income, municipal tax receipts, loan interest figures and any other income that affects the final slab rate, and the officer issues the certificate once satisfied the figures hold up.",
+    "The certificate is usually valid for a financial year, so the application has to be made again each year, and ideally before the first rent payment of that year rather than midway through it, since a certificate obtained later only changes deductions made from that point onward and does nothing for tax already withheld at the full rate. Landlords who let this slip commonly find a large chunk of a year's rent locked up as excess TDS, recoverable only by filing a return and waiting out the assessment cycle for a refund."
+   ]
+  },
+  {
+   "heading": "What the tenant has to register and file",
+   "paragraphs": [
+    "Because Section 195 deduction attracts none of the simplified compliance built into Section 194-IB, the tenant paying an NRI landlord must first obtain a Tax Deduction Account Number, something a tenant paying a resident landlord rarely has to bother with. Tax deducted each month is deposited with the government by the seventh of the following month, and the tenant files a quarterly TDS return, commonly referred to by its older form number, 27Q, reporting every deduction made on payments to non-residents during that quarter. A TDS certificate is then issued to the landlord so the amount withheld can be claimed in the landlord's own return.",
+    "Missing any of this exposes the tenant, not the landlord, to being treated as an assessee in default for the unpaid tax, together with interest for the period of default and a separate penalty that can equal the amount of tax that should have been deducted. Several sources describe the forms and the tenant's deposit account number as being renamed and renumbered under the rules notified for the Income-tax Act, 2025, but they do not agree with each other on the new numbers, so a tenant filing after 1 April 2026 should confirm the current form references on the income-tax portal rather than rely on either the old or a disputed new figure."
+   ]
+  },
+  {
+   "heading": "Filing a return and recovering excess TDS",
+   "paragraphs": [
+    "Where no certificate was obtained in time and the tenant deducted at the standard rate on the full rent, the landlord's only way back to the correct figure is to file an income-tax return for the relevant assessment year, reporting the rental income after the Section 24 deductions and setting off the TDS already deposited under the landlord's Permanent Account Number. If the deposited tax exceeds what is finally payable once the full computation is done, the balance is refunded, but only after the return is processed through the ordinary assessment cycle, which in practice takes months rather than weeks.",
+    "An NRI without an Indian PAN cannot do any of this cleanly, since the tenant's TDS return and the landlord's own return both depend on quoting it correctly, and a mismatch is one of the more common reasons refunds stall. Keeping the lease, the municipal tax receipts and the TDS certificates from each quarter in one place through the year makes the eventual return straightforward rather than a reconstruction exercise once the assessment year is over."
+   ]
+  },
+  {
+   "heading": "Sending the net rent abroad",
+   "paragraphs": [
+    "Rent, once the applicable tax has been accounted for, is current income rather than a capital receipt, and the Reserve Bank of India's rules treat repatriation of current income more liberally than repatriation of sale proceeds from a capital asset. In practice the rent is credited to the landlord's Non-Resident Ordinary account, and the balance can be remitted abroad through an authorised dealer bank once the bank is satisfied the applicable tax has either been deducted at source or otherwise accounted for.",
+    "The bank will typically ask for Form 15CA, a declaration of the remittance and its tax character, and in many cases Form 15CB, a chartered accountant's certificate confirming the tax position, before releasing funds above the amounts the bank's own policy treats as needing no certificate. A separate guide on this site covers the 15CA and 15CB process for an NRI's remittances in more detail, and the certificate rules for a sale of property, which are not the same as the rules for ordinary rent, are covered in the guide on TDS when a buyer purchases property from an NRI."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does my tenant have to deduct tax if my monthly rent is below fifty thousand rupees?",
+   "a": "No. The fifty-thousand-rupee monthly threshold and the lower 2% rate under Section 194-IB apply only where the landlord is a resident. Where the landlord is an NRI, Section 195 applies instead, and tax is deducted on every rupee of rent from the first payment, with no threshold at all."
+  },
+  {
+   "q": "What rate of TDS applies to rent paid to an NRI landlord?",
+   "a": "The base rate is 30% of the gross rent, with surcharge where the tenant's total payments to that landlord cross the applicable slab, plus a 4% health and education cess on the tax and surcharge together, unless the landlord holds a certificate under Section 197 authorising a lower rate."
+  },
+  {
+   "q": "How can I stop my tenant from deducting more tax than I actually owe?",
+   "a": "Apply to the jurisdictional Assessing Officer, International Taxation, under Section 197, with your own computation of the rental income after the standard deduction and loan interest. A certificate authorising a lower or nil rate then lets the tenant deduct closer to your real liability going forward."
+  },
+  {
+   "q": "Does my tenant need a Tax Deduction Account Number just to pay me rent?",
+   "a": "Yes. Deduction under Section 195 is not covered by the simplified process available to a tenant of a resident landlord, so the tenant must obtain a Tax Deduction Account Number, deposit the tax monthly, and file a quarterly TDS return reporting the deduction."
+  },
+  {
+   "q": "What happens if TDS already deducted is more than the tax I actually owe on the rent?",
+   "a": "You recover the excess by filing an income-tax return for that assessment year under your Permanent Account Number, declaring the rental income after the Section 24 deductions and claiming the refund of the excess tax already deposited. The refund follows the ordinary assessment timeline rather than being automatic."
+  }
+ ],
+ "references": [
+  "Income-tax Act, 1961, Section 24(a), standard deduction on income from house property",
+  "Income-tax Act, 1961, Section 195, deduction of tax at source on payments to a non-resident",
+  "Income-tax Act, 1961, Section 194-IB, contrasted threshold and rate applicable to a resident landlord",
+  "Income-tax Act, 1961, Section 197, certificate for deduction of tax at a lower rate or nil rate",
+  "Income-tax Act, 1961, Section 201 and Section 271C, consequences of a default in deduction of tax at source"
+ ],
+ "sources": [
+  "https://cleartax.in/s/nri-owned-rental-property-tds",
+  "https://www.policybazaar.com/income-tax/nri-taxation/nri-owned-rental-property-tds",
+  "https://taxguru.in/income-tax/applicability-tds-rent-payments-residential-commercial-properties.html",
+  "https://housing.com/news/useful-tips-for-tenants-paying-rent-to-nri-landlords",
+  "https://www.aurumproptech.in/pulse/media/renting-from-an-nri-landlord-tds-rules-and-tenant-obligations-2026",
+  "https://www.casahuja.com/2025/06/paying-rent-to-non-resident-legal-guide.html"
+ ],
+ "verification_notes": "AUDIENCE: NRI. TARGET QUERY: nri tax on rental income in india / nri rental income tds / tds on rent paid to nri. DEMAND EVIDENCE: owner-supplied main search phrase in query-queue.json (round 14, 5 Dec 2026 instruction); no independent search-volume tool used, none seen beyond the phrase itself. Checked against origin/main and origin/stage-final search indexes and the existing daily drafts before writing; the closest live pages are the Section 195 property-sale TDS guide and the 15CA/15CB remittance guide, neither of which covers the rent-TDS computation or the Section 24/197 sequence, so this is a distinct angle and both are linked rather than repeated. No threshold for an NRI landlord and the 30% base plus 4% cess rate: confirmed from Cleartax and Policybazaar, which both describe the same mechanics distinctly from the Section 194-IB resident threshold. TAN requirement, monthly deposit and the quarterly return (27Q) obligation on the tenant: confirmed from Housing.com and Taxguru, both describing the same filing sequence. Section 24(a) 30% standard deduction and loan-interest deduction on house property income: standard, uncontested provision, consistent across Cleartax, Policybazaar and Aurum Proptech. Section 197 lower/nil deduction certificate route and its annual, prospective-only effect: confirmed from Cleartax and a CAclubindia-style description reflected in the Aurum Proptech guide, both describing the same Assessing Officer application process. Did not state a specific DTAA-reduced withholding rate for rent, because rent is income from immovable property and treaties generally leave the source state's taxing right on such income unrestricted, unlike royalty or interest articles; one source's claim of a flat 10% DTAA rate for rent was not corroborated by a second source and conflicts with the general treaty position, so it was left out. Did not state the renumbered Income-tax Act 2025 section numbers or the claimed new form numbers for 15CA/15CB/27Q/16A, because secondary sources in this run gave inconsistent new numbers (one set citing Forms 144/145/146/131, others keeping the old names); the guide flags the renumbering without asserting an unconfirmed figure and tells the reader to check the portal. Casahuja's cross-border rental guide was used only to corroborate the general TDS-on-full-rent principle, not for any specific figure."
+}
