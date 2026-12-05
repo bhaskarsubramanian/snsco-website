@@ -54,7 +54,7 @@ PA_PAGE = {'Agricultural Industries': 'agricultural-industries', 'Arbitration & 
 
 NORM = {'Power Energy & Mining': 'Power, Energy & Mining', 'NRI Matters': 'NRI Legal Services', 'NRI Legal Services': 'NRI Legal Services'}
 news_cards = []; blog_cards = []; sm_new = []; made = {'news': 0, 'blog': 0}
-tpl = rd(NEWS_TPL)
+tpl = re.sub(r'\s*<div class="toc" data-rl="1">.*?</div>', '', rd(NEWS_TPL), flags=re.S)
 for f in sorted(glob.glob(DRAFTS + '/news/*.json')):
     if any(f.replace(chr(92), '/').endswith(x) for x in EXCL): SKIPPED.append(('excluded', f)); continue
     if os.path.exists('legal-news/%s.html' % json.load(open(f, encoding='utf-8'))['slug']): SKIPPED.append(('exists', f)); continue
@@ -83,7 +83,7 @@ for f in sorted(glob.glob(DRAFTS + '/news/*.json')):
     news_cards.append((slug, short_court(d['court']), dtxt(d['decision_date']), d['title'], d['card_summary'], d['card_tip'], d['decision_date']))
     sm_new.append(('legal-news', slug, d['decision_date']))
 
-btpl = rd(BLOG_TPL)
+btpl = re.sub(r'\s*<div class="toc" data-rl="1">.*?</div>', '', rd(BLOG_TPL), flags=re.S)
 for f in sorted(glob.glob(DRAFTS + '/blog/*.json')):
     if any(f.replace(chr(92), '/').endswith(x) for x in EXCL): SKIPPED.append(('excluded', f)); continue
     if os.path.exists('blog/%s.html' % json.load(open(f, encoding='utf-8'))['slug']): SKIPPED.append(('exists', f)); continue

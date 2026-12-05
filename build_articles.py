@@ -16,7 +16,7 @@ PA_PAGE = {'Agricultural Industries': 'agricultural-industries', 'Arbitration & 
  'Employment & Labour': 'employment-labour', 'Family Law': 'family-law', 'Food Safety & FSSAI': 'food-safety-fssai', 'IBC & Insolvency': 'ibc-insolvency',
  'Infrastructure & PPP': 'infrastructure-ppp', 'Intellectual Property': 'intellectual-property', 'Power, Energy & Mining': 'power-energy-mining',
  'Property & Civil Litigation': 'property-civil-litigation', 'Real Estate & RERA': 'real-estate-rera', 'Tax Litigation': 'tax-litigation'}
-btpl = rd(BLOG_TPL)
+btpl = re.sub(r'\s*<div class="toc" data-rl="1">.*?</div>', '', rd(BLOG_TPL), flags=re.S)
 made = []
 files = [f for f in sorted(glob.glob(DRAFTS + '/*.json')) if not any(x in f for x in EXCL)]
 for f in files:
