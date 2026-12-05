@@ -1339,7 +1339,7 @@
   "note": "Core holding (2026 INSC 464, 8 May 2026, Datta & Sharma JJ, Railways is a consumer not a deemed distribution licensee, twin test of operating a distribution system AND supplying third-party consumers) confirmed. But the guide's specific 'roughly Rs 1,600 crore' outstanding-dues figure, stated as the amount flowing from this West Bengal case, is not supported: the only source giving that figure attributes it to dues owed to Bihar discoms NBPDCL/SBPDCL, a different dispute, and a separate enforcement order (MERC) fixed a different figure (Rs 3,351 crore) for Maharashtra's MSEDCL. The amount in this case was left to be computed, not fixed by the Court, so citing a specific aggregate figure for this judgment is unsupported.",
   "fixes": [
    {
-    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly ₹1,600 crore. The case is reported as 2026 INSC 464.",
+    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly \u20b91,600 crore. The case is reported as 2026 INSC 464.",
     "replace": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, with Railways given a reasonable opportunity to respond to that computation before payment falls due. The case is reported as 2026 INSC 464.",
     "reason": "The specific 'roughly Rs 1,600 crore' figure could not be confirmed as belonging to this case; the only source found for that figure attributes it to a different Railways surcharge dispute involving Bihar discoms, and the Court itself left the amount to be computed rather than fixing a sum."
    }
@@ -4485,5 +4485,64 @@
    "https://supremetoday.ai/gst-formula-optional-solar-contracts-20261117049"
   ],
   "note": "Case (Sterling and Wilson Pvt. Ltd. v. Union of India, 2026 INSC 1222), 16 Nov 2026 decision date, Circular 163/19/2021-GST read as permissive, Notification 24/2018-Central Tax (Rate) applying prospectively from 1 Jan 2019, the roughly Rs 53.35 crore demand being quashed, and the Section 74 extended-limitation finding are each confirmed by at least two independent sources."
+ },
+ {
+  "file": "_drafts/daily/blog/113-nri-rental-income-tax-india-tds-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 9,
+  "evidence": [
+   "https://cleartax.in/s/nri-owned-rental-property-tds",
+   "https://housing.com/news/useful-tips-for-tenants-paying-rent-to-nri-landlords",
+   "https://www.caclubindia.com/articles/differentiating-tds-on-rent-section-194ib-vs-195-of-it-act-1961-51554.asp",
+   "https://www.policybazaar.com/income-tax/nri-taxation/nri-owned-rental-property-tds"
+  ],
+  "note": "The no-threshold Section 195 rule for NRI landlords (contrasted with the Rs 50,000/month, 2% Section 194-IB rule for resident landlords), the 30% base TDS rate plus surcharge and 4% cess, the Section 24(a) 30% standard deduction and loan-interest deduction, the Section 197 lower/nil-deduction certificate route (prospective only, annual), the tenant's TAN and Form 27Q quarterly filing obligation, and the return-and-refund route for excess TDS are each independently confirmed by at least two sources (Cleartax, Housing.com, CA Club India, Policybazaar). No change to any of these mechanics was found for FY 2026-27 or under the Income-tax Act, 2025, consistent with the draft's own hedge on renumbered sections/forms."
+ },
+ {
+  "file": "_drafts/daily/blog/114-foreign-assets-disclosure-scheme-2026-nri-returning-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 8,
+  "evidence": [
+   "https://www.taxscan.in/top-stories/cbdt-notifies-foreign-assets-of-small-taxpayers-disclosure-scheme-rules-2026-1450106",
+   "https://www.ey.com/en_in/technical/alerts-hub/2026/08/foreign-assets-disclosure-scheme-operationalized",
+   "https://a2ztaxcorp.net/cbdt-notifies-foreign-assets-of-small-taxpayers-disclosure-scheme-rules-2026-one-time-window-for-eligible-taxpayers-to-regularise-specified-foreign-assets-and-income-with-detailed-faqs/",
+   "https://taxupdate.in/income-tax/853/fast-ds-2026-foreign-assets-small-taxpayers-disclosure-scheme-cbdt-notification-114-2026-form-1/"
+  ],
+  "note": "CBDT Notification No. 114/2026 dated 14 August 2026, the scheme taking effect 16 August 2026, the 31 March 2026 valuation date, the 31 December 2026 last filing date (not extended as of this run), and the Form 1 through Form 4 filing sequence are all independently confirmed across Taxscan, EY, A2Z Taxcorp and TaxUpdate. The draft's deliberate omission of a specific Finance Act 2026 section range is reconfirmed as the right call: this run found yet a third conflicting range (sections 130-144, per one source), on top of the two the draft already flagged, so no section range can be safely stated."
+ },
+ {
+  "file": "_drafts/daily/blog/115-oci-card-holder-rights-india-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 8,
+  "evidence": [
+   "https://www.businesstoday.in/personal-finance/news/story/can-oci-cardholders-apply-for-aadhaar-cards-in-india-eligibility-rules-key-conditions-explained-524420-2026-04-07",
+   "https://www.nobroker.in/nri/guides/aadhaar-card-for-oci-holders/",
+   "https://ssrana.in/articles/rights-overseas-citizens-india-oci/"
+  ],
+  "note": "The MHA notification of 4 March 2021 under Section 7B consolidating OCI rights, the lifelong multiple-entry visa and foreigners'-registration exemption, the special-permission list (research, missionary/Tabligh work, journalism, mountaineering, protected areas), the 182-day pre-application residence condition for Aadhaar, the bar on voting/government posts, and the agricultural-land purchase exclusion (with inheritance/gift as exceptions) are each independently confirmed by at least two sources."
+ },
+ {
+  "file": "_drafts/daily/blog/116-foreign-company-tax-rate-india-2026-27-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 9,
+  "evidence": [
+   "https://orbitax.com/news/country/article/India-Enacts-Finance-Act-2026--61610",
+   "https://taxsummaries.pwc.com/India/Corporate/Taxes-on-corporate-income",
+   "https://www.outlookbusiness.com/corporate/what-the-end-of-mat-credit-means-for-india-incs-balance-sheets",
+   "https://navimumbai.icai.org/detail/55703.aspx"
+  ],
+  "note": "The 35% base rate, surcharge tiers (nil/2%/5%), 4% cess, SEP thresholds (Rs 2 crore in transactions or 3 lakh users, carried forward under Section 9(9) of the Income-tax Act, 2025), Section 115A rates for royalty/FTS (20%) and dividend (20%, 10% for IFSC units), and the Section 90(2) treaty-override mechanism are all independently confirmed and correct. However, the Minimum Alternate Tax rate is wrong: Finance Act, 2026 cut MAT from 15% to 14% of book profit effective FY 2026-27/AY 2026-27, confirmed independently by Orbitax, PwC Tax Summaries, an ICAI copy of the enacted Section 206 text, TaxGuru and Outlook Business (which states the 14% rate applies to both domestic and foreign companies). The draft still states the old 15% figure in two reader-facing places.",
+  "fixes": [
+   {
+    "find": "Minimum Alternate Tax, charged at 15% of book profit where that figure would otherwise exceed the tax computed in the ordinary way",
+    "replace": "Minimum Alternate Tax, charged at 14% of book profit where that figure would otherwise exceed the tax computed in the ordinary way",
+    "reason": "Finance Act, 2026 reduced the MAT rate from 15% to 14% of book profit, effective FY 2026-27, for domestic and foreign companies alike."
+   },
+   {
+    "find": "It applies at 15% of book profit only where the foreign company has a qualifying taxable presence",
+    "replace": "It applies at 14% of book profit only where the foreign company has a qualifying taxable presence",
+    "reason": "Matches the corrected MAT rate; the FAQ answer should not repeat the superseded 15% figure."
+   }
+  ]
  }
 ]
