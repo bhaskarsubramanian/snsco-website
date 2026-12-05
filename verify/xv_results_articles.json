@@ -3119,5 +3119,24 @@
     "reason": "Matches the corrected, currently-in-force Section 50AA test."
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/161-direct-tax-vivad-se-vishwas-scheme-2024-article.json",
+  "verdict": "FIX",
+  "claims_checked": 12,
+  "evidence": [
+   "https://www.ey.com/en_in/technical/alerts-hub/2024/07/key-highlights-of-vivad-se-vishwas-scheme-2024",
+   "https://ey.com/content/dam/ey-unified-site/ey-com/en-in/alerts-hub/2025/01/scope-of-direct-tax-vivad-se-vishwas-scheme-2024-expanded.pdf",
+   "https://taxguru.in/income-tax/pending-interest-writ-eligible-vivad-se-vishwas-scheme-2024-hc.html",
+   "https://www.businesstoday.in/amp/union-budget/story/tax-relief-govt-tweaks-rules-under-direct-tax-vivad-se-vishwas-scheme-to-settle-these-tax-disputes-check-details-461938-2025-01-24"
+  ],
+  "note": "The core framework (Chapter IV, Sections 88-99 of Finance (No.2) Act 2024, 22 July 2024 specified date, blanket search-case exclusion unlike 2020's Rs 5 crore carve-out, old/new appellant rate structure, deadline extensions to 31 Jan/30 Apr 2025) and the Subhash Chander Mittal case (interest liability, pending writ, VsV eligibility, 2013 order quashing an earlier interest determination) are all independently confirmed. However, the article's eligibility discussion omits a January 2025 expansion of scope (reported by EY and Business Today): the scheme was widened to also cover a taxpayer who had not yet filed an appeal against a pre-22-July-2024 order but whose appeal-filing deadline had not expired by that date, with such later-filed appeals deemed pending from 22 July 2024 -- a materially relevant eligibility pathway for an article centered on 'who qualified, who didn't' that the draft does not mention.",
+  "fixes": [
+   {
+    "find": "That answer mattered once Designated Authorities began rejecting declarations on the footing that the underlying proceeding had since been decided.",
+    "replace": "That answer mattered once Designated Authorities began rejecting declarations on the footing that the underlying proceeding had since been decided. Separately, in January 2025 the government expanded the scheme's scope to cover a taxpayer who had not yet filed an appeal against an order passed on or before 22 July 2024 but whose time to file that appeal had not expired on that date and who filed it afterwards; such an appeal is deemed pending from 22 July 2024 for eligibility purposes, widening the pool of eligible declarants beyond those who already had a pending appeal, writ or revision application on the specified date itself.",
+    "reason": "The article's central eligibility discussion omits a real, reported January 2025 expansion of scope covering appeals filed after the specified date for orders within the still-open appeal window."
+   }
+  ]
  }
 ]
