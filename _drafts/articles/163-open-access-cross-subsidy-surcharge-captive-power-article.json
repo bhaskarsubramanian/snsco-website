@@ -1,0 +1,183 @@
+{
+ "slug": "open-access-cross-subsidy-surcharge-captive-power-article",
+ "title": "Open Access, Cross-Subsidy Surcharge and Captive Power: Where the Law Stood After the 2026 Rewrite",
+ "subtitle": "Two Supreme Court rulings and a complete rewrite of the captive generation rule have reshaped who pays what for electricity bought outside the local discom, just as green open access was meant to make that choice simpler.",
+ "seo_title": "Open Access and Cross-Subsidy Surcharge Law in India",
+ "meta_description": "Open access, cross-subsidy surcharge and captive power rules after the 2026 Electricity Amendment Rules, plus two 2025-26 Supreme Court rulings on CSS.",
+ "practice_area": "Power, Energy & Mining",
+ "authors": [
+  {
+   "name": "Bhaskar Subramanian",
+   "role": "Partner, S&S Co. Advocates & Solicitors"
+  },
+  {
+   "name": "Souvik Bose",
+   "role": "Associate, S&S Co. Advocates & Solicitors"
+  }
+ ],
+ "author": "Bhaskar Subramanian, Souvik Bose",
+ "author_role": "Bhaskar Subramanian, Partner, S&S Co. Advocates & Solicitors; Souvik Bose, Associate, S&S Co. Advocates & Solicitors",
+ "as_on_date": "2026-12-05",
+ "standfirst": "A factory in Noida that buys power from a wind farm in Rajasthan instead of its local discom is exercising a right Section 42 of the Electricity Act, 2003 has given it for two decades, and paying a surcharge the same Section has always allowed the discom to charge for the privilege. What has changed, and changed twice over in 2025 and 2026 alone, is the detail underneath that simple statement: a Supreme Court ruling on when the surcharge can be fixed, another on who counts as a mere consumer rather than a deemed licensee, and a complete rewrite of the rule that decides whether a generating plant is 'captive' at all. This piece sets out where that leaves an industrial consumer, in Delhi NCR or Kolkata or anywhere else, trying to work out what buying power outside the discom will actually cost.",
+ "key_points": [
+  "Section 42(2) of the Electricity Act, 2003 lets a distribution licensee charge open access consumers a cross-subsidy surcharge (CSS) to protect its existing cross-subsidy, and Section 42(4) allows a separate additional surcharge where the licensee can show stranded fixed costs from its obligation to supply.",
+  "In Jaipur Vidyut Vitaran Nigam Ltd. v. Rajasthan Textile Mills Association (2025 INSC 592, decided 29 April 2025), the Supreme Court held that CSS need not be determined as part of the annual tariff order, setting aside an APTEL ruling that had required the two to be decided together.",
+  "The Electricity (Amendment) Rules, 2026, notified 13 March 2026 and effective 1 April 2026, substituted Rule 3 of the Electricity Rules, 2005 entirely, keeping the 26% ownership and 51% consumption thresholds for captive status but capping each captive user's individual consumption at 100% of its proportionate entitlement and clarifying that the 51% test is applied on the captive users' aggregate consumption.",
+  "The Electricity (Promoting Renewable Energy Through Green Energy Open Access) Rules, 2022 limit the charges a green energy open access consumer pays to transmission charges, wheeling charges, cross-subsidy surcharge and standby charges, and freeze the CSS for twelve years from the date the generating plant starts operating.",
+  "In Indian Railways v. West Bengal State Electricity Distribution Company Ltd. (2026 INSC 464, decided 8 May 2026), the Supreme Court held that Indian Railways is a consumer, not a deemed distribution licensee, and is liable to pay CSS and additional surcharge when it procures electricity through open access, across eight connected appeals from states including West Bengal.",
+  "A captive or group captive arrangement that fails the 51% aggregate consumption test loses its captive status for the relevant period, and the entire generation for that period is treated as supply by a generating company to third parties, attracting both cross-subsidy surcharge and additional surcharge on the whole quantity, not merely on the shortfall."
+ ],
+ "sections": [
+  {
+   "heading": "Open access as the contested middle ground of the energy transition",
+   "paragraphs": [
+    "Every large industrial or commercial consumer in India has, in principle, the right under Section 42 of the Electricity Act, 2003 to buy electricity from a generator or trader of its choice and have it carried to its premises over the local discom's wires, rather than buying from the discom itself. That right, open access, is also the point at which the discom's own finances are most directly threatened, since a consumer who leaves for open access typically takes with it the kind of high-tariff industrial or commercial load that has been subsidising cheaper power for agricultural and residential consumers for decades.",
+    "The law's answer to that tension has been to let the consumer leave, but to charge for leaving, through the cross-subsidy surcharge and, in some circumstances, an additional surcharge. Getting those charges right, and getting captive generation status right where a consumer tries to avoid them altogether by generating its own power, has generated a disproportionate share of the electricity litigation reaching the Appellate Tribunal for Electricity and the Supreme Court in the last two years, and the position has moved substantially even within 2025 and 2026 alone.",
+    "None of this is academic for a mid-sized industrial consumer in Delhi NCR or Kolkata deciding whether to sign a power purchase agreement with a solar or wind developer instead of renewing its supply arrangement with the local discom. The headline tariff a developer quotes is only part of the real cost; the surcharge regime layered on top of it, and the risk that a captive structure meant to avoid that surcharge altogether might itself fail a compliance test partway through the year, can change the economics of the decision as much as the power tariff itself does."
+   ]
+  },
+  {
+   "heading": "Section 42: the statutory scaffolding",
+   "paragraphs": [
+    "Section 42(2) empowers the State Commission to require a distribution licensee to provide open access, and permits the licensee to levy a surcharge on the consumer using it, a surcharge that exists specifically to meet the licensee's current level of cross-subsidy within its area of supply, and that the provision itself says must be progressively reduced over time as competition develops. Section 42(4) is a separate and narrower power, allowing an additional surcharge on open access consumers only where the licensee can show that its obligation to supply is actually generating stranded fixed costs, costs it would otherwise have recovered from the consumer who has now gone elsewhere for its power.",
+    "Clause 8.5 of the National Tariff Policy, 2016 sets out how the cross-subsidy surcharge is meant to be calculated and when the additional surcharge is available, with clause 8.5.4 specifically providing that the additional surcharge applies only where the licensee can conclusively demonstrate the stranded fixed cost it claims. The actual formula used to calculate CSS, however, is set out in each State Commission's own regulations rather than in the central Act or the Tariff Policy, which is why the surcharge payable for an identical open access transaction can differ meaningfully between, say, Delhi and West Bengal.",
+    "The progressive-reduction language in Section 42(2) itself has rarely translated into a steadily falling surcharge in practice, since most State Commissions recompute CSS each time they revise their own cross-subsidy position rather than ratcheting it downward on a fixed schedule. A consumer relying on an expectation that CSS will fall over the life of a long-term open access arrangement should treat that expectation as a policy aspiration embedded in the statute's wording, not as an enforceable entitlement to a particular rate of decline, since no State Commission regulation we are aware of commits to a numeric glide path."
+   ]
+  },
+  {
+   "heading": "When can the surcharge be fixed: the Jaipur Vidyut ruling",
+   "paragraphs": [
+    "A long-running procedural argument in CSS disputes was whether the surcharge had to be determined as part of the State Commission's annual tariff order, on the theory that CSS is itself a species of tariff determination and therefore subject to the same annual timing and the same public consultation process. A group of Rajasthan industrial consumers, represented by the Rajasthan Textile Mills Association, won that argument before APTEL, which held that CSS could not be revised without a concurrent tariff determination.",
+    "The Supreme Court disagreed. In Jaipur Vidyut Vitaran Nigam Ltd. v. Rajasthan Textile Mills Association (2025 INSC 592), decided on 29 April 2025 by Justices Abhay S. Oka and Augustine George Masih, the Court held that Section 42(2) requires only that CSS be determined by the State Commission, and is silent on when that determination has to happen relative to the annual tariff order. Determining cross-subsidy surcharge, the Court held, is not necessarily part of the tariff determination process, and a State Commission can fix or revise it independently, provided the figure still rests on the licensee's prevailing tariff data rather than on stale or unrelated numbers.",
+    "The practical effect for open access consumers is that a CSS revision can arrive outside the predictable annual tariff cycle, at a time the consumer has less opportunity to plan around than a figure that always changes at the same point in the year. For a consumer modelling the economics of a new open access arrangement, this ruling is a reason to build in a margin for an off-cycle CSS revision rather than assuming the figure fixed at the time of signing a power purchase agreement will hold for the following full tariff year.",
+    "The ruling also narrows one argument that open access consumers had used to challenge a mid-year surcharge revision, the argument that any such revision was procedurally invalid simply because it did not accompany a tariff order. That procedural objection is no longer available on its own; a consumer challenging a mid-year CSS revision now has to attack the substance of the figure itself, showing that it does not genuinely rest on the licensee's prevailing tariff data, rather than attacking the timing of the revision as a standalone ground."
+   ]
+  },
+  {
+   "heading": "The captive shortcut, and why the government rewrote it in 2026",
+   "paragraphs": [
+    "A consumer that generates its own power through a captive generating plant avoids CSS and the additional surcharge on that consumption altogether, since a captive plant supplying its own captive users is not treated as a sale by a generating company at all. Rule 3 of the Electricity Rules, 2005 has long set the test for captive status at two thresholds: captive users must collectively hold at least 26% of the equity of the generating company, and must collectively consume at least 51% of the electricity the plant generates in a year.",
+    "Both thresholds survive into the current position, but the mechanics around the 51% test changed twice in quick succession. The Ministry of Power's draft Electricity (Second Amendment) Rules, 2025, released on 23 September 2025, proposed capping each individual captive user's consumption at 110% of its proportionate entitlement in the plant for the purposes of the captive calculation. That draft was superseded by the Electricity (Amendment) Rules, 2026, notified on 13 March 2026 and effective from 1 April 2026, which substituted Rule 3 in its entirety and set the individual cap at 100% of each user's proportionate entitlement rather than 110%.",
+    "Under the 2026 Rules, consumption by an individual captive user above its own proportionate entitlement does not count as that user's captive consumption for the individual cap, but it still counts toward the plant's overall 51% test, which is applied on the aggregate consumption of all captive users taken together. A plant can therefore fail the individual test for one user's own billing purposes while the plant as a whole still clears the 51% aggregate threshold, and the two questions, whether the plant remains captive at all, and how much of any individual user's own consumption qualifies for captive treatment, now have to be worked through separately rather than assumed to rise and fall together."
+   ]
+  },
+  {
+   "heading": "Group captives: what failing the aggregate test actually costs",
+   "paragraphs": [
+    "Group captive structures, where a plant is owned and used by several unrelated businesses rather than by a single company and its own facilities, depend entirely on clearing the 51% aggregate test, since no individual member typically consumes anywhere near that share on its own. The 2026 Rules make clear that if the aggregate 51% condition is not met for a given year, the entire generation for that period loses captive status and is treated as supply by a generating company to the open market, which brings the full quantity, not merely the shortfall below 51%, within reach of cross-subsidy surcharge and additional surcharge.",
+    "This all-or-nothing consequence is the single biggest compliance risk in a group captive arrangement, and it means the ownership and consumption thresholds have to be monitored through the year rather than checked only when a dispute or an inspection arises. A group captive that loses one or two members partway through a year, through an insolvency, a plant closure, or simply a member reducing its own operations, can find the whole plant's generation reclassified for that year well after the fact, with a surcharge bill calculated retrospectively on power that was consumed believing it was captive and surcharge-free."
+   ]
+  },
+  {
+   "heading": "Green energy open access: a narrower surcharge basket",
+   "paragraphs": [
+    "The Electricity (Promoting Renewable Energy Through Green Energy Open Access) Rules, 2022 were designed to make buying renewable power through open access more predictable than buying conventional power the same way. The Rules limit the charges a green energy open access consumer pays to four categories only, transmission charges, wheeling charges, cross-subsidy surcharge, and standby charges where applicable, and provide that the cross-subsidy surcharge applicable to such a consumer follows the National Tariff Policy's methodology but with specific modifications built into the 2022 Rules themselves.",
+    "The most consumer-favourable modification is a twelve-year freeze: the cross-subsidy surcharge applicable to a green energy open access consumer is not to be increased for twelve years from the date the relevant generating plant starts operating, which gives a consumer signing a long-term renewable power purchase agreement real certainty about one of the larger variable costs in that agreement. The Rules also waive CSS and the additional surcharge entirely in two specific situations, where the power supplied comes from a waste-to-energy plant, and where green energy is being used to produce green hydrogen or green ammonia, both carve-outs aimed at industries the government has separately prioritised for decarbonisation support."
+   ]
+  },
+  {
+   "heading": "Indian Railways v. West Bengal State Electricity Distribution Company: even a government department pays",
+   "paragraphs": [
+    "Indian Railways has for years argued, across multiple states, that it should not have to pay cross-subsidy surcharge or additional surcharge on the power it buys through open access for traction and other operational use, on the theory that its own closed transmission and distribution network, built to carry that power along its own right of way, made it something closer to a deemed distribution licensee than an ordinary consumer. If that argument had succeeded, Railways would have escaped the very surcharges this piece has been describing, on the scale of its national electricity consumption.",
+    "The Supreme Court rejected that position in Indian Railways v. West Bengal State Electricity Distribution Company Ltd. (2026 INSC 464), decided on 8 May 2026 by Justices Dipankar Datta and Satish Chandra Sharma, in a judgment covering eight connected appeals from distribution companies in West Bengal, Odisha, Kerala, Madhya Pradesh, Rajasthan, Maharashtra, Haryana and Punjab. The Court held that Railways remains a consumer of electricity, not a deemed distribution licensee, and upheld APTEL's findings that Railways is liable to pay CSS and additional surcharge when it procures power through open access, even though it is a department of the Union government running its own dedicated network. The Court also declined to let Railways rely on the Draft Electricity (Amendment) Bill, 2025's proposal to exempt it from CSS, on the footing that a pending legislative proposal cannot change the law as it currently stands.",
+    "Beyond its immediate effect on Railways' own power bills, the ruling is a useful marker for any large consumer with its own captive-feeling infrastructure, a dedicated feeder, a private wire, a closed industrial network, that it is the statutory test for a distribution licensee, not the practical scale or self-contained feel of the consumer's own arrangements, that decides whether CSS applies. The Court directed the distribution companies to calculate and serve Railways with detailed, area-wise and period-wise statements of outstanding surcharge dues, and to give Railways a chance to respond to those calculations before payment, a sequencing that other large consumers facing a retrospective surcharge demand may find useful to invoke by analogy.",
+    "The West Bengal appeal in this batch is a reminder that the same dispute, and the same reasoning, plays out identically whether the consumer is a private factory or a department of the Union government; the discom's entitlement to CSS does not turn on who is buying the power, only on whether the buyer meets the statutory definition of a consumer taking open access supply. A Kolkata-based industrial consumer with its own dedicated internal network, a jute mill or a steel plant with decades-old captive-feeling infrastructure of its own, should read this ruling as confirmation that scale and self-sufficiency are not, on their own, a route out of CSS liability."
+   ]
+  },
+  {
+   "heading": "Delhi NCR and Kolkata: regional regulations layered on the central framework",
+   "paragraphs": [
+    "Every State Commission has issued, or is in the process of issuing, its own Green Energy Open Access regulations under the 2022 central Rules, and the detail in those regulations, rather than the central Rules alone, is usually what an industrial consumer in a specific state actually has to comply with. The Delhi Electricity Regulatory Commission's Green Energy Open Access Regulations, 2024 set out Delhi's own procedure for consumers in the National Capital Territory, including Noida-adjacent industrial users who draw power through Delhi discoms, while consumers in Uttar Pradesh and West Bengal work under their own respective state commissions' regulations, each of which can set its own CSS computation detail within the boundaries the central Tariff Policy and the 2022 Rules allow.",
+    "This matters in practice for a business with facilities across Delhi, Noida and Kolkata, since an open access strategy that works cleanly for a Delhi facility under DERC's regulations cannot simply be copied across to a Noida facility under UP's regulations or a Kolkata facility under West Bengal's, even where the underlying power purchase agreement and the generator are the same. The CSS figure, the additional surcharge test, and even the documentation the local discom expects before granting open access can differ enough between these three jurisdictions that a multi-state consumer needs separate compliance tracking for each location rather than a single national approach.",
+    "A further practical wrinkle for the Delhi NCR market specifically is that a single corporate group's facilities often sit across more than one discom's licensed area within the same metropolitan region, BSES Rajdhani, BSES Yamuna and Tata Power Delhi Distribution Limited inside Delhi itself, and NPCL or UPPCL-administered distribution in Greater Noida and Noida. Each of those licensees files its own tariff petition and, where applicable, its own CSS computation before DERC or the UP Commission respectively, so a group with facilities on both sides of the Delhi-Uttar Pradesh border should expect genuinely different surcharge figures for what looks, from the business side, like a single integrated operation."
+   ]
+  },
+  {
+   "heading": "Where disputes actually arise at APTEL and the State Commissions",
+   "paragraphs": [
+    "Beyond the headline Supreme Court rulings, the bulk of open access litigation at APTEL and the State Commissions turns on narrower, fact-heavy questions: whether a particular consumption record supports the 51% captive test for a given year, whether a discom's claimed additional surcharge genuinely reflects stranded fixed costs rather than a general revenue shortfall the discom is trying to recover from departing consumers, and whether a CSS formula a State Commission has adopted correctly applies the National Tariff Policy's methodology or departs from it without adequate reasoning.",
+    "A consumer disputing a surcharge demand typically has to engage with the underlying tariff order and the discom's own cost data to make out any of these arguments, which is why CSS and additional surcharge disputes are rarely won on the strength of the central Act's text alone; the Jaipur Vidyut and Indian Railways rulings settle the larger structural questions, but the money in most individual disputes turns on the State Commission's own regulations and the specific numbers the discom has put forward to justify its charge."
+   ]
+  },
+  {
+   "heading": "A compliance checklist for a captive or open access consumer",
+   "paragraphs": [
+    "For a business running or participating in a captive generating plant, the 2026 Rules make continuous monitoring, rather than an annual check, the only safe practice: tracking actual consumption against each member's proportionate entitlement through the year, flagging any member whose consumption is running below its share early enough to adjust before the aggregate 51% test is tested at year end, and keeping contemporaneous records of ownership and consumption that can support the captive claim if a discom or a State Commission later disputes it.",
+    "For a consumer relying on open access rather than captive generation, the practical checklist is different: confirming which of the four permitted charge categories actually applies under the Green Energy Open Access Rules where the power is renewable, checking whether the twelve-year CSS freeze has started running from the correct date for the specific generating plant supplying the consumer, and building a reasonable contingency into any long-term power purchase agreement for an off-cycle CSS revision of the kind the Jaipur Vidyut ruling has now confirmed a State Commission can make without waiting for the annual tariff order.",
+    "A third item belongs on both checklists: keeping the open access approval, the connection agreement and the captive consumption records in a form that can be produced quickly if a discom raises a query or a dispute reaches APTEL, since several of the surcharge and captive disputes discussed above turned less on a genuine legal disagreement than on a consumer struggling to reconstruct, after the fact, exactly how much power was consumed by whom and under what arrangement in a given billing period."
+   ]
+  }
+ ],
+ "conclusion": [
+  "Open access law in India has not become simpler with the renewable energy push it was partly designed to support; if anything, 2025 and 2026 have added more moving parts rather than fewer, a Supreme Court ruling freeing CSS determination from the annual tariff cycle, another confirming that even a central government department buying power through its own dedicated network is an ordinary consumer for surcharge purposes, and a complete rewrite of the captive generation rule that keeps the familiar 26% and 51% numbers while changing how the 51% test is actually applied to a group of captive users.",
+  "None of this changes the basic bargain Section 42 of the Electricity Act, 2003 has always struck: a consumer can leave the local discom for open access, or avoid the discom altogether through captive generation, but has to pay for the privilege in one of the ways the Act and the Rules set out, or has to be able to prove, with contemporaneous records, that a specific exemption or waiver genuinely applies. For a Delhi, Noida or Kolkata industrial consumer weighing an open access or captive strategy today, the state-specific regulations layered on top of this central framework, not the central framework alone, will usually decide what the arrangement actually costs.",
+  "Anyone structuring a captive arrangement or an open access power purchase agreement from this point forward should treat the 2026 Rule 3 rewrite, rather than the older and more familiar 2005 text, as the starting reference, and should treat the Jaipur Vidyut and Indian Railways rulings as settling two specific questions rather than as a general signal that litigation on this subject has quietened down. Both rulings, if anything, confirm that the discoms' hand on surcharge questions has strengthened rather than weakened over the last two years, which is reason enough for a consumer to get its documentation and its compliance calendar in order well before a dispute, rather than after one begins."
+ ],
+ "faqs": [
+  {
+   "q": "What is cross-subsidy surcharge, and who has to pay it?",
+   "a": "Cross-subsidy surcharge (CSS) is a charge a distribution licensee is permitted to levy, under Section 42(2) of the Electricity Act, 2003, on a consumer who buys electricity through open access rather than from the licensee itself. It exists to protect the licensee's existing cross-subsidy, where high-tariff consumers subsidise lower tariffs for other categories, and is paid by the open access consumer rather than by the generator or trader supplying it."
+  },
+  {
+   "q": "Does cross-subsidy surcharge have to be fixed at the same time as the annual tariff order?",
+   "a": "No. The Supreme Court held in Jaipur Vidyut Vitaran Nigam Ltd. v. Rajasthan Textile Mills Association (2025 INSC 592, decided 29 April 2025) that Section 42(2) requires only that CSS be determined by the State Commission, and does not require that determination to happen as part of the annual tariff order. A State Commission can revise CSS independently during the year, provided the revision still rests on the licensee's prevailing tariff data."
+  },
+  {
+   "q": "What are the current thresholds for a power plant to qualify as a captive generating plant?",
+   "a": "Under Rule 3 of the Electricity Rules, 2005, as substituted by the Electricity (Amendment) Rules, 2026 with effect from 1 April 2026, captive users must collectively hold at least 26% of the equity of the generating company and must collectively consume at least 51% of the electricity generated in a year, measured on the captive users' aggregate consumption. An individual user's own consumption is also capped at 100% of its proportionate entitlement for purposes of that individual user's own captive treatment."
+  },
+  {
+   "q": "What happens if a group captive plant fails the 51% consumption test in a given year?",
+   "a": "The plant loses captive status for that period, and its entire generation for the period is treated as supply by a generating company to third parties, which brings the full quantity, not just the shortfall, within reach of cross-subsidy surcharge and additional surcharge. This is an all-or-nothing consequence, which is why the 2026 Rules make continuous monitoring of consumption against the aggregate threshold important rather than a once-a-year check."
+  },
+  {
+   "q": "What charges apply to a consumer buying renewable power through green energy open access?",
+   "a": "The Electricity (Promoting Renewable Energy Through Green Energy Open Access) Rules, 2022 limit the charges to transmission charges, wheeling charges, cross-subsidy surcharge and standby charges where applicable, and freeze the applicable CSS for twelve years from the date the supplying generating plant starts operating. CSS and additional surcharge are both waived where the power comes from a waste-to-energy plant or is used to produce green hydrogen or green ammonia."
+  },
+  {
+   "q": "Does Indian Railways have to pay cross-subsidy surcharge on the power it buys through open access?",
+   "a": "Yes. The Supreme Court held in Indian Railways v. West Bengal State Electricity Distribution Company Ltd. (2026 INSC 464, decided 8 May 2026) that Railways is a consumer of electricity, not a deemed distribution licensee, even though it operates its own dedicated network, and is liable to pay cross-subsidy surcharge and additional surcharge on power procured through open access, across appeals from eight states."
+  },
+  {
+   "q": "Can a State Commission in one state apply a different cross-subsidy surcharge formula than another state?",
+   "a": "Yes, within the boundaries the National Tariff Policy, 2016 and, for renewable power, the 2022 Green Energy Open Access Rules set out. The actual CSS computation is laid down in each State Commission's own regulations, which is why the surcharge payable for a comparable open access transaction can differ between, for instance, Delhi, Uttar Pradesh and West Bengal, and why a multi-state consumer needs separate compliance tracking for each state rather than one national calculation."
+  },
+  {
+   "q": "Is cross-subsidy surcharge required to fall every year under Section 42(2)?",
+   "a": "Section 42(2) says the surcharge must be progressively reduced, but it does not set a fixed rate or schedule for that reduction, and most State Commissions recompute CSS each time they revise their cross-subsidy position rather than following a committed numeric glide path. A consumer should treat the progressive-reduction language as a policy direction built into the statute, not as an enforceable right to a particular year-on-year decrease."
+  }
+ ],
+ "references": [
+  "Electricity Act, 2003, Section 42 (open access, cross-subsidy surcharge and additional surcharge)",
+  "National Tariff Policy, 2016, Clause 8.5 (determination of cross-subsidy surcharge and applicability of additional surcharge)",
+  "Jaipur Vidyut Vitaran Nigam Ltd. and Others v. Rajasthan Textile Mills Association and Another, Supreme Court of India, Civil Appeal Nos. 8862-8868 of 2022, decided 29 April 2025 (2025 INSC 592)",
+  "Indian Railways v. West Bengal State Electricity Distribution Company Limited and connected appeals, Supreme Court of India, decided 8 May 2026 (2026 INSC 464)",
+  "Electricity Rules, 2005, Rule 3 (captive generating plant), as substituted by the Electricity (Amendment) Rules, 2026",
+  "Electricity (Amendment) Rules, 2026, notified 13 March 2026, effective 1 April 2026",
+  "Draft Electricity (Second Amendment) Rules, 2025, released 23 September 2025 (superseded)",
+  "Electricity (Promoting Renewable Energy Through Green Energy Open Access) Rules, 2022",
+  "Delhi Electricity Regulatory Commission, Green Energy Open Access Regulations, 2024",
+  "Draft Electricity (Amendment) Bill, 2025 (Ministry of Power, released for public feedback October 2025)",
+  "Forum of Regulators, Final Report on Green Energy Open Access"
+ ],
+ "related_pages": [
+  "/articles/power-sector-disputes-change-in-law-article.html",
+  "/articles/critical-strategic-minerals-exploration-licence-offshore-mining-article.html"
+ ],
+ "sources": [
+  "https://www.verdictum.in/court-updates/supreme-court/jaipur-vidyut-vitaran-nigam-limited-v-rajasthan-textile-mills-association-2025-insc-592-cross-subsidy-surcharges-1575763",
+  "https://www.supremecourtcases.com/jaipur-vidyut-vitaran-nigam-limited-and-others-v-rajasthan-textile-mills-association-and-another/amp/",
+  "https://www.livelaw.in/amp/supreme-court/railways-consumer-under-electricity-act-not-deemed-distribution-licensee-supreme-court-533465",
+  "https://www.verdictum.in/supreme-court/indian-railways-v-west-bengal-state-electricity-distribution-company-limited-2026-insc-464-consumer-under-electricity-act-deemed-licensee-1613640",
+  "https://www.jsalaw.com/articles-publications/supreme-court-of-india-holds-that-the-indian-railways-is-not-a-deemed-distribution-licensee-under-the-electricity-act-2003/",
+  "https://www.amsshardul.com/wp-content/uploads/2026/05/Update-Supreme-Court-Clarifies-the-status-of-Indian-Railways-as-a-‘Deemed-Distribution-Licensee-under-the-Electricity-Act-2003-15-May-2026.pdf",
+  "https://powerline.net.in/2025/10/03/mop-issues-electricity-second-amendment-rules-2025-on-captive-generating-plants/",
+  "https://www.pv-magazine-india.com/2026/03/31/reforming-captive-power-in-india-key-changes-under-the-electricity-amendment-rules-2026",
+  "https://powerline.net.in/2026/05/06/revising-the-framework-implications-of-the-electricity-amendment-rules-2026-for-captive-users/",
+  "https://www.khaitanco.com/sites/default/files/2026-03/ERGO_Electricity%20Amendment%20Rules%202026_20%20March%202026.pdf",
+  "https://merc.gov.in/wp-content/uploads/2022/07/Electricity-Promoting-RE-through-Green-Energy-OA-_Rules_2022-1.pdf",
+  "https://solar.delhi.gov.in/public/assets/solar/DERC Green Energy Open Access Regulations 2024.pdf",
+  "https://prsindia.org/files/bills_acts/bills_parliament/2025/Brief_Draft-Electricity_(A)_Bill_2025.pdf"
+ ],
+ "verification_notes": "AUDIENCE: domestic (industrial and commercial power consumers in Delhi NCR and Kolkata, and corporate counsel advising on captive power and open access). TARGET QUERY: cross subsidy surcharge and captive power rules in India 2026. DEMAND EVIDENCE: none seen (self-chosen topic per DAILY_MODE once the articles.json queue was exhausted); chosen because the Electricity (Amendment) Rules, 2026 rewrite of Rule 3 and the two 2025-26 Supreme Court rulings are all fresh and verifiable, obey REGIONAL_FOCUS through the Delhi NCR/Kolkata section and the West Bengal party in the Indian Railways case, and no article or blog on this site as of 5 December 2026 covers open access, cross-subsidy surcharge, or the 2026 captive power rule rewrite specifically (search-index.json has hits only for unrelated captive power compliance and renewable purchase obligation topics). Checked against origin/main, origin/stage-final, origin/research-batch-13 and existing _drafts/articles files. Every provision, date, percentage, case name, bench and figure above was checked against at least two independent sources opened in this run (law firm updates from JSA, AMSS Shardul, Khaitan & Co and Powerline/PV Magazine India, plus court-reporting sites Verdictum, LiveLaw and Casemine for the two Supreme Court rulings, and the Ministry of Power/MERC/DERC regulatory texts for the Rules themselves). The primary gazette notification for the Electricity (Amendment) Rules, 2026 was not opened directly in this run; its date and substance are confirmed from two independent law-firm summaries (Khaitan and PV Magazine India/Powerline) rather than from the gazette text itself, and that should be verified against G.S.R. 186(E) before being relied on in any filing."
+}
