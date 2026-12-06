@@ -3244,5 +3244,48 @@
    "https://www.impriindia.com/insights/policy-update/offshore-wind-vgf-scheme/"
   ],
   "note": "The Offshore Wind Energy Lease Rules 2023 (G.S.R. 901(E), 19 Dec 2023, 25-500 sq km lease area, 2-year decommissioning), the Cabinet VGF approval of 19 June 2024 at Rs 7,453 crore (confirmed down to the Rs 6,853 crore / Rs 600 crore port-upgrade split, matching the draft exactly), the zero-bid cancellation of the Gujarat and Tamil Nadu tenders in 2025 at Rs 4.5/kWh and Rs 4/kWh ceilings, and the GWEC viable-tariff estimates of roughly Rs 10.50/kWh (Gujarat) and Rs 9.60/kWh (Tamil Nadu) are all confirmed precisely, including the specific figures. The 3-year (not 5-year) survey period default is confirmed, validating the draft discrepancy-flag as the correct cautious treatment. FDI 100% automatic route and Press Note 3 are standard, correctly stated. No factual error found; this is an unusually well-sourced and carefully hedged article."
+ },
+ {
+  "file": "_drafts/articles/168-nri-oci-reit-invit-investment-fema-taxation-article.json",
+  "verdict": "FIX",
+  "claims_checked": 13,
+  "evidence": [
+   "https://www.business-standard.com/finance/personal-finance/sebi-eases-invit-reit-rules-for-hnis-25-lakh-now-enough-to-get-started-125091000200_1.html",
+   "https://www.businesstoday.in/personal-finance/real-estate/story/sebi-lowers-entry-bar-for-invits-reits-rs25-lakh-now-opens-the-door-to-infrastructure-and-real-estate-investments-493384-2025-09-10",
+   "https://taxguru.in/?p=1093696",
+   "https://www.angelone.in/news/personal-finance/government-exempts-specified-reit-and-invit-dividend-distributions-from-tds"
+  ],
+  "note": "FEMA Schedule VIII mechanics, Form InVI 30-day filing, Section 115UA pass-through structure, Section 194LBA 5%/10% non-resident rates, the 23 July 2024 holding-period cut to 12 months and the 20%/12.5% rate changes, the Finance Act 2025 bringing LTCG under Section 112A from 1 April 2026, the Taxation and Other Laws (Amendment) Act 2026 dividend fix, and CBDT Notification 157/2026 all check out against independent sources, and all related_pages exist on the live site. One overreach found: the draft states SEBI's September 2025 reform set a Rs 25 lakh minimum allotment/trading lot for 'privately placed REITs and InvITs', but every independent source describing that reform (Business Standard, Business Today, Taxguru, HDFC Sky, Upstox) ties it to privately placed InvITs only; no source confirms a matching privately-placed-REIT category or threshold. Notably the draft's own 'Common Mistakes' section correctly refers to this as an InvIT-only route, so the error is confined to the earlier 'Buying In' section.",
+  "fixes": [
+   {
+    "find": "the minimum allotment and the secondary-market trading lot for privately placed REITs and InvITs at Rs. 25 lakh",
+    "replace": "the minimum allotment and the secondary-market trading lot for privately placed InvITs at Rs. 25 lakh",
+    "reason": "Independent sources tie SEBI's September 2025 Rs 25 lakh reform to privately placed InvITs only; no source confirms a matching privately-placed-REIT category or threshold."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/articles/169-income-tax-clearance-certificate-leaving-india-article.json",
+  "verdict": "FIX",
+  "claims_checked": 11,
+  "evidence": [
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=2047104",
+   "https://newsonair.gov.in/government-debunks-fake-video-on-income-tax-clearance-certificate-for-travel/",
+   "https://www.taxscan.in/top-stories/fact-check-government-clarifies-itcc-not-mandatory-for-all-travelers-1445156",
+   "https://www.grantthornton.in/en/insights/articles/union-budget-2024-scope-of-income-tax-clearance-certificate-expanded-to-include-liabilities-under-black-money-act-2015"
+  ],
+  "note": "CBDT Instruction No. 1/2004's narrow scope and Rs 10 lakh unstayed-arrears threshold, the Finance (No.2) Act 2024 Black Money Act addition (16 Aug 2024 assent, 1 Oct 2024 effective date), the August 2024 PIB clarification, the Section 420/Rule 228/Forms 154-159 structure, and the 30%-flat-tax/up-to-3x-penalty description of Black Money Act exposure all check out against independent sources, and all related_pages exist on the live site. The article's own flagged uncertainty about the Section 420(6) approving authority's exact rank is justified; sources genuinely conflict between Principal Chief Commissioner/Chief Commissioner and Principal Commissioner/Commissioner. One gap found: the draft describes the Board's clarification campaign as running 'since 2003, most recently in August 2024', but PIB publicly debunked a further viral claim about ITCC becoming mandatory for all travellers as recently as 18 April 2026, a clarification arguably more relevant than the 2024 one since it concerned confusion over the very Section 420 numbering this article covers. The draft omits this more recent episode entirely.",
+  "fixes": [
+   {
+    "find": "The Board has had to clarify this publicly more than once since 2003, most recently in August 2024, after a Finance Act amendment that added Black Money Act liabilities to the list of dues the certificate can cover was widely, and wrongly, reported as a rule applying to every Indian citizen leaving the country.",
+    "replace": "The Board has had to clarify this publicly more than once since 2003, most recently in April 2026, when the Press Information Bureau publicly debunked a viral social-media video claiming the certificate had become mandatory for every outbound traveller; an earlier clarification in August 2024 had likewise corrected reports that a Finance Act amendment adding Black Money Act liabilities to the list of dues the certificate can cover had made it a rule applying to every Indian citizen leaving the country.",
+    "reason": "PIB issued a further, more recent public fact-check on 18 April 2026 debunking a viral claim that the certificate (under the now-renumbered Section 420) was mandatory for all travellers; the draft's 'most recently in August 2024' omits this later, directly relevant episode."
+   },
+   {
+    "find": "Every subsequent round of public confusion, including the one that followed the 2024 Black Money Act amendment, has ended the same way: with the Board restating that the 2004 Instruction's narrow circumstances remain the operative test, rather than with the Board actually widening those circumstances.",
+    "replace": "Every subsequent round of public confusion, including the one that followed the 2024 Black Money Act amendment and a further one in April 2026 over a viral claim about the renumbered Section 420, has ended the same way: with the Board restating that the 2004 Instruction's narrow circumstances remain the operative test, rather than with the Board actually widening those circumstances.",
+    "reason": "Adds the April 2026 PIB fact-check so the 'history of narrow scope' claim reflects the most recent, and most directly relevant, clarification episode."
+   }
+  ]
  }
 ]
