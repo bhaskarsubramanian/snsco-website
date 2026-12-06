@@ -1,0 +1,95 @@
+{
+  "slug": "resolution-plan-non-implementation-ibc-consequences-guide",
+  "title": "What Happens When a Resolution Applicant Does Not Implement an Approved IBC Plan?",
+  "seo_title": "IBC Resolution Plan Not Implemented: What Happens",
+  "meta_description": "A resolution applicant cannot withdraw a plan once creditors approve it; non implementation can bring liquidation or Section 74(3) action.",
+  "practice_area": "IBC & Insolvency",
+  "format": "what happens if",
+  "intro": [
+    "It does not get to walk away. The Supreme Court held in Ebix Singapore Private Limited v Committee of Creditors of Educomp Solutions Limited (2021 INSC 468) that, in the absence of an explicit provision in the Code, the National Company Law Tribunal cannot permit a successful resolution applicant to withdraw or modify a resolution plan once the committee of creditors has approved it. Once approval happens, the applicant is bound to implement the plan on its terms, and a failure to do so exposes the applicant, and anyone else bound by the plan under Section 31, to two separate kinds of consequence: an application for liquidation of the corporate debtor under Section 33(3), and penal proceedings under Section 74(3) for a knowing and wilful breach.",
+    "These two routes answer different questions and are not interchangeable. One asks whether the plan has actually failed on the ground, which can justify sending the company back into liquidation; the other asks whether someone should be punished for deliberately breaching the plan, which is treated as a narrower, more penal question that tribunals have been reluctant to fold into an ordinary application."
+  ],
+  "sections": [
+    {
+      "heading": "Why withdrawal after approval is not an option",
+      "paragraphs": [
+        "The Supreme Court's reasoning in Ebix turned on the structure of the Code itself: once the committee of creditors approves a resolution plan, that approval carries legal force, and the 330 day overall timeline the Code builds in for resolving a company's insolvency leaves no room for a late stage renegotiation at the applicant's instance. The Court dismissed the resolution applicant's appeal and declined to let it withdraw the plan it had itself submitted and the committee had approved, even though the applicant pointed to delay and changed circumstances between submission and approval.",
+        "The practical message for a resolution applicant is that the figures and conditions in a plan have to be worked out and stress tested before the committee votes on it, not after. An applicant that submits an aggressive bid expecting room to renegotiate once facts on the ground change is reading the Code as it existed before Ebix, not as it stands now.",
+        "This does not mean every plan survives unchanged. A plan can itself build in conditions, phased payments, or contingencies tied to future events, and those terms will be read and enforced as agreed. What Ebix forecloses is an applicant unilaterally deciding, after the committee has voted, that it no longer wants to go through with what it offered."
+      ]
+    },
+    {
+      "heading": "The civil route: liquidation under Section 33(3)",
+      "paragraphs": [
+        "Section 33(3) lets an application be made to the Adjudicating Authority where an approved resolution plan is contravened by the corporate debtor itself or by any other person whose interests are prejudicially affected by that contravention. NCLT orders applying this provision have treated the requirement to show prejudice seriously, meaning the party moving the application has to establish that the non implementation has actually affected its interests, not merely assert that the plan is behind schedule.",
+        "Where the Tribunal is satisfied the plan has genuinely broken down, rather than merely slipped on a timeline that can still be met, Section 33(4) lets it order the corporate debtor's liquidation, effectively undoing the resolution and sending the company back to the process the plan was meant to avoid. This is the most serious consequence a failed implementation can produce, since it can wipe out the benefit the successful resolution applicant thought it had secured through the approved plan, along with its investment in the company up to that point.",
+        "Standing to bring this application matters. A party that does not have a genuine, prejudicially affected interest cannot invoke Section 33(3) simply because it disagrees with how implementation is proceeding, and appellate rulings have turned back such applications on exactly that ground, leaving liquidation as a remedy for a real breakdown rather than a lever any dissatisfied stakeholder can pull."
+      ]
+    },
+    {
+      "heading": "The penal route: Section 74(3) and why it is harder to invoke",
+      "paragraphs": [
+        "Section 74(3) reaches a person bound by an approved resolution plan under Section 31, whether the corporate debtor, a creditor, or anyone else, who knowingly and wilfully contravenes the plan's terms, or abets such a contravention. On its face this looks like a straightforward route for a monitoring committee or an aggrieved creditor to seek punishment for an applicant that simply refuses to implement what it agreed to.",
+        "In practice, tribunals have treated Section 74(3) as closer to a criminal or quasi criminal provision than an ordinary civil remedy, and have questioned whether it can be invoked directly before the Adjudicating Authority at all without a formal complaint going through the proper channel, since the provision is understood by at least one appellate ruling as sitting outside the ordinary jurisdiction of the Adjudicating Authority when raised this way. A monitoring committee chairman's application combining a request for liquidation, disclosure of the persons responsible for non implementation, and punishment under Section 74(3), illustrates how these requests are often bundled together in practice, even though the forum and standard for each piece can differ.",
+        "The practical consequence is that a creditor or monitoring agency frustrated by non implementation is likely to get further, faster, with a focused Section 33(3) application aimed at the practical outcome, liquidation or a direction to implement, than by leading with a punishment request under Section 74(3), which tribunals tend to treat cautiously and may decline to decide themselves."
+      ]
+    },
+    {
+      "heading": "Who actually watches implementation happen",
+      "paragraphs": [
+        "A plan approved under Section 30(2) is expected to set out the manner in which it will be implemented and supervised, and plans commonly provide for a monitoring committee or a monitoring professional, sometimes the former resolution professional continuing in that role, sometimes a nominee of the committee of creditors, to track whether the applicant is actually doing what the plan says. That body, rather than individual creditors acting alone, is usually the one that first raises an implementation failure before the Tribunal.",
+        "Reported matters show monitoring professionals and monitoring committee chairs applying under Section 60(5) of the Code for relief ranging from a direction to implement, to cancellation of the plan and a fresh insolvency process, to the penal consequences under Section 74(3) discussed above. Creditors who are unhappy with how implementation is proceeding generally have more traction working through or alongside this monitoring body than filing on their own, since the monitoring body is positioned to show the pattern of non compliance across the whole plan rather than one creditor's individual grievance."
+      ]
+    },
+    {
+      "heading": "What this means for a resolution applicant and for creditors relying on a plan",
+      "paragraphs": [
+        "For a resolution applicant, the lesson from Ebix and the cases that have followed it is to treat the figures in a plan as final once the committee approves them, build genuine contingencies into the plan itself if flexibility is needed, and expect that non implementation will be read first as a question of whether the plan has broken down for Section 33(3) purposes, with punishment under Section 74(3) as a separate and harder to prove layer on top rather than an automatic add on.",
+        "For a creditor or a monitoring body watching implementation slip, the more productive path is usually to document the specific prejudice the delay or shortfall is causing, bring that to the monitoring committee or directly to the Adjudicating Authority under Section 33(3) with that prejudice clearly shown, and treat a request for punishment under Section 74(3) as a secondary ask rather than the main relief sought, since tribunals have shown more willingness to grant practical relief than to adjudicate what amounts to a penal question."
+      ]
+    },
+    {
+      "heading": "Does this leave a resolution applicant stuck forever with a plan that no longer works",
+      "paragraphs": [
+        "Not entirely, though the route out runs through the plan's own terms rather than a unilateral change of mind. A plan that itself contemplates amendment through a defined mechanism, or that conditions certain payments on events that have since genuinely not occurred, can be worked out on those terms without falling foul of Ebix, since the Court's objection was to an applicant unilaterally undoing what the committee had approved, not to a plan that already built in flexibility for a defined set of circumstances.",
+        "Where no such mechanism exists and the applicant genuinely cannot perform, the realistic choices narrow to negotiating a fresh arrangement with the committee of creditors or the monitoring body, accepting the consequences of non implementation under Section 33(3) and 33(4), or defending against a Section 74(3) application on the ground that any shortfall was not knowing and wilful. None of these is as simple as asking the Tribunal to let the applicant walk away, which is precisely what Ebix closed off."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a resolution applicant withdraw its plan after the committee of creditors has approved it?",
+      "a": "No. The Supreme Court held in Ebix Singapore Private Limited v Committee of Creditors of Educomp Solutions Limited (2021 INSC 468) that, without an explicit provision in the Code allowing it, the NCLT cannot permit a resolution plan to be withdrawn or modified once the committee of creditors has approved it."
+    },
+    {
+      "q": "What happens if a company goes back into liquidation because its resolution plan was not implemented?",
+      "a": "Section 33(3) allows an application where an approved plan is contravened by the corporate debtor or by a person whose interests are prejudicially affected, and under Section 33(4) the Tribunal can order liquidation where it is satisfied the plan has genuinely broken down, which generally wipes out the benefit the resolution applicant secured through the plan."
+    },
+    {
+      "q": "Can a creditor get a resolution applicant punished for not implementing an approved plan?",
+      "a": "It can try under Section 74(3), which covers a knowing and wilful contravention of an approved plan, but tribunals have treated this as a penal provision closer to a prosecution than a civil claim, and at least one appellate ruling has questioned whether the Adjudicating Authority can decide it directly without the matter going through a proper complaint channel."
+    },
+    {
+      "q": "Who normally raises an implementation failure before the Tribunal?",
+      "a": "Usually a monitoring committee or monitoring professional appointed under the plan to track implementation, rather than an individual creditor acting alone, since that body is positioned to show the full pattern of non compliance across the plan and has in reported matters applied under Section 60(5) for relief ranging from a direction to implement to liquidation."
+    },
+    {
+      "q": "Does every delay in implementing a resolution plan lead to liquidation?",
+      "a": "No. Section 33(3) requires the party applying to show its interests have been prejudicially affected, and tribunals have distinguished a genuine breakdown of the plan from a timeline slippage that can still be met, reserving liquidation for cases where implementation has actually failed rather than merely fallen behind schedule."
+    }
+  ],
+  "references": [
+    "Insolvency and Bankruptcy Code, 2016, Section 30(2) (contents of a resolution plan, including implementation and supervision)",
+    "Insolvency and Bankruptcy Code, 2016, Section 31 (persons bound by an approved resolution plan)",
+    "Insolvency and Bankruptcy Code, 2016, Sections 33(3) and 33(4) (liquidation on contravention of an approved plan)",
+    "Insolvency and Bankruptcy Code, 2016, Section 74(3) (penal consequence of knowing and wilful contravention of a plan)",
+    "Ebix Singapore Private Limited v Committee of Creditors of Educomp Solutions Limited, 2021 INSC 468"
+  ],
+  "sources": [
+    "https://www.mondaq.com/india/insolvencybankruptcy/1115726/ebix-judgment-supreme-court-affirms-nclats-observations-that-a-resolution-plan-once-allowed-by-committee-of-creditors-should-not-be-allowed-to-be-withdrawn-or-modified-by-the-resolution-applicant",
+    "https://www.mondaq.com/india/insolvencybankruptcy/1115658/hard-bargain-for-resolution-applicants-no-scope-for-withdrawal-of-plans-supreme-court",
+    "https://www.scobserver.in/?p=22642",
+    "https://livelaw.in/ibc-cases/nclt-kolkata-resolution-applicant-insolvency-and-bankruptcy-code-successful-resolution-applicant-sra-resolution-plan-corporate-insolvency-resolution-process-cirp-cayman-islands-197885"
+  ],
+  "verification_notes": "AUDIENCE: domestic/HNI (creditors, monitoring committees and resolution applicants in a CIRP). TARGET QUERY: what happens if a resolution applicant does not implement an approved IBC resolution plan / can a resolution plan be withdrawn after CoC approval. DEMAND EVIDENCE: none seen; chosen from the BLOG_WIDENING IBC timelines and defences lane rather than a confirmed search trend. DUPLICATE CHECK: searched the stage-final index for 'monitoring committee', 'ebix', 'successful resolution applicant' and 'resolution plan not implemented'; none of the site's existing IBC guides (resolution timelines, Section 12A withdrawal of an admitted CIRP, the Section 53 waterfall, personal guarantor process) address what happens after a plan is approved and then not implemented, so this subject was treated as fresh. SOURCING: the Ebix holding (no withdrawal or modification of an approved plan without an explicit provision) and its citation as 2021 INSC 468 were confirmed from two Mondaq commentary pieces, both describing the Supreme Court's 13 September 2021 decision and its dismissal of the appeal; the Section 33(3) prejudice requirement and the distinction from Section 33(4)'s liquidation power were confirmed from NCLT order excerpts hosted on ibbi.gov.in, including the Orissa Manganese matter; the Section 74(3) penal character and the appellate ruling questioning the Adjudicating Authority's jurisdiction to decide it directly were confirmed from a second set of IBBI-hosted NCLAT order excerpts; the NCLT Kolkata matter involving a Monitoring Committee chairman's combined application for liquidation, disclosure and Section 74(3) punishment was confirmed from livelaw.in's report on that case. Left out a one-source reference to a 2026 IBC amendment to Section 66 and any suggestion that Section 74 has been omitted, since a compliance website's listing of Section 74 as omitted conflicted with multiple 2025-2026 tribunal orders still applying it, and the conflict could not be resolved from the search results."
+}
