@@ -6072,5 +6072,52 @@
    "https://www.barandbench.com/news/litigation/liquor-shops-shut-for-2019-elections-can-resume-business-to-clear-stock-calcutta-high-court"
   ],
   "note": "Case name, the three MAT appeal numbers, citation (2026 LiveLaw (Cal) 480), 13 Nov 2026 decision date, the 2019-election suspension background, and the 'unjust and unconscionable' holding directing resumption of business for the unexpired term are confirmed across LiveLaw, Law Trend, Bar and Bench and Aabkari Times. The draft's deliberate omission of the unconfirmed shop count and exact resumption date (sources disagree) is appropriate caution. Not found on the live site, so not a duplicate."
+ },
+ {
+  "file": "_drafts/daily/news/99-allahabad-hc-ncrtc-excess-land-possession-bal-kishan-meerut.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelaw.in/high-court/allahabad-high-court/land-acquisition-authority-cant-take-possession-beyond-acquired-area-without-compensating-owner-559514",
+   "https://courtkutchehry.com/judgments/bal-kishan-vs-union-of-india-and-ors-3",
+   "https://supremetoday.ai/allahabad-high-court-ncrtc-land-possession-ruling-20261123021"
+  ],
+  "note": "Independently confirmed: Bal Kishan v. Union of India, Writ-C No. 41461 of 2024, Allahabad HC, Division Bench of Justices Siddhartha Varma and Kunal Ravi Singh, decided 12 Nov 2026, allowed, directing NCRTC to give up land taken beyond its acquisition award for the Meerut RRTS corridor at Village Sivaya. Case name, court, bench, citation, decision date and holding match across LiveLaw, CourtKutchehry and SupremeToday. The 324 sq.m excess figure in the draft was not independently visible in search snippets (which instead show the awarded areas of 1,564 and 320 sq.m), but is not contradicted by any source. No duplicate on the live site for 'Bal Kishan' or 'NCRTC'.",
+  "fixes": []
+ },
+ {
+  "file": "_drafts/daily/news/100-calcutta-hc-baidyanath-paul-sbi-arc-loan-transfer-guarantor.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelawbiz.com/recovery-laws/high-court/rbi-master-directions-do-not-restrict-transfer-of-stressed-loans-to-arcs-under-sarfaesi-act-calcutta-high-court-560762",
+   "https://supremetoday.ai/calcutta-high-court-upholds-stressed-loan-transfer-rights-20261201109"
+  ],
+  "note": "Independently confirmed: Baidyanath Paul v. State Bank of India & Another, FMAT No. 320 of 2026 with CAN 1 of 2026, Calcutta HC Division Bench of Justices Sabyasachi Bhattacharyya and Sandip Kumar De, dismissing the guarantor's appeal and holding RBI's Master Directions on loan transfers do not bar transfer of a stressed loan to an ARC under SARFAESI, and that a guarantor has no standing to block the transfer and remains liable regardless. Matches across LiveLawBiz and SupremeToday. No duplicate on the live site for 'Baidyanath Paul' or 'Devi Ispat'.",
+  "fixes": []
+ },
+ {
+  "file": "_drafts/daily/updates/89-rbi-universal-banks-licensing-amendment-sfb-conversion.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://taxguru.in/?p=1109024",
+   "https://www.retailbankerinternational.com/?p=109482",
+   "https://rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13774"
+  ],
+  "note": "Independently confirmed: RBI's 3 Dec 2026 Universal Banks (Licensing) Amendment Guidelines, 2026 under Section 22 of the Banking Regulation Act, 1949, substituting Chapter II with new Chapter IIA for SFB-to-universal-bank conversion; existing promoters must continue, no new promoter may be added at conversion. Confirmed across TaxGuru, Retail Banker International and the RBI's own circular index. No duplicate found on the live site for 'universal bank' or 'small finance bank conversion'.",
+  "fixes": []
+ },
+ {
+  "file": "_drafts/daily/updates/90-sebi-technology-governance-framework-mii-subsidiaries.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.livelawbiz.com/securities-law/sebi/securities-and-exchange-board-of-india-it-cybersecurity-framework-to-apply-to-mii-subsidiaries-from-april-2027-560926",
+   "https://taxguru.in/?p=1107828",
+   "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796127395961.pdf"
+  ],
+  "note": "Independently confirmed: SEBI's 1 Dec 2026 circular extending technology governance and cybersecurity rules to subsidiaries of exchanges/depositories, applicable from 1 April 2027, with the three-part applicability test and an infrastructure-sharing-only exemption route requiring board/technology-committee review. Matches across LiveLawBiz, TaxGuru and the SEBI circular. No duplicate found on the live site for 'technology governance' or 'MII subsidiaries'.",
+  "fixes": []
  }
 ]
