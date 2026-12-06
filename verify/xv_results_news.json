@@ -919,8 +919,8 @@
   "note": "The core holding is confirmed: NHAI's Section 34 challenge succeeded in setting aside the Rs 911.13 crore termination payment component (tribunal used a Rs 1045.5 crore Total Project Cost figure exceeding the Rs 650 crore Article 48.1 cap), and that result was upheld on 28 September 2026. But the draft materially mischaracterises the 28 September event: independent sources (SupremeToday.ai, LiveLawBiz) show the 28 July 2026 order was a single-judge Section 34 ruling by Justice Sachin Datta, and KEPL's challenge to it was a Section 37 appeal heard and dismissed by a Division Bench of Justices Anil Kshetarpal and Shail Jain on 28 September 2026, not a reconsideration/recall request decided by 'the same court'. The neutral citation 2026:DHC:5961 (per Verdictum, discussing 'Court Restraint; Tribunal's Fidelity to Contract') attaches to the single judge's 28 July order, not the Division Bench's 28 September order.",
   "fixes": [
    {
-    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
-    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
+    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
+    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
     "reason": "The 28 September 2026 ruling was a Division Bench dismissing KEPL's Section 37 appeal, not the same court declining to recall its own order."
    },
    {
@@ -4845,7 +4845,7 @@
   "evidence": [
    "https://delhihighcourt.nic.in/app/showFileJudgment/75217112026ARBACOMM772026_195111.pdf"
   ],
-  "note": "Primary court order read directly in this run. Every fact in the draft — case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions — matches the order's text exactly."
+  "note": "Primary court order read directly in this run. Every fact in the draft \u2014 case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions \u2014 matches the order's text exactly."
  },
  {
   "file": "_drafts/daily/news/50-up-rera-two-thirds-consent-building-plan-changes-2026.json",
@@ -5943,5 +5943,38 @@
    "https://taxguru.in/?p=1101609"
   ],
   "note": "Case name, WPA 4255 of 2025, 12 Nov 2026 date, Justice Om Narayan Rai, Rs 5.53 crore (Rs 5,53,22,000) refund figure, the symbolic-possession/non-disclosure holding and the 2022 e-auction are all confirmed across three independently-surfaced sources (TaxGuru, TheTaxCorp, LiveLawBiz)."
+ },
+ {
+  "file": "_drafts/daily/news/93-bombay-hc-total-energies-western-concessions-foreign-award-enforcement.json",
+  "verdict": "PASS",
+  "claims_checked": 9,
+  "evidence": [
+   "https://www.livelawbiz.com/arbitration/bombay-high-court-allows-total-energies-to-enforce-2475-million-lng-termination-fee-award-559595",
+   "https://www.verdictum.in/bombay-high-court/total-energies-gas-power-limited-v-western-concessions-private-limited-2026bhc-os24618-1626487"
+  ],
+  "note": "Case, citation, court, judge, decision date (19 Nov 2026), award amount (USD 24.75 million), Section 47/49 enforcement route, rejection of the repudiatory breach plea under Section 48, and the eight-week post-judgment stay are all independently confirmed by LiveLaw Biz and Verdictum. No duplicate on the live site. One minor nuance: LiveLaw calls the 4 May 2026 recorded position a statement rather than an undertaking, but this does not affect the holding."
+ },
+ {
+  "file": "_drafts/daily/news/94-supreme-court-kamal-gupta-nisha-gupta-maintenance-business-turnover.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://courtbook.in/posts/supreme-court-upholds-15-lakh-monthly-maintenance-after-examining-husbands-business-turnover-bank-deposits-and-investments",
+   "https://lawtrend.in/?p=374943",
+   "https://taxguru.in/?p=1102476"
+  ],
+  "note": "Case name, citation 2026 INSC 1215, decision date 16 Nov 2026, enhancement of interim maintenance from Rs 75,000 to Rs 1.5 lakh/month, basis in business turnover/bank deposits/investments, contempt petitions over non-payment and the three-month deadline to clear arrears are all confirmed across CourtBook, LawTrend, TaxGuru and a JurisHour report found independently. Draft correctly declines to state the bench (sources do not agree) and correctly omits disputed appeal numbers. No duplicate on the live site."
+ },
+ {
+  "file": "_drafts/daily/news/95-supreme-court-sridhar-reddy-uk-divorce-bigamy-prosecution.json",
+  "verdict": "PASS",
+  "claims_checked": 10,
+  "evidence": [
+   "https://lawchakra.in/?p=324225",
+   "https://www.aaptaxlaw.com/supreme-court-judgments/supreme-court-foreign-divorce-irretrievable-breakdown-no-defence-bigamy-section-494-nri-husband-sridhar-reddy.html",
+   "https://theindianlawyer.in/foreign-divorce-decree-cannot-be-used-to-bypass-indian-matrimonial-law-supreme-court-refuses-to-quash-bigamy-proceedings-against-husband/",
+   "https://ssrana.in/?p=51845"
+  ],
+  "note": "Case name, citation 2026 INSC 1191, decision date 3 Nov 2026, bench (Mishra and Chandrashekhar JJ), facts (British citizenship 2013, Cambridge County Court decree on irretrievable breakdown, remarriage, complaint about two years later), the Section 13 CPC / Y. Narasimha Rao test, quashing of proceedings against parents and second wife, and the continuing-offence reasoning are confirmed across LawChakra, AAPTaxLaw, LawTrend, India Legal, The Indian Lawyer, SSRana and Verdictum. One source anonymizes the caption as A v. State of AP but every other source uses the N. Sridhar Reddy caption. Section 494 IPC is correctly the governing charge since the alleged offence (2014-2016) predates BNS (1 July 2024). No duplicate on the live site."
  }
 ]
