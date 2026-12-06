@@ -6038,5 +6038,39 @@
    "https://delhihighcourt.nic.in/app/showFileJudgment/75220112026OMPICOMM5362026_120644.pdf"
   ],
   "note": "Case name, citation (O.M.P.(I)(COMM.) 536/2026), judge, 20 Nov 2026 decision date, the reliefs sought, the Rishab Mago distinction argument, the court's refusal of an undertaking, and the dismissal on the basis that existing mortgage security plus a SARFAESI notice is adequate protection are all confirmed against the LiveLaw Biz report of the ruling, consistent with the draft's own stated reliance on the signed Delhi High Court order read in full. Not found on the live site (no match in origin/main:assets/search-index.json or legal-updates/index.html), so not a duplicate."
+ },
+ {
+  "file": "_drafts/daily/updates/86-delhi-hc-pg-accommodation-licensee-not-tenant-rent-control-act.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.verdictum.in/delhi-high-court/do-sh-sunder-lal-v-pooja-gupta-2026dhc10313-paying-guest-license-lease-suit-property-1626341",
+   "https://www.livelaw.in/high-court/delhi-high-court/pg-accommodation-more-in-nature-of-licence-than-lease-delhi-rent-control-act-not-applicable-high-court-559540",
+   "https://lawtrend.in/delhi-high-court-pg-resident-licensee-not-tenant-rent-control-act/"
+  ],
+  "note": "Citation (RSA 166/2026, 2026:DHC:10313), coram (Justice Neena Bansal Krishna), 20 Nov 2026 decision date, and the licence-not-lease holding with the dismissal of the second appeal are confirmed across Verdictum, LiveLaw and Law Trend. The draft's handling of the party-name discrepancy (Payal/Sunder Lal v. Pooja Gupta) is accurate; both captions are used in independent reporting of the same RSA 166/2026 judgment. Not found on the live site, so not a duplicate."
+ },
+ {
+  "file": "_drafts/daily/updates/87-sebi-business-continuity-disaster-recovery-market-infrastructure-institutions-2026.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://taxguru.in/?p=1108980",
+   "https://taxguru.in/?p=1109034",
+   "https://www.corplawupdates.in/updates/sebi-bcp-dr-mii-circular-2026-dr-drills-4-hours",
+   "https://www.sahi.com/news/sebi-enhances-business-continuity-and-disaster-recovery-framework-for-market-infrastructure-institutions"
+  ],
+  "note": "Circular number and 3 Dec 2026 date, the four-hour non-working-day drill (including switchover time) requirement, the trade-data recovery duty, and both compliance deadlines confirmed: drills and trade-data recovery by 1 March 2027 (Sections B/D, three months from issuance) and operational resilience by 1 June 2027 (Section C, six months from issuance, per the circular's own para 8.2 as reported). Confirmed against at least two independent sources each. Not found on the live site, so not a duplicate."
+ },
+ {
+  "file": "_drafts/daily/updates/88-calcutta-hc-barun-malakar-liquor-licence-suspension-unjust.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelaw.in/high-court/calcutta-high-court/indefinite-suspension-of-excise-licence-without-reasons-is-unjust-and-unconscionable-calcutta-high-court-558483",
+   "https://lawtrend.in/state-cannot-keep-liquor-licences-suspended-indefinitely-without-valid-reasons-calcutta-high-court/",
+   "https://www.barandbench.com/news/litigation/liquor-shops-shut-for-2019-elections-can-resume-business-to-clear-stock-calcutta-high-court"
+  ],
+  "note": "Case name, the three MAT appeal numbers, citation (2026 LiveLaw (Cal) 480), 13 Nov 2026 decision date, the 2019-election suspension background, and the 'unjust and unconscionable' holding directing resumption of business for the unexpired term are confirmed across LiveLaw, Law Trend, Bar and Bench and Aabkari Times. The draft's deliberate omission of the unconfirmed shop count and exact resumption date (sources disagree) is appropriate caution. Not found on the live site, so not a duplicate."
  }
 ]
