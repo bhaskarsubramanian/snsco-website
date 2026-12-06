@@ -3287,5 +3287,31 @@
     "reason": "Adds the April 2026 PIB fact-check so the 'history of narrow scope' claim reflects the most recent, and most directly relevant, clarification episode."
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/170-family-courts-kolkata-west-bengal-jurisdiction-article.json",
+  "verdict": "PASS",
+  "claims_checked": 14,
+  "evidence": [
+   "https://livelaw.in/high-court/calcutta-high-court/calcutta-high-court-notifies-mandatory-child-access-custody-guidelines-alongwith-parenting-plan-305441",
+   "https://www.barandbench.com/news/limitation-period-for-filing-family-court-appeals-is-90-days-not-30-rajasthan-high-court-clarifies",
+   "https://www.livelaw.in/high-court/patna-high-court/patna-high-court-failure-appoint-counsellors-refer-cases-conciliation-violate-family-courts-act-297212",
+   "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fapply-calcutta-hc-guidelines-in-child-custody-cases-karnataka-high-court-3834483"
+  ],
+  "note": "Independently re-verified: 1 Nov 1991 West Bengal extension, 25 Aug 1994 Calcutta Family Court notification, the 1990 Rules notified 19 Mar 1991, Antara v. High Court of Calcutta 2025 SCC OnLine Cal 8286 and its adoption by Kerala and Karnataka, the Punit Rajgaria v. Naina Agarwal (4 Apr 2025) case, the Patna High Court counsellor ruling, and the genuine 30-day/90-day appeal-limitation split (Rajasthan and Kerala apply 90 days under HMA s.28(4); Patna leans 30 days) all check out against multiple independent sources. The BNSS s.144 'minor' omission debate is correctly described as genuinely unresolved. The Calcutta original-side jurisdiction point is correctly flagged as unsettled: research found a real split (Bombay 1991 single-bench holding jurisdiction survives vs. a Delhi High Court Division Bench in Amina Bharatram (2016) holding it ousted, and a Madras Full Bench the other way), with no Calcutta-specific authority located, matching the article's own hedge. No overreach found in the practical-impact statements.",
+  "fixes": []
+ },
+ {
+  "file": "_drafts/articles/171-shops-establishments-act-delhi-west-bengal-2026-article.json",
+  "verdict": "PASS",
+  "claims_checked": 13,
+  "evidence": [
+   "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/delhi-enhances-operational-flexibility-for-establishments-and-provides-conditional-permission-for-women-to-work-at-night",
+   "https://www.apnilaw.com/resources/delhi-shop-registration-mandatory-labour-department/",
+   "https://www.india-briefing.com/news/bihar-shops-and-establishments-act-repealed-with-oshwc-code-45849.html/",
+   "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/uttar-pradesh-enhances-coverage-for-employees-and-applicability-limits-for-registration-of-commercial-establishments"
+  ],
+  "note": "Independently re-verified: the Delhi Amendment Act's 9 Jan 2026 passage, 23 Feb 2026 Presidential assent, uncommenced status, 20-employee threshold and 12-hour spread-over; the genuine Delhi Labour Department self-contradiction on registration abeyance (since 1989/1990) versus its own 'mandatory' FAQ; the West Bengal 29 May 2026 notification (20+ workers, 24x7, 144-hour quarterly overtime cap, 3-year window); the 22 June 2026 West Bengal Budget round-the-clock proposal as a pending, unenacted proposal; the Bihar repeal ordinance of 1 June 2026; and the UP ordinance of 19 Nov 2025 raising the threshold to 20 employees. All related_pages paths exist in origin/main:assets/search-index.json. No client anecdotes or marketing language (BCI Rule 36). The article's own flagged unresolved points (WB renewal period, WB penalty figures, WB applicability threshold) matched genuinely conflicting secondary sources in independent research too, so the hedging is accurate rather than a gap.",
+  "fixes": []
  }
 ]
