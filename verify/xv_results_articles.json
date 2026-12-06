@@ -3205,5 +3205,18 @@
     "reason": "The suspension's outcome is publicly reported and should not be left as an open question for an article dated over a year later: the Kerala HC lifted it on 17 October 2025, with the toll-rate-hike bar as a condition."
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/165-sebi-specialized-investment-funds-hni-article.json",
+  "verdict": "PASS",
+  "claims_checked": 16,
+  "evidence": [
+   "https://nsdl.co.in/downloadables/pdf/09_Circular_-_SEBI_Circular_dated_February_27_2025.pdf",
+   "https://www.business-standard.com/finance/personal-finance/rs-10-lakh-minimum-investment-is-per-pan-not-per-sif-scheme-sebi-125041100400_1.html",
+   "https://www.sebi.gov.in/legal/regulations/nov-2025/securities-and-exchange-board-of-india-mutual-funds-second-amendment-regulations-2025_97594.html",
+   "https://www.scconline.com/blog/post/2024/12/19/sebi-inserts-chapters-specialized-investment-fund-mutual-funds-lite-vide-sebi-mutual-funds-third-amendment-regulations-2024/",
+   "https://www.taxmann.com/post/blog/sif-investment-strategies-short-exposure"
+  ],
+  "note": "Regulation 49W(1) inserted 16 Dec 2024 (Third Amendment Regulations, 2024), the 27 Feb 2025 circular effective 1 April 2025, the Rs 10 lakh PAN-level aggregated threshold with accredited-investor exemption, the track-record eligibility route (3 years, Rs 10,000 crore AUM, clean Section 11/11B/24 record), the three equity-oriented strategies and their 80%/25%/65% figures, the Second Amendment Regulations 2025 (notification SEBI/LAD-NRO/GN/2025/272, 31 Oct 2025, REIT/InvIT limits), equity SIF taxation tracking equity mutual fund rules, and the genuinely disputed debt-oriented SIF tax treatment (slab rate vs 24-month 12.5% LTCG, confirmed as a real split across Groww, Finnovate, JM Financial and others) are all independently confirmed. The draft appropriately flags as unconfirmed, rather than states as settled, the exact Route 2 experience/AUM figures, the auto-redemption-below-threshold mechanism, and the specific debt-tax position -- all consistent with what this search could and could not pin down. No factual error found."
  }
 ]
