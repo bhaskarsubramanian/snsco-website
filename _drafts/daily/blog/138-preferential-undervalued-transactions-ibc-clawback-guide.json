@@ -1,0 +1,99 @@
+{
+  "slug": "preferential-undervalued-transactions-ibc-clawback-guide",
+  "title": "Preferential and Undervalued Transactions Under the IBC: What Gets Clawed Back",
+  "seo_title": "IBC Preferential & Undervalued Transactions",
+  "meta_description": "What a resolution professional can undo under IBC Sections 43 to 51, the one and two year look back periods, and who ends up defending the claim.",
+  "practice_area": "IBC & Insolvency",
+  "format": "plain-English guide",
+  "intro": [
+    "A resolution professional or liquidator can ask the National Company Law Tribunal to unwind certain payments, transfers and security interests a company made before it slid into insolvency, using Sections 43 to 51 of the Insolvency and Bankruptcy Code, 2016. The test and the look back period both turn on what kind of transaction it was and who received the benefit. A preferential payment to an unrelated creditor can be reversed if made within one year before the insolvency commencement date, two years if the recipient was a related party under Section 43, and a transaction meant to defraud creditors under Section 66 carries no look back limit at all.",
+    "These claims surface most often in family businesses and closely held groups, where a struggling company has paid off a relative, repaid a promoter's loan ahead of other creditors, or sold an asset to a group entity at a price that does not hold up. The person who received the money, not just the company, ends up having to defend the transaction once a resolution professional or liquidator comes looking."
+  ],
+  "sections": [
+    {
+      "heading": "What makes a transaction preferential",
+      "paragraphs": [
+        "Section 43 targets a transfer of property or an interest in property that puts one creditor, surety or guarantor ahead of where it would otherwise stand in the Section 53 liquidation waterfall, made on account of an antecedent debt. The classic fact pattern is a company that owes money to several lenders and, sensing trouble, pays off one lender in full or gives that lender fresh security while leaving the rest unpaid. The law does not care whether the company meant to prefer that creditor; what matters is the effect, that the payment improved the recipient's position relative to other creditors in the same class.",
+        "There is a real carve out. A transfer made in the ordinary course of the business or financial affairs of the corporate debtor, or of the person who received it, is not treated as preferential even if it falls inside the look back window. Routine payments to a regular supplier on the usual credit terms are generally safe for this reason, while a sudden full settlement of an old, overdue account to a connected lender is exactly the kind of transaction this section is built to catch.",
+        "The look back period runs from the insolvency commencement date, which is the date the National Company Law Tribunal admits the Section 7, 9 or 10 application, not the date the company first showed signs of trouble. A transaction with an unrelated party is open to challenge for one year before that date; one with a related party, as defined under Section 5(24) of the Code, is open for two years. On an application under Section 43, the Adjudicating Authority can order under Section 44 that the property be vested back in the corporate debtor, that the security be released, or that the recipient repay what it received."
+      ]
+    },
+    {
+      "heading": "Undervalued transactions: gifts and deals dressed up as business",
+      "paragraphs": [
+        "Section 45 covers a transfer for no consideration or for a consideration that is significantly less than the value the corporate debtor provided. Section 46 sets the relevant period in the same structure as Section 43: one year before the insolvency commencement date for a transaction with someone unconnected to the company, and two years where the counterparty is a related party.",
+        "The pattern that gets litigated most is an asset sold to a relative of the promoter, or to another company in the same group, at a price well below what an independent buyer would pay. A piece of machinery, a flat bought by the company years earlier, or a brand name licensed on terms that favour the group, can all end up being examined this way once the company lands in insolvency. The resolution professional or liquidator has to show two things: that the consideration was genuinely out of line with market value, and that the deal falls inside the one or two year window.",
+        "A transaction that was priced fairly when it was struck, supported by a contemporaneous valuation, is far harder to attack than one where the only record is an internal note or a family understanding. Groups that routinely move assets between related entities should expect those transfers to be the first thing a resolution professional's forensic team pulls up once a CIRP begins."
+      ]
+    },
+    {
+      "heading": "Extortionate credit transactions",
+      "paragraphs": [
+        "Section 50 lets a resolution professional or liquidator challenge a transaction where the corporate debtor took on financial or operational debt on terms that required exorbitant payments, or that were otherwise unconscionable given the risk taken by the lender. The look back period under Section 50(2) is two years before the insolvency commencement date, and the Explanation to the section keeps debt extended by a regulated financial service provider in the ordinary course of its business out of this test, so a bank loan on commercial terms will not usually qualify even if the rate looks steep in hindsight.",
+        "A reported tribunal ruling found an interest rate as high as 65 percent to be extortionate on the facts before it, which gives a sense of how far outside normal commercial lending a transaction has to sit before this provision bites. Section 51 then lets the Adjudicating Authority set aside the transaction in whole or in part, vary its terms, or direct an account to be taken between the parties.",
+        "This provision is used less often than Sections 43 and 45 because most troubled companies borrow from institutional lenders whose rates, however high, are explainable by the regulatory framework they operate under. It tends to surface instead where a promoter has arranged private or related party financing on terms no arm's length lender would have offered."
+      ]
+    },
+    {
+      "heading": "Fraudulent trading: the claim with no clock",
+      "paragraphs": [
+        "Section 66 stands apart from the rest of the avoidance scheme because it is not tied to any look back period. Where the business of the corporate debtor was carried on with intent to defraud creditors, or for any fraudulent purpose, the Adjudicating Authority can direct any person who was knowingly a party to that conduct to contribute to the company's assets as it thinks fit. Because there is no statutory window, a transaction from well before the one or two year period that would otherwise apply under Sections 43 or 46 can still be reopened if it was part of a scheme to defraud creditors.",
+        "Applications of this kind are harder to make out than a straightforward preferential or undervalued transaction claim, because fraud has to be shown rather than inferred from timing alone. In practice, a resolution professional often pleads Sections 43, 45, 50 and 66 together on the same set of facts, leaving it to the Tribunal to decide which provision the evidence actually supports, rather than committing to one theory before the hearing.",
+        "A person found liable under Section 66 is not just asked to return what they received; the Tribunal can order a contribution to the company's assets generally, which can in principle exceed the value of any single transaction that person was involved in."
+      ]
+    },
+    {
+      "heading": "Who actually has to answer the application",
+      "paragraphs": [
+        "The resolution professional or liquidator brings the application, but the party who has to defend it is whoever received the benefit, the transferee, not simply the corporate debtor. In family owned groups this is routinely a relative of the promoter, a group company, or an employee who received an unusually generous payment shortly before the company's troubles became public. That person has to show either that the transaction falls outside the statutory test on its facts, that it was in the ordinary course of business, or that it sits outside the look back window.",
+        "A separate and often confused point is what happens once a resolution plan itself is approved and later contravened. Section 74(3) of the Code lets the Tribunal act against anyone bound by the plan under Section 31 who knowingly and wilfully contravenes its terms, but this is understood by tribunals to be a penal provision closer to a prosecution than an ordinary civil claim, and recent orders suggest it cannot simply be invoked by a private party asking the Adjudicating Authority to punish someone without the matter going through a proper complaint. That is a different question from whether a transaction made before the company's insolvency can be clawed back under Sections 43 to 51, and the two should not be run together in a single application.",
+        "Section 25(2)(j) places a duty on the resolution professional to file these avoidance applications where the facts support them, so a creditor who believes a related party transaction was improper has a route to push the resolution professional to act, even where the professional would not otherwise have picked it up on their own."
+      ]
+    },
+    {
+      "heading": "What a family business or promoter should actually do about this",
+      "paragraphs": [
+        "The safest position is a related party transaction that is priced at market value, supported by a contemporaneous valuation or at least a dated record showing how the price was arrived at, and documented as being in the ordinary course of the group's business rather than as a one off accommodation. Transactions struck years before any sign of financial distress, and genuinely outside the one or two year window once insolvency is admitted, are harder to reopen for that reason alone.",
+        "Where a company is already under strain, the instinct to quietly settle a loan from a relative, release a personal guarantee, or shift an asset to a safer entity in the group is exactly the conduct this part of the Code exists to catch. None of that becomes safe merely because the payment went through a bank account and was recorded in the company's books; the test is the effect on other creditors and the timing against the insolvency commencement date, not the paperwork around the transfer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How far back can a resolution professional look to reverse a payment?",
+      "a": "One year before the insolvency commencement date for a payment to someone unconnected with the company, and two years if the recipient was a related party, under Sections 43 and 46 of the IBC. Extortionate credit transactions under Section 50 carry the same two year window. A transaction meant to defraud creditors under Section 66 has no look back limit at all, so it can be reopened regardless of when it happened."
+    },
+    {
+      "q": "Does a routine payment to a regular supplier count as preferential?",
+      "a": "Usually not. Section 43 excludes a transfer made in the ordinary course of the business or financial affairs of the corporate debtor or the recipient, which is why normal trade payments on standard credit terms are generally left alone even if they fall inside the look back window. A sudden, unusual settlement of an old debt to a connected lender is treated very differently."
+    },
+    {
+      "q": "Can a company's gift to a relative before its collapse be undone?",
+      "a": "Yes, if the company sold an asset to a relative or group entity for well below its value, or transferred it for nothing, a liquidator or resolution professional can apply under Sections 45 and 46 to reverse it, provided the transaction falls within the one or two year look back period and the undervaluation is actually proved on the facts."
+    },
+    {
+      "q": "Who has to defend an avoidance application, the company or the person who was paid?",
+      "a": "The resolution professional or liquidator files the application against the person who actually received the benefit, the transferee. That person, who might be a promoter's relative, a group company or an employee, has to show the transaction falls outside the statutory test, was in the ordinary course of business, or sits outside the look back window."
+    },
+    {
+      "q": "Is there any limit on what the Tribunal can order once fraud is shown under Section 66?",
+      "a": "The Adjudicating Authority can direct any person knowingly party to running the business to defraud creditors to contribute to the company's assets as it thinks fit, and because Section 66 is not tied to a look back period, the contribution ordered is not capped by reference to any single transaction's value or date."
+    }
+  ],
+  "references": [
+    "Insolvency and Bankruptcy Code, 2016, Sections 43 and 44 (preferential transactions and orders of the Adjudicating Authority)",
+    "Insolvency and Bankruptcy Code, 2016, Sections 45 and 46 (undervalued transactions and the relevant period)",
+    "Insolvency and Bankruptcy Code, 2016, Sections 50 and 51 (extortionate credit transactions)",
+    "Insolvency and Bankruptcy Code, 2016, Section 66 (fraudulent and wrongful trading)",
+    "Insolvency and Bankruptcy Code, 2016, Section 74(3) (contravention of an approved resolution plan) and Section 25(2)(j) (resolution professional's duty to file avoidance applications)"
+  ],
+  "sources": [
+    "https://ibclaw.in/?p=4036",
+    "https://ca2013.com/section-46-relevant-period-avoidable-transactions/",
+    "https://lawbhoomi.com/extortionate-credit-transactions-under-ibc/",
+    "https://taxclue.in/blog/extortionate-credit-transactions-sections-50-51-two-years/",
+    "https://www.taxmann.com/post/blog/section-66-ibc-fraudulent-wrongful-trading",
+    "https://www.barandbench.com/columns/preferential-and-undervalued-transactions-issues-ibc-still-does-not-address"
+  ],
+  "verification_notes": "AUDIENCE: HNI/family business. TARGET QUERY: can a resolution professional reverse a payment made before a company's insolvency / preferential and undervalued transactions under the IBC. DEMAND EVIDENCE: none seen; chosen from the BLOG_WIDENING topic lane list rather than a search-volume or trending signal. DUPLICATE CHECK: closest existing pages checked on stage-final were /blog/nclt-related-party-transaction-scrutiny-suspended-board-preadmission.html (which covers pre-admission scrutiny of related party deals under a suspended board, a different stage of the process) and /blog/personal-guarantor-insolvency-ibc-part-iii-guide.html; neither covers Sections 43 to 51 avoidance applications against a transferee, so this subject was treated as fresh. SOURCING: the one year (unrelated) and two year (related party) look back periods under Sections 43 and 46, and the ordinary course exception in Section 43, were confirmed from ibclaw.in's reproduction of the section text, cross checked against NCLT order excerpts hosted on ibbi.gov.in and a Bar and Bench column; the Section 50 extortionate credit two year window and the regulated financial service provider exception were confirmed from lawbhoomi.com and taxclue.in; the 65 percent interest rate example came from the same two sources; Section 66's scope (fraudulent and wrongful trading, no look back period) was confirmed from taxmann.com and barandbench.com; the practice of pleading Sections 43, 45, 50 and 66 together was mentioned in only one secondary source quoting a 2025 Supreme Court ruling whose citation was not clearly legible in the search results, so no case name or citation is given for that point, only the general practice; Section 74(3)'s penal character and the contested question of who may invoke it against a defaulting resolution applicant is drawn from IBBI-hosted NCLAT and NCLT order excerpts; a reported 2026 amendment renaming Section 66 was seen in only one source and is not stated here for that reason."
+}
