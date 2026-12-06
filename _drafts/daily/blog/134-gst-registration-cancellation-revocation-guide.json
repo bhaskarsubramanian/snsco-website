@@ -1,0 +1,86 @@
+{
+  "slug": "gst-registration-cancellation-revocation-guide",
+  "seo_title": "GST Registration Cancelled? Revocation Explained",
+  "title": "Your GST Registration Has Been Cancelled: How Revocation Works, and When Courts Will Step In",
+  "meta_description": "How GST registration cancellation, the 90-day revocation window and retrospective cancellation disputes work under Sections 29 and 30 of the CGST Act.",
+  "practice_area": "Tax Litigation",
+  "format": "step-by-step process with timelines where official",
+  "intro": [
+    "A GST registration cancelled by the proper officer under Section 29(2) of the CGST Act, 2017, for reasons such as non-filing of returns for the prescribed continuous period, contravention of the Act or Rules, or wrongly availed input tax credit, can be revived without a fresh registration by applying for revocation under Section 30 read with Rule 23 of the CGST Rules, 2017, within 90 days of the cancellation order, a window extended from the original 30 days with effect from 1 October 2023 and that the Commissioner can extend further for sufficient cause. Where the cancellation itself was procedurally defective, most commonly because it was made retrospective without a show cause notice that said so, or without giving the taxpayer a real opportunity to respond, High Courts have repeatedly set the cancellation aside instead of leaving the taxpayer to the revocation route.",
+    "This guide separates three things that often get run together: the grounds on which a registration can be cancelled, the procedure for getting a cancellation revoked, and the separate, narrower question of when a court will quash a cancellation order outright because of how it was made."
+  ],
+  "sections": [
+    {
+      "heading": "Why a registration gets cancelled in the first place",
+      "paragraphs": [
+        "Section 29(2) lets the proper officer cancel a registration on his own motion where a registered person has contravened prescribed provisions of the Act or Rules, where a composition taxpayer has not filed returns for three consecutive tax periods, where any other registered person has not filed returns for a continuous period prescribed by rule, where a person who took voluntary registration has not commenced business within the prescribed time, or where registration was obtained by fraud, wilful misstatement or suppression of facts. Rule 21 expands on the contravention ground with specific triggers, including availing input tax credit in violation of Section 16 or the rules made under it, and issuing invoices or bills without actual supply of goods or services, which is the typical basis for cancellations connected to fake invoicing. A registration can also be cancelled on the taxpayer's own application, for example on closure of business, or on the death of a sole proprietor, which is a different and generally uncontested track from the own-motion cancellations this guide is mainly about."
+      ]
+    },
+    {
+      "heading": "The cancellation procedure: notice, suspension and order",
+      "paragraphs": [
+        "Before cancelling on his own motion, the proper officer issues a show cause notice, commonly in FORM GST REG-17, calling on the taxpayer to explain why the registration should not be cancelled, and the taxpayer replies in FORM GST REG-18. Rule 21A lets the officer suspend the registration from a date he determines once he has reason to believe cancellation is warranted, which stops the taxpayer from making further taxable supplies or claiming further input tax credit while the show cause proceeding is pending, so suspension can in practice be as disruptive as the eventual cancellation order itself. If the officer is not satisfied with the reply, or none is filed, the cancellation order follows in FORM GST REG-19. Cancellation does not wipe out past liability: Section 29(3) makes clear that cancellation does not affect the taxpayer's obligation to pay tax and other dues for the period before cancellation, or any liability that arose before cancellation and is discovered afterward."
+      ]
+    },
+    {
+      "heading": "Revocation: the 90-day window and what it needs",
+      "paragraphs": [
+        "A taxpayer whose registration was cancelled by the proper officer on his own motion, as opposed to on the taxpayer's own application, can apply for revocation under Section 30 read with Rule 23 within 90 days of the date the cancellation order was served, a period extended from the original 30 days by a 2023 amendment to Rule 23. The Commissioner can extend this further, for a period of up to a further 180 days, on being satisfied there was sufficient cause for the delay, which gives a taxpayer who missed the 90-day window a real but discretionary second chance rather than an automatic one. Where the cancellation followed from non-filing of returns, the application for revocation generally has to be accompanied by the pending returns actually being filed, along with payment of any tax due with interest, late fee and penalty, since revocation restores a registration that was cancelled precisely because those filings were missing, and the Rules do not let a taxpayer get the registration back while the underlying default continues."
+      ]
+    },
+    {
+      "heading": "When the officer must revoke, and what REG-20 does",
+      "paragraphs": [
+        "If the proper officer is satisfied, for reasons to be recorded in writing, that there are sufficient grounds for revoking the cancellation, Rule 23(2)(a) requires him to revoke the cancellation by an order in FORM GST REG-20 within the time prescribed, and the registration is restored with effect from the date of the cancellation order, as if it had never been cancelled. Where the officer is not satisfied, he must first issue a notice in FORM GST REG-23 requiring the applicant to show cause why the application should not be rejected, giving a further opportunity to be heard before any rejection in FORM GST REG-05. This two-step structure means an applicant whose first revocation request runs into a query or an adverse view from the officer still gets a further chance to address it before the application is actually refused, mirroring the opportunity-to-be-heard structure the cancellation process itself follows. An applicant who receives a REG-23 notice should treat it as a genuine chance to supply what is missing, not as a formality, since the officer's final view in REG-05 or REG-20 generally turns on how that reply is handled."
+      ]
+    },
+    {
+      "heading": "Retrospective cancellation: where courts step in directly",
+      "paragraphs": [
+        "A separate and more litigated problem is cancellation with retrospective effect, where the order cancels registration from a date well before the show cause notice or the order itself, sometimes going back years and affecting every transaction the taxpayer's customers had with it in that period. High Courts, including the Punjab and Haryana High Court, have repeatedly set aside or modified such orders where the show cause notice never proposed retrospective cancellation in the first place, holding that a taxpayer cannot be made to answer a consequence it was never put on notice of, drawing on the Supreme Court's reasoning in Oryx Fisheries Pvt. Ltd. v. Union of India, (2010) 13 SCC 427, that a quasi-judicial notice must not prejudge the answer it is supposed to be testing. Several 2025 and 2026 rulings have directed that cancellation take effect only from the date of the show cause notice rather than retrospectively, while at least one court has upheld a cancellation where it found the natural-justice objection was not actually made out on the facts, so outcomes still turn on what the specific notice said and what hearing was actually given."
+      ]
+    },
+    {
+      "heading": "What a cancelled taxpayer should actually do first",
+      "paragraphs": [
+        "The first question is whether the cancellation was on the taxpayer's own application or on the officer's own motion, since only the latter opens the Section 30 revocation route; a taxpayer who applied for cancellation and now wants to reverse that decision has a narrower and less certain path. The second question is whether the cancellation order itself is procedurally sound, meaning the show cause notice gave fair notice of retrospective effect if that is what the order in fact did, and gave a genuine chance to respond rather than a formality. Where the order is procedurally sound and the only issue is the underlying default, such as unfiled returns, filing the missing returns, paying what is due, and applying for revocation within 90 days is usually faster and cheaper than a writ petition. Where the notice or the order itself was defective, for example by cancelling retrospectively without any such notice, a writ petition challenging the order directly, rather than a revocation application that implicitly accepts the order's validity, is generally the stronger route."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "I missed the 90-day window to apply for revocation. Is there any way back?",
+      "a": "Yes, within limits. The Commissioner can extend the revocation window by a further period of up to 180 days on being satisfied there was sufficient cause for the delay. Beyond that, taxpayers have approached High Courts by writ petition asking for revocation to be allowed despite the delay, with outcomes depending on the facts and the length of the delay."
+    },
+    {
+      "q": "Can my registration be cancelled without any notice at all?",
+      "a": "No. Section 29(2) cancellation on the officer's own motion requires a show cause notice and an opportunity to respond before the cancellation order is passed. Courts have quashed cancellation orders where this step was skipped or was defective, including where the notice did not mention that cancellation might be made retrospective but the order cancelled retrospectively anyway."
+    },
+    {
+      "q": "Does cancellation mean I no longer owe GST for the period before cancellation?",
+      "a": "No. Section 29(3) specifically preserves liability to pay tax and other dues for any period before the cancellation, and for liability discovered after cancellation that relates to that earlier period. Cancellation stops future compliance obligations going forward; it does not erase what was already due."
+    },
+    {
+      "q": "If my supplier's registration is cancelled retrospectively, can my input tax credit be affected?",
+      "a": "This is one of the main practical reasons retrospective cancellation is so heavily litigated: a retrospective cancellation can be used to question input tax credit a buyer claimed on invoices from that supplier during the backdated period. This is also why courts scrutinise whether the taxpayer being cancelled was actually given notice that the cancellation might operate from an earlier date."
+    },
+    {
+      "q": "Should I file for revocation or go straight to the High Court?",
+      "a": "That depends on what is actually wrong. If the cancellation itself was procedurally proper and the issue is simply unfiled returns or unpaid dues, revocation under Section 30 after fixing the default is usually quicker. If the cancellation order or the notice behind it was itself defective, for instance by being retrospective without warning, a writ petition challenging the order is generally the stronger route."
+    }
+  ],
+  "references": [
+    "Central Goods and Services Tax Act, 2017, Sections 29(2), 29(3), 30",
+    "Central Goods and Services Tax Rules, 2017, Rules 21, 21A, 22, 23 (Rule 23 time limit extended to 90 days with effect from 1 October 2023)",
+    "Oryx Fisheries Pvt. Ltd. v. Union of India, (2010) 13 SCC 427",
+    "Punjab and Haryana High Court rulings (2025-2026) setting aside or modifying retrospective GST cancellation orders issued without notice of retrospective effect"
+  ],
+  "sources": [
+    "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter3/rule23_v1.00.html",
+    "https://www.taxmann.com/post/blog/gst-registration-suspension-cancellation-revocation-process-explained",
+    "https://studycafe.in/gst-registration-cannot-be-cancelled-retrospectively-without-prior-issuance-of-scn-high-court-422344.html",
+    "https://studycafe.in/high-court-sets-aside-retrospective-gst-cancellation-for-violation-of-natural-justice-394530.html",
+    "https://www.caseon.in/public/case/oryx-fisheries-private-limited-vs-union-of-india-and-others-2"
+  ],
+  "verification_notes": "Section 29(2) cancellation grounds and the Rule 21/21A/22 procedure (REG-17 notice, REG-18 reply, REG-19 order) are confirmed by Taxmann and TaxGuru commentary, consistent with each other on the form numbers and sequence. The 90-day revocation window under Rule 23, extended from 30 days by a 2023 amendment effective 1 October 2023, is confirmed by two independent commentary sources giving the same effective date; the further discretionary extension of up to 180 days by the Commissioner is likewise corroborated across sources. REG-20 (revocation order) and REG-23/REG-05 (show cause before rejecting a revocation application) are confirmed by CBIC's own rule text and caclubindia commentary. Oryx Fisheries, (2010) 13 SCC 427, is confirmed by two independent case-reporting sources with the same bench and decision date. The pattern of 2025-2026 Punjab and Haryana High Court rulings on retrospective cancellation is confirmed across multiple StudyCafe reports, though the guide does not cite any single one of those rulings by full party name and citation because the search results gave party names and dates inconsistently across sources; the guide instead describes the pattern and relies on Oryx Fisheries for the citable legal principle. A reported change to Rule 20 on cancellation (not revocation), with an unusual notification date, appeared in only one source and was left out of this guide for that reason."
+}
