@@ -919,8 +919,8 @@
   "note": "The core holding is confirmed: NHAI's Section 34 challenge succeeded in setting aside the Rs 911.13 crore termination payment component (tribunal used a Rs 1045.5 crore Total Project Cost figure exceeding the Rs 650 crore Article 48.1 cap), and that result was upheld on 28 September 2026. But the draft materially mischaracterises the 28 September event: independent sources (SupremeToday.ai, LiveLawBiz) show the 28 July 2026 order was a single-judge Section 34 ruling by Justice Sachin Datta, and KEPL's challenge to it was a Section 37 appeal heard and dismissed by a Division Bench of Justices Anil Kshetarpal and Shail Jain on 28 September 2026, not a reconsideration/recall request decided by 'the same court'. The neutral citation 2026:DHC:5961 (per Verdictum, discussing 'Court Restraint; Tribunal's Fidelity to Contract') attaches to the single judge's 28 July order, not the Division Bench's 28 September order.",
   "fixes": [
    {
-    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
-    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
+    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
+    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
     "reason": "The 28 September 2026 ruling was a Division Bench dismissing KEPL's Section 37 appeal, not the same court declining to recall its own order."
    },
    {
@@ -4845,7 +4845,7 @@
   "evidence": [
    "https://delhihighcourt.nic.in/app/showFileJudgment/75217112026ARBACOMM772026_195111.pdf"
   ],
-  "note": "Primary court order read directly in this run. Every fact in the draft \u2014 case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions \u2014 matches the order's text exactly."
+  "note": "Primary court order read directly in this run. Every fact in the draft — case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions — matches the order's text exactly."
  },
  {
   "file": "_drafts/daily/news/50-up-rera-two-thirds-consent-building-plan-changes-2026.json",
@@ -6006,5 +6006,37 @@
    "https://delhihighcourt.nic.in/app/showFileJudgment/68706112026SC1092017_200928.pdf"
   ],
   "note": "CS(COMM) 109/2017, neutral citation 2026:DHC:10007, decided 6 Nov 2026, dismissal of the suit, no infringement/passing off found, and the holding that a composite registration does not by itself confer exclusive rights over a common component absent proof of acquired distinctiveness are all confirmed by Verdictum and the judgment itself. The draft correctly distinguishes this from the separate Educomp/SFIO matter already covered on the live site (legal-updates/index.html), which is unrelated and about fraud-allegation proceedings, not trademarks."
+ },
+ {
+  "file": "_drafts/daily/news/96-delhi-hc-punjabi-teachers-regularisation-uma-devi.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.livelaw.in/high-court/delhi-high-court-state-cant-make-employees-who-served-for-decades-compete-with-freshers-for-regular-posts-delhi-high-court-560028",
+   "https://courtbook.in/posts/delhi-hc-orders-regularisation-of-punjabi-teachers-after-nearly-two-decades-grants-regular-tgt-pay-and-consequential-service-benefits",
+   "https://theprint.in/judiciary/delhi-hc-puts-30-yr-wage-battle-to-rest-why-it-sided-with-punjabi-teachers-hired-by-mcd-run-schools/3028347/"
+  ],
+  "note": "Case names, citations (LPA 943/2013, LPA 937/2013), bench, 23 Nov 2026 decision date, background (part-time Punjabi Academy engagement from the late 1980s/1990s), the Uma Devi holding (backdoor entry vs. long-serving department-engaged staff), the 'unconscionable' characterisation, and prospective regularisation with regular TGT pay all confirmed across LiveLaw and CourtBook. Not found on the live site (searched origin/main:assets/search-index.json and legal-updates/index.html for the party names and 'Uma Devi' - no match), so not a duplicate. Draft appropriately avoids stating an unconfirmed headcount."
+ },
+ {
+  "file": "_drafts/daily/news/97-calcutta-hc-wasim-garden-reach-murder-charge-upheld.json",
+  "verdict": "PASS",
+  "claims_checked": 8,
+  "evidence": [
+   "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-refuses-to-quash-murder-charges-against-promoter-after-15-died-in-building-collapse-559355",
+   "https://www.barandbench.com/news/litigation/calcutta-high-court-upholds-murder-charge-against-building-promoter-after-collapse-kills-15",
+   "https://lawchakra.in/high-court/calcutta-high-court/garden-reach-building-collapse/"
+  ],
+  "note": "Case name, citation (CRR 127 of 2025), judge, 20 Nov 2026 decision date, charges (IPC 120B/302/307/427), the collapse location and 17-18 March 2024 date, and the procedural holding (charges can stand at the framing/revision stage) are all confirmed across LiveLaw, Bar and Bench and LawChakra. The 15-death toll the draft uses is confirmed by two independent sources tied directly to this ruling (LiveLaw and Bar and Bench, both dated around 20 Nov 2026); note contemporaneous 2024 reporting had the toll rising to 13 by early April 2024 and one December 2025 IANS report still cites 13, so the final toll likely crept up further after hospitalised victims later died, consistent with the chargesheet's own reference to 'several others critically injured' at the time of filing. Not found on the live site (no match in origin/main:assets/search-index.json or legal-updates/index.html), so not a duplicate."
+ },
+ {
+  "file": "_drafts/daily/news/98-delhi-hc-aditya-birla-capital-section-9-drt-absence.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.livelawbiz.com/arbitration/arbitral-interim-relief-cannot-be-granted-merely-due-to-non-commencement-of-debt-recovery-tribunal-proceedings-delhi-high-court-559797",
+   "https://delhihighcourt.nic.in/app/showFileJudgment/75220112026OMPICOMM5362026_120644.pdf"
+  ],
+  "note": "Case name, citation (O.M.P.(I)(COMM.) 536/2026), judge, 20 Nov 2026 decision date, the reliefs sought, the Rishab Mago distinction argument, the court's refusal of an undertaking, and the dismissal on the basis that existing mortgage security plus a SARFAESI notice is adequate protection are all confirmed against the LiveLaw Biz report of the ruling, consistent with the draft's own stated reliance on the signed Delhi High Court order read in full. Not found on the live site (no match in origin/main:assets/search-index.json or legal-updates/index.html), so not a duplicate."
  }
 ]
