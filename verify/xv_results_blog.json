@@ -1339,7 +1339,7 @@
   "note": "Core holding (2026 INSC 464, 8 May 2026, Datta & Sharma JJ, Railways is a consumer not a deemed distribution licensee, twin test of operating a distribution system AND supplying third-party consumers) confirmed. But the guide's specific 'roughly Rs 1,600 crore' outstanding-dues figure, stated as the amount flowing from this West Bengal case, is not supported: the only source giving that figure attributes it to dues owed to Bihar discoms NBPDCL/SBPDCL, a different dispute, and a separate enforcement order (MERC) fixed a different figure (Rs 3,351 crore) for Maharashtra's MSEDCL. The amount in this case was left to be computed, not fixed by the Court, so citing a specific aggregate figure for this judgment is unsupported.",
   "fixes": [
    {
-    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly ₹1,600 crore. The case is reported as 2026 INSC 464.",
+    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly \u20b91,600 crore. The case is reported as 2026 INSC 464.",
     "replace": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, with Railways given a reasonable opportunity to respond to that computation before payment falls due. The case is reported as 2026 INSC 464.",
     "reason": "The specific 'roughly Rs 1,600 crore' figure could not be confirmed as belonging to this case; the only source found for that figure attributes it to a different Railways surcharge dispute involving Bihar discoms, and the Court itself left the amount to be computed rather than fixing a sum."
    }
@@ -4619,5 +4619,41 @@
    "https://ksandk.com/md/newsletter/newtech-promoters-and-developers-vs-state-of-u-p/"
   ],
   "note": "Section 18/31/71/79 mechanics, Newtech Promoters and Imperia Structures holdings (already verified in companion draft 118 from the same underlying sources), and the 2026 Delhi RERA leadership vacancy (Chairperson Anand Kumar and judicial member gone, only technical member remaining, extension proposal rejected 11 August 2026, Delhi HC directing the government to expedite filling the posts) are all independently confirmed across two sources. Draft appropriately declines to state unconfirmed figures (interest rate, registration threshold, limitation period) and flags the composition/jurisdiction question as genuinely unresolved."
+ },
+ {
+  "file": "_drafts/daily/blog/122-ancestral-property-sale-without-consent-coparceners-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 14,
+  "evidence": [
+   "https://blog.ipleaders.in/vineeta-sharma-vs-rakesh-sharma-2020/",
+   "https://www.verdictum.in/court-updates/supreme-court/dastagirsab-v-sharanappa-2025-insc-1120-onus-of-proof-stranger-purchaser-liability-prove-facts-special-knowledge-coparceners-huf-1591608",
+   "https://www.legitquest.com/case/sushil-kumar-anr-v-ram-parkash-and-others/3cd0",
+   "https://www.casemine.com/in/column/legal-analysis-of-sale-of-minors-property-in-india/view"
+  ],
+  "note": "The three-grounds doctrine, Vineeta Sharma (daughter coparcener by birth regardless of fathers date of death, with the retrospective/prospective/retroactive labelling correctly hedged), the burden of proof on the buyer/alienee (confirmed via Dastagirsab v Sharanappa, 2025 INSC 1120), Article 109 and K.C. Laxmana v K.C. Chandrappa Gowda (12-year period from possession, confined to a Mitakshara son challenging a fathers alienation), and the no-injunction-before-the-fact point (Sushil Kumar v Ram Prakash, (1988) 2 SCC 77) all check out. Two issues found. First, the FAQ answer on selling a minor coparceners share states as settled that Hindu Minority and Guardianship Act Section 8 court sanction is additionally required; in fact case law is split on whether Section 8 (which governs a natural guardians dealings with a minors own property) applies at all to a kartas alienation of a minors undivided coparcenary interest, with some High Court decisions going each way. Second, the references list misspells Sushil Kumar v Ram Prakash as Sunil Kumar v Ram Prakash (a secondary-source variant spelling) and cites it as general authority on the necessity/benefit-of-estate doctrine, when the case is specifically about the unavailability of an injunction, not an exposition of the necessity doctrine itself.",
+  "fixes": [
+   {
+    "find": "A minor coparcener's interest in immovable property needs the sanction of the court having jurisdiction over guardianship before it can be sold or mortgaged under the Hindu Minority and Guardianship Act, 1956, in addition to whatever ground, such as necessity, would otherwise justify the sale of an adult coparcener's share.",
+    "replace": "Courts are divided on this. Some decisions hold that the Hindu Minority and Guardianship Act, 1956 governs a natural guardian's dealings with a minor's own separate property and does not additionally require court sanction for a karta's sale of a minor coparcener's undivided interest in joint family property, so long as the sale itself meets the necessity or estate-benefit test. Other High Court decisions have required Section 8 court sanction even for an undivided coparcenary interest. Given this split, get the specific position confirmed rather than assume either answer is settled.",
+    "reason": "Overstates as settled a point on which case law is actually split: whether HMGA Section 8 court sanction applies to a kartas sale of a minors undivided coparcenary interest, as opposed to a natural guardians sale of the minors own separate property."
+   },
+   {
+    "find": "Doctrine of legal necessity and benefit of the estate as applied in Sunil Kumar v Ram Prakash and later Supreme Court rulings restating the alienee's burden of proof",
+    "replace": "Doctrine of legal necessity and benefit of the estate as discussed in Supreme Court rulings restating the alienee's burden of proof (e.g. Dastagirsab v Sharanappa, 2025 INSC 1120); the no-injunction-before-the-fact point is separately attributable to Sushil Kumar v Ram Prakash, (1988) 2 SCC 77",
+    "reason": "The reference misspells Sushil Kumar v Ram Prakash as Sunil Kumar v Ram Prakash and cites it as general authority on the necessity/benefit-of-estate doctrine, when that Supreme Court case actually holds only that a coparcener cannot get an injunction restraining a proposed alienation."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/blog/123-nri-gift-money-property-resident-relative-tax-fema-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 10,
+  "evidence": [
+   "https://www.incometaxindia.gov.in/w/gifts-received-from-relatives-are-exempt-from-tax.-who-will-be-considered-as-relative-for-the-purpose-of-claiming-such-exemption-",
+   "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=115",
+   "https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx?id=10196",
+   "https://www.business-standard.com/article/pf/gifts-to-relatives-will-not-attract-tax-111122500041_1.html"
+  ],
+  "note": "Section 56(2)(x) relative exemption being value-unlimited and turning only on the relationship (not donor residency), the relative definition and cousins/HUF being excluded, the LRS USD 250,000 cap applying only to resident outward remittances (confirmed directly from the RBI FAQ), FEMA Section 6(5) and the Master Direction basis for an NRI/OCI gifting immovable property to a resident, and the Section 64(1)(iv)/64(1A) clubbing rules are all independently confirmed. The guide appropriately hedges and declines to state specifics it could not confirm from two sources (agricultural/plantation/farmhouse gift conditions, state stamp duty rates, the single-source HUF point), consistent with the verification standard. No clear factual error found."
  }
 ]
