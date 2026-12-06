@@ -1339,7 +1339,7 @@
   "note": "Core holding (2026 INSC 464, 8 May 2026, Datta & Sharma JJ, Railways is a consumer not a deemed distribution licensee, twin test of operating a distribution system AND supplying third-party consumers) confirmed. But the guide's specific 'roughly Rs 1,600 crore' outstanding-dues figure, stated as the amount flowing from this West Bengal case, is not supported: the only source giving that figure attributes it to dues owed to Bihar discoms NBPDCL/SBPDCL, a different dispute, and a separate enforcement order (MERC) fixed a different figure (Rs 3,351 crore) for Maharashtra's MSEDCL. The amount in this case was left to be computed, not fixed by the Court, so citing a specific aggregate figure for this judgment is unsupported.",
   "fixes": [
    {
-    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly \u20b91,600 crore. The case is reported as 2026 INSC 464.",
+    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly ₹1,600 crore. The case is reported as 2026 INSC 464.",
     "replace": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, with Railways given a reasonable opportunity to respond to that computation before payment falls due. The case is reported as 2026 INSC 464.",
     "reason": "The specific 'roughly Rs 1,600 crore' figure could not be confirmed as belonging to this case; the only source found for that figure attributes it to a different Railways surcharge dispute involving Bihar discoms, and the Court itself left the amount to be computed rather than fixing a sum."
    }
@@ -4698,5 +4698,55 @@
    "https://www.taxmann.com/post/blog/opinion-no-policy-changes-in-trust-taxation-old-income-tax-law-v-s-new-income-tax-law"
   ],
   "note": "The Repealing and Amending Act 2025 omission of Section 213 ISA (commencement 21 Dec 2025, one of two dates reported in secondary sources, the other being the assent date of 20 Dec 2025) and the Income-tax Act 2025 coming into force 1 April 2026 are both confirmed. Section 61 clubbing for revocable trusts and Section 164 maximum marginal rate taxation for discretionary trusts under the 1961 Act are well-settled law; a Taxmann piece titled No Policy Changes in Trust Taxation corroborates the guides claim that the position carries forward in substance under the 2025 Act. The guide appropriately avoids citing specific renumbered 2025 Act section numbers, which this search also could not confirm. No factual error found."
+ },
+ {
+  "file": "_drafts/daily/blog/127-fla-return-foreign-owned-indian-company-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 9,
+  "evidence": [
+   "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=95",
+   "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12393",
+   "https://elplaw.in/wp-content/uploads/2026/07/FLA-Reporting-by-Entities-in-GIFT-IFSC-%E2%80%93-Switch-from-RBI-to-IFSCA.pdf",
+   "https://taxguru.in/rbi/fla-return-fema-applicability-due-date-filing-process-practical-faqs.html"
+  ],
+  "note": "Core claims (15 July due date, 31 March reference date, FLAIR portal, non-repatriable and GIFT-IFSC carve-outs, Rs 7,500 flat late submission fee per return under the September 2022 LSF circular with a three-year window, AIF email filing route) all confirmed from RBI's own FLA FAQ and the LSF circular, corroborated independently. One omission: the draft says the entity simply submits a revised return after the audit closes, but RBI's FAQ requires the entity to first raise a request for permission to submit a revised return through FLAIR (or by emailing flareturn@rbi.org.in) and file the revision only after that approval.",
+  "fixes": [
+   {
+    "find": "Once the audit is complete, the entity has to go back into FLAIR and submit a revised return reflecting the audited numbers.",
+    "replace": "Once the audit is complete, the entity has to log into FLAIR and raise a request for permission to submit a revised return (through the Multiple Year CIN Enable Screen, or by emailing RBI at flareturn@rbi.org.in if that request cannot be raised); only after RBI grants that approval can the revised return reflecting the audited numbers be submitted.",
+    "reason": "RBI's FLA FAQ requires RBI approval, requested through FLAIR, before a revised return can be submitted; the draft omitted this approval step and implied the entity could revise directly."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/blog/128-foreign-parent-dividend-repatriation-india-withholding-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 10,
+  "evidence": [
+   "https://www.incometaxindia.gov.in/w/section-115a-52",
+   "https://www.incometaxindia.gov.in/documents/d/guest/form-41-faqs",
+   "https://www.taxmann.com/post/blog/tax-residency-certificate-section-159-8-tiger-global-rule-75",
+   "https://ca2013.com/section-127"
+  ],
+  "note": "Section 115A 20% gross rate on dividend to a foreign company, the foreign-company surcharge bands and cess, the Form 10F to Form 41 transition under Section 159(8) and Rule 75 of the Income-tax Rules 2026, and the FEMA current-account treatment of dividend remittance (with the dividend-balancing exception needing Central Government approval) are all confirmed from official sources (Income Tax Department, RBI/FEMA commentary) and corroborated independently. One citation gap: the body text describes the dividend having to be paid or the warrant posted within 30 days of declaration, a requirement actually imposed by Section 127 of the Companies Act, 2013, not Section 123; the references list cites only Section 123 and 123(6) and omits Section 127.",
+  "fixes": [
+   {
+    "find": "Companies Act, 2013, Section 123 (conditions for declaration of dividend) and Section 123(6) (bar on default under Sections 73-74)",
+    "replace": "Companies Act, 2013, Section 123 (conditions for declaration of dividend), Section 123(6) (bar on default under Sections 73-74) and Section 127 (payment or posting of the dividend within 30 days of declaration)",
+    "reason": "The 30-day payment/posting requirement discussed in the text is imposed by Section 127 of the Companies Act, 2013, not Section 123; the references list omitted this citation."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/blog/129-foreign-company-annual-filing-india-fc-3-fc-4-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 9,
+  "evidence": [
+   "https://www.mca.gov.in/content/dam/mca-aem-forms/instructionkits/Instruction%20Kit_FC-3.pdf",
+   "https://www.mca.gov.in/content/dam/mca-aem-forms/instructionkits/Instruction%20Kit_FC-4.pdf",
+   "https://website.rbi.org.in/ur/web/rbi/-/notifications/establishment-of-branch-offices-bo-liaison-offices-lo-in-india-by-foreign-entities-delegation-of-powers-5926",
+   "https://ca2013.com/returns/form-fc-4-annual-return-of-a-foreign-company/"
+  ],
+  "note": "FC-3 (Section 381, Rule 4(3), six months with a discretionary three-month extension on written application), FC-4 (Section 384(2), Rule 7, sixty days), the Section 2(42) foreign-company test, and the Annual Activity Certificate (31 March reference date, 30 April submission to the AD Category-I bank, DGIT copy for liaison offices, and the 2010 RBI delegation to the bank) are all confirmed from MCA's own instruction kits and RBI's own circulars/templates, corroborated independently. The prior-year FC-3/FC-4 filing prerequisite for a current FC-3 filing is confirmed verbatim from MCA's FC-3 and FC-4 instruction kits."
  }
 ]
