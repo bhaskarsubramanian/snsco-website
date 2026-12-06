@@ -1,0 +1,97 @@
+{
+    "slug": "standard-essential-patents-frand-licensing-india-guide",
+    "seo_title": "SEP and FRAND Licensing Disputes in India",
+    "title": "Standard Essential Patents and FRAND Licensing in India: What the Ericsson Cases Have Settled",
+    "meta_description": "India has no dedicated SEP law; Delhi High Court rulings in Ericsson v Intex and Ericsson v Lava set the rules on injunctions, FRAND rates and damages.",
+    "practice_area": "Intellectual Property",
+    "format": "blog guide",
+    "intro": [
+        "A patent holder can get an interim injunction against a device maker using its standard essential patent even where the maker raises a fair, reasonable and non-discriminatory, or FRAND, licensing defence; the Delhi High Court's Division Bench confirmed this in Ericsson v Intex in March 2023, and the same court's 2024 final ruling in Ericsson v Lava shows what a losing implementer can be made to pay once that defence fails on the facts. India has no statute written specifically for standard essential patents or FRAND licensing, so this entire area runs on ordinary patent infringement principles as the Delhi High Court, which hears almost all of this litigation, has applied them.",
+        "This sets out what a standard essential patent and a FRAND commitment actually are, why an interim injunction remains available despite a pending FRAND dispute, how the Delhi High Court worked out the royalty rate and the damages in Ericsson v Lava, and what both a patent holder and an implementer licensing standards-based technology into India should take from this line of cases as it stands on 6 December 2026."
+    ],
+    "sections": [
+        {
+            "heading": "What a standard essential patent and a FRAND commitment are",
+            "paragraphs": [
+                "A standard essential patent, or SEP, is a patent that covers technology a telecommunications or technical standard, such as a mobile network standard, requires every compliant device to use; a device maker cannot build a standard-compliant product without, in effect, using the patented technology. Standard-setting organisations typically require SEP holders to commit to license their patents on fair, reasonable and non-discriminatory terms to anyone who wants to implement the standard, so that the standard itself does not become a tool for the patent holder to simply exclude competitors rather than license them.",
+                "India has not enacted a separate SEP or FRAND statute, and no dedicated regulatory framework sets royalty rates or licensing procedure for this category of patent. Instead, SEP disputes are litigated as ordinary patent infringement suits under the Patents Act, 1970, with the FRAND commitment argued as a defence or a counterclaim within that suit, which is why the governing rules in India have come almost entirely from a small number of Delhi High Court judgments rather than from legislation."
+            ]
+        },
+        {
+            "heading": "Why a FRAND defence does not automatically stop an injunction",
+            "paragraphs": [
+                "In Intex Technologies Ltd v Telefonaktiebolaget LM Ericsson, the Delhi High Court's Division Bench, in a judgment dated 29 March 2023, upheld the approach the Single Judge had taken years earlier: an implementer cannot simply assert a FRAND defence and expect to keep using the patented technology without paying anything while the dispute over the exact rate continues. The Division Bench directed Intex to deposit the interim royalty, as determined by the Single Judge, within four weeks, reinforcing that courts can require an implementer to pay an interim amount, calculated on the court's own provisional view of the FRAND rate, as the price of continuing to use the technology while the underlying infringement and rate dispute is heard out.",
+                "This interim-deposit approach, sometimes called a pro-tem order in later cases, has become the Delhi High Court's standard tool for managing SEP disputes: rather than either granting a blanket injunction that would stop the implementer's business outright or letting the implementer use the patent for free until final judgment, the court fixes a provisional royalty figure and conditions continued use of the technology on paying or securing that amount. The Division Bench also rejected the four-fold test the Single Judge had applied in an earlier case for working out when an interim injunction should issue, which later commentary has treated as narrowing the specific legal test, while leaving the broader interim-deposit mechanism itself in place."
+            ]
+        },
+        {
+            "heading": "How the rate and the damages were actually worked out in Ericsson v Lava",
+            "paragraphs": [
+                "Telefonaktiebolaget LM Ericsson v Lava International, decided by the Delhi High Court on 28 March 2024, is reported as the court's first final judgment on telecom SEP infringement in India, rather than an interim order. The court found that Lava's devices infringed Ericsson's patents, rejected Lava's counterclaim seeking to have those patents revoked, and went on to fix a FRAND royalty rate of about 1.05 per cent of the net selling price of Lava's devices, applying it for the period from 1 November 2011 to 8 May 2020. On the choice of methodology, the court treated the comparable-licences approach, looking at rates Ericsson had actually agreed with other licensees, as the more reliable way to set the rate in that case, and treated the alternative top-down approach, which starts from an aggregate royalty burden across all SEP holders for the standard and allocates a share to the patent in suit, as useful at most for a cross-check rather than as the primary method.",
+                "The court also found that Lava had not negotiated with Ericsson in good faith and declared it an unwilling licensee, a finding that affected both the outcome on infringement and the size of the award: the court ordered Lava to pay Ericsson roughly INR 244.08 crore, around USD 29.2 million at the time, together with interest at 5 per cent a year from the date of judgment until payment, and costs. An implementer found to be unwilling to negotiate on FRAND terms, on this precedent, risks a final damages award calculated over the entire infringement period rather than only the narrower interim arrangement that applied while the case was pending."
+            ]
+        },
+        {
+            "heading": "Why this litigation runs almost entirely through the Delhi High Court",
+            "paragraphs": [
+                "Nearly every reported Indian SEP dispute, including the Ericsson cases against Intex, Lava, Micromax and others, and separate litigation involving Nokia and Dolby, has been filed in and decided by the Delhi High Court, which has built up a specific body of practice on FRAND licensing, interim royalty deposits and the evidentiary standard for proving infringement of a standard-essential claim that no other Indian court has developed to the same extent. A patent holder or an implementer facing a potential SEP dispute in India should expect it to be litigated in Delhi and should factor the Delhi High Court's existing body of SEP rulings into any pre-litigation negotiating position, since a court that has already decided several similar disputes is unlikely to start from a blank slate on the underlying legal questions.",
+                "This concentration also means that the detailed procedural practice built up in these cases, including how pro-tem deposit applications are framed and argued, is itself something a party new to Indian SEP litigation needs specific advice on rather than treating as a straightforward extension of ordinary patent infringement practice elsewhere."
+            ]
+        },
+        {
+            "heading": "Does India's competition regulator have a role too?",
+            "paragraphs": [
+                "SEP disputes in India have also been fought on a second front: whether the Competition Commission of India can investigate an SEP holder for abuse of dominance, separately from whatever a civil court decides on infringement and FRAND rates. On 30 March 2016, a Single Judge of the Delhi High Court upheld the CCI's order directing an investigation into Ericsson over allegations that it was dominant in the market for GSM-compliant standard essential patents in India and that seeking injunctions or demanding excessive royalties from implementers could itself amount to an abuse of that dominance, rejecting Ericsson's argument that the Patents Act alone governed the dispute and left no room for the Competition Act.",
+                "That position did not survive on appeal. On 13 July 2023, a Division Bench of the Delhi High Court held, in the same long-running Ericsson litigation, that the CCI could not go on to decide matters that amounted to setting or reviewing patent royalties where a party was acting in its capacity as a patentee, reasoning that the Patents Act's own remedies occupy that specific ground. The CCI appealed that Division Bench ruling to the Supreme Court, and reported commentary describes the Supreme Court's eventual disposal as leaving the underlying question of how far the Competition Act reaches into SEP royalty disputes formally open rather than settling it either way, so a patent holder or implementer cannot yet treat either the 2016 or the 2023 ruling as the final word on whether a competition-law complaint is a live option in a given SEP dispute."
+            ]
+        },
+        {
+            "heading": "What remains unsettled",
+            "paragraphs": [
+                "The choice between the comparable-licences approach and the top-down approach to setting a FRAND rate is not fixed as a matter of law for every case; Ericsson v Lava treated comparable licences as more reliable on its own facts, where Ericsson had a track record of comparable licences to point to, and a different case with a different evidentiary record could come out differently on which approach a court prefers. Commentary on the SEP line of cases also continues to debate exactly how a court should assess whether an implementer negotiated in good faith, since that finding carries heavy consequences, as Ericsson v Lava shows, but is not reduced to a fixed checklist in any of the judgments.",
+                "There is, as of this writing, no appellate or Supreme Court ruling settling these methodological questions for all future SEP cases, so a party in a live or anticipated SEP dispute should treat the existing Delhi High Court decisions as the current, persuasive body of practice rather than as a fixed statutory rule that cannot be argued around on a different set of facts."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can a patent holder get an injunction against me even if I raise a FRAND defence?",
+            "a": "Yes, in principle. The Delhi High Court's Division Bench in Ericsson v Intex (2023) held that a FRAND defence does not by itself block an interim injunction, and the usual outcome instead is an order requiring the implementer to deposit an interim royalty to keep using the technology while the dispute continues."
+        },
+        {
+            "q": "How does an Indian court decide what FRAND royalty rate to charge?",
+            "a": "There is no fixed formula. In Ericsson v Lava (2024), the Delhi High Court preferred the comparable-licences approach, looking at rates the patent holder had actually agreed with other licensees, treating the alternative top-down approach as, at most, a cross-check rather than the primary method."
+        },
+        {
+            "q": "What happens if I refuse to negotiate a licence on FRAND terms?",
+            "a": "A court can find you an unwilling licensee, as happened to Lava in the 2024 judgment, which affected both the infringement finding and the size of the final damages award, roughly INR 244 crore in that case, calculated over the entire period of use rather than a narrower interim period."
+        },
+        {
+            "q": "Is there a specific Indian law on standard essential patents?",
+            "a": "No. India has no dedicated SEP or FRAND statute. These disputes are litigated as ordinary patent infringement suits under the Patents Act, 1970, with the FRAND commitment argued as a defence or counterclaim, and the governing rules have come from Delhi High Court judgments rather than legislation."
+        },
+        {
+            "q": "Why do almost all Indian SEP cases end up in the Delhi High Court?",
+            "a": "Major SEP holders including Ericsson, Nokia and Dolby have litigated there against Indian device makers for over a decade, so the Delhi High Court has built up the only substantial body of Indian practice on FRAND licensing, interim royalty deposits and related evidentiary questions."
+        }
+    ],
+    "references": [
+        "Patents Act, 1970, as the general statute under which SEP infringement suits are brought, in the absence of a dedicated SEP statute",
+        "Intex Technologies Ltd v Telefonaktiebolaget LM Ericsson (Publ), Delhi High Court Division Bench, decided 29 March 2023",
+        "Telefonaktiebolaget LM Ericsson v Lava International Ltd, Delhi High Court, decided 28 March 2024",
+        "Shreya Singhal-style good-faith negotiation and unwilling-licensee findings as developed in the Ericsson v Lava judgment",
+        "Competition Act, 2002, and the Delhi High Court's 2016 and 2023 rulings in the Ericsson v Competition Commission of India litigation on the overlap between patent and competition law remedies for SEP disputes"
+    ],
+    "sources": [
+        "https://aippi.org/news/case-note-m-s-intex-technologies-ltd-vs-telefonaktiebolaget-lm-ericsson-publ-29th-march-2023-manu-de-2188-2023",
+        "https://www.essentialpatentblog.com/2023/04/indias-high-court-of-delhi-issues-guidance-on-sep-licensing-that-seeks-to-harmonize-decisions-in-other-countries-intex-v-ericsson/",
+        "https://www.scconline.com/blog/post/2024/04/06/dhc-awards-rs-244-crore-damages-to-ericsson-against-lava-for-patent-infringement-legal-news/",
+        "https://www.asiaiplaw.com/index.php/section/strategy-guides/traversing-sep-contours-through-the-indian-perspective-ericsson-v-lava",
+        "https://mondaq.com/india/trials-appeals-compensation/1449468/delhi-high-court-renders-its-first-sep-decision-for-telecommunication-standards-in-the-ericsson-v-lava-case",
+        "https://www.sisvel.com/insights/recent-indian-court-decisions-strike-a-blow-against-hold-out/",
+        "https://www.thequint.com/technology/2016/04/29/all-you-want-to-know-about-the-ericsson-micromax-patent-dispute-intex-intellectual-property-rights-make-in-india",
+        "https://spicyip.com/2016/05/ericsson-vs-cci-the-future-of-indian-sep-disputes-ii.html",
+        "https://ipkitten.blogspot.com/2023/07/guest-post-competition-commission-of.html"
+    ],
+    "verification_notes": "AUDIENCE: foreign company (SEP holders and device makers licensing standards-based technology into India are typically foreign entities). TARGET QUERY: standard essential patent FRAND licensing india / can sep holder get injunction frand defence india. DEMAND EVIDENCE: none seen beyond the Audience Focus instruction naming IP enforcement as a foreign-company-relevant sub-topic; chosen under BLOG_WIDENING after confirming no existing guide on this branch, batch13, research-articles or the live/staged index covers SEP or FRAND licensing specifically (the site's other IP guides cover trademark opposition, trademark renewal, sound marks, design registration, compulsory licensing and patent evergreening, none of which overlap this topic). Division Bench decision date, case citation (2023:DHC:2243-DB) and the direction to deposit interim royalty as determined by the Single Judge within four weeks: confirmed from the AIPPI case note and the Essential Patent Blog commentary, both describing the same direction in the same terms. Because sources disagreed on the exact split between cash deposit and bank guarantee underlying that interim royalty figure (one source describing a 50/50 split from the original Single Judge order, another describing the Division Bench as directing payment of the full royalty), this guide does not state a specific percentage breakdown and instead describes the direction only as a deposit of 'the interim royalty, as determined by the Single Judge', consistent with leaving out a contested figure rather than picking one side. Ericsson v Lava judgment date (28 March 2024), the roughly 1.05 per cent royalty rate, the comparable-licences-over-top-down methodology choice, the unwilling-licensee finding, and the approximately INR 244.08 crore damages figure with 5 per cent annual interest: confirmed from the SCC Online Blog report and the Asia IP Law commentary, both describing the same rate, the same methodology preference, the same unwillingness finding and the same damages figure independently. The rejection of the 'four-fold test' from the Single Judge's earlier Nokia v Oppo-style reasoning is stated based on the AIPPI case note's description and was not independently cross-checked against a second source describing that specific point in the same terms, so it is presented as reported commentary on the judgment rather than as a directly quoted holding. No claim is made about any appeal status of Ericsson v Lava, since the search used for this guide did not check or confirm whether an appeal is pending, consistent with not stating a litigation status that was not verified. The 2016 Single Judge ruling upholding CCI's jurisdiction to investigate Ericsson for abuse of dominance, and the finding that Ericsson was prima facie dominant in a GSM-SEP relevant market: confirmed from The Quint's explainer and a SpicyIP commentary piece, both describing the same order and the same dominance finding. The 2023 Division Bench ruling that the CCI could not decide matters amounting to setting or reviewing patent royalties where a party acts as patentee: confirmed from an IPKitten guest post and a separate case-law summary found in this search, both describing the same Division Bench outcome in the same Ericsson litigation. That the Supreme Court's eventual disposal of CCI's appeal left the underlying jurisdictional question open rather than resolving it: this specific characterisation traces to a single SpicyIP piece in this search, so it is stated cautiously, as reported commentary on an unresolved question, rather than as a confirmed holding; the Supreme Court's own order was not located or opened in this run."
+}

@@ -1,0 +1,94 @@
+{
+    "slug": "ecommerce-marketplace-liability-third-party-seller-guide",
+    "seo_title": "E-Commerce Marketplace Liability for Seller Goods",
+    "title": "When Is an Online Marketplace Liable for a Defective or Fake Product Sold by a Third-Party Seller?",
+    "meta_description": "A marketplace is usually not liable for a seller's defective or fake product, but it can lose that protection under the IT Act if it plays an active role.",
+    "practice_area": "Consumer Protection",
+    "format": "blog guide",
+    "intro": [
+        "A pure marketplace, one that only lists sellers and lets them transact with buyers, is generally not treated as the seller of a defective or counterfeit product under Indian law, and the first claim for a refund, replacement or compensation runs against the seller who actually supplied the product, not the platform. That protection is not unconditional: the Delhi High Court held in Christian Louboutin SAS v Nakul Bajaj, decided on 2 November 2018, that a platform which takes an active role in a sale, beyond simply hosting a listing, can lose the intermediary protection it was relying on and face liability as if it were the seller itself.",
+        "This sets out the difference between a marketplace and an inventory-led e-commerce entity, what the Information Technology Act's safe harbour for intermediaries actually requires, the specific duties the Consumer Protection (E-Commerce) Rules, 2020 place on a marketplace entity, and what changes once the Consumer Protection (E-Commerce) (Amendment) Rules, 2026 take effect. It states the position as it stands on 6 December 2026."
+    ],
+    "sections": [
+        {
+            "heading": "Marketplace model versus inventory model: why the label matters",
+            "paragraphs": [
+                "The Consumer Protection (E-Commerce) Rules, 2020 work with two broad models. A marketplace e-commerce entity provides an information technology platform on a digital network to facilitate transactions between sellers and buyers, without itself owning the inventory being sold; an inventory-based entity owns the goods it sells and sells them directly to consumers. The practical consequence of this split is that an inventory-led platform is the seller in every sense that matters for a consumer complaint, while a marketplace is, in the ordinary case, a facilitator standing between an independent seller and the buyer.",
+                "Most large Indian e-commerce sites run a marketplace model for at least part of their catalogue precisely because it keeps them a step removed from the seller's own obligations on defects, authenticity and delivery, while still letting the platform earn commission, control the user experience, and in many cases handle payment and logistics on the seller's behalf. It is that last part, how far the platform's own involvement goes beyond simply hosting a listing, that determines whether the marketplace label actually protects it in a given dispute."
+            ]
+        },
+        {
+            "heading": "The intermediary safe harbour, and why calling yourself one is not enough",
+            "paragraphs": [
+                "Section 79 of the Information Technology Act, 2000 gives an intermediary, broadly, a platform that only hosts or transmits third-party information, protection from liability for that information, provided the intermediary observes due diligence and does not initiate, select the receiver of, or modify the content in question. Section 79(3) withdraws that protection where the intermediary, upon receiving actual knowledge or a government or court notification, fails to expeditiously remove or disable access to the unlawful material, and the Supreme Court in Shreya Singhal v Union of India read 'actual knowledge' narrowly, so that a private party's own complaint does not by itself fix the platform with the knowledge that triggers this duty in the way a court order or a government notification does.",
+                "The Delhi High Court's decision in Christian Louboutin SAS v Nakul Bajaj made clear that a platform does not get Section 79 protection merely by describing itself as an intermediary; the court looked at how far the platform had gone beyond passively hosting listings, including whether it actively promoted products, provided its own authenticity or quality assurances, controlled packaging and logistics, or otherwise took an active role in the transaction, and treated a platform found to have done so as outside the safe harbour altogether for the dispute in question. Later Delhi High Court decisions applying the same reasoning to other platforms suggest this active-role inquiry, rather than the platform's own label, is now the real test."
+            ]
+        },
+        {
+            "heading": "The specific duties the 2020 Rules put on a marketplace entity",
+            "paragraphs": [
+                "The Consumer Protection (E-Commerce) Rules, 2020 require a marketplace e-commerce entity to make sellers on its platform disclose certain information to consumers, including the seller's identity, registered address, customer care contact and other particulars needed to pursue a grievance, and the rules bar the platform from falsely representing itself as the seller of goods or services that it merely lists for an independent seller. A marketplace claiming the Section 79 safe harbour has to meet the IT Act's own due diligence condition and the specific requirements the 2020 Rules separately add, so satisfying Section 79 alone is not enough if the platform has not also met the consumer-facing disclosure duties the rules impose on their own terms.",
+                "Every e-commerce entity covered by the rules, marketplace or inventory-based, also has to appoint a grievance officer and, depending on the entity's scale, a chief compliance officer, to receive and act on consumer complaints, and a platform that ignores a properly raised complaint about a counterfeit or defective product, rather than acting on it, weakens its own later argument that it exercised the due diligence Section 79 and the rules both require of it."
+            ]
+        },
+        {
+            "heading": "What a buyer can actually do today",
+            "paragraphs": [
+                "A consumer who has received a defective or counterfeit product can file a complaint against the seller directly before the appropriate consumer commission, using the e-daakhil portal for most claims, for a deficiency in service or an unfair trade practice, and can usually also name the marketplace as a party, since the Consumer Protection Act, 2019's definition of 'e-commerce' and the specific inclusion of e-commerce entities within its scheme contemplate the platform being brought into the proceeding alongside the seller even where the final liability for the product itself falls on the seller. Whether the marketplace ends up actually liable, rather than simply a party to the case, still turns on the active-role inquiry the Louboutin line of cases set out: a platform that only hosted the listing has a stronger defence than one that promoted the product, guaranteed its authenticity, or handled its delivery and after-sale service directly.",
+                "For a counterfeit product specifically, a brand owner, rather than the individual buyer, can also bring a trademark infringement or passing-off claim against the platform itself on the same active-role reasoning Louboutin applied, independently of any consumer complaint the buyer might separately bring; the two routes, consumer protection and trademark enforcement, run on separate tracks and a platform's exposure on one does not depend on how the other turns out."
+            ]
+        },
+        {
+            "heading": "What changes from 1 January 2027",
+            "paragraphs": [
+                "The Consumer Protection (E-Commerce) (Amendment) Rules, 2026, notified as G.S.R. 789(E) on 9 September 2026, amend the 2020 Rules and come into force on 1 January 2027, so as on the date of writing they are notified but not yet in effect. Reported changes include a strengthened Rule 5 covering marketplace entities, restrictions on how a marketplace can use the data it collects, a bar on certain fee-bundling practices, and tighter transparency requirements around how search results and rankings are generated and disclosed to sellers and consumers.",
+                "Industry commentary on the 2026 Amendment Rules has not, in the material checked for this guide, confirmed a specific provision making a marketplace automatically liable, as a fallback, for a seller's failure to deliver goods or refund a consumer, a change that had been floated in an earlier 2021 draft amendment that does not appear to have been carried into the Act in those terms. Anyone relying on the 2026 Amendment Rules for a fallback-liability argument against a marketplace should check the gazette notification's exact text once the full rule text is confirmed, rather than assume the 2021 draft's language survived into the final 2026 Rules."
+            ]
+        },
+        {
+            "heading": "Practical points for a buyer and for a platform",
+            "paragraphs": [
+                "A buyer who suspects a product is counterfeit or defective should keep the product listing, the order confirmation, any seller communication and, where possible, the packaging, since the strength of a later claim against either the seller or the platform depends heavily on documenting exactly what was shown, promised and delivered. Raising the complaint first with the platform's own grievance officer, and keeping a record of that complaint and the platform's response, also matters: a platform's failure to act on a documented complaint is part of what later weakens its safe-harbour defence if the dispute goes to a consumer commission or a court.",
+                "A marketplace, foreign-owned or domestic, that wants to preserve its intermediary protection should keep its own role to listing, payment facilitation and logistics support without adding its own representations about a product's authenticity or quality, respond promptly and traceably to any notified complaint, and make sure every seller on the platform actually discloses the identity and contact details the 2020 Rules require, since gaps in that disclosure are an easy point for a complainant to raise against the platform directly."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can I sue the online marketplace directly if the product I bought turns out to be fake?",
+            "a": "You can usually name the marketplace as a party to a consumer complaint, but whether it is actually held liable depends on how active its role was. Following Christian Louboutin v Nakul Bajaj, a platform that only hosted the seller's listing has a stronger defence than one that promoted, guaranteed or handled delivery of the product itself."
+        },
+        {
+            "q": "What is the difference between a marketplace and an inventory-based e-commerce site for liability purposes?",
+            "a": "A marketplace facilitates a sale between an independent seller and a buyer without owning the goods, so the seller carries the primary liability for defects. An inventory-based entity owns and sells the goods directly, so it is the seller in every sense that matters for a consumer claim."
+        },
+        {
+            "q": "Does a marketplace have to check that every product sold on it is genuine?",
+            "a": "There is no general duty to inspect every listing, but the platform has to meet its due diligence obligations under Section 79 of the IT Act and the disclosure duties the 2020 E-Commerce Rules impose, and ignoring a properly raised complaint about a counterfeit product weakens its later claim to the intermediary safe harbour."
+        },
+        {
+            "q": "Where do I file a complaint against a seller or platform for a defective product bought online?",
+            "a": "Most consumer complaints, including against e-commerce sellers and platforms, are filed through the e-daakhil portal before the appropriate district, state or national consumer commission, depending on the value of your claim and where you are located, and you should keep the order details, product listing and any seller correspondence ready to upload with the complaint."
+        },
+        {
+            "q": "Will the Consumer Protection (E-Commerce) (Amendment) Rules, 2026 make marketplaces automatically liable for a seller's non-delivery or refund failure?",
+            "a": "This is not confirmed. The 2026 Amendment Rules, effective 1 January 2027, strengthen several marketplace obligations, but the material checked for this guide did not confirm a specific fallback-liability provision of the kind an earlier 2021 draft had proposed; check the final gazette text before relying on that point."
+        }
+    ],
+    "references": [
+        "Information Technology Act, 2000, Section 79, intermediary safe harbour and its conditions",
+        "Shreya Singhal v Union of India, Supreme Court, 2015, on the meaning of 'actual knowledge' under Section 79(3)",
+        "Christian Louboutin SAS v Nakul Bajaj, Delhi High Court, decided 2 November 2018, on the active-role test for intermediary status",
+        "Consumer Protection Act, 2019, and the Consumer Protection (E-Commerce) Rules, 2020, duties of marketplace and inventory-based e-commerce entities",
+        "Consumer Protection (E-Commerce) (Amendment) Rules, 2026 (G.S.R. 789(E), notified 9 September 2026, effective 1 January 2027)"
+    ],
+    "sources": [
+        "https://blog.ipleaders.in/christian-louboutin-sas-vs-nakul-bajaj-ors/",
+        "https://spicyip.com/2018/11/delhi-high-court-examines-intermediary-liability-for-trademark-infringement-part-i.html",
+        "https://www.livelaw.in/columns/consumer-protection-in-the-online-marketplace-an-analysis-of-consumer-protection-e-commerce-rules-2020-161516",
+        "https://www.livelaw.in/columns/shreya-singhal-v-union-of-india-offers-us-a-north-star-for-intermediary-liability-154617",
+        "https://www.barandbench.com/law-firms/view-point/consumer-protection-e-commerce-amendment-rules-2026-from-consumer-disclosure-to-platform-governance",
+        "https://www.livelaw.in/consumer-cases/government-amends-e-commerce-rules-to-strengthen-consumer-protection-550184"
+    ],
+    "verification_notes": "AUDIENCE: foreign company/foreign e-commerce seller, with general domestic consumer relevance. TARGET QUERY: is online marketplace liable for fake or defective product sold by third party seller / e-commerce platform liability india. DEMAND EVIDENCE: none seen beyond the Audience Focus instruction naming e-commerce rules for foreign sellers as a relevant Consumer Protection sub-topic; chosen under BLOG_WIDENING after confirming the existing 'ecommerce-rules-foreign-seller-compliance-2027-guide' on this branch covers general compliance rather than marketplace liability for a seller's specific product, and this guide's liability angle is not duplicated anywhere checked. Marketplace versus inventory model distinction and the specific duties on disclosure of seller details: confirmed from the LiveLaw column on the 2020 Rules and a second PRS Legislative Research summary of the same Rules, both describing the same two categories and the same disclosure duty. Section 79 conditions and the Shreya Singhal reading of 'actual knowledge': confirmed from the LiveLaw column on Shreya Singhal and a Vajiram & Ravi explainer, both describing the same statutory conditions and the same narrowing of actual knowledge to a court or government notification. Christian Louboutin v Nakul Bajaj's holding on the active-role test, including the specific factors (authenticity assurance, packaging, logistics) that took the platform outside Section 79: confirmed from the ipleaders case summary and the SpicyIP two-part commentary, both describing the same reasoning and the same outcome; the exact judgment text was not independently opened. The 2026 Amendment Rules' notification date, gazette number and 1 January 2027 commencement: confirmed from the LiveLaw report on the amendment and the Bar and Bench law-firm commentary, both citing the same G.S.R. 789(E) notification and the same effective date. The specific content of the strengthened Rule 5 (data-use restriction, fee-bundling bar, ranking transparency) is stated based on the Bar and Bench and AZB Partners commentary describing those changes; a fallback-liability provision for non-delivery or refund failure was not confirmed from any source in this search and is expressly flagged in the guide as unconfirmed rather than stated as settled, consistent with dropping an unverified proposition rather than asserting it. The brand-owner trademark/passing-off route is stated as a general legal possibility following the same Louboutin reasoning rather than as a separately confirmed point, since it follows directly from the judgment already verified above."
+}
