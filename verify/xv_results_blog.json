@@ -4818,5 +4818,61 @@
    "https://www.casemine.com/commentary/in/ensuring-fairness-in-quasi-judicial-proceedings:-insights-from-oryx-fisheries-pvt.-ltd.-v.-union-of-india/view"
   ],
   "note": "Section 29(2)/29(3)/30 structure, the REG-17/18/19/20/23/05 form sequence, the Rule 23 90-day window (Notification 38/2023-Central Tax, effective 1 Oct 2023, up from 30 days) with a further 180-day Commissioner extension, and Oryx Fisheries Pvt. Ltd. v. Union of India, (2010) 13 SCC 427 (Singhvi and Ganguly JJ., 29 Oct 2010, show cause notice must not prejudge the outcome) are all confirmed across independent sources. The draft's decision not to cite a single named 2025-26 Punjab and Haryana retrospective-cancellation ruling, because party names and dates were inconsistent across sources, is appropriately cautious. SEO_RULES COMPLIANCE ISSUE: verification_notes does not start with the three required labelled lines (AUDIENCE:, TARGET QUERY:, DEMAND EVIDENCE:) that SEO_RULES in pipeline/batch.json mandates for every draft; seo_title length and meta_description length (120-155 chars) are otherwise compliant."
+ },
+ {
+  "file": "_drafts/daily/blog/135-input-service-distributor-isd-mandatory-gst-cross-charge-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://ey.com/en_in/alerts-hub/2024/08/government-notifies-effective-date-for-amendments-made-in-gst-law-vide-finance-act-2024",
+   "https://www.taxtmi.com/forum/issue?id=116286",
+   "https://cleartax.in/s/section-122-of-cgst-act-penalties-offences"
+  ],
+  "note": "Independently confirmed: Section 20 CGST Act substituted 'may' to 'shall' effective 1 April 2025 under Notification No. 16/2024-Central Tax dated 6 Aug 2024; the ISD/cross-charge division (third-party vs internal services); Rule 39 apportionment and Rule 54(1) ISD invoice; Form GSTR-6; and Section 122(1) clause (ix) penalty specifically for ISD credit distributed in contravention of Section 20 (confirmed via a CBIC clarification and litigation example, even though the draft's own verification_notes understated confidence on this point - the clause (ix) citation in the body text is correct).",
+  "fixes": []
+ },
+ {
+  "file": "_drafts/daily/blog/136-bis-quality-control-order-compulsory-registration-foreign-importer-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.lkslaw.com/insights/articles/ensuring-compliance-enforcement-and-search-seizure-powers-of-the-bureau-of-indian-standards",
+   "https://bis.gov.in/consumer-overview/consumer-overviews/enforcement-activities",
+   "https://www.bis.gov.in/wp-content/uploads/2021/08/Guidance-Document-on-Quality-Control-Orders-QCOs-1.pdf"
+  ],
+  "note": "Independently confirmed: QCOs issued under Section 16(1)/(2) read with Section 25(3) (and Section 17) of the BIS Act 2016; Section 29(3) penalty of up to 2 years imprisonment and a fine of not less than Rs 2 lakh for a first contravention of Section 17 (cognizable offence); Section 29(1) fine up to Rs 5 lakh for Section 11/26(1) contraventions; Scheme-I (certification) vs Scheme-II (self-declaration/CRS) structure; and the Foreign Manufacturers Certification Scheme. All confirmed across BIS's own enforcement pages and an independent law firm (L&S) summary.",
+  "fixes": []
+ },
+ {
+  "file": "_drafts/daily/blog/137-copyright-society-registration-section-33-collective-licensing-india-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 6,
+  "evidence": [
+   "https://copyright.gov.in/Copyright_Rules_2013/chapter_xi.html",
+   "https://taxclue.in/blog/rule-47-48-copyright-rules-2013-re-registration-of-existing-societies-and-documents-with-applications/"
+  ],
+  "note": "Section 33(1) collective-licensing restriction, Section 33(3A) five-year term (2012 amendment), Section 34/34(2) functions and reciprocal arrangements, Section 33A tariff scheme, and the IPRS de-registration/re-registration history all independently confirmed. However, the draft cites 'Rule 44(2) of the Copyright Rules, 2013' as the provision requiring the renewal application within three months before expiry. The official Copyright Rules, 2013 (Chapter XI) show Rule 44 covers conditions for the INITIAL application for registration of a copyright society; it is Rule 47(2) that governs renewal and sets the three-month-before-expiry window. This wrong rule citation appears in the body text, a FAQ answer, the references list, and the verification_notes.",
+  "fixes": [
+   {
+    "find": "Rule 44(2) of the Copyright Rules, 2013 requires the application for renewal to be made within three months before the existing registration expires, in the form the Rules prescribe, and the Registrar issues a registration certificate once the application is approved.",
+    "replace": "Rule 47(2) of the Copyright Rules, 2013 requires the application for renewal to be made within three months before the existing registration expires, in the form the Rules prescribe, and the Registrar issues a registration certificate once the application is approved.",
+    "reason": "Rule 44 of the Copyright Rules, 2013 covers conditions for the initial application for registration, not renewal; Rule 47(2) is the provision that sets the three-month-before-expiry renewal window."
+   },
+   {
+    "find": "Rule 44(2) of the Copyright Rules, 2013 requires the renewal application to be filed within three months before the current registration expires, after which the Registrar issues a fresh certificate if the application is approved.",
+    "replace": "Rule 47(2) of the Copyright Rules, 2013 requires the renewal application to be filed within three months before the current registration expires, after which the Registrar issues a fresh certificate if the application is approved.",
+    "reason": "Same correction: renewal is governed by Rule 47(2), not Rule 44(2)."
+   },
+   {
+    "find": "Copyright Rules, 2013, Chapter XI, including Rule 44(2) on renewal of registration",
+    "replace": "Copyright Rules, 2013, Chapter XI, including Rule 47(2) on renewal of registration",
+    "reason": "Same correction in the references list."
+   },
+   {
+    "find": "the Rule 44(2) renewal window of three months before expiry",
+    "replace": "the Rule 47(2) renewal window of three months before expiry",
+    "reason": "Same correction in the verification_notes."
+   }
+  ]
  }
 ]
