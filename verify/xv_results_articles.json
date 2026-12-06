@@ -3360,5 +3360,64 @@
         "reason": "Reference corrected to match the bill's actual, narrower scope."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/174-waqf-amendment-act-2025-west-bengal-property-article.json",
+    "verdict": "PASS",
+    "claims_checked": 12,
+    "evidence": [
+      "https://www.barandbench.com/news/litigation/supreme-court-stays-key-provisions-of-waqf-amendment-act-but-no-stay-on-registration-of-waqfs",
+      "https://www.barandbench.com/news/go-to-tribunal-supreme-court-declines-to-extend-time-for-waqf-registration-refuses-to-examine-umeed-portal-issues",
+      "https://theprint.in/india/sc-posts-pleas-challenging-validity-of-waqf-amendment-act-2025-to-january-21-next-year/3088982/",
+      "https://www.business-standard.com/india-news/west-bengal-murshidabad-waqf-act-protests-violence-arrests-deaths-tmc-bjp-125041300242_1.html"
+    ],
+    "note": "Assent date (5 April 2025), the 15 September 2025 interim order (bench Gavai C.J.I. and Masih J.; stay of the five-year practice requirement and Section 3C/Collector powers; registration not stayed), the 1 December 2025 refusal to extend the 6 December 2025 deadline (bench Datta and Masih JJ., Tribunal route under Section 3B proviso), the 21 January 2027 hearing/31 December 2026 pleadings-close dates (bench now Sundresh and Varale JJ.), and the Murshidabad violence figures (3 deaths, 100+ arrests, 8-13 April 2025, CAPF deployment order 12 April 2025) are all independently confirmed. All five related_pages exist on origin/main."
+  },
+  {
+    "file": "_drafts/articles/175-sm-reit-small-medium-reits-india-hni-nri-article.json",
+    "verdict": "PASS",
+    "claims_checked": 11,
+    "evidence": [
+      "https://www.sebi.gov.in/sebi_data/faqfiles/sep-2024/1726209828599.pdf",
+      "https://www.business-standard.com/markets/capital-market-news/aurum-proptech-receives-sebi-approval-for-sm-reit-125071801189_1.html",
+      "https://www.khaitanco.com/thought-leaderships/Small-and-Medium-REITs-Framework"
+    ],
+    "note": "SEBI's 8 March 2024 SM REIT amendment, the Rs 10 lakh minimum ticket, 200-unitholder floor, Rs 50cr-500cr asset band, 49% leverage cap, Rs 20cr/Rs 10cr investment-manager net worth, PropShare Platina's December 2024 IPO, Aurum PropTech's AMSA SM REIT registration (17 July 2025, first listed-company registrant), and the May 2026 Rs 1,070 crore AUM/three-scheme/PropShare Lumina pipeline figures are all independently confirmed. All four related_pages exist on origin/main."
+  },
+  {
+    "file": "_drafts/articles/176-nps-national-pension-system-nri-article.json",
+    "verdict": "FIX",
+    "claims_checked": 10,
+    "evidence": [
+      "https://www.businesstoday.in/personal-finance/retirement-planning/story/pfrda-eases-nps-exit-rules-for-non-government-subscribers-lowers-mandatory-annuity-to-20-507010-2025-12-17",
+      "https://www.business-standard.com/amp/finance/personal-finance/kyc-rules-revised-for-nris-ocis-what-changes-for-nps-onboarding-125120300521_1.html",
+      "https://www.outlookmoney.com/retirement/nps-kyc-rules-for-nri-and-oci-seafarers-amended-what-subscribers-need-to-know"
+    ],
+    "note": "PFRDA's All Citizen Model eligibility, the Tier I-only restriction, the 2 December 2025 KYC/CDD circular (GPS cross-check, remote re-KYC), the 13 November 2026 seafarer address-proof carve-out, and the December 2025 Exit and Withdrawal Amendment Regulations (40% to 20% annuity, Rs 12 lakh/Rs 8 lakh thresholds, deferral to 85) are all independently confirmed. However one related_pages entry, /articles/nri-returning-to-india-permanently-tax-sequence-article.html, does not exist in origin/main:assets/search-index.json; it exists only as draft _drafts/articles/158 (staged on origin/stage-final but not yet live on main).",
+    "fixes": [
+      {
+        "find": "    \"/articles/nri-returning-to-india-permanently-tax-sequence-article.html\",\n",
+        "replace": "",
+        "reason": "Target article is not yet live on origin/main; link is dead until draft 158 is published. Restore once that article goes live."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/articles/177-digital-arrest-scam-bank-liability-recovery-article.json",
+    "verdict": "FIX",
+    "claims_checked": 10,
+    "evidence": [
+      "https://www.moneylife.in/article/supreme-court-issues-directions-to-curb-digital-arrest-scams-asks-rbi-to-frame-sop-on-mule-accounts/81256.html",
+      "https://www.barandbench.com/news/supreme-court-issues-directions-to-curb-digital-arrest-scams-asks-rbi-to-frame-sop-on-mule-accounts",
+      "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+    ],
+    "note": "In Re: Victims of Digital Arrest Related to Forged Documents (bench Surya Kant C.J.I., Bagchi and Mohana JJ.), the 4 August 2026 four-week SOP direction, the I4C restoration figures, and the RBI (Commercial Banks - Responsible Business Conduct) (Third Amendment) Directions, 2026 (coercion-inclusive 'fraudulent electronic banking transaction' definition, effective 1 January 2027) are all independently confirmed. However one related_pages entry, /articles/enforcing-consumer-commission-order-section-71-72-article.html, does not exist in origin/main:assets/search-index.json; it exists only as draft _drafts/articles/148 (staged on origin/stage-final but not yet live on main).",
+    "fixes": [
+      {
+        "find": "    \"/articles/enforcing-consumer-commission-order-section-71-72-article.html\",\n",
+        "replace": "",
+        "reason": "Target article is not yet live on origin/main; link is dead until draft 148 is published. Restore once that article goes live."
+      }
+    ]
   }
 ]
