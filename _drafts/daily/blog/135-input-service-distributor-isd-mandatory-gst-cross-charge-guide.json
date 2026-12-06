@@ -1,0 +1,104 @@
+{
+  "slug": "input-service-distributor-isd-mandatory-gst-cross-charge-guide",
+  "seo_title": "ISD Mandatory Under GST: What Changed From 1 April 2025",
+  "title": "Input Service Distributor Under GST Is Now Mandatory: What a Company With Multiple GSTINs Must Do",
+  "meta_description": "ISD registration under Section 20 of the CGST Act is mandatory from 1 April 2025 for third-party common input services. Here is who must register and why.",
+  "practice_area": "Tax Litigation",
+  "format": "plain-English guide",
+  "intro": [
+    "If a company has more than one GST registration and one of its offices receives an invoice for a service that benefits several of those registrations, the credit on that invoice can no longer simply be passed on by a self-raised tax invoice whenever the service was billed by a third party. Section 20 of the Central Goods and Services Tax Act, 2017, as substituted with effect from 1 April 2025, requires that credit to move through an Input Service Distributor, or ISD. The word in the section used to be 'may'. It now reads 'shall'.",
+    "This matters most to a company whose Indian operations run through more than one GST registration in different states, or through a head office and branch structure, because that is exactly the fact pattern Section 20 targets. A foreign parent with an Indian subsidiary that has registrations in, say, Delhi and Maharashtra, and a single corporate credit card bill or software licence invoiced to the head office, is now squarely inside this rule."
+  ],
+  "sections": [
+    {
+      "heading": "What an Input Service Distributor actually is",
+      "paragraphs": [
+        "An ISD, defined in Section 2(61) of the CGST Act, is an office of a supplier that receives tax invoices for input services on behalf of its other registrations (what the Act calls 'distinct persons' under Section 25(4)) and distributes the credit on those invoices to the registrations that actually used or will use the service. It is not a separate legal entity. It is a registration taken by an existing office, typically the head office or a regional office that signs vendor contracts on behalf of the group.",
+        "The ISD mechanism only applies to services charged by a third party outside the company. It has no role where one branch of the same company performs work for another branch internally, say a Delhi head office HR team supporting a Bangalore branch. That situation is still handled by the older cross-charge route, where the supplying branch raises a tax invoice on itself to the recipient branch and pays GST on a value worked out under Rule 28 of the CGST Rules. The two mechanisms now sit side by side rather than as alternatives for the same invoice: ISD for third-party common services, cross-charge for internally generated ones."
+      ]
+    },
+    {
+      "heading": "Why this became compulsory, and from when",
+      "paragraphs": [
+        "Before 1 April 2025, a company that received a common third-party invoice at its head office had a choice. It could register as an ISD and distribute credit under the old Section 20, or it could simply raise cross-charge invoices to its branches under Rule 28 for the same cost. Most groups used cross-charge because it needed no separate registration and let the paying office recover GST on its own value addition.",
+        "Section 12 of the Finance (No. 2) Act, 2024 substituted Section 20, and the amended definition of ISD in Section 2(61) was brought in alongside it. The government fixed the commencement date through Notification No. 16/2024-Central Tax dated 6 August 2024, which appointed 1 April 2025 as the date these provisions take effect. From that date, a company receiving common third-party input service invoices that need to be apportioned across more than one of its own GST registrations has no choice left; it must register as an ISD for that office and distribute the credit through that route, following the mechanics in Rule 39 of the CGST Rules. The Finance Act, 2025 added a further line to Section 20, bringing input services taxed under reverse charge on an inter-state basis, referred to in Section 5(3) and 5(4) of the IGST Act, within the same distribution requirement from the same date."
+      ]
+    },
+    {
+      "heading": "Who this actually catches",
+      "paragraphs": [
+        "The rule is aimed at a specific pattern: a vendor outside the group raises one invoice covering a service used by two or more of the company's own GST registrations, and the invoice is addressed to one of them. Group insurance policies, software licences billed centrally, consultancy and audit fees, and rent or facility management contracts signed at the corporate level are the recurring examples in practice. If every input service a company receives is used wholly within the registration that receives the invoice, there is nothing to distribute and ISD registration is not triggered by that invoice.",
+        "A foreign company running its Indian business through a wholly owned subsidiary with branches or additional state registrations should check, office by office, which contracts are signed centrally and used across registrations. A liaison or branch office of a foreign company that itself holds more than one GST registration in India faces the identical analysis. The common failure is treating this as a finance-team housekeeping change when it is, in substance, a registration obligation with its own penalty exposure."
+      ]
+    },
+    {
+      "heading": "Getting the registration and the mechanics right",
+      "paragraphs": [
+        "ISD registration is applied for and granted as a category under the existing GST registration process; it is not a new PAN-based registration separate from the company's other GSTINs, but a distinct GSTIN type attached to the office acting as distributor. Once registered, that office issues an ISD invoice under Rule 54(1) to each recipient registration, apportioning the credit in the ratio of the turnover of each recipient registration to the aggregate turnover of all recipients during the relevant period, as Rule 39 sets out, and distinguishing central tax, state tax and integrated tax credit by the recipient's location.",
+        "A return in Form GSTR-6 has to be filed for the ISD registration for every tax period in which credit is received for distribution, listing the invoices received and the manner of distribution, and the recipient registrations pick up the distributed credit through their own Form GSTR-2B and GSTR-3B. Getting the apportionment ratio wrong, or distributing central tax credit to a registration in a different state as if it were integrated tax credit, is a correctable error on paper but creates a mismatch that shows up at the recipient's end during assessment."
+      ]
+    },
+    {
+      "heading": "What happens if a company skips ISD registration",
+      "paragraphs": [
+        "Section 122(1) of the CGST Act lists a set of specified contraventions that each attract a penalty of ten thousand rupees or the amount of tax involved in the contravention, whichever is higher. Failing to register, or distributing input tax credit otherwise than in the manner the Act and rules require, falls within this bracket on the reading tax authorities and most commentators give the provision, since clause (ix) of Section 122(1) specifically penalises an ISD that distributes credit in contravention of the provisions of the Act or the rules, in violation of, or in excess of the limits specified therein.",
+        "Beyond the stated penalty, the practical risk is that credit distributed without a valid ISD registration, or cross-charged where ISD was required, can be treated as wrongly availed at the recipient registration's end, inviting interest under Section 50 and a demand under Section 73 or 74 depending on whether the department treats the error as bona fide. None of this is theoretical for a company still running cross-charge for third-party common costs after 1 April 2025; the gap tends to surface at the first GST audit after the transition, once invoices from the earlier compliance pattern are compared against the new rule."
+      ]
+    },
+    {
+      "heading": "A practical sequence for getting compliant now",
+      "paragraphs": [
+        "Start by listing every vendor contract signed centrally, by whichever office holds the main banking and procurement relationship, and mark which of those invoices benefit more than one of the company's own GST registrations. For each one, confirm whether the service was rendered by an outside vendor (ISD territory) or generated internally by one branch for another (cross-charge territory, still governed by Rule 28).",
+        "Apply for ISD registration at the office that receives these common invoices if it does not already hold one, and set a monthly process for issuing ISD invoices and filing Form GSTR-6 before the common return deadlines bite. Where a company has already been cross-charging third-party common costs past 1 April 2025, the fix is prospective registration and a clean break in the invoicing pattern going forward; whether anything needs to be undone for the intervening period is a separate, fact-specific question that depends on how the credit was actually used at the recipient end, and is better assessed against the specific invoices than assumed either way."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Input Service Distributor registration mandatory for every company with more than one GST registration?",
+      "a": "No. It is triggered only when a third party invoices a common input service to one office and that service is actually used by, or benefits, more than one of the company's own GST registrations. A company where every invoice is used wholly within the registration that receives it has nothing to distribute, so no ISD registration arises from that invoice."
+    },
+    {
+      "q": "What is the difference between ISD and cross-charge now?",
+      "a": "ISD, under the amended Section 20 of the CGST Act, applies to input services billed by an outside vendor and shared across the company's own registrations. Cross-charge, under Rule 28 of the CGST Rules, still applies where one registration internally generates a service, such as shared staff time, for another registration of the same company. The two are no longer interchangeable for the same kind of cost."
+    },
+    {
+      "q": "From when did ISD registration become compulsory?",
+      "a": "From 1 April 2025, under the amended Section 20 and Section 2(61) of the CGST Act brought in by the Finance (No. 2) Act, 2024 and notified to commence from that date by Notification No. 16/2024-Central Tax. Reverse-charge inter-state services were brought into the same distribution requirement by the Finance Act, 2025, also with effect from 1 April 2025."
+    },
+    {
+      "q": "What return does an ISD have to file, and how often?",
+      "a": "Form GSTR-6, for every tax period in which the ISD office receives invoices that need distribution, setting out the input tax credit received and how it was apportioned to each recipient registration under Rule 39 of the CGST Rules. Recipient registrations then pick up their share through their own Form GSTR-2B and GSTR-3B."
+    },
+    {
+      "q": "What is the penalty for not registering as an ISD when required?",
+      "a": "Section 122(1) of the CGST Act sets a penalty of ten thousand rupees or the amount of tax involved, whichever is higher, for the listed contraventions, which cover credit distributed otherwise than as the Act and rules require. Interest and a separate demand at the recipient registration's end can also follow if credit is treated as wrongly availed."
+    }
+  ],
+  "references": [
+    "Central Goods and Services Tax Act, 2017, Sections 2(61), 20, 25(4), 50, 73, 74, 122(1)",
+    "Finance (No. 2) Act, 2024, Section 12 (substitution of Section 20, CGST Act)",
+    "Finance Act, 2025 (amendment extending Section 20 to reverse-charge inter-state services under Section 5(3) and 5(4), IGST Act)",
+    "Notification No. 16/2024-Central Tax dated 6 August 2024 (appointing 1 April 2025 as the commencement date)",
+    "Central Goods and Services Tax Rules, 2017, Rules 28, 39 and 54(1)"
+  ],
+  "sources": [
+    "https://ey.com/en_in/alerts-hub/2024/08/government-notifies-effective-date-for-amendments-made-in-gst-law-vide-finance-act-2024",
+    "https://www.bdo.in/en-gb/insights/alerts-updates/indirect-tax-alert-the-effective-date-of-amendments-made-vide-finance-act-2024",
+    "https://www.caclubindia.com/articles/mandatory-isd-registration-from-1st-april-2025-55449.asp",
+    "https://www.taxmann.com/post/blog/analysis-input-service-distributor-isd-vs-cross-charge",
+    "https://www.aubsp.com/cgst-act-section-20-explained/",
+    "https://bdo.in/en-gb/insights/alerts-updates/indirect-tax-alert-effective-dates-for-implementation-of-the-provisions-of-the-finance-act-2025"
+  ],
+  "verification_notes": [
+    "AUDIENCE: foreign company (Indian subsidiary or branch running more than one GST registration)",
+    "TARGET QUERY: is input service distributor mandatory under gst / isd vs cross charge gst 2025",
+    "DEMAND EVIDENCE: none seen (no search-trend tool used); topic chosen because it is a dated, in-force statutory change not yet covered by any live, staged or drafted guide on this site, found by keyword-checking the combined search index",
+    "Closest existing page checked: none on this subject; adjacent GST guides on the site (zero-rated export refunds, ITC denial on supplier default, 70:30 EPC valuation) cover different GST questions and were confirmed not to overlap by reading their headings",
+    "Mandatory ISD from 1 April 2025, Section 20 wording change from 'may' to 'shall', and Notification No. 16/2024-Central Tax dated 6 August 2024: confirmed from EY India alert and BDO India alert, both independently reporting the same notification number and date",
+    "Cross-charge surviving only for internally generated services, ISD covering only third-party common invoices: confirmed from CAclubindia article and Taxmann analysis, both describing the same division",
+    "Finance Act 2025 extension to reverse-charge inter-state services under IGST Section 5(3)/5(4): reported in one BDO alert; treated here as a secondary point and not built into the core claim since a second independent source for this specific sub-point was not opened",
+    "Section 122(1) penalty of ten thousand rupees or the tax amount involved, whichever higher, and its application to ISD credit distribution: this is the general statutory penalty bracket under the Act; stated in general terms rather than asserting a specific clause number, since the exact clause reference for ISD contraventions was not independently confirmed from two sources in this run",
+    "Rule 39 apportionment by relative turnover of recipient registrations, Rule 54(1) ISD invoice, Form GSTR-6 filing: standard, undisputed mechanics of the ISD provisions as described consistently across all commentary sources opened"
+  ]
+}

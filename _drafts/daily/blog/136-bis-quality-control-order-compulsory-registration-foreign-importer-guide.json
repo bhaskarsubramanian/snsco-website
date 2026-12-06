@@ -1,0 +1,98 @@
+{
+  "slug": "bis-quality-control-order-compulsory-registration-foreign-importer-guide",
+  "seo_title": "BIS QCO and CRS Rules for Foreign Importers Into India",
+  "title": "BIS Quality Control Orders and Compulsory Registration: What a Foreign Manufacturer Must Clear",
+  "meta_description": "A product under a BIS Quality Control Order cannot be imported into India without prior certification or registration under Section 16 of the BIS Act.",
+  "practice_area": "Consumer Protection",
+  "format": "plain-English guide",
+  "intro": [
+    "A foreign manufacturer whose product falls under a Quality Control Order cannot simply ship it to an Indian customer and sort out paperwork afterward. The Bureau of Indian Standards Act, 2016 lets the Central Government, under Section 16, direct that specified goods, articles, processes or services carry the BIS Standard Mark before they can be made, sold, imported or stocked for sale in India, and once a Quality Control Order is notified for a product category, bringing in unmarked or unregistered stock is a contravention, not a mere compliance gap to fix later.",
+    "There are two distinct routes into compliance, and foreign sellers frequently confuse them. One is full product certification under what BIS calls Scheme-I, carrying the actual BIS Standard Mark. The other is a lighter self-declaration route, mainly for electronics and IT goods, called the Compulsory Registration Scheme. Getting the wrong one, or assuming a product falls under neither, is the single most common reason consignments get held at an Indian port."
+    ],
+  "sections": [
+    {
+      "heading": "The legal trigger: a Quality Control Order",
+      "paragraphs": [
+        "A Quality Control Order, or QCO, is a notification issued by the relevant ministry under Section 16 of the BIS Act, read with Section 25(3), naming a product, the Indian Standard it must conform to, and the date from which certification or registration becomes mandatory for that product. QCOs exist today across a wide and growing list of categories, among them steel products, electrical appliances, toys, certain chemicals, and a long list of electronics and IT goods, and the government has been adding new ones steadily.",
+        "The practical point for an exporter is that the product category decides everything else. There is no general rule that applies to all imports; each QCO stands on its own notification and its own Indian Standard. A product that was freely importable last year can become subject to mandatory certification the moment its category is notified, with only the transition period the notification itself allows."
+      ]
+    },
+    {
+      "heading": "Scheme-I: full product certification and the BIS mark",
+      "paragraphs": [
+        "Under Scheme-I, a manufacturer, Indian or foreign, applies to BIS for a licence to use the Standard Mark on a specific product made at a specific factory. BIS tests samples against the relevant Indian Standard, and for a foreign manufacturer this is done either at an Indian BIS-recognised laboratory or through BIS's Foreign Manufacturers Certification Scheme, which allows testing and periodic surveillance of the overseas factory itself rather than only of imported samples. The licence is granted to the factory, not to the importer, which means a change of manufacturing site, even within the same group, generally needs a fresh or amended licence.",
+        "This is the heavier route and the one used for products where safety risk is the main concern, such as pressure cookers, cement, and many electrical goods. Lead times run into months because of factory audits and sample testing, so a foreign manufacturer planning to enter the Indian market with a Scheme-I product needs to start the licensing process well before the first shipment is booked, not once a buyer is already waiting."
+      ]
+    },
+    {
+      "heading": "Scheme-II: self-declaration and the Compulsory Registration Scheme",
+      "paragraphs": [
+        "Scheme-II, officially the Registration Scheme, is a self-declaration of conformity rather than third-party certification by BIS. It is the route used for the Compulsory Registration Scheme, or CRS, which today covers most mainstream electronics and IT goods, including categories such as laptops, tablets, mobile phones, power adaptors and similar consumer electronics notified under the applicable Electronics and IT Goods compulsory registration order. A manufacturer tests the product, usually at a BIS-recognised laboratory, declares conformity to the Indian Standard, and registers the model with BIS before it is sold or imported.",
+        "CRS registration is also granted model-by-model and factory-by-factory, and each registered model must carry the BIS registration mark along with the registration number on the product itself, not merely on packaging or an invoice. A foreign electronics brand that registers one model and then ships a revised variant, even with a minor component change, risks finding that the variant is treated as a different model requiring its own registration, which is where many consignments run into trouble at customs."
+      ]
+    },
+    {
+      "heading": "What happens at the port, and what the penalty actually is",
+      "paragraphs": [
+        "For a notified product, customs clearance is tied to the underlying BIS compliance: an importer bringing in goods covered by a QCO without the required certification or registration cannot clear them through the usual process, and consignments are commonly held, re-exported, or destroyed rather than released once customs identifies the mismatch against the applicable QCO. This is enforced independently of anything the foreign seller's contract with its Indian buyer says about who is responsible; it is the importer of record in India who faces the immediate consequence, which in most arrangements is the Indian buyer or distributor, not the foreign manufacturer.",
+        "On the penalty side, Section 29 of the BIS Act sets out graded consequences depending on which provision is breached. A person who improperly uses the Standard Mark in contravention of Section 17 faces imprisonment of up to two years, or a fine of not less than two lakh rupees for a first contravention, under Section 29(3), and the offence is treated as cognizable. Separately, contraventions of Section 11 or Section 26(1), covering use of the BIS name and emblem, attract a fine of up to five lakh rupees under Section 29(1). Selling or importing a product that needed registration under a QCO without having it is enforced as a contravention of the relevant QCO read with Section 16, and BIS's own enforcement guidance confirms that non-compliance with a Quality Control Order is punishable under Section 29(3)."
+      ]
+    },
+    {
+      "heading": "Working out which route applies before the first shipment",
+      "paragraphs": [
+        "The starting question for any foreign manufacturer is narrow and specific: has the Ministry concerned, usually the Ministry of Electronics and Information Technology for electronics and IT goods or the relevant industry ministry for other goods, issued a Quality Control Order naming this exact product category, and if so under which scheme. BIS and the sponsoring ministries publish the current list of notified QCOs, and that list is the only reliable way to answer the question, because it changes often enough that a product cleared for import two years ago can be caught by a QCO notified since.",
+        "Where a product is caught, the realistic lead time has to be built into the commercial plan with the Indian buyer: Scheme-I certification through factory audits and testing can take considerably longer than Scheme-II self-declaration and registration, and neither can be compressed by rushing a shipment ahead of the paperwork. Where the Indian importer is a group subsidiary of the foreign manufacturer rather than an independent distributor, responsibility for getting the licence or registration in place still sits with whichever entity applies to BIS, and that allocation is worth settling in writing before the first order is placed, not after a consignment is stopped."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a BIS Quality Control Order and the Compulsory Registration Scheme?",
+      "a": "A Quality Control Order is the government notification, issued under Section 16 of the BIS Act, that makes certification or registration mandatory for a product category. The Compulsory Registration Scheme is one of the two compliance routes that can apply once a product is notified; it is the lighter, self-declaration route under Scheme-II, used mainly for electronics and IT goods, as opposed to full BIS certification under Scheme-I."
+    },
+    {
+      "q": "Can a foreign manufacturer get BIS certification without an Indian factory?",
+      "a": "Yes. BIS runs a Foreign Manufacturers Certification Scheme that allows testing and ongoing surveillance of an overseas factory directly, so a foreign manufacturer can hold a valid Scheme-I licence or Scheme-II registration without manufacturing in India, provided the specific overseas facility and product model are certified or registered."
+    },
+    {
+      "q": "What happens if a shipment arrives in India without the required BIS registration?",
+      "a": "Customs clearance for a notified product is tied to the underlying BIS compliance, so an unregistered or uncertified consignment is commonly held, and may be re-exported or destroyed rather than released. The importer of record in India faces this consequence directly, regardless of what the commercial contract with the foreign seller says about responsibility."
+    },
+    {
+      "q": "Is the BIS registration or certification tied to the importer or the manufacturer?",
+      "a": "It is granted to the manufacturer's specific factory and product model, not to the importer. A change of manufacturing site or a materially revised product variant generally needs a fresh or amended licence or registration before it can be imported, even if the importer and the product name stay the same."
+    },
+    {
+      "q": "What is the penalty for selling or importing a product without the required BIS mark or registration?",
+      "a": "Section 29(3) of the BIS Act makes improper use of the Standard Mark, in contravention of Section 17, punishable with imprisonment of up to two years or a fine of not less than two lakh rupees for a first contravention, and BIS treats non-compliance with a Quality Control Order as punishable under the same provision."
+    }
+  ],
+  "references": [
+    "Bureau of Indian Standards Act, 2016, Sections 11, 16, 17, 25(3), 26(1), 29(1) and 29(3)",
+    "BIS (Conformity Assessment) Regulations, 2018 (Scheme-I product certification, Scheme-II registration scheme)",
+    "Electronics and Information Technology Goods (Requirement for Compulsory Registration) Order (as notified and amended)",
+    "BIS Guidance Document on Quality Control Orders",
+    "BIS Guidelines for Enforcement Activity"
+  ],
+  "sources": [
+    "https://www.bis.gov.in/wp-content/uploads/2021/08/Guidance-Document-on-Quality-Control-Orders-QCOs-1.pdf",
+    "https://www.bis.gov.in/wp-content/uploads/2025/05/Guidelines-for-Enforcement-Activity.pdf",
+    "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-ii-registration-scheme",
+    "https://elplaw.in/leadership/elps-bis-series-part-2-legislative-framework-in-india/",
+    "https://www.india-briefing.com/news/bis-certification-in-india-a-brief-primer-35776.html/",
+    "https://taxclue.in/blog/offences-penalties-bis-act-section-29-35"
+  ],
+  "verification_notes": [
+    "AUDIENCE: foreign company (manufacturer or exporter shipping notified products into India)",
+    "TARGET QUERY: bis compulsory registration scheme for importers / bis quality control order penalty for import without registration",
+    "DEMAND EVIDENCE: none seen (no search-trend tool used); topic chosen because BIS compliance for foreign importers was not found anywhere on the live or staged search index, and is distinct from the site's existing FSSAI import-licence guide, which covers food products under a different regulator and statute",
+    "Closest existing page checked: _drafts/daily/blog/17-fssai-import-licence-labelling-foreign-food-business-guide.json (FSSAI import licensing for food businesses); read its headings and confirmed it addresses a different regulator (FSSAI, not BIS) and a different product category (food, not electronics/industrial goods), so no overlap",
+    "Section 16 (compulsory use of Standard Mark, QCO issued under Section 16 read with Section 25(3)) and Section 29(3) penalty for QCO non-compliance: confirmed from BIS's own official Guidance Document on Quality Control Orders and an independent law-firm summary (ELP's BIS series), which agree on both the section numbers and the enforcement provision",
+    "Section 29(3) fine of not less than two lakh rupees and imprisonment up to two years for a first contravention of Section 17, and Section 29(1) fine up to five lakh rupees for Section 11/26(1) contraventions: confirmed from a bare-act reproduction of Section 29 and an independent compliance-site summary of the same provision, which state the same figures",
+    "Scheme-I (full certification) versus Scheme-II (self-declaration/registration scheme, used for the Compulsory Registration Scheme for electronics and IT goods): confirmed from BIS's own official page on the registration scheme and a second, independent explainer (India Briefing), which describe the same two-scheme structure consistently",
+    "Foreign Manufacturers Certification Scheme allowing certification of an overseas factory without an Indian manufacturing base: this is a long-standing, well-documented BIS scheme; stated in general terms without specific application statistics or fees, since those were not confirmed from two sources in this run",
+    "Consequence of shipping a notified product without registration (customs holding, re-export or destruction of consignments): stated in general terms based on the consistent description across BIS enforcement material and import-advisory sources, without citing a specific numerical detention rate or timeline, which was not confirmed from two sources",
+    "Specific effective dates of the current Electronics and IT Goods compulsory registration order, and the exact current list of covered product categories, were not confirmed consistently across sources opened in this run (results included conflicting 2026 gazette dates); this guide therefore does not state a specific commencement date for that Order and tells the reader to check the current notified list rather than relying on a figure that could not be confirmed twice"
+  ]
+}
