@@ -4748,5 +4748,75 @@
    "https://ca2013.com/returns/form-fc-4-annual-return-of-a-foreign-company/"
   ],
   "note": "FC-3 (Section 381, Rule 4(3), six months with a discretionary three-month extension on written application), FC-4 (Section 384(2), Rule 7, sixty days), the Section 2(42) foreign-company test, and the Annual Activity Certificate (31 March reference date, 30 April submission to the AD Category-I bank, DGIT copy for liaison offices, and the 2010 RBI delegation to the bank) are all confirmed from MCA's own instruction kits and RBI's own circulars/templates, corroborated independently. The prior-year FC-3/FC-4 filing prerequisite for a current FC-3 filing is confirmed verbatim from MCA's FC-3 and FC-4 instruction kits."
+ },
+ {
+  "file": "_drafts/daily/blog/130-ir-code-layoff-retrenchment-closure-300-worker-threshold-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 10,
+  "evidence": [
+   "https://chambers.com/articles/layoff-retrenchment-and-closure-under-the-industrial-relations-code-2020",
+   "https://www.taxmann.com/post/blog/lay-off-retrenchment-closure-industrial-relations-code",
+   "https://www.newsonair.gov.in/government-implements-four-new-labour-codes/",
+   "https://eparlib.nic.in/bitstream/123456789/833324/1/07_XV_23-07-1984_p211_p215_PII.pdf"
+  ],
+  "note": "The 300-worker threshold, Sections 77-80 mapping, Section 67's 50% lay-off compensation, and the 21 Nov 2025 effective date for all four labour codes are confirmed across independent sources. One factual error found: the draft states an 'earlier, 1957-era version of the law had itself used 300 workers.' Chapter V-B of the Industrial Disputes Act did not exist in 1957; it was inserted by the Industrial Disputes (Amendment) Act, 1976 with an original 300-worker threshold, which the 1982 Amendment Act (effective 1984) then lowered to 100 - confirmed by a 1984 Lok Sabha debate record and multiple labour-law summaries. The draft's own appropriate hedging on the 60-day deemed-permission rule and state-level threshold variation (both flagged as unconfirmed) matches what this review also could not pin down. SEO_RULES COMPLIANCE ISSUE: verification_notes does not start with the three required labelled lines (AUDIENCE:, TARGET QUERY:, DEMAND EVIDENCE:) that SEO_RULES in pipeline/batch.json mandates for every draft; seo_title length and meta_description length (120-155 chars) are otherwise compliant.",
+  "fixes": [
+   {
+    "find": "(an earlier, 1957-era version of the law had itself used 300 workers, so the new Code is in one sense a return to an older number rather than a wholly new idea)",
+    "replace": "(Chapter V-B itself, introduced by the Industrial Disputes (Amendment) Act, 1976, had originally used a 300-worker threshold, which a 1982 amendment effective from 1984 lowered to 100, so the new Code is in one sense a return to an older number rather than a wholly new idea)",
+    "reason": "Chapter V-B did not exist in 1957; it was introduced in 1976 with a 300-worker threshold and lowered to 100 by a 1982 amendment effective 1984. The draft's '1957-era' claim is incorrect."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/blog/131-oppression-mismanagement-section-241-242-minority-shareholder-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 9,
+  "evidence": [
+   "https://www.bloombergquint.com/law-and-policy/tata-vs-mistry-why-mistrys-oppression-case-failed-in-the-supreme-court",
+   "https://blog.ipleaders.in/tata-consultancy-services-ltd-v-cyrus-investment-pvt-ltd-ors-case-analysis/",
+   "https://www.nishithdesai.com/fileadmin/user_upload/pdfs/Research_Papers/The_Tata_Mistry_Saga.pdf"
+  ],
+  "note": "Sections 241/242/244 structure, the one-tenth threshold and waiver proviso, the Tata-Mistry bench (CJI Bobde, Bopanna and Ramasubramanian JJ, 26 March 2021), the NCLAT order being set aside, and the Article 75 (Tata Sons' own Articles of Association, not the Constitution) analysis - that it was treated as a negotiated exit mechanism never actually invoked against Mistry's companies - are all confirmed across independent sources. The draft's deliberate omission of the Mistry family's exact shareholding percentage and of any newer (2024-26) Supreme Court oppression authority is appropriate given it could not be confirmed to two sources. SEO_RULES COMPLIANCE ISSUE: verification_notes does not start with the three required labelled lines (AUDIENCE:, TARGET QUERY:, DEMAND EVIDENCE:) that SEO_RULES in pipeline/batch.json mandates for every draft; seo_title length and meta_description length (120-155 chars) are otherwise compliant."
+ },
+ {
+  "file": "_drafts/daily/blog/132-rera-deemed-registration-30-day-deadline-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 8,
+  "evidence": [
+   "https://www.scconline.com/blog/post/2025/08/19/sc-upholds-allahabad-hc-ruling-larsen-toubro-promoter-rera/",
+   "https://www.mondaq.com/india/real-estate/1618016/analysis-of-larsen-and-tourbo-vs-state-of-uttar-pradesh",
+   "https://www.livelawbiz.com/amp/rera/oreras-failure-to-decide-within-30-days-wont-deem-incomplete-rera-application-registered-orissa-high-court-544149"
+  ],
+  "note": "Section 5(1)/5(2)/5(3) mechanics, the Orissa High Court's 'incomplete application is not deemed registered' holding (Vishnu Associates v. State of Odisha), and the Madhya Pradesh deficiency-query question are all confirmed. One gap found: the draft's 'Allahabad High Court has ruled... mandatory' claim is the Larsen & Toubro v. State of U.P. ruling (1 Oct 2024), which was appealed to the Supreme Court; the Supreme Court upheld the outcome in August 2025 but expressly reserved its opinion on the High Court's interpretation of Section 2(zk) and Section 5(2), leaving that specific deemed-registration reasoning unendorsed at the apex level. The draft presents the Allahabad ruling as if it were the last word on this point without noting the Supreme Court appeal and its narrower affirmance. SEO_RULES COMPLIANCE ISSUE: verification_notes does not start with the three required labelled lines (AUDIENCE:, TARGET QUERY:, DEMAND EVIDENCE:) that SEO_RULES in pipeline/batch.json mandates for every draft; seo_title length and meta_description length (120-155 chars) are otherwise compliant.",
+  "fixes": [
+   {
+    "find": "language the court used to reject an authority's argument that the deadline is merely a target it can miss without consequence.",
+    "replace": "language the court used to reject an authority's argument that the deadline is merely a target it can miss without consequence. That ruling, in Larsen & Toubro Ltd. v. State of Uttar Pradesh, was appealed to the Supreme Court, which in August 2025 upheld the outcome but expressly reserved its opinion on the High Court's interpretation of Section 2(zk) and Section 5(2), so the deemed-registration reasoning itself remains unendorsed, though not overturned, at the apex level.",
+    "reason": "The Supreme Court reviewed this Allahabad HC ruling and upheld the result on narrower grounds while explicitly leaving the Section 5(2) deemed-registration interpretation open; the draft omits this appellate history."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/blog/133-well-known-trademark-declaration-india-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 11,
+  "evidence": [
+   "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-declares-wipro-as-well-known-trademark-306636",
+   "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-rules-hermes-birkin-bag-well-known-trademark-311063",
+   "https://ssrana.in/articles/zara-v-zora-delhi-high-court-holds-prior-well-known-declaration-not-mandatory-to-invoke-section-112/"
+  ],
+  "note": "The two routes to well-known status, Section 11(6)-(9) and Rule 124, the Section 11(9) bar on requiring Indian use/registration, and each named Delhi HC ruling (Wipro, Oct 2025; Hermes/Birkin, 24 Nov 2025) are confirmed. The Zara v. Zora holding (Industria De Diseno Textil S.A. v. Registrar of Trade Marks, 6 July 2026) is also confirmed and accurately described as not requiring a prior formal declaration before invoking Section 11(2) protection. The draft's own flags (no confirmed Rule 124 statutory timeline, bench/paragraph-level detail not independently opened) are appropriately cautious. SEO_RULES COMPLIANCE ISSUE: verification_notes does not start with the three required labelled lines (AUDIENCE:, TARGET QUERY:, DEMAND EVIDENCE:) that SEO_RULES in pipeline/batch.json mandates for every draft; seo_title length and meta_description length (120-155 chars) are otherwise compliant."
+ },
+ {
+  "file": "_drafts/daily/blog/134-gst-registration-cancellation-revocation-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 9,
+  "evidence": [
+   "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-38-2023.pdf",
+   "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter3/rule23_v1.00.html",
+   "https://www.casemine.com/commentary/in/ensuring-fairness-in-quasi-judicial-proceedings:-insights-from-oryx-fisheries-pvt.-ltd.-v.-union-of-india/view"
+  ],
+  "note": "Section 29(2)/29(3)/30 structure, the REG-17/18/19/20/23/05 form sequence, the Rule 23 90-day window (Notification 38/2023-Central Tax, effective 1 Oct 2023, up from 30 days) with a further 180-day Commissioner extension, and Oryx Fisheries Pvt. Ltd. v. Union of India, (2010) 13 SCC 427 (Singhvi and Ganguly JJ., 29 Oct 2010, show cause notice must not prejudge the outcome) are all confirmed across independent sources. The draft's decision not to cite a single named 2025-26 Punjab and Haryana retrospective-cancellation ruling, because party names and dates were inconsistent across sources, is appropriately cautious. SEO_RULES COMPLIANCE ISSUE: verification_notes does not start with the three required labelled lines (AUDIENCE:, TARGET QUERY:, DEMAND EVIDENCE:) that SEO_RULES in pipeline/batch.json mandates for every draft; seo_title length and meta_description length (120-155 chars) are otherwise compliant."
  }
 ]
