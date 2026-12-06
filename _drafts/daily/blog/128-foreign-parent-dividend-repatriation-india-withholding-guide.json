@@ -1,0 +1,86 @@
+{
+  "slug": "foreign-parent-dividend-repatriation-india-withholding-guide",
+  "title": "How a Foreign Parent Takes Dividends Out of Its Indian Subsidiary, and the Tax Withheld",
+  "seo_title": "Dividend Repatriation From India: Tax Withheld",
+  "meta_description": "What Section 123 requires before a dividend is declared, the withholding rate on dividends paid to a foreign parent, and the FEMA remittance route.",
+  "practice_area": "Tax Litigation",
+  "format": "blog guide",
+  "intro": [
+    "An Indian subsidiary can send dividends to its foreign parent only out of profits properly available for the purpose under Section 123 of the Companies Act, 2013, and once declared, the subsidiary must withhold tax on the dividend at 20 percent plus surcharge and cess under Section 115A of the Income-tax Act, unless the parent's country has a tax treaty with India fixing a lower rate and the parent furnishes the paperwork needed to claim it. After tax is withheld, the balance moves out as a current account transaction under FEMA, which ordinarily does not need the Reserve Bank's prior approval.",
+    "The mechanics sound straightforward, and the points where companies lose money, usually to an avoidable higher withholding rate or to delay, are fewer than people expect. This guide walks through the Companies Act conditions for declaring the dividend, the withholding position under the Act and under a tax treaty, the paperwork a foreign parent must supply to get the treaty rate, and the FEMA position on remitting what is left."
+  ],
+  "sections": [
+    {
+      "heading": "Before any dividend goes out, the Companies Act has conditions",
+      "paragraphs": [
+        "Section 123 of the Companies Act, 2013 lets a company declare dividend out of its profits for the current financial year, arrived at after providing for depreciation, or out of undistributed profits of previous years, or out of money provided by the Central or State Government for that purpose, and nothing else outside the second proviso's limited route of paying out of free reserves when current profits are inadequate. A fourth proviso bars declaring any dividend at all unless carried-over losses and any depreciation not provided for in an earlier year have first been set off against the current year's profit.",
+        "A subsidiary that has defaulted on repayment of deposits under Sections 73 and 74 of the Act is barred from declaring dividend until that default is made good, under Section 123(6). Once declared, the amount has to be deposited in a separate scheduled bank account within five days, and the dividend, or the warrant for it, has to be paid or posted within 30 days of the declaration. None of this is specific to a foreign shareholder; it is the ordinary company law discipline that applies before any dividend, domestic or cross-border, can leave the company."
+      ]
+    },
+    {
+      "heading": "The withholding rate on dividend paid to a foreign parent",
+      "paragraphs": [
+        "Dividend income paid by an Indian company to a foreign company is taxed under Section 115A of the Income-tax Act at 20 percent of the gross amount, increased by surcharge and the applicable cess. For a foreign company, the surcharge for AY 2026-27 runs at 2 percent of the tax where the foreign company's total income in India exceeds one crore rupees but not ten crore, and 5 percent where it exceeds ten crore, with the standard health and education cess added on top of tax plus surcharge.",
+        "That is the rate under the domestic law alone, and it applies to the full dividend with no deduction for expenses, since Section 115A computes tax on the gross amount. A tax treaty between India and the parent's country of residence will usually fix a lower ceiling on dividend tax, commonly somewhere in the range of five to fifteen percent depending on the treaty and sometimes on how large the parent's shareholding is, and the Income Tax Department's own guidance confirms that whichever of the Act rate and the treaty rate is lower applies."
+      ]
+    },
+    {
+      "heading": "Claiming the treaty rate: tax residency certificate and the self-declaration form",
+      "paragraphs": [
+        "A foreign parent that wants the Indian subsidiary to withhold at the treaty rate rather than the rate under the Act has to produce two things: a tax residency certificate from the tax authority of its own country of residence, and a self-declaration giving the particulars the certificate usually does not cover, such as the period for which residency is claimed and confirmation of beneficial ownership of the income. Under the Income-tax Act, 1961 regime this self-declaration was Form 10F; under the Income-tax Act, 2025, which took effect from 1 April 2026, the equivalent is Form 41, filed under Section 159(8) of the new Act and supported by Rule 75 of the Income-tax Rules, 2026, which replaces the earlier Rule 21AB.",
+        "Form 41 has to be filed online on the income-tax portal, since offline or paper filing is not accepted, and it has to be filed afresh for every year a treaty claim is made, alongside a fresh tax residency certificate for that year. Furnishing the certificate and the declaration does not automatically force the Indian company to withhold at the treaty rate; the company deducting tax still has to be satisfied with the documentation before applying anything lower than the Act rate, and in practice many Indian payers withhold at the higher rate unless the paperwork is complete and in hand before the dividend is paid, not after."
+      ]
+    },
+    {
+      "heading": "Moving the money out: FEMA and the remittance route",
+      "paragraphs": [
+        "Once tax has been withheld, remitting the balance of the dividend to the foreign parent is treated under FEMA as a current account transaction, and current account transactions are free of the need for the Reserve Bank's prior permission unless specifically listed as needing it. Ordinary dividend remittance to a foreign shareholder is not on that restricted list, so the authorised dealer bank processes the outward remittance once satisfied with the company's board resolution declaring the dividend, the tax withholding documentation, and the usual Form 15CA and, where applicable, Form 15CB certification for payments to a non-resident.",
+        "One situation needing more than the bank's own satisfaction is where the original investment carried a dividend balancing condition, a type attached to certain older foreign investment approvals that tied dividend outflow to export performance; remittance against such a condition needs the Central Government's approval rather than the bank simply processing it. Most current foreign investment approvals do not carry this condition, but checking the original approval letter matters where the investment is an old one."
+      ]
+    },
+    {
+      "heading": "Where this usually goes wrong",
+      "paragraphs": [
+        "The most common loss is avoidable: the parent's tax residency certificate and self-declaration are not ready by the time the dividend is paid, so the Indian company withholds at the full rate under the Act rather than the lower treaty rate, and the parent then has to claim a refund by filing a return in India, which takes months and sometimes longer. Keeping the certificate and the declaration current, before the board even meets to consider a dividend, avoids this entirely.",
+        "A second common slip is treating the five-day deposit and thirty-day payment requirements under Section 123 as loose administrative formalities. They are not; missing them is a separate contravention of the Companies Act independent of anything to do with the foreign shareholder, and it can draw the Registrar's attention in a way that has nothing to do with the cross-border element of the payment at all. A board that times its dividend resolution around when the parent's documentation will be ready, rather than the other way round, tends to avoid both problems at once."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an Indian subsidiary pay dividend to its foreign parent out of free reserves if the current year's profit is low?",
+      "a": "Yes, within limits. The second proviso to Section 123 allows dividend out of free reserves when current or past profits are inadequate, but only subject to the conditions in Rule 3 of the Companies (Declaration and Payment of Dividend) Rules, 2014, which caps the rate that can be declared this way and requires losses to be made good first. It is not an unconditional route."
+    },
+    {
+      "q": "What tax rate applies if there is no tax treaty with the parent's country?",
+      "a": "In the absence of a treaty, or where the parent cannot furnish the paperwork to claim treaty benefit, the dividend is taxed under Section 115A at 20 percent of the gross amount plus the applicable surcharge and cess, with no deduction for expenses. The treaty rate applies only once the parent has produced a valid tax residency certificate and the required self-declaration."
+    },
+    {
+      "q": "Is Form 10F still used, or has it been replaced?",
+      "a": "Form 10F, filed under the Income-tax Act, 1961 and Rule 21AB, has been replaced by Form 41 under the Income-tax Act, 2025, effective from 1 April 2026, filed under Section 159(8) read with Rule 75 of the Income-tax Rules, 2026. Both serve the same purpose of supplementing the tax residency certificate for a treaty claim, and filing is mandatorily online."
+    },
+    {
+      "q": "Does the Reserve Bank need to approve the dividend remittance itself?",
+      "a": "Ordinarily no. Dividend remittance is a current account transaction under FEMA, which does not need the Reserve Bank's prior approval, and the authorised dealer bank processes it once satisfied with the company law declaration, the tax withholding and the usual remittance certification. Approval from the Central Government is needed only where the original investment carries a dividend balancing condition."
+    },
+    {
+      "q": "Why would our subsidiary withhold more tax than the treaty allows?",
+      "a": "Almost always because the parent's tax residency certificate or self-declaration was not in the Indian company's hands before the dividend was paid. The Indian payer is not required to apply the treaty rate on trust; without complete, current documentation at the time of payment, most payers withhold at the higher Act rate and leave the parent to claim the difference back through an Indian tax return."
+    }
+  ],
+  "references": [
+    "Companies Act, 2013, Section 123 (conditions for declaration of dividend) and Section 123(6) (bar on default under Sections 73-74)",
+    "Income-tax Act, 1961, Section 115A (tax on dividend in the case of a foreign company); Finance Act surcharge rates for foreign companies, AY 2026-27",
+    "Income-tax Act, 2025, Section 159(8) and Income-tax Rules, 2026, Rule 75 (Form 41, successor to Form 10F and Rule 21AB)",
+    "Foreign Exchange Management (Current Account Transactions) framework governing dividend remittance to a non-resident shareholder"
+  ],
+  "sources": [
+    "https://www.incometaxindia.gov.in/w/section-115a-52",
+    "https://taxmann.com/post/blog/special-tax-rates-for-the-income-income-tax-rates",
+    "https://www.incometaxindia.gov.in/documents/d/guest/fn-41",
+    "https://www.taxscan.in/top-stories/from-form10f-to-form41-indias-new-incometax-dtaa-compliance-era-1445266",
+    "https://blog.ipleaders.in/section-123-of-companies-act-2013/",
+    "https://www.taxmann.com/bookstore/bookshop/bookfiles/FEMMAchapter5.pdf"
+  ],
+  "verification_notes": "AUDIENCE: foreign company. TARGET QUERY: how foreign parent company take dividend out of indian subsidiary tax withheld. DEMAND EVIDENCE: none seen; drafted from the query-queue brief, no trending-list evidence available. Section 123 conditions (profits after depreciation, loss set-off proviso, Section 123(6) bar, five-day deposit, thirty-day payment): confirmed from the Income Tax Department's hosted Act text and independently from an ICSI Geeta Saar note and an ipleaders summary, which state the same conditions and timelines. Section 115A rate of 20% on dividend to a foreign company: confirmed from the Income Tax Department's own section page and independently from a Taxmann summary, both stating 20% plus surcharge and cess with no deduction for expenses. Surcharge bands for a foreign company (2% above Rs 1 crore up to Rs 10 crore, 5% above Rs 10 crore): confirmed from the Income Tax Department's foreign-company rate chart and independently from a second rate-chart summary; the 4% cess figure is stated as the standard rate since the sources covering it were limited to years up to AY 2025-26 and continuity for AY 2026-27 was not independently confirmed in two sources. Form 10F to Form 41 transition, Section 159(8), Rule 75: confirmed from the Income Tax Department's own Form 41 FAQ and independently from a taxscan.in explainer, both naming Section 159(8) and Rule 75 and the 1 April 2026 effective date. Dividend as a current account transaction not needing prior RBI approval, except under a dividend balancing condition: confirmed from a Taxmann FEMA chapter and a second practitioner guide; the dividend-balancing exception is stated in general terms since neither source gave full statutory detail. No Income-tax Act 2025 section number is given for the 115A-equivalent provision, because the only reference found (Clause 207 of the 2025 Bill) was not confirmed against the enacted Act text in two independent sources; this guide therefore cites the still-applicable Income-tax Act, 1961, Section 115A, which multiple sources confirm continues to govern AY 2026-27 assessments. Closest existing page checked: guide 116 (foreign company tax rate 2026-27) carries one FAQ on whether dividend to a foreign shareholder is taxed, but does not cover declaration conditions, treaty documentation or the FEMA remittance route; this guide links to it rather than repeating it. No other existing guide or FAQ on main or stage-final search-index covers dividend repatriation mechanics. As on date: 6 December 2026."
+}
