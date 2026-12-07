@@ -1,0 +1,181 @@
+{
+  "slug": "llp-winding-up-dissolution-strike-off-article",
+  "title": "Closing a Limited Liability Partnership in India: Strike-Off, Winding Up, and the 2022 Reforms",
+  "subtitle": "Form 24, the Registrar's own power to strike off a defunct LLP, and the Tribunal route, each with a different trigger and a different cost of getting it wrong",
+  "meta_description": "How an LLP actually closes in India: the one-year Form 24 route, the Registrar's two-year power, Tribunal winding up, and restoring one struck off.",
+  "practice_area": "Corporate Law & M&A",
+  "authors": [
+    {
+      "name": "Bhaskar Subramanian",
+      "role": "Partner, S&S Co. Advocates & Solicitors"
+    },
+    {
+      "name": "Chandrayee Roy",
+      "role": "Associate, S&S Co. Advocates & Solicitors"
+    }
+  ],
+  "author": "Bhaskar Subramanian, Chandrayee Roy",
+  "author_role": "Bhaskar Subramanian, Partner; Chandrayee Roy, Associate, S&S Co. Advocates & Solicitors",
+  "as_on_date": "2026-12-07",
+  "seo_title": "Closing an LLP: Strike-Off and Winding Up",
+  "standfirst": "An LLP that has simply stopped doing business does not cease to exist on its own; it keeps accumulating annual filing defaults, and the partners keep carrying whatever exposure the LLP agreement and the Limited Liability Partnership Act, 2008 attach to them, until someone actually closes it through one of three routes: a voluntary Form 24 strike-off under Rule 37 of the LLP Rules, 2009 once the LLP has been dormant for a year, a strike-off the Registrar initiates on its own after two years of inactivity under Section 75 of the Act, or a formal winding up, voluntary or ordered by the National Company Law Tribunal, under Sections 63 to 65. Each route has a different trigger, a different paperwork burden, and a different consequence if it is done carelessly, which is where most of the actual disputes in this area come from.",
+  "key_points": [
+    "An LLP that has not carried on any business or operation for one year or more can apply to strike off its own name through Form 24 under Rule 37(1)(b) of the Limited Liability Partnership Rules, 2009, with the consent of all partners, after first filing any overdue Form 8 and Form 11 returns up to the year it ceased business.",
+    "Separately, under Section 75 of the LLP Act, 2008 read with Rule 37(1), the Registrar can strike off a defunct LLP on its own initiative where it has not carried on business for two years or more and the Registrar has reasonable cause to believe this, after issuing notice and allowing the LLP roughly a month to respond.",
+    "Winding up, governed by Sections 63 to 65 of the Act and by the Limited Liability Partnership (Winding up and Dissolution) Rules, 2012 issued under Section 65 read with Section 79, is a different and more involved process from strike-off, available either voluntarily by the partners or by order of the National Company Law Tribunal, including where the Tribunal considers it just and equitable to wind up the LLP.",
+    "Dissolution is the final step that follows a completed winding up: once the Tribunal (or, for a straightforward voluntary winding up, the process the 2012 Rules set out) concludes that the LLP's affairs are fully wound up, the LLP's name is struck off the Registrar's records and the fact is published in the Official Gazette.",
+    "An LLP struck off, whether voluntarily or by the Registrar's own action, can in appropriate cases be restored through an application before the National Company Law Tribunal, as happened in Manish Daga v. Registrar of Companies, where the Tribunal ordered restoration after an internal dispute between partners had led to missed filings and a strike-off, conditioning the order on payment of a revival fee; the precise limitation period for such a restoration application is not consistently stated across available sources and should be checked at the time of filing rather than assumed.",
+    "The LLP (Amendment) Act, 2021 and the LLP (Amendment) Rules, 2022, both effective from 1 April 2022, decriminalised a range of minor and technical defaults into an in-house adjudication framework under new Rule 37A, widened compounding of offences punishable only with a fine, and introduced a 'small LLP' category, with partner contribution up to Rs 5 crore and turnover up to Rs 50 crore, that gets a lower registration fee and penalties generally capped at half the ordinary amount."
+  ],
+  "sections": [
+    {
+      "heading": "Three routes, not one, and the difference actually matters",
+      "paragraphs": [
+        "An LLP's life can end in three distinct ways under Indian law, and advising a client to use the wrong one, usually out of a desire to save time or fees, tends to create more work later rather than less. Strike-off is the administrative route: the LLP's name is simply removed from the register, available either on the LLP's own application once it has been inactive for a year, or on the Registrar's own initiative after two years of inactivity, and it is designed for an LLP that has no meaningful assets, liabilities or ongoing business left to wind up properly.",
+        "Winding up is the substantive route: it is the process of actually realising the LLP's assets, settling its debts and liabilities, and distributing whatever remains among the partners, whether that process is carried out voluntarily by the partners themselves or compelled by the National Company Law Tribunal. Dissolution is not a separate route at all but the final legal event that follows a completed winding up, or a completed strike-off, when the LLP formally ceases to exist as a legal entity.",
+        "The practical question for an LLP's partners, almost always, is whether the LLP genuinely has no outstanding liabilities or disputes left, in which case strike-off is usually the cheaper and faster route, or whether there are debts, pending claims, or partner disputes that need to be resolved first, in which case strike-off either is not legally available or will simply store up a problem for later, since striking off an LLP does not itself discharge debts the LLP still owed when it was struck off."
+      ]
+    },
+    {
+      "heading": "Form 24: closing a genuinely dormant LLP",
+      "paragraphs": [
+        "Where an LLP has not carried on any business or operation for a period of one year or more, Rule 37(1)(b) of the Limited Liability Partnership Rules, 2009 lets it apply to the Registrar in Form 24 for its own name to be struck off, with the consent of all partners required before the application is made. Before filing, the LLP must bring its statutory filings up to date for the period it was actually operating, specifically Form 8, the statement of accounts and solvency, and Form 11, the annual return, for every year up to the year in which it ceased carrying on business; the application is not meant to be a way of avoiding overdue filings altogether, only a way of closing the LLP once those filings for its active period are in order.",
+        "The application needs to be accompanied by financial statements showing a nil, or effectively nil, asset and liability position, since the whole premise of the Form 24 route is that there is nothing left to wind up in the more elaborate sense; an LLP that still has meaningful assets or outstanding liabilities on its books is not a good candidate for this route regardless of how long it has been dormant, and attempting to force it through Form 24 anyway risks the Registrar rejecting the application or, worse, the strike-off being challenged later by a creditor who was never paid.",
+        "Partners sometimes treat Form 24 as a low-effort way to make an unwanted LLP simply disappear without properly settling its affairs first; the better practice is to use it only once the partners have genuinely confirmed, and can evidence, that the LLP has no outstanding business, assets, liabilities or disputes left to resolve, because a struck-off LLP's problems do not vanish with it if any of those turn out to have been overlooked."
+      ]
+    },
+    {
+      "heading": "When the Registrar strikes off an LLP on its own",
+      "paragraphs": [
+        "Section 75 of the LLP Act, 2008, read with Rule 37(1), gives the Registrar an independent power to strike off a defunct LLP's name without waiting for the LLP to apply itself. This route applies where the LLP has not carried on any business or operation for two years or more and the Registrar has reasonable cause to believe this, typically evidenced by a prolonged failure to file Form 8 and Form 11. The Registrar issues a notice to the LLP, generally giving it roughly a month to respond and show cause why it should not be struck off, before proceeding to strike it off if no satisfactory response is received.",
+        "This route is not something partners should rely on as a substitute for a deliberate closure, both because it operates on the Registrar's own timeline and discretion rather than the partners' own schedule, and because an LLP struck off this way carries the same practical consequences, and the same need for eventual restoration if that turns out to be necessary, as a voluntary strike-off, without the partners having had the chance to tidy up the LLP's affairs on their own terms beforehand.",
+        "A common pattern worth flagging for a Delhi or Kolkata advisory practice is the LLP that partners simply stopped using, assumed would eventually disappear on its own, and then discovered years later had been struck off by the Registrar while carrying, on paper at least, an asset such as a bank account, a lease, or an intellectual property registration that the partners still wanted. Confirming the LLP's actual status with the Registrar before assuming it is either alive or already gone is a basic diligence step that is skipped more often than it should be."
+      ]
+    },
+    {
+      "heading": "Restoring a struck-off LLP",
+      "paragraphs": [
+        "A struck-off LLP is not necessarily gone for good. Where a strike-off turns out to have been triggered by circumstances the partners can explain and remedy, such as an internal dispute that caused filings to lapse without any real intention to close the LLP, an application can be made to the National Company Law Tribunal for restoration. In Manish Daga v. Registrar of Companies, the Tribunal ordered restoration of an LLP whose name had been struck off after an internal dispute between the partners left its balance sheet unfiled, directing the Registrar to restore it as if the name had never been struck off, on condition that the LLP pay a revival fee of Rs 1,00,000.",
+        "What the reported sources do not consistently settle is the exact outer time limit within which such a restoration application must be filed; one secondary source describes a three-year window while the company-law analogy under Section 252(3) of the Companies Act, 2013, which governs a comparable restoration application for a struck-off company, allows up to twenty years from the Gazette notification. Given that inconsistency, a partner seeking restoration of a struck-off LLP should treat the applicable limitation period as a question to be confirmed specifically at the time of filing rather than assumed from either figure.",
+        "A restoration application is also, in practical terms, a second chance rather than a routine formality: the Tribunal retains discretion over whether to restore the LLP at all, and an applicant should expect to explain clearly why the LLP was allowed to lapse into strike-off and why restoring it, rather than simply forming a fresh LLP, actually serves a genuine business purpose."
+      ]
+    },
+    {
+      "heading": "Voluntary winding up under the 2012 Rules",
+      "paragraphs": [
+        "Where an LLP has assets, liabilities or ongoing matters that need to be properly closed out rather than simply struck off, the partners can choose to wind it up voluntarily under Sections 63 to 65 of the Act, with the procedure set out in the Limited Liability Partnership (Winding up and Dissolution) Rules, 2012, issued under Section 65 read with Section 79 of the Act, which superseded the earlier 2010 rules on the same subject. The process typically begins with the partners making a declaration about the LLP's solvency and its intention to wind up, following which the LLP's creditors are given an opportunity to respond; under the 2012 Rules, creditors are to give the LLP their opinion on the proposed voluntary winding up within thirty days of receiving the declaration.",
+        "Once the creditors' position is known and the winding up proceeds, a liquidator takes charge of realising the LLP's assets, settling its liabilities in the order the Rules prescribe, and distributing whatever surplus remains among the partners according to their rights under the LLP agreement. This is a materially more involved process than a Form 24 strike-off, both in the documentation it requires and in the time it realistically takes, which is precisely why it exists as a separate route reserved for an LLP that actually has something substantial to wind up rather than simply close.",
+        "Partners choosing between a Form 24 strike-off and a voluntary winding up should be candid with themselves about which position the LLP is actually in; an LLP with even modestly disputed liabilities, or with partners who disagree about what the LLP is owed or owes, is better served by the formality of a proper winding up than by a strike-off that papers over a dispute the partners will likely find themselves litigating anyway once the LLP's name is gone and its records harder to access."
+      ]
+    },
+    {
+      "heading": "Winding up by order of the Tribunal",
+      "paragraphs": [
+        "Section 64 of the Act lets the National Company Law Tribunal order an LLP to be wound up compulsorily in a defined set of circumstances, commonly summarised as including where the LLP is unable to pay its debts, where the number of partners falls below the statutory minimum for a prescribed period, or where the Tribunal is otherwise satisfied that it is just and equitable for the LLP to be wound up, a formulation that gives the Tribunal real discretion to look past the LLP's formal position to the underlying reality of its affairs. This route is typically invoked by a creditor, a partner, or in appropriate cases a regulatory authority, rather than being something the LLP's own partners choose for themselves in the way they choose a voluntary winding up.",
+        "A Tribunal-ordered winding up follows broadly the same substantive stages as a voluntary one, realisation of assets, settlement of liabilities, and distribution of any surplus, but under the Tribunal's supervision rather than the partners' own control, which matters significantly where the dispute driving the winding up is between the partners themselves rather than between the LLP and an outside creditor. A partner contemplating a Tribunal application against co-partners should weigh this loss of control carefully, since a Tribunal-supervised winding up can take considerably longer, and cost considerably more, than a negotiated voluntary exit along the same lines the partners might otherwise have agreed between themselves.",
+        "For an LLP with foreign partners or an overseas corporate partner, a Tribunal winding up also raises practical questions about serving notice and obtaining instructions across time zones and jurisdictions that a purely domestic voluntary winding up does not, which is worth flagging early to a foreign promoter who assumes the process will move at the pace a similar proceeding might in its home jurisdiction."
+      ]
+    },
+    {
+      "heading": "Dissolution: what actually happens at the end",
+      "paragraphs": [
+        "Dissolution is the point at which the LLP ceases to exist as a legal entity, and it is reached differently depending on which route got the LLP there. Following a strike-off, whether voluntary under Form 24 or Registrar-initiated under Section 75, the LLP's name is removed from the register and the fact published in the Official Gazette, after which the LLP is dissolved for all practical purposes, subject only to the possibility of restoration discussed above. Following a winding up, voluntary or Tribunal-ordered, dissolution follows once the winding up is actually complete, meaning the LLP's assets have been realised, its liabilities settled, and any surplus distributed, at which point the appropriate order or filing records the LLP as dissolved and its name is likewise struck off and gazetted.",
+        "A partner should not treat 'struck off' and 'dissolved' as interchangeable loose synonyms when advising a client, because the practical consequences, and the routes back if something goes wrong, differ depending on which process the LLP actually went through to get there; a struck-off LLP's restoration route through the Tribunal, discussed above, is not automatically the same procedural path that would apply to reopening a completed formal winding up, where the questions tend to be about reopening specific liquidator decisions rather than restoring the entity's existence from scratch.",
+        "Once dissolution is complete, the LLP's registration number and name become, in principle, available again for use by a new entity, though a partner planning to revive the same business under the same name after a strike-off, rather than through a proper restoration application, should check current availability and any residual restriction before assuming the old name is simply there for the taking."
+      ]
+    },
+    {
+      "heading": "The 2021-22 reforms: decriminalisation, compounding and the small LLP",
+      "paragraphs": [
+        "The LLP (Amendment) Act, 2021 and the LLP (Amendment) Rules, 2022, both notified on 11 February 2022 and effective from 1 April 2022, reshaped the compliance rules around an LLP's life, including its eventual closure, in ways that matter to this piece even though they are not themselves about winding up. A range of minor, technical and compliance-related defaults, the kind that most often lead to the two-year dormancy that triggers a Section 75 strike-off in the first place, were moved out of the ordinary criminal process and into an in-house adjudication framework, with new Rule 37A letting the central government appoint an adjudicating officer, not below the rank of Registrar, to decide penalties after issuing a show-cause notice rather than through prosecution.",
+        "Compounding was also widened: Regional Directors can compound offences punishable only with a fine, generally up to the maximum fine prescribed for the offence, though that ceiling does not apply where the same LLP or partner has repeated the same default. Separately, the amendments introduced a 'small LLP' category, defined by a partner contribution not exceeding Rs 5 crore and turnover, for the preceding financial year, not exceeding Rs 50 crore, which qualifies for a lower registration fee, generally Rs 50 against Rs 150 for other LLPs, and for penalties generally capped at half the amount otherwise prescribed, subject to an overall cap of Rs 1,00,000 for the LLP itself and Rs 50,000 for a partner or designated partner.",
+        "For an LLP heading towards closure rather than continued operation, the practical effect of these reforms is that clearing up old, minor compliance defaults before filing a Form 24 application, or before the Registrar's own two-year clock runs out, is now generally cheaper and faster to do than it was before 2022, which removes one of the excuses partners sometimes gave for simply letting a dormant LLP drift towards an eventual Registrar-initiated strike-off instead of closing it properly themselves."
+      ]
+    },
+    {
+      "heading": "Foreign-promoted and family-business LLPs: what actually goes wrong",
+      "paragraphs": [
+        "An LLP used as an Indian holding or operating vehicle by a foreign promoter, or as a family business structure among HNI partners, tends to run into the same closure problems repeatedly. The first is simple neglect: once the underlying business purpose for the LLP has ended, whether because the foreign promoter exited India or the family's operations moved into a different vehicle, nobody takes responsibility for actually closing it, and the Form 8 and Form 11 filings lapse until the Registrar eventually moves on its own under Section 75, which then requires a restoration application, with its own uncertain limitation position, if the partners later discover they still needed the entity for some residual purpose such as a bank account or an outstanding receivable.",
+        "The second is a partner dispute masquerading as dormancy: an LLP that has stopped filing because the partners cannot agree on how to wind it up, rather than because it genuinely has nothing left to settle, is not a good candidate for Form 24 regardless of how long it has been inactive, and partners who force it through that route to avoid confronting the underlying dispute risk a later challenge to the strike-off once a partner, or a creditor the dispute has left unpaid, objects.",
+        "The third, specific to foreign-promoted LLPs, is assuming that closing the Indian LLP automatically resolves outstanding FEMA or repatriation questions tied to the capital the foreign partner originally brought in; it does not, and those questions, which this piece does not cover, need to be worked through on their own terms, typically before or alongside the winding up rather than left to be discovered only once the LLP itself is already gone."
+      ]
+    },
+    {
+      "heading": "Practical sequencing before filing anything",
+      "paragraphs": [
+        "Before choosing a closure route, the partners should establish, honestly and in writing among themselves, whether the LLP genuinely has no outstanding assets, liabilities, disputes or regulatory exposure left; if the answer is a clean yes, Form 24 is almost always the quicker and cheaper route, provided the overdue Form 8 and Form 11 filings for the LLP's active period are brought current first. If the answer is anything other than a clean yes, a voluntary winding up under the 2012 Rules, with a proper declaration of solvency and a genuine opportunity for creditors to respond, is the more defensible route, even though it takes longer and costs more than Form 24.",
+        "Where the Registrar has already struck off the LLP before the partners got around to choosing either route themselves, the question becomes whether restoration actually serves a purpose; an LLP with no remaining business need, simply left to its already-completed strike-off, usually does not justify the cost and uncertainty of a restoration application, while one holding an asset or facing a live claim the partners still need to deal with usually does, subject to the limitation question discussed above being checked at the time.",
+        "Whichever route applies, the partners should keep clear, contemporaneous records of why the LLP is being closed, what its financial position was at the time, and what each partner was told and agreed to, since these are precisely the facts a later dispute, whether with a creditor, a tax authority, or between the partners themselves, will turn on, and they are far easier to produce at the time of closure than to reconstruct years afterward."
+      ]
+    }
+  ],
+  "conclusion": [
+    "An LLP does not close itself, and the three routes available, Form 24 strike-off for a genuinely dormant LLP, a Registrar-initiated strike-off under Section 75 for one the partners never got around to closing, and a proper winding up under Sections 63 to 65 for one with real assets or liabilities left to settle, are not interchangeable shortcuts to the same outcome. Choosing the wrong one, usually Form 24 used to paper over a dispute or an unsettled liability, tends to surface the underlying problem later, at the restoration stage or in a creditor's or partner's subsequent claim, rather than resolving it.",
+    "The 2021-22 reforms have made the compliance side of this considerably less punitive than it used to be, with decriminalisation, wider compounding and a small LLP category that reduces the cost of clearing old defaults before closure, which removes much of the excuse for simply letting a dormant LLP drift towards a Registrar-initiated strike-off instead of closing it deliberately. What the reforms have not done is settle every procedural question around the edges of this area, and the uncertain limitation period for restoring a struck-off LLP is a clear example of a gap a partner should check specifically rather than assume.",
+    "For a foreign-promoted LLP or an HNI family structure in particular, the discipline that matters most is simply not letting the entity drift: deciding, while the partners are still in agreement and the records are still current, whether the LLP should be closed, and through which of the three routes, rather than leaving that decision to be forced by a Registrar's notice or a dispute that has already hardened by the time anyone turns their attention back to the entity.",
+    "None of the three routes is inherently difficult once the right one is chosen; the difficulty almost always comes from having delayed the choice for so long that the LLP's records are stale, a partner cannot be easily reached for the consent Form 24 requires, or a liability that should have been settled years earlier has grown into something contested. Treating closure as a deliberate step to plan for, rather than an afterthought once an LLP has already gone quiet, remains the simplest way to avoid that outcome."
+  ],
+  "faqs": [
+    {
+      "q": "How long does an LLP need to be inactive before it can be struck off?",
+      "a": "For the LLP's own voluntary application in Form 24 under Rule 37(1)(b) of the LLP Rules, 2009, it must not have carried on any business or operation for one year or more, with all partners' consent and overdue Form 8 and Form 11 filings brought up to date first. Separately, the Registrar can strike off a defunct LLP on its own initiative under Section 75 of the Act where it has not carried on business for two years or more and the Registrar has reasonable cause to believe this."
+    },
+    {
+      "q": "What is the difference between striking off an LLP and winding it up?",
+      "a": "Strike-off is an administrative removal of the LLP's name from the register, intended for an LLP with no meaningful assets or liabilities left to settle. Winding up, under Sections 63 to 65 of the LLP Act, 2008 and the LLP (Winding up and Dissolution) Rules, 2012, is the substantive process of realising an LLP's assets, settling its debts, and distributing any surplus, and is the appropriate route where the LLP still has real assets, liabilities or disputes to resolve before it can properly close."
+    },
+    {
+      "q": "Can a struck-off LLP be revived?",
+      "a": "Yes, in appropriate circumstances, through an application to the National Company Law Tribunal, as happened in Manish Daga v. Registrar of Companies, where the Tribunal restored an LLP struck off after an internal partner dispute, conditioning restoration on payment of a revival fee of Rs 1,00,000. The precise outer time limit for filing such an application is not consistently stated across available sources and should be confirmed specifically at the time of filing."
+    },
+    {
+      "q": "Who can apply to the Tribunal to wind up an LLP compulsorily?",
+      "a": "Typically a creditor, a partner, or, in appropriate cases, a regulatory authority, rather than the LLP's own partners acting by consensus, which is instead the route for a voluntary winding up. Section 64 allows the Tribunal to order compulsory winding up in defined circumstances, including where the LLP cannot pay its debts or where the Tribunal considers it just and equitable to wind it up."
+    },
+    {
+      "q": "What is a 'small LLP' and why does it matter when closing one?",
+      "a": "A small LLP, introduced by the LLP (Amendment) Rules, 2022 effective 1 April 2022, is one with partner contribution not exceeding Rs 5 crore and turnover, for the preceding financial year, not exceeding Rs 50 crore. It benefits from a lower registration fee and from penalties generally capped at half the ordinary amount, which makes clearing old compliance defaults, a common precondition to a clean Form 24 strike-off, cheaper than it was before the reform."
+    },
+    {
+      "q": "Does closing an LLP wipe out debts it owed before closure?",
+      "a": "No. Striking off an LLP removes its name from the register; it does not by itself discharge debts or liabilities the LLP owed when it was struck off, which is precisely why the Form 24 route is meant only for an LLP with no meaningful outstanding liabilities. A creditor left unpaid can, depending on the facts, challenge the strike-off or pursue restoration and recovery, which is one reason partners should not use Form 24 to avoid dealing with a genuine, unresolved liability."
+    },
+    {
+      "q": "What happened to the offence of failing to file LLP returns after the 2021-22 reforms?",
+      "a": "Many minor, technical and compliance-related defaults were decriminalised and moved into an in-house adjudication framework under new Rule 37A, with an adjudicating officer, not below the rank of Registrar, empowered to impose penalties after a show-cause notice rather than through criminal prosecution. Compounding of offences punishable only with a fine was also widened, generally up to the maximum fine prescribed, with a further enhancement for repeat defaults."
+    }
+  ],
+  "references": [
+    "Limited Liability Partnership Act, 2008, Sections 63, 64, 65, 75 and 79",
+    "Limited Liability Partnership Rules, 2009, Rule 37 (strike-off, Form 24) and Rule 37A (adjudication of penalties)",
+    "Limited Liability Partnership (Winding up and Dissolution) Rules, 2012, issued under Section 65 read with Section 79 of the Act",
+    "LLP (Amendment) Act, 2021, notified with effect from 1 April 2022",
+    "LLP (Amendment) Rules, 2022, notified 11 February 2022, effective 1 April 2022 (small LLP category, Rule 37A adjudicating officer, Forms 16A and 33 LLP-ADJ)",
+    "Companies Act, 2013, Section 252(3) (restoration of a struck-off company, cited by analogy for LLP restoration practice)",
+    "Manish Daga v. Registrar of Companies, National Company Law Tribunal (restoration of a struck-off LLP after an internal partner dispute, revival fee of Rs 1,00,000)",
+    "Ministry of Corporate Affairs, Form 24 instruction kit and Form 24 e-filing guidance",
+    "Limited Liability Partnership Rules, 2009, Rules 5, 18 and 19 (as amended in 2022, name allotment and related filings)",
+    "Limited Liability Partnership (Amendment) Act, 2021, Sections 1 to 29 (notified effective 1 April 2022)",
+    "Foreign Exchange Management Act, 1999 and related regulations (repatriation questions on closure of a foreign-promoted LLP, flagged but not covered in this piece)",
+    "Articles on this site: Winding Up a Foreign-Owned Subsidiary in India"
+  ],
+  "related_pages": [
+    "/articles/nri-directors-shareholders-llp-companies-article.html",
+    "/articles/winding-up-foreign-owned-subsidiary-india-article.html",
+    "/articles/shareholders-agreement-articles-association-enforceability-article.html",
+    "/articles/pre-packaged-insolvency-msme-2026-reform-article.html"
+  ],
+  "sources": [
+    "https://www.mca.gov.in/content/mca/global/en/mca/llp-e-filling/form-24.html",
+    "https://www.mca.gov.in:443/content/dam/mca-aem-forms/instructionkits/Instruction_Kit_LLP_Form_No_24.pdf",
+    "https://ibclaw.in/the-limited-liability-partnership-winding-up-and-dissolution-rules-2012/",
+    "https://www.taxmann.com/post/blog/winding-up-dissolution-of-llp/",
+    "https://www.khaitanco.com/sites/default/files/2022-02/Ergo_17022022.pdf",
+    "https://india-briefing.com/news/latest-amendments-to-llp-act-llp-rules-to-further-ease-of-doing-business-in-india-24468.html",
+    "https://www.taxmann.com/post/blog/government-notifies-applicability-of-sec-1-to-29-of-llp-amendment-act-2021-w-e-f-01-04-2022/",
+    "https://taxguru.in/?p=1107909",
+    "https://www.caclubindia.com/articles/can-a-strikeoff-llp-be-revived-process-and-legal-aspects-53174.asp",
+    "https://www.legalserviceindia.com/legal/article-1130-winding-up-of-llp.html"
+  ],
+  "verification_notes": "AUDIENCE: HNI and family-business LLP partners, and foreign promoters using an Indian LLP vehicle. TARGET QUERY: how to close winding up strike off LLP India Form 24. DEMAND EVIDENCE: none seen (self-chosen topic under DAILY_MODE once the articles.json queue was exhausted; topic switched during research from an initially considered e-stamping/digital registration piece after that overlapped too closely with an existing West Bengal registration guide drafted on origin/research-batch-13). DUPLICATE_SUBJECT_RULE check: searched origin/main:assets/search-index.json for 'LLP winding', 'LLP dissolution' and 'strike off': no hits; the related pages linked above (NRI LLP directors, foreign-subsidiary winding up, shareholders agreements, pre-packaged insolvency) cover adjacent but distinct subject matter and are not repeated. Checked the 183 existing files under _drafts/articles/ on origin/research-articles and the drafts under origin/research-batch-13:_drafts/batch13/ for the same terms: no match. The one-year Form 24 threshold, the two-year Registrar threshold under Section 75, the 2022 reform's effective date, the small LLP contribution and turnover ceilings, and the Manish Daga restoration case were each checked against at least two independent sources found in this run, with the MCA's own Form 24 page and instruction kit treated as the primary source for the Rule 37 thresholds. The exact outer limitation period for a restoration application is stated as unconfirmed rather than given a specific figure, because the one source found quoting a three-year period could not be reconciled with the twenty-year analogy under Section 252(3) of the Companies Act, and no source in this run resolved the conflict for LLPs specifically."
+}
