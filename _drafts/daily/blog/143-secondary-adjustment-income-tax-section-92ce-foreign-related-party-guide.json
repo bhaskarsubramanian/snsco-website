@@ -1,0 +1,106 @@
+{
+  "slug": "secondary-adjustment-income-tax-section-92ce-foreign-related-party-guide",
+  "title": "What Is Secondary Adjustment Under Section 92CE, and When Does It Apply?",
+  "seo_title": "Section 92CE Secondary Adjustment Explained",
+  "meta_description": "Section 92CE treats an unrepatriated transfer pricing adjustment as a deemed advance to a foreign related party, taxed as interest or at a flat 18% rate.",
+  "practice_area": "Tax Litigation",
+  "format": "plain-English guide",
+  "intro": [
+    "Section 92CE of the Income-tax Act, 1961 treats a transfer pricing adjustment that is not actually brought back into India as a deemed loan from the Indian company to its foreign associated enterprise, called secondary adjustment. The company must impute notional interest on that deemed loan for as long as the money stays abroad, unless it instead elects under Section 92CE(2A) to pay a flat additional tax of 18%, plus surcharge and cess, on the unrepatriated amount. The rule only switches on once the underlying primary adjustment for that company in a previous year exceeds one crore rupees, and only once the money is not repatriated within the window set by Rule 10CB of the Income-tax Rules, 1962.",
+    "The provision was inserted by the Finance Act, 2017, with effect from assessment year 2018-19, and it reaches a specific and fairly narrow situation: an Indian company whose related-party pricing with a group entity abroad has been adjusted upward, whether through its own return, an assessing officer's order, an advance pricing agreement, a mutual agreement procedure outcome, or a safe harbour election, and which has not then moved the resulting excess money back into India. Groups that treat their Indian subsidiary as a working-capital buffer, leaving intercompany balances unsettled for long periods, are the ones most likely to be caught by it without realising."
+  ],
+  "sections": [
+    {
+      "heading": "What counts as excess money",
+      "paragraphs": [
+        "Excess money is the difference between the price actually charged on a related-party transaction and the arm's length price that a primary transfer pricing adjustment establishes. If an Indian company under-billed its foreign parent for services and a primary adjustment raises the billed amount, the shortfall the parent never paid is excess money sitting with the foreign associated enterprise rather than with the Indian company where it belongs.",
+        "A primary adjustment can come from several directions: the taxpayer's own suo motu adjustment in its return, an assessing officer's order that an appeal has not disturbed, a resolution reached through an advance pricing agreement, a mutual agreement procedure outcome under a double tax avoidance agreement, or an adjustment made under the safe harbour rules. Each route sets a different starting point for the 90-day repatriation clock described below, but all of them can trigger secondary adjustment once the threshold is crossed.",
+        "Secondary adjustment is not a separate dispute on the correctness of the transfer price. It assumes the primary adjustment stands and asks only what happens to the money that the primary adjustment says should have come to India in the first place."
+      ]
+    },
+    {
+      "heading": "The one crore rupee threshold",
+      "paragraphs": [
+        "A proviso to Section 92CE(1) keeps secondary adjustment out of small cases: it does not apply where the primary adjustment made for a taxpayer in any previous year does not exceed one crore rupees. The threshold is applied to the amount of the primary adjustment itself for that previous year, not to the resulting excess money or to the interest later computed on it.",
+        "This matters for groups that run several related-party arrangements with the same Indian subsidiary, such as a services agreement alongside a royalty or a cost-sharing arrangement, since adjustments across those arrangements for the same year are generally looked at together against the threshold rather than treated as separate one crore rupee pools.",
+        "Below the threshold, the Indian company still has to account for the primary adjustment for tax purposes, but it does not have to track repatriation, compute imputed interest, or make the 18% election. Above it, every rupee of excess money becomes relevant from the date the primary adjustment takes effect."
+      ]
+    },
+    {
+      "heading": "The repatriation window under Rule 10CB",
+      "paragraphs": [
+        "Rule 10CB sets a uniform 90-day window for bringing the excess money into India, but the date the window starts from depends on how the primary adjustment arose. For a suo motu adjustment in the taxpayer's own return, the 90 days run from the due date for filing that return. For an adjustment made by an assessing officer and left undisturbed on appeal, the 90 days run from the date of the final order giving effect to it. For an advance pricing agreement or a mutual agreement procedure outcome, the clock runs from the date the agreement or outcome is given effect.",
+        "The rule was amended by CBDT Notification 76/2019, which restated these starting points in a table rather than leaving them to be read out of the main text. A company tracking several related-party arrangements across different years can easily end up with more than one 90-day clock running at the same time, each tied to a different order or filing date, and missing one because attention was on another is a common and avoidable error.",
+        "Once the 90 days pass without the money actually arriving in India, there is no grace period built into the rule itself. The excess money is deemed to be an advance made by the Indian company to its associated enterprise from the day after the window closes, whether or not the company has otherwise reconciled its intercompany accounts."
+      ]
+    },
+    {
+      "heading": "What happens if the money is not brought back in time",
+      "paragraphs": [
+        "From the day the advance is deemed to arise, Section 92CE(2) requires interest to be computed on it at the rate and in the manner prescribed by Rule 10CB(2), for every year the advance remains outstanding. This interest is additional income in the Indian company's hands, taxed in the ordinary course, and it keeps accruing year after year until the money is actually repatriated or the company switches to the 18% election described below.",
+        "Because the interest is notional, it creates an unusual position: the Indian company pays tax on income it never actually received, on top of whatever tax arose from the primary adjustment itself. For a company that has no real intention of calling in the excess money quickly, this can turn into a recurring tax cost that compounds for as long as the balance with the foreign related party stays unsettled.",
+        "There is no separate penalty provision specific to a missed 90-day deadline beyond the interest computation itself, but the position has to be disclosed and reconciled at each year's assessment, and an assessing officer reviewing a later year's transfer pricing position is likely to ask why an earlier adjustment's excess money is still sitting abroad."
+      ]
+    },
+    {
+      "heading": "The 18% additional tax election",
+      "paragraphs": [
+        "Section 92CE(2A), inserted with effect from 1 September 2019, gives the Indian company an alternative to the interest calculation: it may elect to pay additional income tax of 18% on the unrepatriated excess money instead. Once this tax is paid, Section 92CE(2B) treats it as the final tax on that amount, with no further credit or refund, and Section 92CE(2C) bars any deduction for the amount under any other provision of the Act. Section 92CE(2D) then relieves the company of the obligation to make the secondary adjustment or compute further interest from the date the 18% tax is paid.",
+        "A company facing a large, old excess-money balance that it cannot or does not intend to repatriate soon may prefer the one-time 18% charge to an open-ended interest liability that keeps growing every year the balance stays outstanding. The trade-off runs the other way for a company that expects to repatriate the money within a year or two, since the interest cost for that short a period can come in below 18% of the principal.",
+        "The election has to be made for the full unrepatriated amount; a company cannot pay the 18% tax on part of the excess money and let interest run on the rest, so the choice is effectively made once per adjustment rather than revisited year by year."
+      ]
+    },
+    {
+      "heading": "Where this sits under the Income-tax Act, 2025",
+      "paragraphs": [
+        "Section 170 of the Income-tax Act, 2025, which takes effect from 1 April 2026, carries the secondary adjustment mechanism forward, so the underlying obligation does not disappear with the change of statute. A company checking its position for a year straddling the transition should confirm which section and which version of the rules governs the primary adjustment and the repatriation window for that year, since the numbering changes but the substance is meant to continue.",
+        "Practitioners reviewing older advice written under the 1961 Act's section numbers should treat any reference to Section 92CE for a period after the transition as needing a cross-check against Section 170 of the 2025 Act and its companion rules, rather than assuming the old citation still applies unchanged."
+      ]
+    },
+    {
+      "heading": "What a group with an Indian subsidiary should actually do",
+      "paragraphs": [
+        "The practical discipline secondary adjustment calls for is tracking, not drafting. A group needs a clear record of every transfer pricing adjustment above one crore rupees, the date each one takes effect for Rule 10CB purposes, and the 90-day deadline that follows from that date, so that repatriation can happen in time rather than being discovered as overdue months later.",
+        "Where repatriation within 90 days is genuinely not realistic, because of exchange control timing, a dispute over the adjustment itself, or simple cash management within the group, the 18% election deserves a real comparison against the likely interest cost before the company defaults into the interest route by inaction. Doing that comparison once the deadline has already passed removes the choice, since the interest clock by then has already started running."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is secondary adjustment under Section 92CE?",
+      "a": "It is a rule that treats a transfer pricing adjustment left unrepatriated from a foreign associated enterprise as a deemed loan from the Indian company to that enterprise, on which notional interest is taxed each year, unless the company instead elects to pay a flat 18% additional tax on the amount under Section 92CE(2A)."
+    },
+    {
+      "q": "Does secondary adjustment apply to every transfer pricing adjustment?",
+      "a": "No. A proviso to Section 92CE(1) excludes it where the primary adjustment for the taxpayer in that previous year does not exceed one crore rupees. Below that threshold the primary adjustment still matters for tax purposes, but secondary adjustment and its repatriation clock do not apply."
+    },
+    {
+      "q": "How long does a company have to repatriate the excess money?",
+      "a": "Rule 10CB gives 90 days, but the starting date depends on the source of the primary adjustment: the return filing due date for a suo motu adjustment, the date of the final order for an assessing officer's adjustment, or the date an advance pricing agreement or mutual agreement procedure outcome is given effect."
+    },
+    {
+      "q": "What happens if the money is not repatriated within 90 days?",
+      "a": "The excess money is deemed an advance to the foreign associated enterprise from the day after the window closes, and interest computed under Rule 10CB(2) becomes taxable income in the Indian company's hands for every year the advance remains outstanding."
+    },
+    {
+      "q": "Is Section 92CE still in force under the new Income-tax Act, 2025?",
+      "a": "The 1961 Act's Section 92CE applies up to the transition, and the Income-tax Act, 2025 carries the same mechanism forward as Section 170 with effect from 1 April 2026, so the obligation continues, under a new section number."
+    }
+  ],
+  "references": [
+    "Income-tax Act, 1961, Section 92CE and sub-sections (2A) to (2D) (secondary adjustment and the 18% additional tax election)",
+    "Income-tax Rules, 1962, Rule 10CB (time limit for repatriation of excess money and computation of imputed interest)",
+    "Finance Act, 2017 (insertion of Section 92CE, effective assessment year 2018-19) and Finance (No. 2) Act, 2019 (insertion of Section 92CE(2A), effective 1 September 2019)",
+    "CBDT Notification G.S.R. 590(E) dated 15 June 2017 and CBDT Notification 76/2019 dated 30 September 2019 (Rule 10CB starting dates)",
+    "Income-tax Act, 2025, Section 170 (corresponding secondary adjustment provision, effective 1 April 2026)"
+  ],
+  "sources": [
+    "https://www.incometaxindia.gov.in/w/section-92ce-2",
+    "https://www.incometaxindia.gov.in/w/section-92ce-7",
+    "https://incometaxindia.gov.in/w/rule-10cb",
+    "https://taxguru.in/?p=1096906",
+    "https://www.taxmanagementindia.com/visitor/detail_act.asp?ID=36806",
+    "https://live.icai.org/bos/vcc/pdf/Secondary_Adjustment.pdf"
+  ],
+  "verification_notes": "AUDIENCE: foreign company (foreign parent or group entity dealing with an Indian related party). TARGET QUERY: what is secondary adjustment under section 92CE / when does section 92CE apply. DEMAND EVIDENCE: none seen; chosen from the BLOG_WIDENING transfer pricing lane as a sub-topic distinct from the site's existing transfer pricing dispute resolution, safe harbour, master file/CBCR and MAP guides, none of which cover secondary adjustment or the Section 92CE(2A) 18% election. DUPLICATE CHECK: searched the stage-final index and the current research-daily blog folder for '92CE', 'secondary adjustment', 'excess money' and 'Rule 10CB'; found only the general transfer pricing dispute resolution guide, which does not address secondary adjustment, so treated this subject as fresh and recorded that as the closest existing page checked. SOURCING: the one crore rupee threshold and the proviso language were confirmed from the Income Tax Department's own section-92ce pages and corroborated by ICAI study material; the 90-day window and its different starting dates under Rule 10CB, including the 2019 CBDT amendment restating them in a table, were confirmed from the Income Tax Department's Rule 10CB page together with TaxGuru and ITAT Online commentary describing the same mechanics; the 18% additional tax rate under Section 92CE(2A) and its finality under (2B)-(2D) were confirmed directly from two separate Income Tax Department section pages (section-92ce-2 and section-92ce-3), which state the option and its 1 September 2019 effective date; the carry-forward to Section 170 of the Income-tax Act, 2025 was mentioned consistently across two independent commentary sources and is noted here with that lower confidence flagged. Left out the exact Rule 10CB(2) interest rate and any surcharge or cess percentage on the 18% additional tax, since the search results gave only a dated 2019 proposal figure for the surcharge that could not be confirmed as the rate currently in force, and no result gave the current prescribed interest rate under Rule 10CB(2) itself; both are stated here only in general terms rather than as a figure."
+}

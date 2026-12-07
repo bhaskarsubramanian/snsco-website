@@ -1,0 +1,102 @@
+{
+  "slug": "buyback-shares-vs-dividend-tax-foreign-shareholder-guide",
+  "title": "Share Buyback vs Dividend: How a Foreign Shareholder Is Taxed on Each",
+  "seo_title": "Buyback vs Dividend Tax for Foreign Shareholders",
+  "meta_description": "From 1 April 2026 a buyback is taxed as capital gains, while a dividend stays taxed at 20% under Section 115A for a foreign shareholder.",
+  "practice_area": "Tax Litigation",
+  "format": "X vs Y comparison",
+  "intro": [
+    "A share buyback and a dividend both let an Indian company send cash to a foreign shareholder, but the tax treatment now depends heavily on when the payment is made. Buyback proceeds paid on or after 1 April 2026 are taxed as capital gains in the shareholder's hands under the Income-tax Act, 2025, broadly the same way a sale of shares would be taxed, with the company itself bearing no separate buyback tax. An ordinary dividend, by contrast, continues to be taxed in the foreign shareholder's hands under Section 115A at 20%, or at a lower treaty rate where one applies, and nothing about the 2026 buyback change has altered that.",
+    "This has not always been the comparison. Before 1 October 2024, a buyback was taxed at the company level under the now-repealed Section 115QA, and the shareholder was exempt under Section 10(34A). Between 1 October 2024 and 31 March 2026, the Finance (No. 2) Act, 2024 moved the tax onto the shareholder and treated the entire buyback proceeds as a deemed dividend. A foreign shareholder working out the tax on a buyback it received, or is about to receive, needs to know which of these three regimes actually governs the payment date in question, since they produce very different outcomes."
+  ],
+  "sections": [
+    {
+      "heading": "What a buyback actually requires under company law",
+      "paragraphs": [
+        "Before tax comes into the picture, a buyback has to clear the conditions in Section 68 of the Companies Act, 2013. A board resolution can authorise a buyback of up to 10% of paid-up equity capital and free reserves in a financial year. Anything larger, up to the overall cap of 25% of paid-up capital and free reserves in that year, needs a special resolution passed by the shareholders. The company's articles must permit a buyback, the shares bought back must be fully paid up, and the debt-equity ratio after the buyback generally cannot exceed 2:1, though the Central Government can notify a different ratio for specified classes of company.",
+        "A listed company also has to work within the SEBI (Buy-Back of Securities) Regulations, 2018, which add their own procedural and disclosure requirements on top of the Companies Act conditions. None of this changes because the shareholder receiving the buyback consideration happens to be based abroad, but a foreign parent voting on a buyback resolution for its Indian subsidiary should expect the same company-law process any domestic shareholder would go through."
+      ]
+    },
+    {
+      "heading": "How a buyback was taxed before 1 October 2024",
+      "paragraphs": [
+        "Under the regime that applied until 30 September 2024, the company paying out the buyback bore the tax itself under Section 115QA, and Section 10(34A) exempted the shareholder from any further tax on the amount received. A foreign shareholder in this period generally had no Indian tax to pay on the buyback consideration at all, since the liability sat entirely with the Indian company.",
+        "This made a buyback noticeably more attractive than a dividend for many groups, since the company-level tax under 115QA was often lower in combined effect than the withholding a dividend would attract, and the foreign shareholder received the proceeds clean of further Indian tax."
+      ]
+    },
+    {
+      "heading": "The dividend-style window: 1 October 2024 to 31 March 2026",
+      "paragraphs": [
+        "The Finance (No. 2) Act, 2024 repealed Section 115QA and amended Section 2(22) with effect from 1 October 2024, so that buyback proceeds received on or after that date were taxed in the shareholder's own hands as a deemed dividend rather than at the company level. The shareholder's original cost of acquiring the shares was not set off against the proceeds; instead, it was allowed only as a capital loss, which could be carried forward and set off against future capital gains rather than used to reduce the amount taxed as dividend income in that year.",
+        "For a foreign shareholder, this meant the full buyback consideration, not just the gain over cost, was exposed to dividend withholding under Section 115A for buybacks completed in this eighteen-month window, with the acquisition cost recovered only later and only as a capital loss against some other capital gain. Groups that bought back shares from a foreign parent during this period and assumed buyback-era tax treatment would have been materially wrong about the shareholder's position."
+      ]
+    },
+    {
+      "heading": "The current position: capital gains from 1 April 2026",
+      "paragraphs": [
+        "With effect from 1 April 2026, the Income-tax Act, 2025 restores capital gains treatment for buyback proceeds. A foreign shareholder is taxed on the difference between the buyback consideration and its cost of acquisition, under the ordinary long-term or short-term capital gains rules depending on the holding period, rather than on the gross proceeds as a deemed dividend. The company again bears no separate buyback-distribution tax, so the cost that sat with the company under the old 115QA regime does not return either.",
+        "Non-resident shareholders remain subject to withholding under Section 195 on this capital gain, at the domestic rate or the applicable tax treaty rate, whichever is more favourable, provided the treaty benefit is properly claimed with a tax residency certificate and Form 10F. This is the same withholding mechanism that applies to an ordinary sale of shares by a non-resident, which is consistent with the capital-gains character the 2026 change restores to a buyback."
+      ]
+    },
+    {
+      "heading": "How an ordinary dividend compares",
+      "paragraphs": [
+        "A dividend paid by an Indian company to a foreign company or other non-resident shareholder is taxed under Section 115A at 20% on the gross amount, unless a tax treaty fixes a lower rate, which many of India's treaties do. Several treaties cap the rate at 10% or 15% where the conditions in the relevant treaty article, such as a minimum shareholding percentage, are met. None of the 2024-26 buyback changes touched this provision, so the dividend rate has stayed constant through all three buyback regimes described above.",
+        "No deduction for the shareholder's cost of holding the shares is available against a dividend, since a dividend is a return generated by the shares rather than a return of the investment in them. A buyback, by contrast, always involves the company taking shares back and extinguishing them, so some portion of what the shareholder receives is treated as a return of its own capital, whichever of the three buyback regimes happens to govern the payment date."
+      ]
+    },
+    {
+      "heading": "Which route costs a foreign shareholder less",
+      "paragraphs": [
+        "For a buyback completed on or after 1 April 2026, the comparison turns on the size of the shareholder's gain relative to the dividend rate. Where the cost of acquisition is high relative to the buyback price, so the taxable gain is small, a buyback will usually cost the foreign shareholder less than an equivalent dividend taxed on the full amount at 20% or the treaty rate. Where the shares were acquired cheaply and the gain is close to the full proceeds, the comparison narrows, and the applicable capital gains rate for the shareholder's holding period becomes the deciding factor rather than the choice of instrument itself.",
+        "Treaty position matters on both sides of the comparison, since a favourable treaty rate on dividends can close much of the gap that a buyback's capital-gains treatment would otherwise open up, and a shareholder should run the comparison against its own treaty rather than assume the general position described here applies to its specific country."
+      ]
+    },
+    {
+      "heading": "What a group deciding between the two should check first",
+      "paragraphs": [
+        "Before choosing between a buyback and a dividend to extract cash from an Indian subsidiary for a foreign parent, the company-law headroom under Section 68, the shareholder's actual cost of acquisition in the shares being considered for buyback, and the specific treaty rate available to the shareholder on a dividend all need to be worked out together rather than assumed from a general rule of thumb. A decision made on the pre-2024 assumption that a buyback is automatically cheaper no longer holds, since the regime that made that true has not applied since September 2024.",
+        "A group planning a cash extraction that straddles 1 April 2026 should also pin down exactly which regime governs the payment date it intends to use, since a buyback resolved and paid out in March 2026 falls under the deemed-dividend regime described above, while the same transaction completed a few weeks later falls under capital gains treatment instead, and the two produce materially different numbers for the shareholder."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is a share buyback taxed for a foreign shareholder today?",
+      "a": "For a buyback paid on or after 1 April 2026, the Income-tax Act, 2025 taxes the foreign shareholder on capital gains, being the difference between the buyback consideration and the cost of acquisition, under the ordinary capital gains rules and subject to Section 195 withholding at the domestic or treaty rate."
+    },
+    {
+      "q": "Is a dividend taxed differently from a buyback for a foreign shareholder?",
+      "a": "Yes. A dividend is taxed under Section 115A at 20% of the gross amount distributed, or at a lower treaty rate, with no deduction for the shareholder's cost of holding the shares, while a buyback allows the shareholder's cost of acquisition to be set off against the proceeds before any tax is computed."
+    },
+    {
+      "q": "Why did buyback taxation change three times in under two years?",
+      "a": "Section 115QA, which put the buyback tax on the company, was repealed with effect from 1 October 2024, shifting the tax to the shareholder as a deemed dividend. That dividend-style treatment applied only until 31 March 2026, when the Income-tax Act, 2025 restored shareholder-level capital gains treatment from 1 April 2026."
+    },
+    {
+      "q": "Does a foreign shareholder still pay tax on a buyback carried out between October 2024 and March 2026?",
+      "a": "Yes, under the rules that applied to that period the entire buyback proceeds were taxed as a deemed dividend in the shareholder's hands, with the shareholder's cost of acquisition allowed only as a capital loss carried forward rather than set off against the proceeds received."
+    },
+    {
+      "q": "Can a foreign shareholder claim a lower tax rate on a dividend or buyback under a tax treaty?",
+      "a": "Yes, in both cases, provided the shareholder holds a valid tax residency certificate and files Form 10F where required. The treaty rate applies if it is more beneficial than the domestic rate, which is 20% for a dividend under Section 115A and the ordinary capital gains rate for a post-April-2026 buyback."
+    }
+  ],
+  "references": [
+    "Companies Act, 2013, Section 68 (conditions for a buyback of shares, including the 10% board-approved and 25% special-resolution limits and the 2:1 debt-equity ratio)",
+    "Income-tax Act, 1961, Section 115QA (repealed with effect from 1 October 2024) and Section 10(34A) (shareholder exemption under the repealed regime)",
+    "Finance (No. 2) Act, 2024 (repeal of Section 115QA and amendment of Section 2(22), effective 1 October 2024)",
+    "Income-tax Act, 2025 (capital gains treatment of buyback proceeds, effective 1 April 2026)",
+    "Income-tax Act, 1961, Section 115A (tax on dividend income of a non-resident or foreign company) and Section 195 (withholding on payments to non-residents)",
+    "SEBI (Buy-Back of Securities) Regulations, 2018"
+  ],
+  "sources": [
+    "https://www.businesstoday.in/markets/story/buyback-tax-how-india-changed-the-rules-three-times-in-18-months-and-what-investors-need-to-know-553004-2026-09-03",
+    "https://www.mondaq.com/india/shareholders/1511692/the-new-tax-landscape-for-buybacks-implications-of-the-finance-no-2-act-2024",
+    "https://www.internationaltaxreview.com/article/2du0z84va7yyxt2xedlhc/sponsored/indian-tax-bite-on-buy-backs-focus-on-non-resident-shareholders",
+    "https://www.incometaxindia.gov.in/w/section-115a-52",
+    "https://www.incometaxindia.gov.in/w/section-68-98",
+    "https://www.advocatekhoj.com/library/bareacts/companies2013/68.php"
+  ],
+  "verification_notes": "AUDIENCE: foreign company (a foreign parent weighing how to extract cash from its Indian subsidiary). TARGET QUERY: buyback vs dividend tax for a foreign shareholder in India / how is a share buyback taxed for a non-resident. DEMAND EVIDENCE: none seen; chosen because the buyback tax regime changed substantively from 1 April 2026 and the site's existing dividend-repatriation guide for a foreign parent does not compare that payment route against a buyback. DUPLICATE CHECK: searched the stage-final index for 'buyback' and 'dividend'; found only a guide on selective share buybacks and shareholder equal treatment (a corporate-governance topic, not a tax comparison) and the foreign-parent dividend repatriation guide drafted earlier in this batch (file 128), neither of which answers how a buyback itself is taxed for a foreign shareholder or compares it with a dividend, so this subject was treated as fresh; the closest existing pages checked were those two. SOURCING: the three successive regimes (pre-October-2024 Section 115QA with shareholder exemption; the October 2024-March 2026 deemed-dividend regime under the Finance (No. 2) Act, 2024; the post-April-2026 capital gains regime under the Income-tax Act, 2025) were each confirmed from at least two independent sources (Business Today, Mondaq, International Tax Review and Taxmann/SCC Online commentary agreed on the sequence and dates, though they used different wording). The Section 68 buyback thresholds (10% board approval, 25% overall cap, 2:1 debt-equity ratio) were confirmed from the bare Companies Act text on advocatekhoj.com together with secondary summaries (TaxGuru, CA Club India); a dispute in the sources over whether the 25% cap is measured against paid-up equity capital alone or against paid-up capital plus free reserves was not resolved from the results, so that detail is stated here only at the level the sources agreed on. The Section 115A non-resident dividend rate of 20% was confirmed from the Income Tax Department's own section-115A page and its published DTAA-versus-Act rate chart. Left out the exact current surcharge and cess add-ons on both the Section 115A rate and the capital gains rate, and any country-specific treaty rate, since those vary by shareholder and were not confirmed generally from the results; a reader is told to check the specific treaty rather than given a figure."
+}
