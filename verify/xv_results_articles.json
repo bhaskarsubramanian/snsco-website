@@ -3432,5 +3432,18 @@
       "https://www.businesstoday.in/personal-finance/tax/story/new-gst-registration-system-from-november-2025-key-changes-for-small-businesses-499913-2025-10-28.html"
     ],
     "note": "Independently confirmed: 56th GST Council meeting 3 September 2025 approved the two-slab (5%/18%) plus 40% structure; CBIC notifications dated 17 September 2025 effective 22 September 2025; individual life/health insurance (incl. family floater, ULIP) moved to nil rate on premiums paid on or after 22 September 2025 with group policies excluded and insurers losing input ITC; pan masala/gutkha/cigarettes/chewing tobacco stayed on 28%+cess through 2025 and moved to 40% GST with compensation cess reduced to nil and new excise duty/health-and-national-security cess layered on top only from 1 February 2026, bidis at 18%; Section 171 anti-profiteering stopped taking fresh applications after 31 March 2025 (Notification 19/2024-CT, pending matters to GSTAT Principal Bench from 1 October 2024); automated GST registration within 3 working days for low-risk/sub-Rs-2.5-lakh applicants from 1 November 2025. All five related_pages paths verified to exist on origin/main's search-index.json. No duplicate subject found on origin/main (no hits for 'gst 2.0', 'rate rationalisation', '40% gst' or 'gst council' in the search index). No client anecdotes, result claims or marketing language present."
+  },
+  {
+    "file": "_drafts/articles/179-share-buyback-tax-2024-2026-shareholders-article.json",
+    "verdict": "PASS",
+    "claims_checked": 14,
+    "evidence": [
+      "https://www.businesstoday.in/markets/story/buyback-tax-how-india-changed-the-rules-three-times-in-18-months-and-what-investors-need-to-know-553004-2026-09-03.html",
+      "https://taxguru.in/income-tax/budget-2026-buyback-taxation-capital-gains-treatment-shareholders-additional-tax-promoters.html",
+      "https://www.incometaxindia.gov.in/w/section-69-127",
+      "https://cajatinkarda.in/articles/income-tax-on-buyback-of-shares",
+      "https://www.khuranaandkhurana.com/buyback-taxation-after-budget-2026-what-promoters-need-to-know"
+    ],
+    "note": "Independently confirmed the three successive regimes: pre-1-October-2024 company-level Section 115QA tax (~23% effective) with shareholder exemption under Section 10(34A); the 1 October 2024-31 March 2026 Finance (No.2) Act 2024 regime taxing the full buyback proceeds as deemed dividend at slab rate under Section 2(22)(f) with no cost deduction, only a Section 46A capital loss (deemed nil consideration) usable against other capital gains and carried forward 8 years, which left many shareholders with an unusable loss and caused buybacks to decline sharply; and the 1 April 2026 Finance Act 2026 reversal to capital gains treatment under Section 69 of the Income-tax Act, 2025, with a promoter-specific additional tax (2%/9.5% for a domestic-company promoter, 10%/17.5% for other promoters, short/long-term) plus a 12% surcharge on that additional tax component only, aimed at an effective ~22%/30% rate, tied to Section 68 Companies Act compliance. This overlaps substantially with blog draft 144 already verified in this run, where the same Section 69 promoter-tax figures were independently confirmed. All four related_pages paths verified to exist on origin/main. No duplicate subject found on origin/main; the one existing 'deemed dividend' page covers the unrelated Section 2(22)(e) loan-to-shareholder provision, not Section 2(22)(f) buyback dividends, as the draft itself notes. No client anecdotes or marketing language present."
   }
 ]
