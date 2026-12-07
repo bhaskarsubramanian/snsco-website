@@ -1,0 +1,24 @@
+{
+  "slug": "rbi-model-risk-management-generative-agentic-ai-guidance-2026",
+  "seo_title": "RBI Sets Model Risk Rules for Bank AI Systems",
+  "title": "RBI Finalises Model Risk Management Guidance, Adds Separate Controls for Generative and Agentic AI",
+  "practice_area": "Banking & Finance",
+  "court": "Reserve Bank of India",
+  "case_name": "Guidance on Regulatory Principles for Model Risk Management, 2026",
+  "citation": "RBI final guidance dated 3 December 2026, following a draft issued 24 June 2026 for public comment",
+  "decision_date": "2026-12-03",
+  "reported_by": [
+    "Swarajya",
+    "Finimize",
+    "CXOToday",
+    "Analytics India Magazine"
+  ],
+  "sources": [
+    "https://swarajyamag.com/business/rbi-allows-foreign-banks-to-use-global-risk-management-frameworks-introduces-stricter-rules-for-generative-and-agentic-ai",
+    "https://finimize.com/content/indias-rbi-sets-guardrails-for-bank-ai-models",
+    "https://cxotoday.com/media-coverage/rbis-model-risk-management-guidelines-expose-indias-agentic-ai-identity-crisis/"
+  ],
+  "card_summary": "The Reserve Bank of India issued final guidance on 3 December 2026 on model risk management for banks and non-banking finance companies. It separates traditional rule based tools from machine learning, generative AI and agentic systems that can act on their own, with added controls for the last two categories. High risk deployments need senior management sign off before going live.",
+  "card_tip": "Banks and NBFCs should map AI tools against the four model categories now, since generative and agentic systems carry extra documentation and sign off duties the guidance does not impose on rule based tools.",
+  "verification_notes": "AUDIENCE: domestic (regulated banks and NBFCs); not an NRI, foreign national, foreign company or HNI item, so counted among the up to one in three domestic items this run. TARGET QUERY: not applicable, this is a regulatory circular report rather than a search intent guide. DEMAND EVIDENCE: none seen, not a search volume claim. Facts confirmed across three independent reports (Swarajya, Finimize, CXOToday, with Analytics India Magazine corroborating the underlying draft history): the 3 December 2026 final date, that it covers banks and NBFCs, the four part categorisation (traditional, machine learning, generative AI, agentic AI), the senior management sign off requirement for high risk deployments, and that simple rule based tools are excluded. Did not state the specific disclosure or audit-trail mechanics since sources gave only general descriptions. DUPLICATE_SUBJECT_RULE and closest existing page checked: searched the stage-final search index and this branch's own drafts for 'model risk', 'agentic' and 'RBI AI' - no existing page or card on this circular; closest related existing item is this branch's own file update 89 (RBI universal banks licensing amendment) and an earlier KPMG-sourced item on RBI's AI cyber advisory, neither of which covers this model risk guidance. Novel and dated after 1 December 2026 per the ONE_OFF_07DEC instruction."
+}
