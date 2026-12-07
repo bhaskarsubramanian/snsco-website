@@ -3445,5 +3445,18 @@
       "https://www.khuranaandkhurana.com/buyback-taxation-after-budget-2026-what-promoters-need-to-know"
     ],
     "note": "Independently confirmed the three successive regimes: pre-1-October-2024 company-level Section 115QA tax (~23% effective) with shareholder exemption under Section 10(34A); the 1 October 2024-31 March 2026 Finance (No.2) Act 2024 regime taxing the full buyback proceeds as deemed dividend at slab rate under Section 2(22)(f) with no cost deduction, only a Section 46A capital loss (deemed nil consideration) usable against other capital gains and carried forward 8 years, which left many shareholders with an unusable loss and caused buybacks to decline sharply; and the 1 April 2026 Finance Act 2026 reversal to capital gains treatment under Section 69 of the Income-tax Act, 2025, with a promoter-specific additional tax (2%/9.5% for a domestic-company promoter, 10%/17.5% for other promoters, short/long-term) plus a 12% surcharge on that additional tax component only, aimed at an effective ~22%/30% rate, tied to Section 68 Companies Act compliance. This overlaps substantially with blog draft 144 already verified in this run, where the same Section 69 promoter-tax figures were independently confirmed. All four related_pages paths verified to exist on origin/main. No duplicate subject found on origin/main; the one existing 'deemed dividend' page covers the unrelated Section 2(22)(e) loan-to-shareholder provision, not Section 2(22)(f) buyback dividends, as the draft itself notes. No client anecdotes or marketing language present."
+  },
+  {
+    "file": "_drafts/articles/180-swamih-fund-stalled-housing-homebuyers-article.json",
+    "verdict": "PASS",
+    "claims_checked": 13,
+    "evidence": [
+      "https://www.businesstoday.in/personal-finance/real-estate/story/swamih-fund-revives-stalled-housing-delivers-61000-homes-and-creates-36000-jobs-govt-data-510113-2026-01-08.html",
+      "https://www.constructionworld.in/amp/latest-construction-news/real-estate-news/swamih-fund-completes-61000-stalled-homes/84346",
+      "https://www.freepressjournal.in/amp/business/govt-infuses-rs-5000-cr-in-swamih-fund-final-close-at-rs-15530-cr-for-stressed-realty-projects-platform",
+      "https://www.deccanherald.com/amp/story/business%2Funion-budget%2Funion-budget-2025-govt-announces-swamih-fund-2-to-complete-1-lakh-homes-in-stalled-projects-3384181.html",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/swamih-fund-1"
+    ],
+    "note": "Independently confirmed: SWAMIH is a SEBI-registered Category II AIF sponsored by the Government of India/Department of Economic Affairs and managed by SBICAP Ventures Ltd; Fund I's Rs 15,530 crore corpus and ~61,000 completed homes figure as of mid-December 2025 (consistent with the government data release reported January 2026, one later PIB figure gives 58,596 as a different snapshot date, consistent with the draft's own hedge on project-count precision), 36,000 jobs; Fund II's Rs 15,000 crore corpus for ~1 lakh units announced in the Union Budget 2025-26 (1 February 2025), with rollout timing genuinely reported inconsistently as the draft states; eligibility criteria (RERA registration, ~30% cost incurred, funding-shortage cause, project-level net-worth-positive test) confirmed across PIB, Cleartax, Housing.com and parliamentary material, with the 30% figure correctly sourced only to secondary commentary as the draft notes. All six related_pages paths verified to exist on origin/main. No duplicate subject found on origin/main (no hits for 'swamih', 'stalled project' or 'stuck project'). No client anecdotes or marketing language present."
   }
 ]
