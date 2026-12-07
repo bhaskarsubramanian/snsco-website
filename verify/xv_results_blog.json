@@ -4996,5 +4996,34 @@
       "https://www.barandbench.com/columns/section-1642-of-the-companies-act-2013-held-to-be-constitutional-a-cause-of-concern-for-errant-directors"
     ],
     "note": "Confirmed Mukut Pathak v Union of India, Delhi HC, W.P.(C) 9088/2018 (reported 265 (2019) DLT 506), decided 4 November 2019: the Companies Act and the 2014 Rules do not permit DIN/DSC deactivation solely for Section 164(2) disqualification, deactivation grounds under the Rules are limited to duplication/fraud/death, and later Delhi and Allahabad High Court orders have followed this to direct reactivation. The five-year disqualification period, the separate DIR-3 KYC deactivation mechanism, and the genuine, unresolved split among High Courts on whether a hearing is required before disqualification (Delhi/Bombay taking a narrower reading, Allahabad/Patna/Karnataka treating vacation as automatic) are all confirmed and the draft's hedged framing of these splits matches the state of the case law. No duplicate found on origin/main."
+  },
+  {
+    "file": "_drafts/daily/blog/147-doctrine-indoor-management-exceptions-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 6,
+    "evidence": [
+      "https://future.indiankanoon.org/doc/1573500",
+      "https://www.casemine.com/commentary/in/lakshmi-ratan-cotton-mills-co.-ltd.-v.-j.k-jute-mills-co.-ltd.:-upholding-the-doctrine-of-indoor-management/view",
+      "https://lawfaculty.du.ac.in/userfiles/downloads/LLBCM/LB-303-Company%20Law%20_2022%20(1).pdf"
+    ],
+    "note": "Core doctrine, Royal British Bank v Turquand (1856) 6 E&B 327, and the four exceptions (knowledge, suspicious circumstances, forgery, acts beyond constitutional power) all confirmed. On the case citation the draft deliberately left out as disputed: two independent sources (Indian Kanoon's own case listing and a Casemine commentary) confirm Lakshmi Ratan Cotton Mills Co. Ltd. v. J.K. Jute Mills Co. Ltd. was decided by a single judge (Beg J.) on 21 December 1956, reported at AIR 1957 All 311, as a defendant's (Lakshmi Ratan's) first appeal from a suit by J.K. Jute Mills to recover a loan, matching the draft's case title order and facts. The 'AIR 1970 All 452' citation the draft worried about conflicting with it is a different, later case with an unrelated opponent (Aluminium Corporation of India Ltd. v. Lakshmi Rattan Cotton Mills Co. Ltd.) that merely shares one party's name, not an alternate citation for the same case, so the apparent conflict is resolved and the citation can safely be added.",
+    "fixes": [
+      {
+        "find": "\"Lakshmi Ratan Cotton Mills Co Ltd v J K Jute Mills Co Ltd, Allahabad High Court\",",
+        "replace": "\"Lakshmi Ratan Cotton Mills Co Ltd v J K Jute Mills Co Ltd, Allahabad High Court, AIR 1957 All 311, decided 21 December 1956\",",
+        "reason": "Two independent sources (Indian Kanoon's case listing and a Casemine commentary) confirm this citation and date for the case, resolving the apparent conflict the draft flagged (the AIR 1970 All 452 citation belongs to an unrelated later case against a different opponent)."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/blog/148-voluntary-liquidation-ibc-section-59-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 8,
+    "evidence": [
+      "https://ibbi.gov.in//uploads/legalframwork/989ab03e33727c8a2cc60d9ed7a4f3c1.pdf",
+      "https://icsi.edu/media/portals/86/Steps%20for%20Voluntary%20Winding%20up%20Process%20of%20Company_series%2014.pdf",
+      "https://www.taxmann.com/post/blog/ibbi-amends-voluntary-liquidation-norms-reduces-timelines-to-expedite-the-liquidation-process/"
+    ],
+    "note": "Confirmed Section 59 IBC voluntary liquidation mechanics: directors' declaration of solvency by affidavit; special resolution by members within four weeks of the declaration, appointing a liquidator; two-thirds in value creditor approval required where the company has outstanding debt; public announcement/claims/realisation/distribution; final report and NCLT dissolution order striking the company off. The draft's cautious statement that the regulations have 'moved toward tighter timelines... over successive amendments' rather than asserting a fixed 12-month figure is well supported: the 2022 amendment cut the completion window from 12 months to 270/90 days and the distribution deadline from 6 months to 30 days, with a further 2024 amendment on contributories' meetings. No duplicate found on origin/main."
   }
 ]
