@@ -4973,5 +4973,28 @@
         "reason": "The FAQ answering the core target query omits the Section 69(2) promoter additional tax, which is especially relevant since a foreign parent shareholder will typically be a promoter."
       }
     ]
+  },
+  {
+    "file": "_drafts/daily/blog/145-sez-unit-exit-de-bonding-procedure-duty-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.lkslaw.com/insights/articles/navigating-the-sez-exit-real-world-hurdles-and-hidden-tax-traps-for-transitioning-units",
+      "https://epces.in/uploads/act-rules/rules-chapter VIII.pdf",
+      "https://www.taxtmi.com/article/detailed?id=17812"
+    ],
+    "note": "Confirmed SEZ Rules, 2006: Rule 74 governs exit/de-bonding requiring Development Commissioner/Unit Approval Committee approval; Rule 74(5) ties capital-goods duty to the Rule 49(1) depreciated-value method (depreciation from date put to use); inventory (raw material/WIP/finished goods) gets no depreciation and is valued at current assessable or original import value; Rule 74(4) gives a one-time EPCG-equivalent exit option for capital goods; Rule 74A routes transfer of a unit's assets/liabilities through the Approval Committee (sources add further eligibility conditions - 5 years' LOA/lease, 2 years operational - that the draft does not state but does not contradict either). No duplicate found on origin/main (the one 'SEZ' hit is an unrelated Reliance Jamnagar land dispute)."
+  },
+  {
+    "file": "_drafts/daily/blog/146-director-disqualification-section-164-din-reactivation-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 8,
+    "evidence": [
+      "https://taxguru.in/company-law/section-1642-disqualification-directors-not-deactivate-cancel-din.html",
+      "https://www.mondaq.com/india/directors-and-officers/881962/delhi-high-courts-decision-on-disqualification-of-directors",
+      "https://www.barandbench.com/news/disqualification-of-directors-deactivation-din-what-the-delhi-hc-has-held",
+      "https://www.barandbench.com/columns/section-1642-of-the-companies-act-2013-held-to-be-constitutional-a-cause-of-concern-for-errant-directors"
+    ],
+    "note": "Confirmed Mukut Pathak v Union of India, Delhi HC, W.P.(C) 9088/2018 (reported 265 (2019) DLT 506), decided 4 November 2019: the Companies Act and the 2014 Rules do not permit DIN/DSC deactivation solely for Section 164(2) disqualification, deactivation grounds under the Rules are limited to duplication/fraud/death, and later Delhi and Allahabad High Court orders have followed this to direct reactivation. The five-year disqualification period, the separate DIR-3 KYC deactivation mechanism, and the genuine, unresolved split among High Courts on whether a hearing is required before disqualification (Delhi/Bombay taking a narrower reading, Allahabad/Patna/Karnataka treating vacation as automatic) are all confirmed and the draft's hedged framing of these splits matches the state of the case law. No duplicate found on origin/main."
   }
 ]
