@@ -4937,5 +4937,41 @@
       "https://www.scobserver.in/?p=22642"
     ],
     "note": "Ebix Singapore v CoC of Educomp Solutions, 2021 INSC 468, decided 13 September 2021, and its no-withdrawal holding are confirmed, as is the Section 33(3)/33(4) and Section 74(3) framework described."
+  },
+  {
+    "file": "_drafts/daily/blog/143-secondary-adjustment-income-tax-section-92ce-foreign-related-party-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 8,
+    "evidence": [
+      "https://incometaxindia.gov.in/w/section-92ce-2",
+      "https://incometaxindia.gov.in/w/rule-10cb",
+      "https://live.icai.org/bos/vcc/pdf/Secondary_Adjustment.pdf",
+      "https://www.aaptaxlaw.com/income-tax-act-2025/section-170-income-tax-act-2025-secondary-adjustment-transfer-pricing.html"
+    ],
+    "note": "Confirmed against the Income Tax Department's own section-92CE and Rule 10CB pages plus ICAI material: Section 92CE inserted by Finance Act 2017 effective AY 2018-19, one crore rupee proviso threshold, Rule 10CB's 90-day repatriation window with the varying start dates described, the Section 92CE(2A) 18% additional-tax election inserted by Finance (No.2) Act 2019 w.e.f. 1 September 2019 with (2B)-(2D) finality/no-deduction/no-further-interest consequences, CBDT Notification G.S.R. 590(E) of 15 June 2017 and Notification 76/2019 of 30.09.2019 on Rule 10CB. Carry-forward to Section 170 of the Income-tax Act, 2025 effective 1 April 2026 independently confirmed. No duplicate found on origin/main (no '92CE' or 'secondary adjustment' hits)."
+  },
+  {
+    "file": "_drafts/daily/blog/144-buyback-shares-vs-dividend-tax-foreign-shareholder-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 9,
+    "evidence": [
+      "https://www.businesstoday.in/markets/story/buyback-tax-how-india-changed-the-rules-three-times-in-18-months-and-what-investors-need-to-know-553004-2026-09-03",
+      "https://taxguru.in/income-tax/budget-2026-buyback-taxation-capital-gains-treatment-shareholders-additional-tax-promoters.html",
+      "https://cajatinkarda.in/articles/income-tax-on-buyback-of-shares",
+      "https://www.khuranaandkhurana.com/buyback-taxation-after-budget-2026-what-promoters-need-to-know"
+    ],
+    "note": "The three-regime history (pre-Oct-2024 Section 115QA company-level tax with Section 10(34A) shareholder exemption; the 1 Oct 2024-31 Mar 2026 deemed-dividend regime under the Finance (No.2) Act, 2024, with cost of acquisition allowed only as a carried-forward capital loss; the post-1-April-2026 capital gains regime) is confirmed, as are the Section 68 Companies Act buyback mechanics and the Section 115A 20% non-resident dividend rate. However the draft's claim that 'the company again bears no separate buyback-distribution tax' is materially incomplete for the stated audience: the Income-tax Act, 2025 also introduced Section 69(2), an additional income-tax on buyback capital gains specifically for a 'promoter' shareholder (2% short-term / 9.5% long-term for a domestic-company promoter, 10% short-term / 17.5% long-term for any other promoter, i.e. a foreign parent), on top of ordinary capital gains tax. Since the draft's stated audience is a foreign parent extracting cash from its Indian subsidiary, such a shareholder will typically be a 'promoter' and squarely subject to this additional tax, which the draft omits entirely in both the body and the FAQ answering the core target query.",
+    "fixes": [
+      {
+        "find": "The company again bears no separate buyback-distribution tax, so the cost that sat with the company under the old 115QA regime does not return either.",
+        "replace": "The company again bears no separate buyback-distribution tax on shareholders generally, but where the foreign shareholder is a promoter of the company, which a foreign parent extracting cash from its Indian subsidiary typically will be, Section 69(2) of the Income-tax Act, 2025 imposes an additional income-tax on top of the ordinary capital gains tax: 10% on short-term gains and 17.5% on long-term gains for a promoter other than a domestic company, against lower rates of 2% and 9.5% for a domestic-company promoter.",
+        "reason": "Section 69(2) of the Income-tax Act, 2025 imposes an additional promoter-specific tax on buyback capital gains that the draft omits, and this is directly relevant since the draft's own stated audience (a foreign parent) will typically be a promoter."
+      },
+      {
+        "find": "\"a\": \"For a buyback paid on or after 1 April 2026, the Income-tax Act, 2025 taxes the foreign shareholder on capital gains, being the difference between the buyback consideration and the cost of acquisition, under the ordinary capital gains rules and subject to Section 195 withholding at the domestic or treaty rate.\"",
+        "replace": "\"a\": \"For a buyback paid on or after 1 April 2026, the Income-tax Act, 2025 taxes the foreign shareholder on capital gains, being the difference between the buyback consideration and the cost of acquisition, under the ordinary capital gains rules and subject to Section 195 withholding at the domestic or treaty rate. If the foreign shareholder is a promoter of the company, Section 69(2) adds a further income-tax of 10% on short-term gains or 17.5% on long-term gains on top of this.\"",
+        "reason": "The FAQ answering the core target query omits the Section 69(2) promoter additional tax, which is especially relevant since a foreign parent shareholder will typically be a promoter."
+      }
+    ]
   }
 ]
