@@ -3419,5 +3419,18 @@
         "reason": "Target article is not yet live on origin/main; link is dead until draft 148 is published. Restore once that article goes live."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/178-gst-2-0-rate-rationalisation-2025-article.json",
+    "verdict": "PASS",
+    "claims_checked": 16,
+    "evidence": [
+      "https://www.business-standard.com/economy/news/gst-council-adopts-two-rate-structure-with-exemptions-125090301624_1.html",
+      "https://financialservices.gov.in/exemption-gst-all-individual-life-insurance-and-health-insurance-policies",
+      "https://www.businesstoday.in/personal-finance/tax/story/tobacco-tax-regime-from-february-1-excise-duty-health-cess-replace-gst-compensation-levy-513811-2026-01-31.html",
+      "https://www.tribuneindia.com/news/business/anti-profiteering-sunset-date-set-at-april-1-next-year",
+      "https://www.businesstoday.in/personal-finance/tax/story/new-gst-registration-system-from-november-2025-key-changes-for-small-businesses-499913-2025-10-28.html"
+    ],
+    "note": "Independently confirmed: 56th GST Council meeting 3 September 2025 approved the two-slab (5%/18%) plus 40% structure; CBIC notifications dated 17 September 2025 effective 22 September 2025; individual life/health insurance (incl. family floater, ULIP) moved to nil rate on premiums paid on or after 22 September 2025 with group policies excluded and insurers losing input ITC; pan masala/gutkha/cigarettes/chewing tobacco stayed on 28%+cess through 2025 and moved to 40% GST with compensation cess reduced to nil and new excise duty/health-and-national-security cess layered on top only from 1 February 2026, bidis at 18%; Section 171 anti-profiteering stopped taking fresh applications after 31 March 2025 (Notification 19/2024-CT, pending matters to GSTAT Principal Bench from 1 October 2024); automated GST registration within 3 working days for low-risk/sub-Rs-2.5-lakh applicants from 1 November 2025. All five related_pages paths verified to exist on origin/main's search-index.json. No duplicate subject found on origin/main (no hits for 'gst 2.0', 'rate rationalisation', '40% gst' or 'gst council' in the search index). No client anecdotes, result claims or marketing language present."
   }
 ]
