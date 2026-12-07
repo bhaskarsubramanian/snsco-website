@@ -6260,5 +6260,66 @@
       "https://www.inventiva.co.in/trends/supreme-court-shields-lenders-from-raheja-developers-rera-controversy-but-what-about-the-developers-troubled-projects-unpaid-landowners-and-homebuyers/"
     ],
     "note": "Confirmed 2026 INSC 1236, Criminal Appeal Nos. 4622-4623 of 2026 (from SLP (Crl.) Nos. 12440 and 13060 of 2025), bench of Justices Vikram Nath and Sandeep Mehta, quashing the EOW FIR against L&T Finance and Edelweiss ARC over the Raheja Developers cross-collateral dispute, holding a lender holds mortgage security for itself (creditor-debtor, not trustee-beneficiary) and that RERA violations alone cannot found criminal liability for a lender; relief limited to the lenders, proceedings against Raheja Developers continue. Decision date: most sources (Bar and Bench, Inventiva, LiveLaw/Verdictum PDF-upload timestamps) converge on 18-19 November 2026 as stated in the draft; one outlet (Lawchakra) gives 29 September 2026, an outlier against the weight of evidence. No duplicate found on origin/main (the one 'Edelweiss' hit there is an unrelated Edelweiss v. Percept blog reference)."
+  },
+  {
+    "file": "_drafts/daily/updates/97-cestat-kolkata-nuance-group-special-warehouse-licence.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.taxscan.in/excise-customs/penalties-for-improper-importation-attempted-improper-export-is-not-offences-cestat-directs-grant-of-special-warehouse-licence-read-order",
+      "https://taxguru.in/?p=1105287"
+    ],
+    "note": "Confirmed Nuance Group (India) Pvt. Ltd. v. Commissioner of Customs (Airport and Air Cargo Complex), Kolkata, Final Order No. 76590/2026 dated 13 November 2026: CESTAT Kolkata held penalties under Customs Act Sections 112/114 are contraventions, not offences, directed grant of the Special Warehouse Licence, and held non-disclosure of such penalties was not misdeclaration. No duplicate found on origin/main."
+  },
+  {
+    "file": "_drafts/daily/updates/98-delhi-hc-rupesh-kumar-jha-ccpa-misleading-advertisement-reasons.json",
+    "verdict": "FIX",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelaw.in/high-court/delhi-high-court/consumer-protection-authority-must-give-reasons-before-treating-complaint-as-individual-grievance-delhi-high-court-559226",
+      "https://www.verdictum.in/delhi-high-court/rupesh-kumar-jha-v-central-consumer-protection-authority-2026dhc10249-ccpa-communication-complaint-cuet-ug-2025-books-individual-1626135",
+      "https://lawstreet.co/judiciary/ccpa-cannot-reject-misleading-advertisement-complaint-without-reasoned-decision-hc"
+    ],
+    "note": "Core facts confirmed: W.P.(C) 11472/2026, 2026:DHC:10249, Justice Swarana Kanta Sharma, CCPA's communication on the CUET (UG) 2025 books complaint set aside for want of reasons, remitted for fresh decision within two months. However LiveLaw explicitly states the judgment 'was pronounced on 19.11.2026', and the Verdictum PDF-upload filename itself encodes the date as 19112026 (19 Nov 2026 in DDMMYYYY), not 20 November 2026 as the draft's decision_date states; the draft's own verification_notes already flagged this as unconfirmed. Correcting to the better-supported date.",
+    "fixes": [
+      {
+        "find": "\"decision_date\": \"2026-11-20\",",
+        "replace": "\"decision_date\": \"2026-11-19\",",
+        "reason": "LiveLaw states the judgment was pronounced on 19.11.2026, and the Delhi HC order's own PDF filename (via Verdictum's upload) encodes the date as 19112026, not 20 November 2026."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/updates/99-nclat-shobhit-rajan-ecstasy-realty-msme-net-worth-coc-discretion.json",
+    "verdict": "FIX",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelawbiz.com/ibc/coc-may-relax-net-worth-conditions-for-msme-promoters-but-cannot-be-compelled-to-do-so-nclat-558587",
+      "https://www.oquilia.com/news/nclat-msme-promoter-net-worth-test-ecstasy-realty-insolvency",
+      "https://supremetoday.ai/nclat-upholds-msme-promoter-eoi-rejection-20261117043"
+    ],
+    "note": "Core facts confirmed: Shobhit J. Rajan v. ARCK Resolution Professionals LLP & CoC (Ecstasy Realty Pvt. Ltd.), Company Appeal (AT) (Insolvency) 1557/2026, NCLAT New Delhi, holding Section 240A only exempts MSME applicants from Section 29A(c)/(h) disqualifications and not from a CoC's own financial eligibility criteria, and that a CoC may but cannot be compelled to relax net worth criteria. However two independent sources (LiveLawBiz and Oquilia) both give the NCLAT's own decision date as 29 October 2026, not 17 November 2026 as the draft states; 17 November appears to be when SupremeToday/LiveLawBiz published their reports, not the decision date itself, a distinction the draft's own verification_notes flagged as unresolved. Correcting to the better-supported date and adding the appeal number to the citation.",
+    "fixes": [
+      {
+        "find": "\"citation\": \"Company Appeal (AT) (Insolvency), NCLAT New Delhi, reported 17 November 2026\",",
+        "replace": "\"citation\": \"Company Appeal (AT) (Insolvency) 1557/2026, NCLAT New Delhi, decided 29 October 2026\",",
+        "reason": "Two independent sources (LiveLawBiz, Oquilia) give the appeal number as 1557/2026 and the decision date as 29 October 2026; 17 November was when the ruling was reported, not decided."
+      },
+      {
+        "find": "\"decision_date\": \"2026-11-17\",",
+        "replace": "\"decision_date\": \"2026-10-29\",",
+        "reason": "LiveLawBiz and Oquilia both date the NCLAT ruling to 29 October 2026; 17 November 2026 is the reporting date, not the decision date."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/updates/100-allahabad-hc-jaypee-greens-golf-land-greater-noida-freeze.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.goodreturns.in/news/allahabad-high-court-freezes-new-builds-on-jaypee-greens-golf-course-land-011-1548059.html",
+      "https://constrofacilitator.com/?p=140326"
+    ],
+    "note": "Confirmed: Division Bench of Justices Saumitra Dayal Singh and Swarupama Chaturvedi, interim order dated 3 November 2026, restrains new construction/external development/third-party rights on 236.87 acres of Jaypee Greens golf course land in Greater Noida pending final hearing (reported listed for 7 December 2026), permitting only internal development within existing structures; dispute concerns whether villas/tennis academy/commercial uses are consistent with the golf-course lease condition reserving 193.85 acres. Draft correctly reports only the interim freeze and flags the final hearing outcome as unknown. No duplicate found on origin/main."
   }
 ]
