@@ -1,0 +1,93 @@
+{
+    "slug": "nri-invest-indian-stock-market-pis-guide",
+    "title": "Can an NRI Invest in the Indian Stock Market? The NRE, NRO and PIS Route",
+    "seo_title": "NRI Stock Market Investment in India",
+    "meta_description": "An NRI can buy listed Indian shares through an NRE or NRO account under FEMA's Portfolio Investment Scheme. Repatriation, limits and 2026 RBI changes.",
+    "practice_area": "NRI Legal Services",
+    "format": "plain-English guide",
+    "intro": [
+        "Yes, an NRI can buy and sell shares of listed Indian companies, but not through an ordinary resident trading account. The route runs through FEMA's framework for investment by persons resident outside India, commonly referred to as the Portfolio Investment Scheme, which requires an NRE or NRO bank account, a linked demat account, and a trading account opened specifically in that capacity with a SEBI-registered broker.",
+        "The distinction between the NRE route and the NRO route decides how freely the money can later leave India again, which makes it the first thing an NRI should settle before funding the account, rather than an afterthought to sort out at the time of withdrawal."
+    ],
+    "sections": [
+        {
+            "heading": "The basic structure: NRE, NRO, demat and trading accounts",
+            "paragraphs": [
+                "An NRI investing in Indian equities needs a bank account designated either NRE (Non-Resident External) or NRO (Non-Resident Ordinary), a demat account to hold the shares, and a trading account through which buy and sell orders are placed. All three accounts have to be properly linked and designated in the NRI's name for this specific purpose. An NRI should not simply route trades through a resident family member's existing account, which is a common and risky shortcut that creates its own FEMA compliance problems for both parties.",
+                "The NRE account is funded with foreign income remitted into India and is fully repatriable, meaning both principal and gains can generally be sent back abroad without the additional restrictions that apply to NRO funds. The NRO account holds income earned in India, such as rent, dividends or sale proceeds of other Indian assets, and is repatriable only in a conditional, capped manner, subject to the usual tax clearances."
+            ]
+        },
+        {
+            "heading": "Portfolio Investment Scheme permission and the NRE route",
+            "paragraphs": [
+                "Equity investment on a repatriable basis through the NRE route has historically required a Portfolio Investment Scheme permission from an authorised dealer bank, acting on the Reserve Bank's behalf, before shares can be bought and sold on the stock exchange in that capacity. This permission is what lets the bank and the exchange treat the trades as falling within the regulated, reportable category that FEMA requires for non-resident portfolio investment.",
+                "Industry practice on the NRO side is less settled. Several banks describe NRO-route equity purchases as not requiring a separate PIS permission in the same way, treating the reporting obligation as continuing while the specific PIS approval step is dropped for that route. Because this point is not uniformly described across sources, an NRI should confirm directly with their own authorised dealer bank which specific permission, if any, applies to an NRO-funded trading account before placing an order.",
+                "Whichever route applies, the bank's own internal process for opening and designating the account correctly tends to matter more in practice than the underlying legal label. An NRI who opens the account through a bank with an established NRI desk, and who is upfront about the purpose of the account from the outset, generally avoids the delays that come from an account being designated incorrectly and then needing to be corrected after trading has already started."
+            ]
+        },
+        {
+            "heading": "What changed in 2026",
+            "paragraphs": [
+                "A Reserve Bank circular dated mid-June 2026 extended access to Schedule III equity investment, the category that had previously been limited to NRIs and OCIs, to all individuals resident outside India, and allowed authorised dealer banks to open a repatriable INR account in the name of such an investor specifically for this purpose. This widened the pool of eligible investors beyond the NRI and OCI categories that the scheme had been built around.",
+                "Alongside this, the reporting framework for these purchases was updated: designated banks now report equity purchases by individuals resident outside India through a revised reporting form, in place of the earlier form that was specific to NRIs. For an NRI already investing under the older framework, the practical effect is mainly on how the bank reports the transaction upstream rather than a change to the NRI's own day-to-day trading experience.",
+                "An NRI who opened an account well before this change does not need to redo any existing paperwork simply because the reporting form changed on the bank's side. The more relevant question for an existing investor is whether their own bank has actually updated its internal process to the current form, since a bank still filing under the superseded form is a compliance gap on the bank's end rather than the investor's, but one the investor would still want flagged and corrected."
+            ]
+        },
+        {
+            "heading": "Trading restrictions that catch NRIs out",
+            "paragraphs": [
+                "Intraday trading, buying and selling the same share on the same day without taking delivery, is not permitted for NRIs under the applicable RBI norms, which require delivery-based trading into the demat account. An NRI's broker account is typically configured to block this at the order level, but an NRI trading through a platform that does not enforce this correctly can unknowingly breach the restriction.",
+                "Short selling is barred for the same reason: NRI trades are expected to be backed by actual delivery, not by a position taken without owning the underlying shares. Derivatives trading in futures and options runs through a different account structure altogether and is not simply available on the same NRE-linked cash equity account; an NRI wanting exposure to derivatives needs to set that up separately and should not assume the existing portfolio investment account covers it.",
+                "A broker that fails to flag these restrictions at the order stage does not shift the compliance risk away from the investor. An NRI who finds a trade going through that should have been blocked, an intraday square-off executed by the broker's own system, for instance, should raise it with the broker immediately rather than assume it will be treated as a minor platform glitch, since the underlying regulatory restriction remains the investor's responsibility to observe regardless of what the trading platform allowed."
+            ]
+        },
+        {
+            "heading": "Sectors and limits that still apply",
+            "paragraphs": [
+                "Beyond the trading-style restrictions, RBI's framework keeps certain sectors closed to portfolio investment by persons resident outside India altogether, consistent with the broader foreign investment restrictions that apply to those sectors regardless of the investment route used. The specific list changes from time to time and should be checked against the current RBI and foreign investment framework before assuming any particular sector is open, rather than relied on from general market commentary.",
+                "Aggregate limits on how much foreign portfolio investment a single listed company can carry also apply at the company level, and a company that is close to its permitted ceiling can see further NRI purchases blocked by the exchange or depository even though the NRI's own account and documentation are entirely in order. This is a company-specific constraint rather than anything personal to the investor, and it can change without notice as other investors buy into or sell out of the same company."
+            ]
+        },
+        {
+            "heading": "Tax and what happens to the proceeds",
+            "paragraphs": [
+                "Gains from selling listed shares are taxable in India under the ordinary capital gains framework that applies regardless of residency status, with tax deducted at source on the sale in many cases, and relief potentially available under India's double taxation avoidance agreement with the NRI's country of residence where applicable. This sits alongside, and separately from, the PIS and repatriation rules discussed above, and should be worked out with reference to the investor's specific holding period and residency facts rather than assumed from a general rule.",
+                "Repatriating the net proceeds after tax follows the account's own repatriation rules: NRE-route proceeds generally move out more freely, while NRO-route proceeds are repatriable up to the limits and procedural requirements that apply to NRO funds generally, including the usual chartered accountant certification for larger remittances. An NRI should plan which account funds the investment with this eventual repatriation step in mind from the start, rather than treating it as a detail to work out at the time of the initial purchase."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Can an NRI buy shares on the Indian stock exchange?",
+            "a": "Yes. An NRI can buy and sell listed Indian shares through an NRE or NRO account linked to a demat and trading account opened in that capacity, under the FEMA framework commonly called the Portfolio Investment Scheme, rather than through an ordinary resident account."
+        },
+        {
+            "q": "Do I need separate RBI or bank permission to invest from my NRE account?",
+            "a": "Generally yes. Repatriable equity investment through the NRE route has required a Portfolio Investment Scheme permission from an authorised dealer bank. Confirm the current requirement with your own bank, since practice on the NRO side differs and is described inconsistently across sources."
+        },
+        {
+            "q": "Can an NRI do intraday trading or short selling in Indian shares?",
+            "a": "No. RBI norms require NRI equity trades to be delivery-based, which rules out same-day intraday trading and short selling, since neither involves actually taking delivery into the demat account. Derivatives trading runs through a separate account structure and is not automatically available on an existing NRE-linked cash equity account without setting it up separately."
+        },
+        {
+            "q": "What changed for NRIs investing in Indian shares in 2026?",
+            "a": "A June 2026 RBI circular extended Schedule III equity investment access beyond NRIs and OCIs to all individuals resident outside India, allowed a repatriable INR account for such investors, and updated the reporting form banks use for these equity purchases."
+        },
+        {
+            "q": "Which account should I use, NRE or NRO, to invest in Indian stocks?",
+            "a": "Use NRE if you want the investment and its proceeds to be fully repatriable and are funding it with foreign income. Use NRO if you are investing Indian-sourced income such as rent or dividends, keeping in mind that NRO repatriation is conditional and capped, with tax certification required for larger remittances."
+        }
+    ],
+    "references": [
+        "Foreign Exchange Management Act, 1999, read with the Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (framework for investment in Indian securities by persons resident outside India)",
+        "Reserve Bank of India circular, June 2026 (extension of Schedule III equity investment access to all individuals resident outside India and revised reporting form for such purchases)"
+    ],
+    "sources": [
+        "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13483",
+        "https://www.taxmann.com/post/blog/rbi-allows-repatriable-inr-accounts-for-overseas-investors-under-ndi-rules/",
+        "https://www.azbpartners.com/?p=89361",
+        "https://www.icicibank.com/nri-banking/nriedge/nri-articles/how-can-an-nri-invest-in-the-indian-stock-market",
+        "https://www.motilaloswal.com/learning-centre/2025/9/rbi-guidelines-for-nri-investments-in-indian-stock-market"
+    ],
+    "verification_notes": "AUDIENCE: NRI. TARGET QUERY: can an NRI invest in the Indian stock market / NRI demat account PIS rules. DEMAND EVIDENCE: none seen; chosen from the AUDIENCE_FOCUS NRI lane (Banking & Finance subject matter: investment-linked account rules) as a sub-topic the site's existing NRI Legal Services guides on NRE/NRO/FCNR accounts and startup investment do not cover. CLOSEST EXISTING PAGE CHECKED: /blog/nre-vs-nro-vs-fcnr-accounts-which-fits-your-situation-guide.html (titled as indexed: NRE vs NRO vs FCNR Accounts: Which Fits Your Situation?) and /blog/nri-investment-in-indian-startups-guide.html, neither of which covers listed-market equity investment, the Portfolio Investment Scheme, trading restrictions or the 2026 RBI circular; treated as fresh. SOURCING: the NRE/NRO/demat/trading account structure and the Portfolio Investment Scheme's role in repatriable equity investment were confirmed from an RBI 2013 circular on PIS administration together with bank explainers (ICICI, Motilal Oswal) describing the same structure in consistent terms. The June 2026 RBI circular extending Schedule III access to all individuals resident outside India, the repatriable INR account allowance, and the revised equity-purchase reporting form were confirmed from a Taxmann post and an AZB Partners note, both describing the same June 2026 change. The intraday and short-selling restrictions were confirmed from two independent bank/broker explainers describing the same delivery-based requirement. Left out: the specific list of sectors currently closed to NRI portfolio investment, since one source describing it (naming railways and tobacco) looked unreliable and could not be confirmed from a second source, so the guide states only that such sectors exist and must be checked currently; the exact current aggregate foreign investment ceiling for a given listed company, which varies by company and was not something a general source could state; and whether PIS permission is strictly required for NRO-route trades, since sources disagreed and the guide states the disagreement rather than picking a side."
+}
