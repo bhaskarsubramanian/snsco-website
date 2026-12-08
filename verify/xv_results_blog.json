@@ -1339,7 +1339,7 @@
     "note": "Core holding (2026 INSC 464, 8 May 2026, Datta & Sharma JJ, Railways is a consumer not a deemed distribution licensee, twin test of operating a distribution system AND supplying third-party consumers) confirmed. But the guide's specific 'roughly Rs 1,600 crore' outstanding-dues figure, stated as the amount flowing from this West Bengal case, is not supported: the only source giving that figure attributes it to dues owed to Bihar discoms NBPDCL/SBPDCL, a different dispute, and a separate enforcement order (MERC) fixed a different figure (Rs 3,351 crore) for Maharashtra's MSEDCL. The amount in this case was left to be computed, not fixed by the Court, so citing a specific aggregate figure for this judgment is unsupported.",
     "fixes": [
       {
-        "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly ₹1,600 crore. The case is reported as 2026 INSC 464.",
+        "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly \u20b91,600 crore. The case is reported as 2026 INSC 464.",
         "replace": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, with Railways given a reasonable opportunity to respond to that computation before payment falls due. The case is reported as 2026 INSC 464.",
         "reason": "The specific 'roughly Rs 1,600 crore' figure could not be confirmed as belonging to this case; the only source found for that figure attributes it to a different Railways surcharge dispute involving Bihar discoms, and the Court itself left the amount to be computed rather than fixing a sum."
       }
@@ -5025,5 +5025,63 @@
       "https://www.taxmann.com/post/blog/ibbi-amends-voluntary-liquidation-norms-reduces-timelines-to-expedite-the-liquidation-process/"
     ],
     "note": "Confirmed Section 59 IBC voluntary liquidation mechanics: directors' declaration of solvency by affidavit; special resolution by members within four weeks of the declaration, appointing a liquidator; two-thirds in value creditor approval required where the company has outstanding debt; public announcement/claims/realisation/distribution; final report and NCLT dissolution order striking the company off. The draft's cautious statement that the regulations have 'moved toward tighter timelines... over successive amendments' rather than asserting a fixed 12-month figure is well supported: the 2022 amendment cut the completion window from 12 months to 270/90 days and the distribution deadline from 6 months to 30 days, with a further 2024 amendment on contributories' meetings. No duplicate found on origin/main."
+  },
+  {
+    "file": "_drafts/daily/blog/149-pre-grant-post-grant-patent-opposition-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 9,
+    "evidence": [
+      "https://ipindia.gov.in/acts/patent-act-1970/section-25",
+      "https://conventuslaw.com/report/india-pre-grant-order-appealable-ipab-precedents/",
+      "https://ssrana.in/articles/patent-pre-grant-opposition/"
+    ],
+    "note": "Core Section 25(1)/25(2) standing and one-year deadline rules confirmed against the IP India statute text. However the 'Appeals after the Controller's decision' section overstates the appeal route: commentary (Conventus Law, S.S. Rana) indicates Section 117A(2) does not list orders under Section 25(1) (pre-grant), so pre-grant opposition decisions are not expressly appealable to the High Court under Section 117A; the established route for a pre-grant decision is a writ petition under Article 226, while only post-grant (Section 25(2)) orders go to the High Court under Section 117A. The draft's claim that 'both Section 25(1) and Section 25(2)' decisions go to the High Court 'under the mechanism provided in Section 117A' is therefore inaccurate for pre-grant orders.",
+    "fixes": [
+      {
+        "find": "appeals from the Controller's decisions under both Section 25(1) and Section 25(2) now go to the High Court, under the mechanism provided in Section 117A of the Patents Act.",
+        "replace": "appeals from the Controller's decisions under Section 25(2) (post-grant opposition) now go to the High Court under Section 117A of the Patents Act. Section 117A does not expressly cover Section 25(1) (pre-grant) decisions, so a party aggrieved by a pre-grant opposition order has generally had to approach the High Court by way of a writ petition under Article 226 of the Constitution instead.",
+        "reason": "Section 117A(2) does not list Section 25(1) orders among appealable orders; only post-grant opposition orders under Section 25(2) go to the High Court under Section 117A, while pre-grant orders are challenged via writ petition."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/blog/150-fssai-sample-retest-appeal-designated-officer-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 8,
+    "evidence": [
+      "https://www.livelaw.in/news-updates/madras-high-court-mandatory-time-limit-section-42-food-safety-act-196423",
+      "https://www.legalserviceindia.com/Legal-Articles/?p=35810",
+      "https://www.scconline.com/blog/post/2024/05/23/bhc-sets-aside-penalty-imposed-on-tata-chemicals-for-substandard-iodized-salt-due-to-delay-in-sample-analysis-legal-news/"
+    ],
+    "note": "Section 46(4) (appeal to Designated Officer, with referral to a Referral Food Laboratory) and Section 47(1)(c) (sample divided at collection, with a part retained for the food business operator) are both correctly described and supported by independent sources. However, the fourteen-day Food Analyst report requirement, which the body text discusses at length and which the references list folds into 'Section 46 (analysis of food, Food Analyst's report...)', is actually governed by Section 42(2) of the FSS Act, not Section 46. Multiple High Court rulings (Madras HC, Bombay HC's Tata Chemicals ruling, MP HC) confirm the fourteen-day report deadline and the 'mandatory vs not automatically fatal' split in case law are tied to Section 42, not Section 46, which deals with the appeal to the Designated Officer. The references line mischaracterises which section governs the fourteen-day report.",
+    "fixes": [
+      {
+        "find": "Food Safety and Standards Act, 2006, Section 46 (analysis of food, Food Analyst's report and appeal to the Designated Officer) and Section 47 (procedure for taking and dividing samples)",
+        "replace": "Food Safety and Standards Act, 2006, Section 42 (procedure on receipt of sample by Food Analyst, including the fourteen-day report requirement), Section 46 (appeal against the Food Analyst's report to the Designated Officer) and Section 47 (procedure for taking and dividing samples)",
+        "reason": "The fourteen-day Food Analyst report deadline discussed in the body text is governed by Section 42(2) of the FSS Act, not Section 46; Section 46 covers the appeal to the Designated Officer. The references list should cite Section 42 for the report deadline rather than folding it into Section 46."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/blog/151-trademark-rectification-non-use-section-47-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 10,
+    "evidence": [
+      "https://future.indiankanoon.org/doc/79732189",
+      "https://www.scconline.com/blog/post/2024/01/18/marks-removal-for-non-use-requires-clear-unequivocal-evidence-of-abandonment-dhc-legal-news/",
+      "https://www.legitquest.com/case/rong-thai-international-group-co-ltd-v-ena-footwear-pvt-ltd-and-anr/79CA01"
+    ],
+    "note": "Independently confirmed: Section 47(1)(b) Trade Marks Act 1999 non-use ground, the five-year/three-month-before-filing computation (confirmed in Rong Thai International Group v. Ena Footwear, Delhi HC 2024, which dismissed a petition for failing to prove non-use on this exact test), the burden resting on the petitioner in the first instance, and the Section 47(3) special circumstances defence. IPAB abolition (April 2021, Tribunals Reforms Act) and transfer of pending matters to High Courts is well-established and consistent with independent confirmation obtained for a related guide in this same run. No duplicate found on live site."
+  },
+  {
+    "file": "_drafts/daily/blog/152-rera-association-of-allottees-formation-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 8,
+    "evidence": [
+      "https://www.amsshardul.com/insight/registration-of-the-association-of-allottees-under-rera/",
+      "https://haryanarera.gov.in/admincontrol/acts",
+      "https://squarefeatindia.com/mahareras-rule-on-housing-society-formation-a-guide-for-homebuyers-in-maharashtra/"
+    ],
+    "note": "Independently confirmed: Section 11(4)(e) RERA 2016 duty on the promoter to enable formation of an association of allottees, the default three-month-from-majority-booking trigger used where state rules are silent, and Maharashtra's distinct 51% booking threshold under MahaRERA Rule 9 (one lower-reliability source gave 50% instead of 51%, but the majority of sources and the draft's own figure agree on 51%). The draft already flags the Karnataka and Telangana points as resting on a single lower-reliability source and states them in appropriately general terms; one search result suggests Karnataka rules do define 'association of allottees' even if less detailed than Maharashtra's, which is a minor nuance but does not contradict the draft's core claim that state rules vary in specificity. No duplicate found on live site."
   }
 ]
