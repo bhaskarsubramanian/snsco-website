@@ -3509,5 +3509,17 @@
         "reason": "Section 21 (wages and the principal employer's wage-shortfall liability) should be included in the references list; the draft's body text relies on it repeatedly while citing it, mistakenly, as Section 20."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/183-trademark-opposition-rectification-post-ipab-jurisdiction-article.json",
+    "verdict": "PASS",
+    "claims_checked": 13,
+    "evidence": [
+      "https://www.barandbench.com/news/delhi-high-court-larger-bench-examine-high-courts-jurisdiction-cancellation-petitions-trade-marks-act",
+      "https://bananaip.com/intellepedia/?p=100100",
+      "https://blog.ipleaders.in/section-91-of-trade-marks-act-1999/",
+      "https://www.legal500.com/intelligence/india/intellectual-property/scrapping-of-ipab"
+    ],
+    "note": "Independently confirmed: Section 21(1) four-month opposition window, Section 21(2) two-month counter-statement deadline with automatic abandonment, Section 91 three-month appeal period to the High Court (with the proviso allowing delay condonation) following the Tribunals Reforms Act 2021's substitution of 'High Court' for 'Appellate Board', IPAB abolition effective 4 April 2021, and the Hershey Company v. Dilip Kumar Bacha referral: Justice Prathiba M. Singh's 9 February 2024 order disagreeing with the broader 'dynamic effect' jurisdiction view taken in Dr. Reddy's Laboratories v. Fast Cure Pharma and referring the registry-office-vs-effects-felt conflict to a larger (five-judge) bench with an amicus appointed; no resolution of that reference was found in this run either, consistent with the draft's 'unresolved as of this piece' framing. Copyright appeals going to Commercial Courts (rather than ordinary High Court appeal) is the majority position across sources found, matching the draft, though a minority of sources describe it as a High Court single-judge route instead -- a genuine ambiguity in the secondary literature that the draft's own phrasing does not overstate. All four related_pages links resolve to existing live pages."
   }
 ]
