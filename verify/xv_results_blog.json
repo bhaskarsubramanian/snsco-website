@@ -5083,5 +5083,37 @@
       "https://squarefeatindia.com/mahareras-rule-on-housing-society-formation-a-guide-for-homebuyers-in-maharashtra/"
     ],
     "note": "Independently confirmed: Section 11(4)(e) RERA 2016 duty on the promoter to enable formation of an association of allottees, the default three-month-from-majority-booking trigger used where state rules are silent, and Maharashtra's distinct 51% booking threshold under MahaRERA Rule 9 (one lower-reliability source gave 50% instead of 51%, but the majority of sources and the draft's own figure agree on 51%). The draft already flags the Karnataka and Telangana points as resting on a single lower-reliability source and states them in appropriately general terms; one search result suggests Karnataka rules do define 'association of allottees' even if less detailed than Maharashtra's, which is a minor nuance but does not contradict the draft's core claim that state rules vary in specificity. No duplicate found on live site."
+  },
+  {
+    "file": "_drafts/daily/blog/153-rera-conciliation-forum-settling-builder-dispute-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.livelaw.in/articles/settlement-dispute-resolution-real-estate-exclusive-role-rera-conciliation-forums-appellate-tribunals-547010",
+      "https://housing.com/news/maharashtra-becomes-first-state-initiate-conciliation-mechanism-rera",
+      "https://up-rera.in/conciliations"
+    ],
+    "note": "Independently confirmed: Section 32(g) RERA basis for conciliation forums, the voluntary character, the requirement that a settlement be routed through the recognised forum before the authority will accept/enforce it, and MahaRERA's January 2018 two-conciliator bench (one consumer-body nominee, one builder-body nominee) with a 45-day settlement target from reference to the bench. One source notes a legal challenge argued MahaRERA lacked power to constitute the forum itself (Section 32 being only a recommendation power), with a separate report saying the forum's legality was affirmed; the draft does not mention this challenge, which is a minor omission but does not undermine its core description of how the forum works today. Not checked as a duplicate-of-live-content candidate in the strict sense used for news (the draft's own CLOSEST EXISTING PAGE check is adequate); no duplicate found on live site for this specific Section 32(g) mechanism."
+  },
+  {
+    "file": "_drafts/daily/blog/154-nri-invest-indian-stock-market-pis-guide.json",
+    "verdict": "FAIL",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13483",
+      "https://www.taxmann.com/post/blog/rbi-allows-repatriable-inr-accounts-for-overseas-investors-under-ndi-rules/"
+    ],
+    "note": "The substantive content checked out well on its own (the June 2026 RBI circular details -- RBI/2026-27/114, A.P. (DIR Series) Circular No. 14 dated 15 June 2026, Schedule III access extended to all individuals resident outside India, repatriable INR account, revised reporting -- were independently confirmed, as were the NRE/NRO structure and the intraday/short-selling restrictions). However, this is a duplicate of live content: origin/main already has /articles/nri-stock-market-investment-fema-2026-reform-article.html ('NRIs Buying Indian Shares and Mutual Funds After the June 2026 FEMA Reform', published 2026-11-22), which covers the same Portfolio Investment Scheme / Schedule III / NRE-NRO / June 2026 FEMA reform subject for the same NRI audience in comparable depth. The draft's own duplicate check only compared against two other NRI blog guides (NRE/NRO/FCNR comparison and NRI startup investment) and did not check the articles folder, missing this near-duplicate. Per the duplicate-of-live-content rule, this should not be published as a separate guide without being substantially differentiated from, or merged with, the existing article."
+  },
+  {
+    "file": "_drafts/daily/blog/155-contract-labour-principal-employer-liability-osh-code-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 9,
+    "evidence": [
+      "https://ksandk.com/labour-employment/contract-labour-licensing-osh-code/",
+      "https://www.livelaw.in/amp/top-stories/centre-brings-four-labour-codes-into-operation-with-effect-from-november-21-310772",
+      "https://taxguru.in/?p=1072788"
+    ],
+    "note": "Independently confirmed: four labour codes (including the OSH Code 2020, consolidating the CLRA Act and others) in force from 21 November 2025, central rules notified 8 May 2026; contract labour applicability threshold raised from 20 (CLRA) to 50 workers; principal employer's liability to pay unpaid/short-paid contractor wages and recover from the contractor (Section 55 per commentary); core activity restriction with the same three categories of exception (Section 57 per commentary). No duplicate found on live site."
   }
 ]
