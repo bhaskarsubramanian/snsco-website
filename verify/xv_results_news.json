@@ -919,8 +919,8 @@
     "note": "The core holding is confirmed: NHAI's Section 34 challenge succeeded in setting aside the Rs 911.13 crore termination payment component (tribunal used a Rs 1045.5 crore Total Project Cost figure exceeding the Rs 650 crore Article 48.1 cap), and that result was upheld on 28 September 2026. But the draft materially mischaracterises the 28 September event: independent sources (SupremeToday.ai, LiveLawBiz) show the 28 July 2026 order was a single-judge Section 34 ruling by Justice Sachin Datta, and KEPL's challenge to it was a Section 37 appeal heard and dismissed by a Division Bench of Justices Anil Kshetarpal and Shail Jain on 28 September 2026, not a reconsideration/recall request decided by 'the same court'. The neutral citation 2026:DHC:5961 (per Verdictum, discussing 'Court Restraint; Tribunal's Fidelity to Contract') attaches to the single judge's 28 July order, not the Division Bench's 28 September order.",
     "fixes": [
       {
-        "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
-        "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
+        "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
+        "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
         "reason": "The 28 September 2026 ruling was a Division Bench dismissing KEPL's Section 37 appeal, not the same court declining to recall its own order."
       },
       {
@@ -4845,7 +4845,7 @@
     "evidence": [
       "https://delhihighcourt.nic.in/app/showFileJudgment/75217112026ARBACOMM772026_195111.pdf"
     ],
-    "note": "Primary court order read directly in this run. Every fact in the draft — case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions — matches the order's text exactly."
+    "note": "Primary court order read directly in this run. Every fact in the draft \u2014 case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions \u2014 matches the order's text exactly."
   },
   {
     "file": "_drafts/daily/news/50-up-rera-two-thirds-consent-building-plan-changes-2026.json",
@@ -6321,5 +6321,60 @@
       "https://constrofacilitator.com/?p=140326"
     ],
     "note": "Confirmed: Division Bench of Justices Saumitra Dayal Singh and Swarupama Chaturvedi, interim order dated 3 November 2026, restrains new construction/external development/third-party rights on 236.87 acres of Jaypee Greens golf course land in Greater Noida pending final hearing (reported listed for 7 December 2026), permitting only internal development within existing structures; dispute concerns whether villas/tennis academy/commercial uses are consistent with the golf-course lease condition reserving 193.85 acres. Draft correctly reports only the interim freeze and flags the final hearing outcome as unknown. No duplicate found on origin/main."
+  },
+  {
+    "file": "_drafts/daily/news/105-delhi-hc-karol-bagh-tenant-municipal-land-eviction-arora.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://lawtrend.in/?p=376631",
+      "https://www.verdictum.in/delhi-high-court/surender-kumar-arora-suriender-arora-v-vicky-arora-2026dhc10532-1626884",
+      "https://legalsuvidha.com/latest-updates/landlord-wins-eviction-as-tenant-s-municipal-land-claim-fails-021226"
+    ],
+    "note": "Independently confirmed via Law Trend and Verdictum: Justice Harish Vaidyanathan Shankar, case Surender Kumar Arora v. Vicky Arora, 2026:DHC:10532, Gaffar Market/Karol Bagh, Section 14(1)(e) read with Section 25-B Delhi Rent Control Act 1958, tenant's municipal-land defence rejected on tenant-estoppel grounds, revision dismissed, eviction order upheld. No duplicate found on live site. Exact pronouncement date could not be pinned down precisely (sources suggest a date near but not exactly 2 Dec 2026); draft already flags this as best-available rather than confirmed, so left as is. One source also mentions Rs 25,000 costs imposed on the tenant, which the draft omits; this is an omission, not an error, so not treated as a FIX."
+  },
+  {
+    "file": "_drafts/daily/news/106-nclt-kolkata-btl-group-sasa-musa-sugar-works-bid-rejected.json",
+    "verdict": "PASS",
+    "claims_checked": 8,
+    "evidence": [
+      "https://www.livelawbiz.com/nclt/nclt-dismisses-australian-btl-groups-bid-to-acquire-sasa-musa-sugar-mill-as-going-concern-561196",
+      "https://www.livelawbiz.com/pdf_upload/2026/12/04/btl-group-715719.pdf",
+      "https://www.taxclue.in/blog/section-63-64-64a-ibc-2016-civil-court-bar-expeditious-disposal-and-penalty-for-frivolous-proceedings/"
+    ],
+    "note": "LiveLaw Biz confirms NCLT Kolkata (I.A.(IB) No. 738/KB/2026 in C.P.(IB) No. 157/KB/2021) dismissed BTL Group's Rs 32-crore going-concern bid for Sasa Musa Sugar Works, holding BTL Group is a trade name of eight Australian companies with no separate legal identity, the attempted substitution of Hybrid Energy Solutions Private Limited, the Rs 2 lakh penalty on Shiv Pujan Mishra, and the IBBI direction against liquidator Manish Jain. Independently confirmed that IBC Section 64A (penalty for frivolous/vexatious proceedings, inserted by the IBC Amendment Act 2026) exists and matches the penalty amount range cited, supporting the draft's reporting of the provision. No duplicate found on live site."
+  },
+  {
+    "file": "_drafts/daily/news/107-delhi-hc-nri-husband-singapore-interim-maintenance-avni-jain.json",
+    "verdict": "PASS",
+    "claims_checked": 9,
+    "evidence": [
+      "https://www.verdictum.in/delhi-high-court/aj-v-ag-singapore-delhi-husband-wife-1627131",
+      "https://courtkutchehry.com/judgments/avni-jain-vs-abhishek-garg",
+      "https://lawtrend.in/wife-entitled-to-standard-of-living-matching-husbands-status-delhi-high-court-raises-monthly-maintenance-from-%E2%82%B975000-to-%E2%82%B92-lakh/"
+    ],
+    "note": "Independently confirmed via Verdictum, CourtKutchehry and Law Trend: MAT.APP.(F.C.) 105/2024, Division Bench of Justice Subramonium Prasad and Justice Renu Bhatnagar, decided/pronounced 4 December 2026, Avni Jain v. Abhishek Garg, husband a Bank of America managing director based in Singapore earning about Rs 14.4 lakh/month, interim maintenance raised from Rs 75,000 to Rs 2 lakh under Section 24 HMA, holding that higher cost of living abroad does not reduce the duty to maintain and that earning capacity is not actual income. No duplicate found on live site."
+  },
+  {
+    "file": "_drafts/daily/updates/101-delhi-hc-posh-complaint-against-employer-local-committee-jurisdiction.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.verdictum.in/delhi-high-court/ax-v-union-of-india-2026dhc10377-internal-committee-posh-act-jurisdiction-local-committee-1626379",
+      "https://lawchakra.in/high-court/delhi-high-court/rk-pachauri-icc-report/",
+      "https://courtbook.in/posts/delhi-hc-sets-aside-teri-sexual-harassment-inquiry-report-remits-complaint-to-local-committee-for-fresh-consideration"
+    ],
+    "note": "Independently confirmed: AX v. Union of India, 2026:DHC:10377, Amit Mahajan J., 17 November 2026, holding under Section 6(1) POSH Act that a complaint against the employer himself goes only to the Local Committee, not an Internal Committee the employer set up; the 2015 TERI ICC report against the late RK Pachauri and the 2023 Industrial Tribunal order upholding it were set aside and remitted. No duplicate found on live site (substring hits for 'posh'/'teri' in search-index.json are unrelated false positives, e.g. 'interim' etc., not this case)."
+  },
+  {
+    "file": "_drafts/daily/updates/102-cci-itc-infotech-happiest-minds-combination-approval.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://pib.gov.in/PressReleasePage.aspx?PRID=2345565",
+      "https://insights.dsij.in/dsijarticledetail/happiest-minds-gets-cci-nod-for-itc-infotech-combination-shares-rise-1331-per-cent-60755",
+      "https://www.sahi.com/news/itc-infotech-to-purchase-22-106-stake-in-happiest-minds-for-1-330-crore-163-PE1_CORP"
+    ],
+    "note": "Independently confirmed via PIB and multiple financial press reports: CCI cleared ITC Infotech's acquisition of a 22.106% stake in Happiest Minds (first tranche at Rs 390/share) and the subsequent amalgamation, with a 25:81 share-swap ratio, approval dated around 2 December 2026, with stock-exchange, SEBI, shareholder, creditor and NCLT approvals still pending. No duplicate found on live site."
   }
 ]
