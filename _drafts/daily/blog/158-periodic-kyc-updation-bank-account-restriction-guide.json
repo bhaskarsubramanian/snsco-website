@@ -1,0 +1,86 @@
+{
+  "slug": "periodic-kyc-updation-bank-account-restriction-guide",
+  "title": "Periodic KYC Updation in India: How Often the Bank Can Ask, and What Happens If You Do Not Respond",
+  "seo_title": "Periodic KYC Updation: Timelines and Account Freeze",
+  "meta_description": "RBI sets periodic KYC updation at two, eight or ten years by risk category. What a bank can restrict if the update is missed, and the NRI complication.",
+  "practice_area": "Banking & Finance",
+  "format": "FAQ-style answers to the exact questions people type",
+  "intro": [
+    "A bank account is not meant to be permanently frozen for a missed periodic KYC update; under the Reserve Bank of India's risk-based framework, a regulated entity must re-verify a customer's KYC details once every two years for a high-risk customer, once every eight years for a medium-risk customer, and once every ten years for a low-risk customer, counted from the date the account was opened or last updated. What actually happens if that update is missed depends on how long the non-compliance continues and on the bank's own board-approved policy, but the general shape across RBI's circulars is a staged restriction rather than an immediate, unannounced freeze.",
+    "The practical difficulty is less about the rule itself and more about timing: a customer who has moved abroad, changed a mobile number, or simply not noticed a bank's email among routine notifications can find transactions blocked before realising a periodic update was ever due. For a non-resident Indian holding an NRE or NRO account, this risk is higher, because the bank's reminders and the physical documents it may ask for are harder to track and furnish from outside India."
+  ],
+  "sections": [
+    {
+      "heading": "How often KYC actually has to be updated",
+      "paragraphs": [
+        "RBI's Master Direction on Know Your Customer requires every regulated entity, meaning banks, non-banking finance companies and other covered lenders, to classify each customer into a risk category and to carry out periodic updation on a cycle tied to that category: once in two years for high risk, once in eight years for medium risk, and once in ten years for low risk. These are maximum intervals, not minimums, so a bank's own policy can require updates more frequently than this ceiling, though it cannot lawfully stretch the interval beyond it.",
+        "A customer's risk category is not necessarily fixed for life; a bank can and does re-categorise an account based on factors such as transaction patterns, the nature of the account, or regulatory flags, which can shorten the gap before the next periodic update is due even for an account that was originally classified as low risk. An account holder who has not heard from the bank about KYC for several years should not assume this means the bank has simply forgotten; it may mean the account is still within its low-risk ten-year window, or it may mean a notice has gone to an outdated address or mobile number.",
+        "A separate point of confusion is the difference between periodic updation and a one-off request for fresh documents after a specific trigger, such as a large or unusual transaction, a change in the account's declared purpose, or an internal audit flag unrelated to the ordinary multi-year cycle. A bank can ask for updated KYC information outside the periodic cycle for these reasons, and such a request is not itself evidence that the periodic cycle has been shortened for every account of that type."
+      ]
+    },
+    {
+      "heading": "What a bank can actually restrict if the update is missed",
+      "paragraphs": [
+        "RBI's framework contemplates a staged response rather than an immediate full freeze. The commonly described first stage is partial freezing, under which the bank continues to allow credits into the account, such as salary or other incoming payments, while restricting debits, meaning the account holder cannot withdraw or transfer money out, until the KYC update is completed. This stage is generally applied only after the bank has given advance notice and at least one further reminder, rather than being triggered the moment a due date passes without warning.",
+        "If the non-compliance continues for an extended period after partial freezing begins, commonly described as around six months in RBI's older circulars on the subject, the restriction can escalate to blocking both debits and credits, effectively suspending the account's day-to-day use until the update is furnished. Banks are also separately required, under the Prevention of Money-Laundering (Maintenance of Records) Rules, 2005, to consider closing an account where KYC non-compliance continues after due notice, though exactly when a bank moves from restriction to closure, and the precise notice period involved, is set out in each bank's own board-approved policy rather than by a single uniform number confirmed across the sources checked here, so an account holder facing escalating restrictions should ask the specific bank for its own policy document rather than assume a fixed national timeline applies."
+      ]
+    },
+    {
+      "heading": "A 2025 relaxation for low-risk individual customers",
+      "paragraphs": [
+        "RBI revised its periodic updation instructions in June 2025 specifically to ease the position for individual customers classified as low risk. Under that revision, a regulated entity must continue to allow all transactions for a low-risk individual customer even if that customer's periodic KYC update has fallen due, provided the update is actually completed within one year of the due date or by a later date RBI separately specified, whichever is later, rather than restricting the account immediately once the due date passes.",
+        "The same 2025 revision also tightened the warning process in the regulated entity's favour of the customer, requiring at least three advance intimations before the due date, including at least one by letter rather than only by SMS or email, and at least three further reminders after the due date if the update still has not been completed. A customer who receives no notice at all before facing a restriction has a legitimate basis to raise that specifically with the bank, since the current framework does not contemplate restriction without this layered notice process having first run its course."
+      ]
+    },
+    {
+      "heading": "How to actually complete a periodic update",
+      "paragraphs": [
+        "RBI's framework allows a periodic KYC update to be completed at any branch of the regulated entity where the customer holds the account, rather than restricting it to the home branch where the account was originally opened, which removes one common practical obstacle for a customer who has relocated within India. Several banks also permit update through Video Customer Identification Process or Aadhaar-based OTP authentication for individual customers whose KYC documents have not otherwise changed, without requiring an in-person branch visit at all. A customer holding accounts with more than one bank should also note that each bank runs its own periodic-updation cycle independently, so completing the update with one bank does not carry over to another, even where the same set of documents would satisfy both.",
+        "For an NRI account specifically, the practical complication is less about the legal mechanism and more about identity verification from outside India, since a bank may still require a notarised or apostilled copy of an updated passport, visa or residence proof where the underlying KYC document has changed since the account was opened, and a video-based process is not always offered to every NRI account category by every bank. Checking directly with the specific bank which update route it currently offers for NRE and NRO accounts, before documents expire, avoids discovering the restriction only after it has already been applied."
+      ]
+    },
+    {
+      "heading": "What to do if the account is already restricted",
+      "paragraphs": [
+        "The first step is identifying from the bank exactly which stage of restriction has been applied, since a partial freeze that blocks only debits is resolved by submitting the KYC update alone, while a full freeze blocking both debits and credits, or a formal closure notice, may require a more involved process including written correspondence with the branch and, in some cases, the bank's nodal officer for customer grievances. Asking for this in writing, rather than relying only on a phone call, creates a record of exactly what the bank says is outstanding.",
+        "Where a bank has restricted an account without the layered advance-notice process the current framework requires, or has gone straight to a full freeze without first applying a partial freeze, the account holder can raise this specifically as a service deficiency with the bank's internal grievance mechanism and, if unresolved, with the Reserve Bank's Integrated Ombudsman Scheme, 2021, which covers exactly this category of banking-service complaint.",
+        "A joint account adds a further wrinkle worth checking separately: some banks treat periodic KYC as satisfied only once every named joint holder's details are current, so a restriction can be triggered by one holder's lapsed documents even where the other holder's KYC is fully up to date. Confirming, at the time of any update, whether the bank is treating the requirement as satisfied for all joint holders or only for the one who has just updated avoids a second, unexpected restriction notice arriving later for the same account."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How often does a bank have to ask for a KYC update?",
+      "a": "Under RBI's risk-based framework, at least once every two years for a high-risk customer, once every eight years for a medium-risk customer, and once every ten years for a low-risk customer, counted from account opening or the last update. These are outer limits; a bank's own policy can ask more often but not less often than this."
+    },
+    {
+      "q": "Will my account be frozen immediately if I miss the KYC update deadline?",
+      "a": "Not immediately. RBI's framework contemplates advance notices and reminders first, then generally a partial freeze that blocks debits while still allowing credits, escalating to a full freeze only if the non-compliance continues for an extended period. A low-risk individual customer also gets up to a year beyond the due date before restriction, under a 2025 relaxation."
+    },
+    {
+      "q": "Can I still receive money into an account that is under KYC-related restriction?",
+      "a": "Generally yes during a partial freeze, which typically allows credits while blocking debits. Whether credits remain allowed during a later, fuller freeze depends on how far the restriction has escalated and the bank's own policy, so it should be confirmed directly with the bank rather than assumed."
+    },
+    {
+      "q": "Can I update KYC at a bank branch other than where I opened the account?",
+      "a": "Yes. RBI's framework allows periodic KYC updation at any branch of the same bank where the customer holds the account, rather than only the original branch, and several banks also offer Video Customer Identification Process or Aadhaar OTP-based updates without a branch visit for eligible customers."
+    },
+    {
+      "q": "What should an NRI do if a bank asks for KYC documents that are hard to furnish from abroad?",
+      "a": "Check with the specific bank whether it offers a video-based or OTP-based update for the account category held, since not every NRI account qualifies for every digital route. Where a notarised or apostilled document is genuinely required, arranging it before the existing documents expire avoids the restriction being applied first and resolved only afterward."
+    }
+  ],
+  "references": [
+    "Reserve Bank of India Master Direction on Know Your Customer (KYC) Direction, 2016, as amended, including the June 2025 amendment on periodic updation of KYC",
+    "Risk-based periodic updation periodicity: two years (high risk), eight years (medium risk), ten years (low risk)",
+    "Prevention of Money-Laundering (Maintenance of Records) Rules, 2005 (obligation to consider account closure after continued non-compliance following due notice)",
+    "Reserve Bank - Integrated Ombudsman Scheme, 2021 (escalation route for a KYC-related restriction applied without due process)"
+  ],
+  "sources": [
+    "https://www.fidcindia.org.in/wp-content/uploads/2025/06/RBI-UPATION-OF-KYC-12-06-25.pdf",
+    "https://rbidocs.rbi.org.in/rdocs/faqs/PDFs/KYC09062025.PDF",
+    "https://www.icici.bank.in/personal-banking/accounts/re-kyc/faqs",
+    "https://hyperverge.co/blog/rbi-kyc-guidelines/"
+  ],
+  "verification_notes": "AUDIENCE: NRI account holders managing NRE/NRO accounts from abroad, where tracking bank notices and furnishing updated documents is harder across time zones and borders. TARGET QUERY: how often is KYC updated in bank account / what happens if KYC is not updated account freeze. DEMAND EVIDENCE: none seen directly; chosen because the site's existing KYC/AML guide is written for banks' own compliance obligations rather than for the customer-facing question of what happens if an individual's periodic update is missed. CLOSEST EXISTING PAGE CHECKED: /blog/kyc-aml-compliance-banks-guide.html, which addresses a bank's AML/KYC compliance programme generally and does not set out the periodic-updation periodicity, the partial-freeze mechanics, or the 2025 low-risk relaxation; treated as a fresh, customer-facing subject. SOURCING: the two, eight and ten year risk-based periodicity was confirmed from an FIDC-hosted copy of RBI's June 2025 circular together with RBI's own June 2025 KYC FAQ document (rbidocs.rbi.org.in). The 2025 low-risk relaxation, including the one-year grace period and the three-intimation notice requirement, was confirmed from the same FIDC-hosted circular together with the RBI FAQ document, both describing the same revision. The partial-freeze mechanism (credits allowed, debits blocked) and its escalation to a full freeze were confirmed from an ICICI Bank Re-KYC customer FAQ together with a HyperVerge compliance blog summarising RBI's partial-freezing circulars, though the precise escalation period is stated here only as 'commonly described as around six months in RBI's older circulars' because the two sources did not give an identical, currently-in-force figure with equal confidence. Left out: a single definitive, currently-applicable number for how long a full freeze continues before closure, since the sources available in this run described the closure obligation under the PML Rules only in general terms, not as a specific day or month count; the draft states this as varying by the bank's own policy rather than asserting a figure."
+}

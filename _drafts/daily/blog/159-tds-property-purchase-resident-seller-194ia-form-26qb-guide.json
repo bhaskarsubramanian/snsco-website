@@ -1,0 +1,88 @@
+{
+  "slug": "tds-property-purchase-resident-seller-194ia-form-26qb-guide",
+  "title": "TDS on Buying Property From a Resident Seller: Section 194-IA, Form 26QB and the Penalty for Getting It Wrong",
+  "seo_title": "Section 194-IA: TDS When Buying Property in India",
+  "meta_description": "A buyer of property worth Rs 50 lakh or more must deduct 1% TDS under Section 194-IA and file Form 26QB within 30 days, or face a daily late fee.",
+  "practice_area": "Tax Litigation",
+  "format": "step-by-step process with timelines and fees where official",
+  "intro": [
+    "Under Section 194-IA of the Income-tax Act, 1961, a buyer purchasing immovable property, other than rural agricultural land, from a resident seller for Rs 50 lakh or more must deduct tax at 1 per cent of the higher of the actual sale consideration or the stamp duty value, and deposit it with the government using Form 26QB within thirty days from the end of the month in which the deduction was made. The obligation falls on the buyer, not the seller, and it applies even where the buyer is an individual who has never deducted tax at source before and does not otherwise hold a Tax Deduction Account Number.",
+    "Missing this obligation is a common and expensive mistake precisely because many buyers, particularly first-time buyers, do not realise a TDS duty exists outside the usual employer-employee or business context. The consequences are not limited to the tax authority discovering the lapse years later; a buyer's own later sale, or a bank's due diligence on a related loan, can also surface an unfiled Form 26QB and the penalty that has been accumulating since."
+  ],
+  "sections": [
+    {
+      "heading": "Who must deduct, how much, and on what value",
+      "paragraphs": [
+        "The buyer of any immovable property other than rural agricultural land, where the consideration is Rs 50 lakh or more, must deduct tax at source at the rate of 1 per cent before paying the seller. The deduction is calculated on the higher of the actual sale consideration stated in the agreement or the stamp duty value assessed for registration, so a property registered at a higher circle-rate value than its agreed sale price attracts TDS on that higher figure, not on the lower contracted price.",
+        "The Rs 50 lakh threshold applies to the property's value, not to each buyer's individual share where multiple buyers jointly purchase one property; commentary on the provision treats the threshold as tested against the total consideration for the property, so splitting a single high-value purchase across several joint buyers to bring each individual contribution under Rs 50 lakh does not, on the generally accepted reading, take the transaction outside Section 194-IA. A buyer with any doubt on this point for a specific joint purchase should confirm the position with a tax professional before relying on an informal workaround.",
+        "No Tax Deduction Account Number is required for this specific deduction; the buyer uses their own Permanent Account Number, and the seller's PAN is also required to complete Form 26QB, which makes obtaining the seller's PAN before the transaction closes a practical precondition to meeting the deadline that follows."
+      ]
+    },
+    {
+      "heading": "Filing Form 26QB and the thirty-day deadline",
+      "paragraphs": [
+        "Form 26QB is a challan-cum-statement, meaning it combines the payment of the deducted tax with the statement reporting the deduction in a single online filing on the income tax department's portal, rather than requiring a separate TDS return as is the case for most other TDS provisions. Rule 30(2A) of the Income-tax Rules, 1962 requires the deducted amount to be paid to the credit of the Central Government within thirty days from the end of the month in which the deduction was made, and the department's own tax calendar states the same thirty-day window measured from the last date of that month.",
+        "This means the effective deadline depends on when in the month the deduction actually happened: a deduction made on the first day of a month and one made on its last day both carry a deadline fixed to the end of that month plus thirty days, so a buyer who waits until near the end of a month to pay has materially less runway than one who pays earlier in the same month, even though both deductions technically fall within the same filing period.",
+        "After Form 26QB is filed and the tax deposited, the buyer must furnish a TDS certificate in Form 16B to the seller, generally understood from the department's own guidance to be due within fifteen days from the due date for filing Form 26QB itself, which gives the seller the documentary proof needed to claim credit for the tax already deducted when filing the seller's own income tax return."
+      ]
+    },
+    {
+      "heading": "What it costs to file late or not at all",
+      "paragraphs": [
+        "A late deposit of the deducted tax itself, beyond the thirty-day window, is not the only cost; a separate late fee under Section 234E applies for late filing of the Form 26QB statement, generally described as Rs 200 for every day of delay, though the total fee cannot exceed the amount of tax actually required to be deducted, which caps the exposure but does not make it trivial for a delay stretching across several months.",
+        "Interest also runs separately on the underlying tax: a commonly cited rate is 1 per cent per month for late deduction of the tax at all, and a higher rate, commonly cited as 1.5 per cent per month, for late deposit of tax that has already been deducted but not paid over on time, calculated from the date the amount was deductible or deducted respectively to the date it is actually paid. A buyer who simply forgets to deduct TDS at the time of payment, then deducts it months later from a reluctant seller, can find both the late-deduction and late-deposit interest running across different, overlapping periods.",
+        "Failing to file Form 26QB at all, beyond simply filing it late, exposes the buyer to a further penalty under Section 271H, described in available guidance as ranging between a minimum of Rs 10,000 and a maximum of Rs 1,00,000, which is distinct from, and can be levied in addition to, the Section 234E late fee and the interest described above."
+      ]
+    },
+    {
+      "heading": "Common mistakes buyers actually make",
+      "paragraphs": [
+        "The most frequent error is deducting TDS on the agreed sale price alone when the stamp duty value is higher, which under-deducts tax and leaves the buyer short when the discrepancy is later flagged, typically at the time the seller's return is processed and the credited TDS does not match what the higher valuation would have required. Checking the applicable stamp duty or circle-rate value before finalising the TDS calculation, rather than relying solely on the figure stated in the sale agreement, avoids this specific and avoidable shortfall.",
+        "A second common error is paying the full sale consideration to the seller without withholding the 1 per cent at all, often because an individual buyer genuinely does not know the obligation exists, and then attempting to recover the shortfall from the seller afterward, which depends entirely on the seller's cooperation and is considerably harder to achieve once the transaction has closed and the funds have already changed hands. Building the 1 per cent deduction into the payment schedule from the outset, rather than treating it as an afterthought, is the only way to avoid this entirely.",
+        "A third mistake specific to home loan purchases is overlooking that a bank disbursing a home loan directly to the seller or builder does not itself deduct TDS under Section 194-IA on the buyer's behalf; the buyer remains personally responsible for the deduction and the Form 26QB filing even where the bank is handling the disbursement mechanics of the purchase."
+      ]
+    },
+    {
+      "heading": "A practical sequence for the buyer",
+      "paragraphs": [
+        "Before the transaction closes, the buyer should obtain the seller's PAN, confirm the stamp duty or circle-rate valuation for the property, and calculate 1 per cent of whichever figure, sale consideration or stamp duty value, is higher. At the time of each payment to the seller, whether in a single payment or in instalments tied to a builder's construction-linked plan, the buyer deducts 1 per cent from that specific payment and pays the seller only the balance.",
+        "The buyer then files Form 26QB online and deposits the deducted amount within thirty days from the end of the month of deduction, downloads the acknowledgement, and generates Form 16B through the same portal once the payment is processed, then furnishes that Form 16B to the seller within the window described above. Keeping a copy of the Form 26QB acknowledgement and the Form 16B alongside the sale deed is worth treating as part of the property's permanent paper trail, since a buyer's own eventual sale of the same property, or a later loan against it, can require producing proof that TDS on the original purchase was properly deducted and deposited."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Section 194-IA apply if I am buying property from an NRI seller instead of a resident?",
+      "a": "No. A purchase from a non-resident seller is governed by Section 195, not Section 194-IA, and generally involves a materially higher TDS rate along with Form 27Q rather than Form 26QB. Section 194-IA applies specifically where the seller is a resident."
+    },
+    {
+      "q": "What happens if the stamp duty value is higher than the price I actually paid?",
+      "a": "TDS must be calculated on the higher of the two figures, the actual sale consideration or the stamp duty value assessed for registration. Deducting only on the lower contracted price under-deducts the required tax and can surface as a shortfall when the seller's return is later processed against the TDS actually credited."
+    },
+    {
+      "q": "Do I need a TAN to deduct TDS under Section 194-IA?",
+      "a": "No. This is one of the few TDS provisions that does not require the deductor to hold a Tax Deduction Account Number. The buyer uses their own PAN, and the seller's PAN is also required to complete Form 26QB."
+    },
+    {
+      "q": "What is the penalty for not filing Form 26QB at all?",
+      "a": "Beyond the Section 234E late fee of roughly Rs 200 per day of delay, capped at the TDS amount, a separate penalty under Section 271H can apply for not filing the statement, generally described in available guidance as ranging between Rs 10,000 and Rs 1,00,000, in addition to interest on the unpaid tax itself."
+    },
+    {
+      "q": "Does a bank disbursing my home loan directly to the builder deduct this TDS for me?",
+      "a": "No. The bank's disbursement to the seller or builder does not substitute for the buyer's own obligation to deduct 1 per cent and file Form 26QB. The buyer remains personally responsible for the deduction and the filing regardless of how the loan is disbursed."
+    }
+  ],
+  "references": [
+    "Income-tax Act, 1961, Section 194-IA (TDS on transfer of certain immovable property other than rural agricultural land)",
+    "Income-tax Rules, 1962, Rule 30(2A) (thirty-day deposit deadline for Section 194-IA TDS) and Rule 31A (Form 26QB statement)",
+    "Income-tax Act, 1961, Section 234E (late fee for late filing of Form 26QB) and Section 271H (penalty for failure to file)",
+    "Income-tax Act, 1961, Section 195 (TDS on payments to non-resident sellers, contrasted with Section 194-IA for resident sellers)"
+  ],
+  "sources": [
+    "https://incometaxindia.gov.in/Tutorials/69.TDS-from-sum-paid-to-buy-an-Immovable-Property.pdf",
+    "https://incometaxindia.gov.in/Documents/Tax-Calendar/Payment-of-TDS-and-TCS.htm",
+    "https://www.incometaxindia.gov.in/w/form-no.-26qb",
+    "https://bajajfinserv.in/section-194ia"
+  ],
+  "verification_notes": "AUDIENCE: HNI and domestic high-value property buyer, with the resident-versus-non-resident contrast also relevant to foreign-company-linked or NRI-adjacent transactions. TARGET QUERY: TDS on property purchase above 50 lakh / Form 26QB due date and penalty. DEMAND EVIDENCE: none seen directly; chosen because the site's existing TDS-on-property guides are all written for the NRI-seller scenario under Section 195, leaving the far more common resident-to-resident Section 194-IA transaction without its own dedicated guide. CLOSEST EXISTING PAGE CHECKED: /blog/tds-buyer-property-purchase-nri-seller-form-27q-guide.html (TDS on buying from an NRI seller under Section 195, Form 27Q) and /blog/nri-property-sale-tds-section-195-form-13-guide.html, both specific to a non-resident seller and neither covering Section 194-IA, Form 26QB, the 50-lakh threshold or the Section 234E/271H penalties for a resident-to-resident sale; treated as a fresh subject. SOURCING: the 1 per cent rate, the Rs 50 lakh threshold, the higher-of-consideration-or-stamp-value basis, and the PAN-not-TAN rule were confirmed from the Income Tax Department's own tutorial PDF (incometaxindia.gov.in) together with a Bajaj Finserv explainer describing the same mechanics. The thirty-day Form 26QB deposit deadline under Rule 30(2A) was confirmed directly from the Income Tax Department's official tax calendar page together with the same department's tutorial PDF, both independently stating the thirty-day, month-end-anchored window. The Form 16B fifteen-day certificate timeline was confirmed from the department's tutorial PDF together with a second, independently-worded compliance guide describing the same fifteen-day period. The Section 234E late fee and Section 271H penalty figures were confirmed from two independent commercial tax-guidance sources describing the same Rs 200 per day figure (capped at the TDS amount) and the same Rs 10,000 to Rs 1,00,000 penalty range, since the department's own tutorial did not itself quote these figures in the material retrieved in this run. Left out: a single confirmed late-deduction and late-deposit interest rate stated with full certainty, since the 1 per cent and 1.5 per cent per month figures are described here as 'commonly cited' rather than verified against the Income-tax Act's own interest provisions directly, to avoid overstating confidence in a figure drawn mainly from secondary tax-guidance sources in this run."
+}
