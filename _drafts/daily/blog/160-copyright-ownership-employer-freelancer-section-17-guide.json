@@ -1,0 +1,84 @@
+{
+  "slug": "copyright-ownership-employer-freelancer-section-17-guide",
+  "title": "Who Owns the Copyright: Employer, Freelancer or Client? Section 17 of the Copyright Act, and What the Nayak Case Decided",
+  "seo_title": "Copyright Ownership: Employer vs Freelancer in India",
+  "meta_description": "Section 17 of the Copyright Act makes the author the first owner by default. A Delhi High Court ruling on Satyajit Ray's Nayak shows when a client does not.",
+  "practice_area": "Intellectual Property",
+  "format": "'X vs Y' comparison",
+  "intro": [
+    "The author of a copyrighted work is its first owner under Section 17 of the Copyright Act, 1957, and that default only shifts to an employer where the work is made under a genuine 'contract of service', not merely because the employer or client paid for it. The Delhi High Court's 2023 ruling in RDB and Co. HUF v. HarperCollins Publishers India Pvt. Ltd., concerning the screenplay of Satyajit Ray's film Nayak, applied exactly this distinction to hold that a screenwriter engaged to write for a specific film under a fee arrangement remained the first owner of the screenplay, because the arrangement was a contract for service between parties dealing as equals, not a contract of service placing the writer under the producer's employment.",
+    "This single distinction, contract of service versus contract for service, is the one most foreign companies and Indian businesses get wrong when commissioning content, software or design work from someone who is not formally on their payroll. Paying a freelancer a fee, even a substantial one, and even under a detailed statement of work, does not by itself transfer copyright ownership to the paying client unless the engagement is genuinely one of employment or the parties have separately assigned the rights in writing."
+  ],
+  "sections": [
+    {
+      "heading": "The default rule and its two main exceptions",
+      "paragraphs": [
+        "Section 17 of the Copyright Act, 1957 provides that the author of a work is ordinarily its first owner. The first major exception is for works made in the course of the author's employment under a contract of service or apprenticeship, where, absent an agreement to the contrary, the employer becomes the first owner. The Copyright Office's own published text of the chapter states this in the same terms, that the employer shall, in the absence of any agreement to the contrary, be the first owner of the copyright in such a work.",
+        "The second major exception covers certain categories of commissioned work, where specific works such as a photograph, painting, portrait, engraving or cinematograph film are made for valuable consideration at another person's instance, in which case that commissioning person becomes the first owner, again subject to any agreement to the contrary. This commissioned-work exception under the relevant proviso is narrower than many buyers of creative work assume, because it is tied to specific listed categories of work rather than operating as a general rule that paying for any creative output automatically transfers ownership."
+      ]
+    },
+    {
+      "heading": "Contract of service versus contract for service: why it decides everything",
+      "paragraphs": [
+        "A contract of service describes a true employment relationship, where the employer directs how, when and under what supervision the work is done, and the worker is integrated into the employer's organisation in the way a regular employee is. A contract for service, by contrast, describes an independent engagement where a party is hired to produce a defined result using their own methods and judgment, which is the relationship a freelancer, consultant or independent contractor typically has with the business paying them, however detailed the brief or however exclusive the engagement feels in practice.",
+        "Courts assessing which kind of relationship exists have looked at the degree of control the paying party exercises over the manner of the work, how the person is remunerated, whether the person is integrated into the organisation, and the overall nature and context of the engagement, rather than applying any single mechanical test. A written label calling someone a 'contractor' or an 'employee' in an engagement letter is relevant evidence of the parties' intent, but it does not by itself settle the question if the practical reality of the relationship points the other way."
+      ]
+    },
+    {
+      "heading": "What the Nayak ruling actually decided",
+      "paragraphs": [
+        "In RDB and Co. HUF v. HarperCollins Publishers India Pvt. Ltd. (2023 SCC OnLine Del 3046; neutral citation 2023:DHC:3551), Justice C. Hari Shankar of the Delhi High Court held that the screenwriter engaged by the producer to write the screenplay for the film Nayak was working under a contract for service, since the arrangement was, in the court's words, a contract between equals in which one person contracts with another to render a service, rather than an employment relationship placing the writer under the producer's direction and control in the way the employment exception under Section 17 requires.",
+        "Because the relevant commissioned-work proviso's listed categories do not include a literary work such as a screenplay in the way they include a photograph or a cinematograph film, and because the arrangement was found to be a contract for service rather than a contract of service, the default rule under Section 17 applied: the screenwriter, as the author, remained the first owner of the copyright in the screenplay itself, distinct from the copyright in the completed film, which is treated separately under the Act's own rules for cinematograph films. Reports of a later appeal describe the Delhi High Court's Division Bench as having rejected a further challenge and upheld Satyajit Ray's position as the screenplay's author, though the specific neutral citation for that appellate ruling was not independently confirmed in the sources checked for this guide."
+      ]
+    },
+    {
+      "heading": "What this means for a foreign company hiring Indian freelancers",
+      "paragraphs": [
+        "A foreign company commissioning software code, written content, graphic design or similar creative output from an Indian freelancer, rather than from a formally employed team member, should assume that the freelancer remains the copyright owner of what they create unless the engagement contract contains an explicit, written assignment of copyright to the company. Relying on the mere fact that the company paid an invoice for the work is not, on the Nayak reasoning and the contract of service versus contract for service distinction underlying it, sufficient to transfer ownership by itself.",
+        "The safer and more common commercial practice is a written assignment clause stating specifically that the freelancer assigns all copyright in the delivered work to the commissioning company, since Section 18 and Section 19 of the Act permit an existing or future copyright to be assigned in writing, signed by the assignor, and identifying the work and the rights assigned with reasonable specificity. A vague clause describing the freelancer's output as 'work made for hire', a term with no direct equivalent status under the Indian Act's own wording in the way it operates in some other jurisdictions, is weaker protection than an explicit, properly executed assignment clause drafted to the requirements the Act itself sets out."
+      ]
+    },
+    {
+      "heading": "Checking the status of an existing engagement",
+      "paragraphs": [
+        "A business that already has ongoing relationships with Indian freelancers or contractors, and has not previously focused on this distinction, should review each engagement to identify whether the contract actually assigns copyright in the delivered work, rather than merely describing payment terms and deliverables without addressing ownership at all. Where no assignment clause exists, the safer assumption is that the freelancer currently holds the copyright, regardless of how long the commercial relationship has continued or how many invoices have already been paid.",
+        "For work already delivered under a contract silent on ownership, a retrospective written assignment, executed now and referencing the specific past work, is generally the most direct way to regularise the position going forward, though it depends on the freelancer's cooperation at that later stage, which is precisely why building the assignment clause into the engagement from the outset avoids the issue rather than needing to fix it after delivery.",
+        "The same review is worth extending to an in-house employee's own side projects or open-source contributions made outside normal working hours, since the employment exception under Section 17 is tied to work made in the course of employment, and a dispute over whether a particular piece of code or writing was genuinely created within that course, as opposed to on the employee's own time using personal equipment, raises the same contract-of-service analysis in reverse. A written policy addressing ownership of work created outside core duties removes an ambiguity that otherwise surfaces only when the question actually matters, typically at the point the employee leaves or the work becomes commercially valuable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "If I pay a freelancer to create content or code for my business, do I automatically own the copyright?",
+      "a": "No. Payment alone does not transfer copyright. Under Section 17 of the Copyright Act, the freelancer, as the author, remains the first owner unless the engagement is genuinely a contract of service (true employment) or the freelancer has signed a written assignment transferring the copyright to the paying business."
+    },
+    {
+      "q": "What did the Delhi High Court decide in the Nayak screenplay case?",
+      "a": "In RDB and Co. HUF v. HarperCollins Publishers India Pvt. Ltd. (2023 SCC OnLine Del 3046), the Delhi High Court held that a screenwriter engaged by a film producer under a fee arrangement was working under a contract for service, not a contract of service, so the screenwriter remained the first owner of the copyright in the screenplay rather than the producer."
+    },
+    {
+      "q": "Does labelling someone a 'contractor' instead of an 'employee' in the agreement settle who owns the copyright?",
+      "a": "Not by itself. Courts look at the real nature of the relationship, including the degree of control exercised, how the person is paid and whether they are integrated into the organisation, rather than relying only on the label used in the contract."
+    },
+    {
+      "q": "Is a 'work made for hire' clause enough to give my company ownership of a freelancer's work in India?",
+      "a": "That phrase has no direct equivalent status under the Copyright Act's own wording in the way it does in some other countries. A specific, written assignment clause that expressly assigns the copyright, meeting the requirements of Sections 18 and 19 of the Act, is the safer and more reliable approach."
+    },
+    {
+      "q": "Does the commissioned-work exception in Section 17 cover software or written content?",
+      "a": "The relevant proviso's listed categories centre on works such as photographs, paintings, portraits, engravings and cinematograph films made for consideration at another person's instance. Software and general written content are not among those listed categories, so the employment exception or a written assignment, rather than the commissioned-work proviso, is the relevant route to ownership for those works."
+    }
+  ],
+  "references": [
+    "Copyright Act, 1957, Section 17 and its provisos (first ownership of copyright; employment exception; commissioned-work exception)",
+    "Copyright Act, 1957, Sections 18 and 19 (assignment of copyright, requirement of a signed written assignment)",
+    "RDB and Co. HUF v. HarperCollins Publishers India Pvt. Ltd., 2023 SCC OnLine Del 3046 (Delhi High Court, 23 May 2023, Hari Shankar J.)"
+  ],
+  "sources": [
+    "https://spicyip.com/2023/06/implications-and-takeaways-from-delhi-high-courts-order-in-rdb-and-co-huf-v-harper-collins-publishers.html",
+    "https://www.barandbench.com/news/delhi-high-court-rejects-challenge-satyajit-ray-first-owner-copyright-film-nayak",
+    "https://lakshmisri.com/newsroom/news-briefings/copyright-in-screenplay-of-a-film-vests-with-the-author-and-not-the-producer-of-the-film",
+    "https://www.bananaip.com/intellepedia/exegesis-infotech-medimanage-copyright-ownership-software-case-review/"
+  ],
+  "verification_notes": "AUDIENCE: foreign company commissioning software, content or design work from Indian freelancers or contractors, where copyright ownership is often assumed rather than contractually secured. TARGET QUERY: who owns copyright employer or freelancer India / contract of service vs contract for service copyright. DEMAND EVIDENCE: none seen directly; chosen because no dedicated guide on the site addresses first ownership of copyright as between an employer, a commissioning client and a freelancer, despite the site covering copyright societies, AI-generated content and design registration separately. CLOSEST EXISTING PAGE CHECKED: searched the live/staged search index for 'copyright ownership', 'first owner copyright', 'contract of service' and 'work made for hire'; no existing page on snsco.in addresses this specific first-ownership question, so treated as a genuinely open subject rather than a near-duplicate of the site's existing copyright-society or AI-copyright guides. SOURCING: the Section 17 default rule and the employment exception's wording were confirmed from the Copyright Office's own published chapter text as quoted in search results together with a Bananaip case-review commentary stating the same employer-default rule in the same terms. The RDB v. HarperCollins citation (2023 SCC OnLine Del 3046; 2023:DHC:3551; decided 23 May 2023 by Hari Shankar J.) and its contract-for-service holding were confirmed from a SpicyIP case analysis together with a Lakshmikumaran & Sridharan news briefing, both independently describing the same case, judge, date and holding. The commissioned-work proviso's listed categories (photograph, painting, portrait, engraving, cinematograph film) were confirmed from a LawyersClubIndia summary of a Calcutta High Court decision on sound recordings together with the general commentary on Section 17(b) appearing in the Mondaq Nayak-case analysis. The contract of service versus contract for service control-and-integration test was confirmed from the Bananaip case review together with the Mondaq analysis of the same Nayak case, both describing the same multi-factor approach. Left out: the specific case name, number and neutral citation for the appellate Division Bench ruling reported by Bar and Bench as upholding the single-judge decision, since only one source in this run reported that appeal with enough detail to identify it, short of the two-source standard; the appeal is mentioned only as reported, without a citation, for that reason."
+}
