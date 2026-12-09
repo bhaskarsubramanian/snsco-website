@@ -1,0 +1,204 @@
+{
+  "slug": "dispute-resolution-panel-foreign-company-section-144c-article",
+  "title": "The Dispute Resolution Panel Route for Foreign Companies: Section 144C's Unsettled Deadline Fight",
+  "subtitle": "A foreign company facing a transfer pricing or tax adjustment in India gets a second look before the Dispute Resolution Panel instead of a first appeal, but how much time the tax department actually has to finish that process is now the subject of a split Supreme Court verdict",
+  "meta_description": "Section 144C's Dispute Resolution Panel route for foreign companies and non-residents, and the unresolved Section 153 time-limit split.",
+  "practice_area": "Tax Litigation",
+  "authors": [
+    {
+      "name": "Bhaskar Subramanian",
+      "role": "Partner, S&S Co. Advocates & Solicitors"
+    },
+    {
+      "name": "Souvik Bose",
+      "role": "Associate, S&S Co. Advocates & Solicitors"
+    }
+  ],
+  "author": "Bhaskar Subramanian, Souvik Bose",
+  "author_role": "Bhaskar Subramanian, Partner; Souvik Bose, Associate, S&S Co. Advocates & Solicitors",
+  "as_on_date": "2026-12-09",
+  "seo_title": "DRP Route for Foreign Companies: Section 144C",
+  "standfirst": "A foreign company that is assessed to tax in India, or whose Indian subsidiary's transfer pricing is adjusted, does not go straight from a draft assessment to a first appeal the way a resident taxpayer usually does. Section 144C of the Income-tax Act, 1961 inserts an extra stage, a three-member Dispute Resolution Panel that reviews the proposed order before it becomes final, built on a nine-month clock that is separate from the Assessing Officer's own time to finish the assessment. For over a decade, two views of how that extra clock interacts with the ordinary limitation period under Section 153 have run alongside each other in different High Courts, and in August 2025 a two-judge Supreme Court bench split exactly along that line, leaving the question formally open for every foreign company and non-resident currently inside the DRP process.",
+  "key_points": [
+    "Section 144C applies to an 'eligible assessee', defined as any person in whose case a transfer pricing adjustment arises under Section 92CA(3), or any foreign company; the Finance Act 2020 added a non-corporate non-resident to that list as well, with effect from 1 April 2020.",
+    "Where a proposed assessment varies the assessee's income or loss in a manner prejudicial to it, the Assessing Officer must first issue a draft order; the eligible assessee then has thirty days either to accept the variation or to file objections before the Panel and, separately, before the Assessing Officer.",
+    "The Dispute Resolution Panel is a standing collegium of three Principal Commissioners or Commissioners of Income-tax constituted by the Central Board of Direct Taxes, and no direction from the Panel can issue after nine months from the end of the month in which the draft order was forwarded to the assessee.",
+    "Section 153, the general limitation provision for completing an assessment, currently allows twelve months from the end of the relevant assessment year for an order under Section 143(3) or 144, extended by a further twelve months where a reference has gone to a Transfer Pricing Officer, which is the ordinary case feeding the DRP route.",
+    "The Madras High Court held in Commissioner of Income Tax v. Roca Bathroom Products Pvt Ltd, reported at (2022) 445 ITR 537, that Sections 144C and 153 are interlinked and that the DRP timeline operates only within the outer limit Section 153 sets; the Bombay High Court took the opposite view in Shelf Drilling Ron Tappmeyer Ltd, holding that Section 144C's own nine-month-plus-one-month sequence runs independently of Section 153.",
+    "The Supreme Court's own two-judge bench split on that exact question on 8 August 2025 in Assistant Commissioner of Income Tax (International Taxation) v. Shelf Drilling Ron Tappmeyer Ltd, 2025 INSC 946, with Nagarathna J. holding the two provisions operate together and Sharma J. holding Section 144C's non-obstante language lets it run on its own; the point has since been sent on for resolution by a larger bench, and the Department's separate appeal against the Madras High Court's Roca Bathroom ruling remains pending with leave already granted.",
+    "An appeal against the final order passed after DRP directions lies directly to the Income Tax Appellate Tribunal under Section 253(1)(d); there is no intervening appeal to the Commissioner of Income Tax (Appeals), and no appeal lies against the Panel's directions themselves, only against the assessment order that gives effect to them."
+  ],
+  "sections": [
+    {
+      "heading": "Who actually has to go through the Panel",
+      "paragraphs": [
+        "Most assessees who disagree with a proposed tax adjustment in India go through a single, familiar sequence: the Assessing Officer passes an assessment order, and the taxpayer's first recourse is an appeal to the Commissioner of Income Tax (Appeals). Section 144C of the Income-tax Act, 1961 carves out a different and additional sequence for a defined category of assessees, inserting a review stage before the assessment order is even finalised, rather than after.",
+        "That category is called an 'eligible assessee' under Section 144C(15)(b), and it has two limbs. The first covers any person, resident or foreign, in whose case the variation in income or loss arises as a consequence of an order of a Transfer Pricing Officer under Section 92CA(3), which is why the DRP route is so closely associated in practice with cross-border related-party transactions. The second limb, in its original form, covered any foreign company as such, whether or not a transfer pricing adjustment was involved at all.",
+        "The Finance Act 2020 widened the second limb with effect from 1 April 2020, substituting the earlier text to read 'any non-resident not being a company, or any foreign company'. That amendment brought individuals, partnerships and other non-corporate non-residents into the same protective framework that had previously been reserved for foreign companies and transfer pricing cases, on the reasoning that a non-resident facing an unfavourable variation deserved the same pre-finalisation review regardless of whether the non-resident happened to be incorporated.",
+        "A foreign company's Indian branch, project office or liaison office structure, and a foreign parent's Indian subsidiary whose intercompany pricing the Transfer Pricing Officer has adjusted, are the two fact patterns that bring the DRP route into play most often in practice. Whether a given taxpayer actually qualifies as an eligible assessee is itself sometimes disputed before the Panel, since a draft order wrongly routed through Section 144C, or wrongly kept out of it, affects every later limitation and appeal step."
+      ]
+    },
+    {
+      "heading": "The draft order and the thirty-day fork",
+      "paragraphs": [
+        "Section 144C(1) requires the Assessing Officer, notwithstanding anything to the contrary in the Act, to forward a draft of the proposed order of assessment to the eligible assessee first, in any case where the Assessing Officer proposes to make a variation that is prejudicial to the interests of the assessee. The assessee does not see a final order at this stage at all; what it receives is a draft, with reasons, that has not yet taken legal effect.",
+        "From the date of receipt of that draft, the assessee has thirty days to do one of two things. It can file its acceptance of the variation with the Assessing Officer, in which case the Assessing Officer completes the assessment on that basis within one month from the end of the month in which the acceptance is received. Or it can file objections, both with the Dispute Resolution Panel and with the Assessing Officer, setting out why the proposed variation should not stand.",
+        "A third possibility, doing nothing within the thirty days, is treated under Section 144C(4) as deemed acceptance, after which the Assessing Officer again proceeds to complete the assessment on the basis of the draft order. Missing the thirty-day window is accordingly not a neutral failure to respond; it closes off the Panel route for that assessment year entirely, which makes the date of actual receipt of the draft order, rather than its date on the covering letter, a fact worth establishing carefully where there is any dispute over whether the window was missed.",
+        "The objections themselves have to be reasoned rather than a bare denial, since the Panel's directions under Section 144C(5) are explicitly required to have regard to the draft order, the objections filed, the evidence furnished by the assessee, the Assessing Officer's report, the Transfer Pricing Officer's report where one exists, and any further record the Panel calls for. A set of objections that simply restates disagreement without engaging with the Assessing Officer's stated reasoning gives the Panel very little to work with, and tends to produce directions that largely track the draft order."
+      ]
+        },
+    {
+      "heading": "What the Panel can and cannot do with the objections",
+      "paragraphs": [
+        "The Dispute Resolution Panel is not an appellate body in the ordinary sense; it is a collegium of three Principal Commissioners or Commissioners of Income-tax, constituted for this purpose by the Central Board of Direct Taxes, and it issues binding directions to the Assessing Officer rather than deciding an appeal between two sides in the way the Commissioner (Appeals) or the Tribunal does. Section 144C(8) allows the Panel to confirm, reduce or enhance the variation proposed in the draft order, which means an assessee that objects to a draft order does carry some risk that the final position, after the Panel's directions, could be less favourable than the draft it started from.",
+        "The Panel can also direct further inquiry and a fresh report from the Assessing Officer before issuing its final directions, and it can call for and examine the record of any proceeding relating to the draft order. What it cannot do, under a proviso to Section 144C(8), is set aside any proposed variation or direct a further inquiry that merely sends the matter back for a fresh assessment from the beginning; its directions have to resolve the specific issues raised, not punt them.",
+        "Once the Panel issues its directions, Section 144C(10) makes them binding on the Assessing Officer, who then has no further discretion to depart from them in passing the final order. This is one reason the objections stage deserves the same attention a full appeal would get; by the time the final assessment order is passed, the only avenue left for the assessee is a direct appeal to the Tribunal against that order, not a fresh round of persuasion before the Assessing Officer."
+      ]
+    },
+    {
+      "heading": "The nine-month clock, and the one month that follows it",
+      "paragraphs": [
+        "Section 144C(12) fixes the Panel's own deadline: no direction under sub-section (5) can be issued after nine months from the end of the month in which the draft order was forwarded to the eligible assessee. If the draft order is forwarded, say, in June of a given year, the Panel's directions have to issue by the end of March the following year, nine months running from the end of June.",
+        "Once the directions are in hand, Section 144C(13) gives the Assessing Officer a further, separate window: the final assessment order has to be passed within one month from the end of the month in which the Panel's directions are received, and that order has to be passed strictly in conformity with those directions, without further hearing the assessee on the merits the Panel has already decided. Taken together, the nine-month-plus-one-month sequence set out in Section 144C is a complete, self-contained timetable running from the draft order to the final one.",
+        "The difficulty is not with reading sub-sections (12) and (13) on their own; it is with reading them against Section 153, the general provision that caps how long the Assessing Officer has, from an entirely different starting point, to complete an assessment in the first place. The two timetables do not describe the same stretch of time, which is exactly why the question of how they interact has ended up before the Supreme Court."
+      ]
+    },
+    {
+      "heading": "Section 153's own clock, and why transfer pricing cases run longer",
+      "paragraphs": [
+        "Section 153(1) sets the general limitation period for completing an assessment under Section 143(3) or Section 144. That period has moved several times: it stood at twenty-one months from the end of the relevant assessment year under the original scheme, was cut in stages down to nine months for assessment year 2021-22 onward, and was then increased back up to twelve months by the Finance Act 2023 with effect from 1 April 2023, which is the period currently applicable for assessment year 2022-23 and subsequent years.",
+        "A separate provision in Section 153 extends that period by a further twelve months in any case where a reference has been made to a Transfer Pricing Officer under Section 92CA, which describes the great majority of cases that end up before the Dispute Resolution Panel. In practice, this means the Assessing Officer often has something close to two years from the end of the relevant assessment year before the question of a Section 144C draft order even arises, and the dispute is over whether the further nine-month-plus-one-month DRP sequence runs inside that extended window or extends it still further.",
+        "Framed that way, the stakes are straightforward. If Section 153's outer limit controls, a draft order issued late in that window, followed by objections, Panel directions and a final order, can leave the Assessing Officer with only a few weeks or months to complete the whole DRP sequence before the assessment becomes time-barred, after which any further order is a nullity. If Section 144C's own clock runs independently, the DRP sequence always gets its full nine months plus one month, regardless of how much of the Section 153 period had already run when the draft order issued."
+      ]
+    },
+    {
+      "heading": "The Madras High Court's view: the two provisions are interlinked",
+      "paragraphs": [
+        "The Madras High Court addressed this directly in Commissioner of Income Tax v. Roca Bathroom Products Pvt Ltd, reported at (2022) 445 ITR 537. The court held that Sections 144C and 153 of the Act are mutually inclusive and interdependent, and that Section 144C(13), which requires the final order to be passed within one month of the Panel's directions, serves a limited purpose: it tells the Assessing Officer how quickly to act once directions are in hand, but it does not displace the outer boundary that Section 153 separately imposes on the assessment as a whole.",
+        "On that reading, an assessment that is only finalised after the Section 153 period, as extended for a transfer pricing reference, has already expired is time-barred regardless of whether the Assessing Officer complied with the one-month deadline in Section 144C(13), because Section 144C(13) was never meant to extend the assessment beyond what Section 153 otherwise allows. The Revenue's appeal against this ruling was taken to the Supreme Court, where leave was granted, in a petition reported at (2023) 147 taxmann.com 224, and the matter remains pending there as a separate proceeding from the Shelf Drilling litigation discussed below."
+      ]
+    },
+    {
+      "heading": "The Bombay High Court's view: Section 144C runs on its own clock",
+      "paragraphs": [
+        "The Bombay High Court took the contrary position in the litigation that eventually reached the Supreme Court as Shelf Drilling Ron Tappmeyer Ltd. On that court's reading, the non-obstante language with which Section 144C(1) opens, and the self-contained nine-month-plus-one-month sequence set out in sub-sections (12) and (13), show that Parliament intended the DRP process to operate as a complete code in itself, separate from and not constrained by the general limitation period in Section 153.",
+        "On this view, an Assessing Officer who issues a draft order before the Section 153 period, as extended for a transfer pricing reference, has expired, and then completes the DRP sequence within its own nine-month-plus-one-month window, has acted validly even if the final order ends up being passed after the date Section 153 would otherwise have required the assessment to be completed. The practical effect is to give the Department meaningfully more working time in any case that goes through the DRP route, compared to a case that does not."
+      ]
+    },
+    {
+      "heading": "The Supreme Court's split verdict, and where that leaves the question today",
+      "paragraphs": [
+        "The Department's appeal against the Bombay High Court's ruling reached a two-judge bench of the Supreme Court as Assistant Commissioner of Income Tax (International Taxation) v. Shelf Drilling Ron Tappmeyer Ltd, decided on 8 August 2025 and reported as 2025 INSC 946. The bench, comprising Justices B.V. Nagarathna and Satish Chandra Sharma, did not reach a common view. Nagarathna J. took the position that Sections 144C and 153 have to be read together, broadly aligning with the Madras High Court's reasoning in Roca Bathroom Products. Sharma J. took the opposite position, holding that the specific timelines in Section 144C(4) and Section 144C(13) are expressed with non-obstante language precisely so that they operate over and above whatever Section 153 would otherwise allow.",
+        "A split verdict between the two judges on a single bench does not resolve the question either way for every other pending case; it leaves the point to be settled by a larger bench, and commentary following the 8 August 2025 ruling records that the matter has since been placed before a larger bench of the Supreme Court for an authoritative answer. Until that happens, the position on the ground is genuinely unsettled rather than merely academic. An assessee relying on the Madras High Court's reasoning today has a real basis for arguing an assessment is time-barred, and a Department relying on the Bombay High Court's reasoning has an equally real basis for arguing it is not, and neither side can point to a final Supreme Court ruling that has actually decided between them.",
+        "Tribunal benches outside the two main sets of litigation have also divided on how to treat the Madras High Court's ruling in the meantime, with some benches applying its reasoning to quash assessments as time-barred and others declining to treat an unresolved High Court split, now reflected in an unresolved Supreme Court split, as settling the point one way or the other. A foreign company or Indian subsidiary with a transfer pricing or Section 144C dispute currently open should expect this limitation argument to be live and contested for as long as the larger bench reference, and the separate Roca Bathroom appeal in which leave has already been granted, remain pending."
+      ]
+    },
+    {
+      "heading": "What this means for a dispute open right now",
+      "paragraphs": [
+        "For an eligible assessee currently inside the DRP sequence, or facing a draft order that looks like it may issue close to the outer edge of the Section 153 period, the limitation argument is worth preserving as a formal objection at every stage, even while the Supreme Court question remains open, rather than waiting to raise it for the first time once a final order has already been passed. Raising it early, before the Panel and again before the Assessing Officer at the final-order stage, keeps the point available for a Tribunal appeal without the Department being able to argue it was never put in issue.",
+        "The calculation also runs the other way for the Department in cases where delay has crept into any stage of the process, whether in forwarding the draft order, in the Panel issuing its directions, or in the Assessing Officer finalising the order after receiving them. Each of those three steps carries its own date, and an assessee reviewing a draft order or a final order received well into the life of an assessment year should work out, precisely, what date each step actually fell on, rather than assume the Department has calculated its own deadlines correctly.",
+        "None of this changes the substance of a transfer pricing or other variation dispute on its merits. A taxpayer with a weak transfer pricing position gains nothing from a limitation argument that, if it succeeds, simply means the same issue returns in the following assessment year's adjustment. The limitation point is a genuine and sometimes decisive procedural defence, but it functions as one argument among several, not as a replacement for engaging with the Transfer Pricing Officer's actual pricing analysis in the objections filed before the Panel."
+      ]
+    },
+    {
+      "heading": "The dates worth preserving from the day the draft order arrives",
+      "paragraphs": [
+        "Because the entire dispute over Section 144C's interaction with Section 153 turns on specific dates rather than general propositions, an eligible assessee is better served by building a simple dated record from the moment the draft order is received than by waiting to reconstruct one later from memory or from the Department's own file. The dates that matter are the date the draft order was actually received, not the date typed on its covering letter; the date objections, or an acceptance, were filed with both the Panel and the Assessing Officer; the date the Panel's directions were received; and the date the final order under Section 144C(13) was actually passed and served.",
+        "Each of those four dates feeds directly into one of the deadlines discussed above, and a gap of even a few days between an order's date and the date it was actually served has been the basis of successful limitation arguments in reported decisions under Section 153 generally, independent of the DRP question. An assessee that keeps its own contemporaneous record, rather than relying on the dates the Department's order recites, is in a materially stronger position to test those recitals later if the figures look generous to the Revenue.",
+        "The same record also matters for a reason that has nothing to do with the Shelf Drilling dispute: Section 144C(14) empowers the Central Board of Direct Taxes to make rules for the efficient functioning of the Panel and for giving effect to the DRP mechanism, and the procedural rules framed under that power themselves impose timing requirements, for service of notices and for the Panel's own internal process, that are separate from the sub-section (12) and (13) deadlines discussed above. A dated file built from day one is what lets an adviser check compliance with both sets of requirements rather than just the headline nine-month figure."
+      ]
+    },
+    {
+      "heading": "The Income-tax Act, 2025 transition",
+      "paragraphs": [
+        "The Income-tax Act, 2025 replaces the 1961 Act with effect from 1 April 2026 and re-enacts the Dispute Resolution Panel mechanism in substantially the same form, continuing to cover foreign companies, non-corporate non-residents, and transfer pricing cases referred under the new Act's equivalent provisions. Section 536 of the new Act preserves pending matters under the 1961 Act, so an assessment year already in progress, or an appeal or reference already filed, continues under the 1961 Act's numbering and procedure rather than being transplanted into the new one mid-stream.",
+        "At the time of writing, the precise section number that the renumbered Act assigns to the former Section 144C mechanism had not been confirmed from more than one reliable source, and different secondary commentaries on the 2025 Act's clause numbering are not fully consistent with each other. An eligible assessee or adviser working on an assessment year that falls under the new Act should check the enacted text on the Income Tax Department's own portal for the current section number and cross-reference it against the corresponding 1961 Act provision discussed in this article, rather than rely on a number quoted from a bill-stage draft or an unofficial conversion table."
+      ]
+    },
+    {
+      "heading": "The appeal route once the final order is passed",
+      "paragraphs": [
+        "An eligible assessee aggrieved by the final assessment order passed after Panel directions does not appeal to the Commissioner of Income Tax (Appeals) at all. Section 253(1)(d) sends that appeal directly to the Income Tax Appellate Tribunal, covering an order passed by the Assessing Officer under Section 143(3), Section 147, Section 153A or Section 153C in pursuance of the directions of the Dispute Resolution Panel, along with any rectification order under Section 154 passed on such an order.",
+        "What Section 253 does not provide for is a separate appeal against the Panel's directions as such; only the final order that gives effect to those directions is appealable, and Tribunal benches have consistently declined to entertain an appeal filed against the directions themselves rather than against the resulting assessment order. An assessee unhappy with the Panel's reasoning has to wait for the Assessing Officer to issue the final order under Section 144C(13) and direct the appeal at that order, carrying the Panel's reasoning forward as the substance of the grounds of appeal.",
+        "This single-tier appellate structure, straight from a draft order through a Panel review to a Tribunal appeal, is often faster in principle than the ordinary route through the Commissioner (Appeals), since it removes an entire layer of first appeal. In practice, the time saved by skipping that layer is frequently offset by exactly the kind of limitation dispute described above, where the question of whether the assessment was validly completed at all becomes a preliminary issue the Tribunal has to decide before it reaches the underlying transfer pricing or other variation on the merits."
+      ]
+    }
+  ],
+  "conclusion": [
+    "Section 144C gives a foreign company, a non-resident, or an Indian subsidiary caught in a transfer pricing adjustment a genuine second look at a proposed assessment before it becomes final, with a Panel of senior tax officers standing between the draft order and the final one. That protection is only as useful as the timetable behind it is certain, and right now the timetable is not certain at all. Two High Courts have reached opposite conclusions about how Section 144C's own nine-month-plus-one-month sequence sits against the general limitation period in Section 153, and when that exact disagreement reached a two-judge Supreme Court bench in August 2025, the bench itself split the same way, sending the question on to a larger bench without resolving it.",
+    "Until that larger bench, or the separate and still-pending Roca Bathroom appeal, produces a final answer, every eligible assessee with an open DRP matter is operating under two live and contradictory readings of the same provisions, and the practical course is to preserve the limitation argument formally at every stage rather than assume either High Court's view is the one a larger bench will eventually adopt. The underlying transfer pricing or other dispute still has to be argued on its own merits regardless of how the limitation question is eventually settled, and a foreign company that treats Section 144C purely as a procedural shield, without engaging seriously with the Transfer Pricing Officer's actual analysis in its objections, is likely to find a Panel direction that confirms, or even enhances, the very variation it objected to."
+  ],
+  "faqs": [
+    {
+      "q": "Who counts as an 'eligible assessee' under Section 144C?",
+      "a": "Two categories: first, any person, whether resident or foreign, whose income or loss is varied because of a transfer pricing adjustment made by a Transfer Pricing Officer under Section 92CA(3); second, any foreign company, and, since the Finance Act 2020 with effect from 1 April 2020, any other non-resident who is not a company. A domestic company with no transfer pricing adjustment does not go through the DRP route at all."
+    },
+    {
+      "q": "What happens if a foreign company does not respond to a draft assessment order within thirty days?",
+      "a": "Section 144C(4) treats silence as deemed acceptance of the variation proposed in the draft order. The Assessing Officer then completes the assessment on that basis within one month from the end of the month in which the thirty-day period expired, and the Dispute Resolution Panel route is no longer available for that assessment year."
+    },
+    {
+      "q": "Can the Dispute Resolution Panel make the assessment worse than the draft order proposed?",
+      "a": "Yes. Section 144C(8) allows the Panel to confirm, reduce or enhance the variation in the draft order after considering the objections and the available record, so an assessee that files objections does carry some risk of an outcome less favourable than the draft order it started from."
+    },
+    {
+      "q": "How long does the Dispute Resolution Panel have to issue its directions?",
+      "a": "Nine months from the end of the month in which the draft order was forwarded to the eligible assessee, under Section 144C(12). The Assessing Officer then has a further one month from the end of the month the directions are received to pass the final assessment order, strictly in conformity with those directions, under Section 144C(13)."
+    },
+    {
+      "q": "Does the Section 144C timeline run independently of the general time limit in Section 153, or is it capped by it?",
+      "a": "This is currently unsettled. The Madras High Court held in Roca Bathroom Products that the two provisions are interlinked and that Section 153's outer limit controls; the Bombay High Court held in Shelf Drilling Ron Tappmeyer that Section 144C's own timeline runs independently. A two-judge Supreme Court bench split exactly along these lines on 8 August 2025 and referred the question to a larger bench, so neither view currently has the Supreme Court's final endorsement."
+    },
+    {
+      "q": "Can an assessee appeal directly to the Commissioner of Income Tax (Appeals) against a final order passed after DRP directions?",
+      "a": "No. Section 253(1)(d) sends that appeal straight to the Income Tax Appellate Tribunal, bypassing the Commissioner (Appeals) stage entirely. There is also no separate appeal against the Panel's directions themselves; only the final assessment order that gives effect to them can be appealed."
+    },
+    {
+      "q": "Does a transfer pricing reference extend the time the Assessing Officer has to complete the assessment?",
+      "a": "Yes. Beyond the general time limit in Section 153, which currently runs twelve months from the end of the relevant assessment year for an order under Section 143(3) or Section 144, a separate provision adds a further twelve months in any case where a reference has gone to a Transfer Pricing Officer, which describes the typical case that proceeds through the Dispute Resolution Panel."
+    },
+    {
+      "q": "Does the Income-tax Act, 2025 remove the Dispute Resolution Panel route for foreign companies?",
+      "a": "No. The 2025 Act, in force from 1 April 2026, continues the Dispute Resolution Panel mechanism for foreign companies, other non-resident assessees and transfer pricing cases in substantially the same form, while Section 536 of the new Act keeps assessment years and proceedings already underway under the 1961 Act governing them."
+    }
+  ],
+  "references": [
+    "Income-tax Act, 1961, Section 144C (reference to Dispute Resolution Panel), including sub-sections (1), (4), (8), (10), (12), (13) and (15)(b) (definition of 'eligible assessee')",
+    "Finance Act, 2020, Section 70 (substituting Section 144C(15)(b)(ii) to add 'any non-resident not being a company' alongside 'any foreign company', with effect from 1 April 2020)",
+    "Income-tax Act, 1961, Section 153(1) (general time limit for completing an assessment under Section 143(3) or Section 144) and the proviso extending that period by twelve months where a reference has been made to a Transfer Pricing Officer under Section 92CA",
+    "Finance Act, 2023 (increasing the Section 153(1) time limit from nine months to twelve months from the end of the relevant assessment year, with effect from 1 April 2023, applicable from assessment year 2022-23 onward)",
+    "Income-tax Act, 1961, Section 253(1)(d) (direct appeal to the Income Tax Appellate Tribunal against an order passed in pursuance of Dispute Resolution Panel directions, without an intervening appeal to the Commissioner of Income Tax (Appeals))",
+    "Commissioner of Income Tax v. Roca Bathroom Products Pvt Ltd, (2022) 445 ITR 537 (Madras High Court; Sections 144C and 153 held mutually inclusive and interdependent)",
+    "CIT v. Roca Bathroom Products (P.) Ltd, Special Leave Petition, leave granted, reported at (2023) 147 taxmann.com 224 (SC) (Department's pending appeal against the Madras High Court ruling)",
+    "Shelf Drilling Ron Tappmeyer Ltd (Bombay High Court ruling that Section 144C's timeline under sub-sections (4) and (13) runs independently of, and over and above, Section 153)",
+    "Assistant Commissioner of Income Tax (International Taxation) v. Shelf Drilling Ron Tappmeyer Ltd, 2025 INSC 946, also reported at [2025] 177 Taxmann.com 262 (SC) (Supreme Court, two-judge bench of Nagarathna and Sharma, JJ., split verdict delivered 8 August 2025; question referred to a larger bench)",
+    "Income-tax Act, 2025, Section 536 (savings provision continuing assessment years and proceedings already underway under the Income-tax Act, 1961)",
+    "Finance Bill, 2026, clause amending Section 144C of the Income-tax Act, 1961 (Department of Revenue, Ministry of Finance)"
+  ],
+  "related_pages": [
+    "/articles/dependent-agent-fixed-place-pe-foreign-subsidiary-india-article.html",
+    "/articles/gst-permanent-establishment-withholding-tax-foreign-company-india-article.html",
+    "/blog/poem-test-foreign-company-tax-residency-india-guide.html",
+    "/blog/transfer-pricing-dispute-resolution-apa-guide.html",
+    "/articles/foreign-subsidiary-company-india-setup-article.html"
+  ],
+  "sources": [
+    "https://www.incometaxindia.gov.in/w/section-144c-19",
+    "https://www.barandbench.com/news/litigation/supreme-court-delivers-split-verdict-on-tax-assessment-deadlines-for-foreign-companies",
+    "https://www.taxmann.com/post/blog/sc-split-on-drps-impact-on-sec-153-assessment-timeline",
+    "https://www.lakshmisri.com/insights/articles/when-judges-disagree-the-shelf-drilling-case-and-the-road-ahead",
+    "https://www.casemine.com/commentary/in/clarifying-the-clock:-supreme-court-defines-the-relationship-between-section-144c-&-section-153-of-the-income-tax-act,-1961/view",
+    "https://itatonline.org/digest/acit-v-shelf-drilling-ron-tappmeyer-ltd-2025-177-taxmann-com-262-346-ctr-137-253-dtr-41-sc/",
+    "https://kpmg.com/us/en/taxnewsflash/news/2025/08/india-split-verdict-time-limit-completion-assessment-proceedings.html",
+    "https://www.casemine.com/commentary/in/madras-high-court-upholds-section-153-limitations-in-proceedings-under-section-144c-%E2%80%93-establishing-time-constraints-on-special-assessments-by-drp/view",
+    "https://courtbook.in/posts/sc-clarifies-limitation-period-in-reassessment-orders-involving-drp-for-non-resident-assessees",
+    "https://taxguru.in/income-tax/budget-2020-section-144c-amended-dispute-resolution-panel.html",
+    "https://taxnews.ey.com/news/2020-0835-indias-finance-act-2020-introduces-amendments-to-transfer-pricing-provisions",
+    "https://www.incometaxindia.gov.in/w/time-limit-for-issuing-different-income-tax-notices-and-completion-of-the-assessment%E2%80%8B",
+    "https://www.taxscan.in/union-budget-2023-period-of-limitation-on-pending-assessment-extended-by-12-months/250888",
+    "https://lawsikho.com/blog/income-tax-act-2025-transition-guide-lawyers/",
+    "https://www.legalserviceindia.com/Legal-Articles/supreme-court-split-verdict-acit-vs-shelf-drilling-impact-on-foreign-company-tax-deadlines/"
+  ],
+  "verification_notes": "AUDIENCE: foreign company. TARGET QUERY: dispute resolution panel section 144C foreign company time limit. DEMAND EVIDENCE: none seen (self-chosen topic; articles.json queue exhausted per DAILY_MODE instruction, so this topic was chosen independently against the AUDIENCE_FOCUS and REGIONAL_FOCUS standing instructions). DUPLICATE_SUBJECT_RULE check: searched origin/stage-final:assets/search-index.json for '144C', 'dispute resolution panel', 'draft assessment', 'DRP' and the existing permanent establishment, POEM, transfer pricing and foreign subsidiary pieces; no existing page, blog or article answers this headline question, and the closest pages (POEM tax residency guide, PE/Hyatt-Progress Rail-Zscaler article, transfer pricing dispute/APA guide) are linked as related pages rather than repeated. Also checked origin/research-articles (188 existing drafts), origin/research-daily and origin/research-batch-13 for the same keywords: no match. Every statutory provision cited (Section 144C sub-sections, the Finance Act 2020 amendment to the eligible-assessee definition, Section 153's current 12-month limit and Finance Act 2023 amendment, the 12-month transfer pricing extension, Section 253(1)(d)) is corroborated from the Income Tax Department's own section text plus at least one independent secondary source (TaxGuru, EY tax news, Taxscan, ITAT order summaries). The Shelf Drilling split verdict (ACIT v. Shelf Drilling Ron Tappmeyer Ltd, 2025 INSC 946, decided 8 August 2025, Nagarathna and Sharma JJ.) and the Madras High Court's Roca Bathroom Products ruling (445 ITR 537) and its pending Supreme Court appeal are each corroborated across multiple independent reporters (Bar and Bench, Taxmann, Lakshmikumaran & Sridharan, KPMG Flash News, Casemine, ITATonline, Courtbook, LegalServiceIndia). Where sources disagreed or a fact could not be confirmed twice, specifically the exact renumbered section for the DRP mechanism under the Income-tax Act, 2025, the article states plainly that the number is unconfirmed rather than citing an unverified figure (one source suggested Section 164, which could not be corroborated and is not used in the text). WebFetch of primary judgment PDFs (Indian Kanoon, LiveLaw, Verdictum) was attempted but blocked by this session's network policy (hosts not resolvable through the agent proxy); all facts are instead corroborated through WebSearch's own multi-source synthesis of the same primary and secondary reporting, consistent with the sourcing approach used across the existing drafts in this branch. as_on_date reflects the law and the pending Supreme Court reference as they stood on 9 December 2026; the larger-bench reference in Shelf Drilling and the Roca Bathroom SLP were both still pending as of that date so far as could be confirmed."
+}
