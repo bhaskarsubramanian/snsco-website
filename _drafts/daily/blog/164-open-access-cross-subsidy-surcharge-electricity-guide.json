@@ -1,0 +1,94 @@
+{
+  "slug": "open-access-cross-subsidy-surcharge-electricity-guide",
+  "title": "Open Access Power and the Cross-Subsidy Surcharge: What a Captive or Open-Access Buyer Still Pays",
+  "seo_title": "Open Access Power: Cross-Subsidy Surcharge Explained",
+  "meta_description": "Open-access and captive power buyers in India must pay the cross-subsidy surcharge under Section 42 of the Electricity Act. Recent SC rulings explained.",
+  "practice_area": "Power, Energy & Mining",
+  "format": "plain-English guide",
+  "intro": [
+    "A large electricity consumer, including a foreign-invested manufacturing unit, that moves to open access or sets up a captive or renewable power arrangement to cut its electricity bill does not escape the local distribution company's charges entirely. Section 42(2) of the Electricity Act, 2003 requires that consumer to pay a cross-subsidy surcharge determined by the State Electricity Regulatory Commission, and two recent Supreme Court rulings, one in 2025 and one in 2026, have gone against the two most common arguments used to avoid it.",
+    "The surcharge is not a penalty; it compensates the distribution company for the subsidy it would otherwise have earned by continuing to sell power to that same consumer at a tariff above cost, money that cross-subsidises other categories of consumer. For anyone negotiating a power purchase agreement, a captive generation arrangement or an open-access contract in India, treating the surcharge as a fixed, unavoidable cost from day one avoids an unpleasant recalculation later."
+  ],
+  "sections": [
+    {
+      "heading": "What Section 42 actually requires",
+      "paragraphs": [
+        "Section 42(2) of the Electricity Act obliges the State Commission to introduce open access progressively and, in doing so, permits it to require that the open-access consumer pay a cross-subsidy surcharge, in addition to the wheeling charges payable for using the distribution network. Section 42(4) separately allows an additional surcharge where the distribution licensee can show that its ability to recover the fixed costs of past investments made to serve that very consumer is adversely affected by the consumer's move to open access.",
+        "The Supreme Court explained the economic logic behind this as far back as its 2014 decision in Sesa Sterlite v OERC, describing the surcharge as compensation to the distribution company for the loss of a cross-subsidising consumer, the kind of consumer whose tariff, set above the cost of supply, helps keep tariffs lower for subsidised categories such as agriculture or small domestic users. That rationale has been carried forward in every later ruling on the subject and is the reason regulators and courts have been reluctant to treat the surcharge as negotiable."
+      ]
+    },
+    {
+      "heading": "How the amount is generally worked out",
+      "paragraphs": [
+        "The cross-subsidy surcharge is not a flat, nationwide percentage; each State Commission fixes it for its own licence area, usually by reference to the gap between the tariff that category of consumer would have paid the distribution licensee and the actual cost of supplying that category, following the broad approach the Central Electricity Regulatory Commission's regulations and guidelines set out for the States to follow. Because the figure is specific to the State Commission's own tariff structure for that year, it varies considerably between states and between consumer categories within the same state, and it is revised from time to time as the Commission's own cost-of-supply numbers change.",
+        "A consumer or investor should not assume a surcharge rate quoted for one state, or for a different category of consumer, carries over to its own situation; the only reliable figure is the one in the current order of the State Commission with jurisdiction over the relevant distribution licensee, which is also why the Jaipur Vidyut Vitaran Nigam ruling's point about timing matters in practice: a consumer cannot wait for the annual tariff order and assume no other surcharge order will touch it in between."
+      ]
+    },
+    {
+      "heading": "The 2025 ruling: when must the surcharge be fixed",
+      "paragraphs": [
+        "In Jaipur Vidyut Vitaran Nigam Ltd v Rajasthan Textile Mills Association, decided on 30 April 2025 and reported as 2025 INSC 592, the Supreme Court dealt with a timing argument rather than a liability argument: the consumers had contended that the cross-subsidy surcharge had to be determined as part of the regular tariff-determination exercise, and that a surcharge fixed outside that cycle was invalid. The Court rejected this, holding that Section 42(2) only requires the surcharge to be 'determined by the State Commission'; it says nothing about timing, so the Commission is not confined to fixing or revising the surcharge only when it sets the annual tariff.",
+        "The practical effect was that an earlier 2016 surcharge order of the Rajasthan Electricity Regulatory Commission, which had been under challenge on this timing ground, was reinstated. For a consumer or a distribution company anywhere in India, the lesson is the same: a surcharge order cannot be defeated merely by showing it was issued separately from, or between, the Commission's regular tariff orders."
+      ]
+    },
+    {
+      "heading": "The 2026 ruling: who counts as a 'consumer' liable to pay it",
+      "paragraphs": [
+        "The second, more recent dispute tried a different route: Indian Railways argued that because it supplies electricity further downstream to its own traction and station loads, it should be treated as a deemed distribution licensee rather than an ordinary consumer, and so fall outside the surcharge regime altogether. The Appellate Tribunal for Electricity rejected this in a February 2024 order, and the Supreme Court, in a ruling reported around 8 May 2026, dismissed Railways' appeal, holding that Railways remains a 'consumer' within the meaning of the Electricity Act and must pay the cross-subsidy and additional surcharges like any other open-access consumer.",
+        "The Court directed the distribution companies concerned to compute and issue detailed calculations of the outstanding surcharges, which gives a sense of the scale of what had been withheld during the litigation, and it described the two surcharges in terms that reinforce Sesa Sterlite's reasoning, as necessary to the financial health of the distribution sector. Commentary on the ruling also notes that a draft Electricity (Amendment) Bill, 2025 would remove the surcharge for Railways specifically going forward, which, if enacted, would carve out a statutory exception rather than reopen the general principle the Court applied.",
+        "The wider point for any large consumer, government-owned or private, foreign-invested or domestic, is that status as a bulk or captive consumer, or even as a public-sector undertaking performing a public function, has not been accepted by the Supreme Court as grounds to escape the surcharge regime. Any argument along those lines now has two recent Supreme Court rulings to get past."
+      ]
+    },
+    {
+      "heading": "What this means when structuring an open-access or captive deal",
+      "paragraphs": [
+        "A power purchase agreement, captive generation arrangement or open-access wheeling contract should be priced on the assumption that the cross-subsidy surcharge, and where applicable the additional surcharge, will be payable to the local distribution company for as long as the consumer draws backup or balancing power from the grid or remains within its licensed area, and that this liability will not depend on when during the year the surcharge order happens to be issued. Because the surcharge is fixed by the State Commission rather than negotiated between the parties, it should be treated in commercial documents as a pass-through cost tied to the regulator's order of the day, not as a fixed line item locked in at the time of contracting.",
+        "A foreign investor setting up a renewable energy project that sells power to a group company through open access, or a manufacturer relying on a mix of grid and captive power, should budget for periodic revision of the surcharge and should not structure the commercial arrangement around an assumption that a change in corporate structure, regulatory classification, or the public character of the buyer will exempt the transaction. Where a dispute does arise over the surcharge, it is now most likely to be fought on the regulator's calculation methodology rather than on the question of liability in principle, since liability in principle has been tested and upheld twice at the Supreme Court in recent years."
+      ]
+    },
+    {
+      "heading": "Documentation a buyer should keep ready for a surcharge dispute",
+      "paragraphs": [
+        "Because the surcharge is fixed by regulatory order rather than agreed between the parties, the strongest position for a consumer disputing a particular bill is usually procedural rather than a wholesale challenge to the surcharge regime: was the order the distribution company relied on actually in force for the billing period in question, was it issued by the State Commission with jurisdiction over that licence area, and has the licensee correctly matched the consumer's category and consumption pattern to the order's own terms. Keeping copies of every tariff and surcharge order the State Commission has issued for the relevant years, rather than relying on the distribution company's own summary of what applies, is the first practical step before any dispute is raised.",
+        "A consumer that disagrees with how a surcharge has been computed, as opposed to whether it is owed at all, ordinarily takes that grievance to the State Electricity Regulatory Commission in the first instance and, on an adverse order, to the Appellate Tribunal for Electricity, with a further appeal to the Supreme Court on a question of law. Given how firmly the Supreme Court has now ruled on liability in principle in both the 2025 and 2026 decisions discussed above, a dispute confined to liability alone, without a genuine computational or jurisdictional objection, is unlikely to succeed at any stage of that chain."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a captive power plant avoid the cross-subsidy surcharge?",
+      "a": "Not automatically. The surcharge under Section 42(2) applies to open-access consumers generally, and captive arrangements that rely on the distribution network for backup, balancing or wheeling remain exposed to it. The surcharge compensates the distribution company for losing a cross-subsidising consumer, not for the mode of generation chosen."
+    },
+    {
+      "q": "What is the difference between the cross-subsidy surcharge and the additional surcharge?",
+      "a": "The cross-subsidy surcharge under Section 42(2) compensates the distribution licensee generally for the loss of a subsidising consumer. The additional surcharge under Section 42(4) is a separate charge available only where the licensee shows its fixed-cost recovery for past investment made to serve that specific consumer is adversely affected by the move to open access."
+    },
+    {
+      "q": "Can the surcharge be challenged because it was not fixed during the annual tariff order?",
+      "a": "The Supreme Court rejected this argument in Jaipur Vidyut Vitaran Nigam Ltd v Rajasthan Textile Mills Association (2025 INSC 592), holding that Section 42(2) requires the surcharge to be determined by the State Commission but does not tie that determination to the tariff-setting cycle."
+    },
+    {
+      "q": "Is a government body or public undertaking exempt from the surcharge?",
+      "a": "The Supreme Court held in 2026 that Indian Railways, despite supplying power onward to its own traction and station loads, is a 'consumer' under the Electricity Act and not a deemed distribution licensee, so it remains liable for the cross-subsidy and additional surcharges like any other open-access consumer."
+    },
+    {
+      "q": "Will the Electricity Amendment Bill change this for everyone?",
+      "a": "As reported, the draft Electricity (Amendment) Bill, 2025 would remove the surcharge specifically for Railways going forward, which would be a statutory carve-out rather than a change to the general surcharge regime that applies to other open-access and captive consumers."
+    }
+  ],
+  "references": [
+    "Electricity Act, 2003, Section 42(2) (open access and cross-subsidy surcharge) and Section 42(4) (additional surcharge)",
+    "Sesa Sterlite Ltd v Orissa Electricity Regulatory Commission, (2014) 8 SCC 444",
+    "Jaipur Vidyut Vitaran Nigam Ltd v Rajasthan Textile Mills Association, 2025 INSC 592, decided 30 April 2025",
+    "Union of India (Indian Railways) v West Bengal State Electricity Distribution Co. Ltd, Supreme Court, decided on or about 8 May 2026"
+  ],
+  "sources": [
+    "https://www.casemine.com/commentary/in/decoupling-cross-subsidy-surcharge-from-tariff-orders-%E2%80%93-commentary-on-jaipur-vidyut-vitaran-nigam-ltd.-v.-rajasthan-textile-mills-association-(2025-insc-592)/view",
+    "https://www.verdictum.in/app-lite/court-updates/supreme-court/jaipur-vidyut-vitaran-nigam-limited-v-rajasthan-textile-mills-association-2025-insc-592-cross-subsidy-surcharges-1575763",
+    "https://www.livelaw.in/amp/supreme-court/railways-consumer-under-electricity-act-not-deemed-distribution-licensee-supreme-court-533465",
+    "https://www.mercomindia.com/supreme-court-rules-railways-must-pay-open-access-surcharges",
+    "https://www.jsalaw.com/wp-content/uploads/2026/05/JSA-Prism-Electricity_Power-May-2026-Indian-Railways.Final.pdf",
+    "https://www.saurenergy.com/solar-energy-news/sc-supreme-court-upholds-aptel-order-says-indian-railways-not-a-deemed-distribution-licensee-11821068"
+  ],
+  "verification_notes": "AUDIENCE: foreign investor structuring an open-access or captive/renewable power purchase arrangement in India. TARGET QUERY: cross subsidy surcharge open access electricity India. DEMAND EVIDENCE: none seen; topic chosen because of the May 2026 Supreme Court ruling on Indian Railways, decided within the last several months of this guide's date of writing. Section 42(2) and 42(4) text and the open-access/surcharge mechanism: confirmed from casemine.com's commentary and the verdictum.in case note, both paraphrasing the statutory language consistently. Sesa Sterlite (2014) 8 SCC 444 and its characterisation of the surcharge as compensation for loss of a cross-subsidising consumer: confirmed by casemine.com's commentary, corroborated by the general description of surcharge rationale repeated in jsalaw.com's note on the Railways ruling; the case was not independently opened. Jaipur Vidyut Vitaran Nigam Ltd v Rajasthan Textile Mills Association (2025 INSC 592, 30 April 2025, timing holding, RERC 2016 order reinstated): confirmed independently by casemine.com and verdictum.in. Indian Railways ruling (APTEL February 2024 order, Supreme Court dismissal around 8 May 2026, 'consumer' not deemed distribution licensee, direction to compute outstanding dues, draft Electricity Amendment Bill 2025 carve-out for Railways): confirmed independently by livelaw.in and mercomindia.com, with jsalaw.com and saurenergy.com corroborating the outcome; the exact decision date is reported as 8 May 2026 by a LiveLaw citation (2026 LiveLaw SC 476) but the full judgment text was not opened, so paragraph-level wording is not quoted. General description of the surcharge as calculated by reference to the gap between category-wise tariff and cost of supply, varying by state and revised periodically: a general statement of regulatory practice consistent with the Sesa Sterlite rationale already cited, not tied to a specific state's figures, so no numeric rate is stated anywhere in this guide. Checked the site's existing coverage of DISCOM tariff recovery (106-discom-depreciation-recovery-tariff-tata-power-delhi-guide) and the mining lease topics on research-batch-13; neither covers Section 42 open access or the cross-subsidy surcharge, so this is a distinct subject, chosen partly to address the Power, Energy & Mining practice area, which otherwise has few guides. Checked the stage-final search index for 'cross subsidy', 'open access' and 'Section 42'; no hits."
+}
