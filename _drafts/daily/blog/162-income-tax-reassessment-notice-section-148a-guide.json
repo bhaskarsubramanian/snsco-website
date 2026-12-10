@@ -1,0 +1,91 @@
+{
+  "slug": "income-tax-reassessment-notice-section-148a-guide",
+  "title": "Reassessment Notice Under Section 148A: When the Tax Department Can Reopen a Closed Year",
+  "seo_title": "Section 148A Reassessment Notice: Time Limits Explained",
+  "meta_description": "Section 148A lets the tax officer reopen a past year only after a show-cause and inquiry. Time limits, Section 149 and the Rajeev Bansal ruling explained.",
+  "practice_area": "Tax Litigation",
+  "format": "plain-English guide",
+  "intro": [
+    "An assessing officer cannot reopen a closed assessment year simply by issuing a notice; Section 148A of the Income-tax Act, 1961 requires the officer to first conduct an inquiry, put the specific information suggesting escaped income to the assessee in a show-cause notice, and consider the reply before deciding whether to issue a notice under Section 148 at all. The outer time limit for doing any of this is fixed by Section 149, and the Supreme Court's 2024 ruling in Union of India v Rajeev Bansal settled a bitterly contested question about notices issued during the pandemic-era extensions.",
+    "For a high-net-worth individual or a family business with assets or transactions spanning several years, the practical risk is a notice that lands years after a return was filed and apparently accepted. Knowing which year can still be reopened, and what procedural steps the department had to follow first, is usually the quickest way to tell a defensible notice from one worth challenging."
+  ],
+  "sections": [
+    {
+      "heading": "A 2025 change: losing the option to file an updated return",
+      "paragraphs": [
+        "Separately from the reassessment timeline itself, commentary on the Finance Act, 2025 reports a new restriction tied to Section 148A: once a show-cause notice under that section has been issued for a year, the assessee can no longer file an updated return under Section 139(8A) for that same year to correct the position voluntarily. Before this change, an updated return was sometimes used to pre-empt a full reassessment by paying additional tax and closing the gap before the department formally acted.",
+        "This was reported in only one source reviewed for this guide, so it should be treated as a signal to check the current year's Finance Act rather than as independently confirmed fact, but the direction of the change is consistent with the department's general approach of tightening the updated-return route once it has already flagged a specific year. The practical effect, if the restriction is in force as described, is that a taxpayer who becomes aware of an error in a return should consider filing an updated return before any Section 148A notice arrives for that year, since the window appears to close once the notice is issued, not once the final reassessment order is passed."
+      ]
+    },
+    {
+      "heading": "The inquiry and show-cause step under Section 148A",
+      "paragraphs": [
+        "Since the Finance Act, 2021 rewrote the reassessment scheme with effect from 1 April 2021, an assessing officer who has information suggesting income has escaped assessment cannot jump straight to a Section 148 notice. Section 148A requires the officer, with the prior approval of the specified authority, to first conduct any enquiry considered necessary, then serve a show-cause notice setting out the information and giving the assessee an opportunity to explain why a reassessment notice should not be issued.",
+        "The assessee's reply window is meant to give a real chance to respond rather than a formality; commentary describes a minimum period running into days rather than hours, extendable on request, though the precise statutory floor and ceiling for that window are not reproduced here because they could not be confirmed from the primary text in this search. What is clear from the department's own published material is that the officer must pass a speaking order under Section 148A(d) deciding, on the basis of the material available including the reply, whether it is a fit case to issue a notice, before any Section 148 notice can follow.",
+        "A notice issued without this sequence, or where the show-cause notice fails to disclose the information actually relied on, is open to challenge on that ground alone, independent of whether the underlying addition would otherwise be justified. Courts have repeatedly treated the Section 148A procedure as a jurisdictional safeguard rather than a mere formality, so a defect here is usually argued before getting into the merits of the escaped income itself."
+      ]
+    },
+    {
+      "heading": "How long the department has: the Section 149 time limits",
+      "paragraphs": [
+        "Section 149 sets two bands. The general bar, as the current departmental text puts it, has crept slightly beyond the original flat three years, now expressed as three years and three months from the end of the relevant assessment year for the general run of cases. Where the assessing officer has evidence that the income escaping assessment, represented in the form of an asset or otherwise, amounts to or is likely to amount to fifty lakh rupees or more, Section 149(1)(b) allows the longer window, which the department's own text records as extending up to ten years from the end of the relevant assessment year.",
+        "There has been public discussion, including around the Finance Act, 2024 budget proposals, of shortening that ten-year outer limit for large cases to five years and three months. Whether that change has actually been enacted in the form discussed, or only proposed, could not be confirmed from the sources used for this guide, so a reader facing a notice that relies on the extended window should check the exact clause in force for the relevant assessment year rather than assume either figure applies by default.",
+        "A separate transition applies from the tax year starting 1 April 2026, when the new Income-tax Act, 2025 takes over with its own reassessment provisions, renumbered, including a provision performing the role Section 148A currently plays. For any assessment year before that transition, the old Act's Sections 148A and 149 continue to govern, which matters because a notice issued in late 2026 for an earlier year is still tested against the 1961 Act's language, not the 2025 Act's."
+      ]
+    },
+    {
+      "heading": "The Rajeev Bansal ruling and the TOLA notices",
+      "paragraphs": [
+        "A large batch of reassessment notices was issued between April and June 2021, after the Finance Act, 2021 had already replaced the old reassessment scheme, but the department relied on extensions granted by the Taxation and Other Laws (Relaxation and Amendment of Certain Provisions) Act, 2020, known as TOLA, which had been enacted to deal with pandemic-related compliance delays. Several High Courts, including the Delhi High Court in cases such as Salil Gulati, held that TOLA kept the old regime's limitation alive through 30 June 2021, so notices issued under the old Section 148 during that window were valid.",
+        "The Supreme Court, in Union of India v Rajeev Bansal, decided on 3 October 2024 by a bench of the then Chief Justice D Y Chandrachud and Justices J B Pardiwala and Manoj Misra, held that TOLA's extension overrides Section 149 only to the extent of relaxing the time limit for issuing a notice; it does not revive the repealed old procedure wholesale. Notices issued under the old Section 148 during the TOLA window were treated as deemed show-cause notices under the new Section 148A(b), carried forward under the new regime rather than struck down outright, but the defence of limitation under Section 149 was expressly preserved.",
+        "A notice from that narrow 2021 window cannot be dismissed as void merely because it used the old form, but it also cannot be assumed valid without checking whether the department completed the deemed Section 148A steps within the applicable Section 149 limit. A later order in the connected Amit Jain matter directed assessing officers to deal with objections in line with Rajeev Bansal, which suggests compliance with the post-Bansal procedure is still being tested case by case."
+      ]
+    },
+    {
+      "heading": "What a taxpayer receiving a notice should check first",
+      "paragraphs": [
+        "Start with the date: identify the assessment year the notice concerns and count forward from the end of that year under Section 149 to see whether the notice falls within the general band or needed the fifty-lakh extended band. If it needed the extended band, the notice or the Section 148A(d) order should show the officer's basis for treating the escaped income as fifty lakh rupees or more; a bare assertion without that basis is a fair target for objection.",
+        "Next, check the paper trail for the Section 148A sequence itself: was there a show-cause notice disclosing the actual information relied on, was a genuine opportunity to reply given, and did the resulting order under clause (d) address the reply rather than ignore it. Missing any of these steps is a procedural ground independent of the substantive dispute, and it is usually cheaper to raise at the reassessment stage than to wait and raise it only in appeal.",
+        "Finally, where the notice traces back to the 2021 TOLA window, check whether the assessing officer has in fact treated it as a deemed Section 148A(b) notice and completed the remaining steps under the new regime, consistent with Rajeev Bansal, rather than simply carrying on under the old Section 148 as if nothing had changed."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the tax department reopen my case after three years?",
+      "a": "Only within the limits in Section 149. The general bar runs to three years and three months from the end of the relevant assessment year; a longer window, going up to ten years on the department's own published text, applies only where the escaped income is fifty lakh rupees or more and the officer records that basis."
+    },
+    {
+      "q": "What is a Section 148A notice, and is it the same as a reassessment notice?",
+      "a": "No. A Section 148A notice is a show-cause notice issued before any reassessment notice, disclosing the information the officer relies on and inviting a reply. Only after considering that reply, and passing an order under Section 148A(d), can the officer go on to issue an actual notice under Section 148."
+    },
+    {
+      "q": "What did the Supreme Court decide in Rajeev Bansal about reassessment notices from 2021?",
+      "a": "In Union of India v Rajeev Bansal (3 October 2024), the Court held that the pandemic-era TOLA extensions only relaxed the time limit for issuing a Section 148 notice; they did not revive the old reassessment procedure. Notices issued under the old law in the April to June 2021 window were treated as deemed Section 148A show-cause notices under the new regime, with the taxpayer's limitation defence under Section 149 preserved."
+      },
+    {
+      "q": "Does the new Income-tax Act, 2025 change these time limits?",
+      "a": "The 2025 Act takes over reassessment from the tax year beginning 1 April 2026, with its own renumbered provisions performing the Section 148A role. For any assessment year before that transition, the 1961 Act's Sections 148A and 149 continue to apply, so a notice for an earlier year is tested against the older provisions."
+    },
+    {
+      "q": "What should I do if I get a Section 148A show-cause notice?",
+      "a": "Check the assessment year against the Section 149 time limits, read the notice to see exactly what information is disclosed, and reply within the window given, addressing that specific information rather than the dispute in general terms, since the officer's final order is required to deal with the reply before any Section 148 notice can follow."
+    }
+  ],
+  "references": [
+    "Income-tax Act, 1961, Section 148A (procedure before issuance of notice) and Section 149 (time limit for notice), as substituted by the Finance Act, 2021 and later amended",
+    "Taxation and Other Laws (Relaxation and Amendment of Certain Provisions) Act, 2020 (TOLA)",
+    "Union of India v Rajeev Bansal, Civil Appeal No. 8629 of 2024, Supreme Court, decided 3 October 2024",
+    "Income-tax Act, 2025, reassessment provisions applicable from tax year 2026-27"
+  ],
+  "sources": [
+    "https://www.incometaxindia.gov.in/w/section-149-91",
+    "https://taxguru.in/income-tax/section-149-income-tax-act-1961-modified-finance-act-2021.html",
+    "https://www.taxmann.com/post/blog/opinion-everything-tax-practitioners-need-to-know-about-in-rajeev-bansal-vs-union-of-india",
+    "https://kpmg.com/us/en/taxnewsflash/news/2024/10/tnf-india-procedural-disputes-within-revived-reassessment-proceedings-supreme-court-decision.html",
+    "https://barandbench.com/amp/story/news/tola-overrides-income-tax-act-relaxing-time-reassessment-notices-supreme-court",
+    "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/reassessment-proceedings",
+    "https://www.motilaloswal.com/personal-finance/tax/section-148-income-tax-reassessment-notice-2025-rules"
+  ],
+  "verification_notes": "AUDIENCE: HNI individual or family business receiving a tax notice. TARGET QUERY: Section 148A reassessment notice time limit income tax. DEMAND EVIDENCE: none seen. Section 148A inquiry and show-cause procedure, and the Section 148A(d) order as a precondition to a Section 148 notice: confirmed from incometax.gov.in's reassessment proceedings page and taxguru.in's reproduction of the provision; the exact reply-window in days was not confirmed in two sources and is deliberately not stated as a specific number. Section 149 general bar of three years and three months, and the fifty-lakh/ten-year extended band: confirmed from the official incometaxindia.gov.in Section 149 page and taxguru.in's commentary; the reported Finance Act 2024 proposal to shorten the extended band to five years three months was seen only in one Taxmann opinion piece and is flagged as unconfirmed, not stated as current law. Transition to the Income-tax Act, 2025 from tax year 2026-27, with old-Act provisions continuing for earlier years: confirmed from incometax.gov.in's own transition guidance. Finance Act 2025 restriction on filing an updated return under Section 139(8A) once a Section 148A notice has issued: reported only by motilaloswal.com, a single source, so the guide expressly flags it as unconfirmed by a second source rather than stating it as settled law. Rajeev Bansal facts (date, bench, core holding on TOLA and Section 149, deemed Section 148A(b) notices, follow-on Amit Jain order): confirmed independently by taxmann.com and kpmg.com, with barandbench.com and taxguru.in corroborating the bench composition and the TOLA mechanics; the judgment itself was not opened, so paragraph-level wording is not quoted. Checked this site's existing coverage of Section 132 search and seizure (98-income-tax-search-seizure-section-132-rights-guide) and Section 148A of the CPC caveat-petition guide (39, an unrelated provision that happens to share the number 148A in a different code); neither covers Section 148A/149 of the Income-tax Act, so this is a distinct subject. Checked the stage-final search index for 'reassessment', '148A' and 'Rajeev Bansal'; no hits."
+}
