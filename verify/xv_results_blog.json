@@ -1339,7 +1339,7 @@
   "note": "Core holding (2026 INSC 464, 8 May 2026, Datta & Sharma JJ, Railways is a consumer not a deemed distribution licensee, twin test of operating a distribution system AND supplying third-party consumers) confirmed. But the guide's specific 'roughly Rs 1,600 crore' outstanding-dues figure, stated as the amount flowing from this West Bengal case, is not supported: the only source giving that figure attributes it to dues owed to Bihar discoms NBPDCL/SBPDCL, a different dispute, and a separate enforcement order (MERC) fixed a different figure (Rs 3,351 crore) for Maharashtra's MSEDCL. The amount in this case was left to be computed, not fixed by the Court, so citing a specific aggregate figure for this judgment is unsupported.",
   "fixes": [
    {
-    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly \u20b91,600 crore. The case is reported as 2026 INSC 464.",
+    "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly ₹1,600 crore. The case is reported as 2026 INSC 464.",
     "replace": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, with Railways given a reasonable opportunity to respond to that computation before payment falls due. The case is reported as 2026 INSC 464.",
     "reason": "The specific 'roughly Rs 1,600 crore' figure could not be confirmed as belonging to this case; the only source found for that figure attributes it to a different Railways surcharge dispute involving Bihar discoms, and the Court itself left the amount to be computed rather than fixing a sum."
    }
@@ -5173,5 +5173,77 @@
    "https://legiteye.com/in-cs-comm-246-of-2021-del-hc-delhi-high-court-appreciates-copyright-of-satyajit-ray-on-1966-film-nayak-refuses-to-injunct-novelisation-of-screenplay-asserted-by-producer-rd-bansal-justice-chari-shankar-23-05-2023"
   ],
   "note": "Independently confirmed: RDB and Co. HUF v. HarperCollins Publishers India Pvt. Ltd., 2023 SCC OnLine Del 3046 / neutral citation 2023:DHC:3551, CS(COMM) 246/2021, Justice C. Hari Shankar, 23 May 2023, holding the Bansal(producer)-Ray(screenwriter) arrangement was a contract for service between equals rather than a contract of service, so the producer did not become first owner under the employment exception and Ray remained first owner/author of the screenplay. Division Bench dismissed the appeal in August 2023 (Justices Yashwant Varma and Tushar Rao Gedela), consistent with the draft's hedged reference to an upheld appeal without a confirmed citation. Section 17 default rule and its two exceptions (employment; specific commissioned categories) confirmed as standard statutory text."
+ },
+ {
+  "file": "_drafts/daily/blog/161-gst-appellate-tribunal-appeal-procedure-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 9,
+  "evidence": [
+   "https://taxguru.in/goods-and-service-tax/law-procedure-pre-deposit-tribunal-appeals-gst.html",
+   "https://www.scconline.com/blog/post/2026/08/12/gstat-hyderabad-section-112-penalty-predeposit-prospective-finance-act-2025/",
+   "https://www.lkslaw.com/insights/articles/jurisdiction-of-principal-bench-of-gst-appellate-tribunal-statutory-framework-and-early-judicial-signals",
+   "https://dor.gov.in/files/inline-documents/GSTAT_Principal_Bench_Notification.pdf"
+  ],
+  "note": "Checked Section 112(1)/(3) second-appeal structure, Section 112(8) pre-deposit (admitted amount + 10% of disputed tax) and automatic stay under Section 112(9): all confirmed by independent commentary. Finance Act 2025 proviso requiring 10% pre-deposit of penalty for penalty-only orders, and its prospective (not retrospective) treatment by GSTAT Hyderabad for proceedings pre-dating 1 October 2025: independently confirmed and matches the draft's own careful 'unsettled' framing. September 2025 notification reserving categories (common issues across State Benches; place-of-supply) to the Principal Bench: confirmed in substance (the notification/Section 109 together cover these plus other categories such as anti-profiteering, which the draft does not purport to list exhaustively). No numeric or dated claim found to be wrong."
+ },
+ {
+  "file": "_drafts/daily/blog/162-income-tax-reassessment-notice-section-148a-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 8,
+  "evidence": [
+   "https://www.incometaxindia.gov.in/w/section-149-91",
+   "https://taxguru.in/income-tax/section-149-income-tax-act-1961-modified-finance-act-2021.html",
+   "https://www.taxmann.com/post/blog/opinion-everything-tax-practitioners-need-to-know-about-in-rajeev-bansals-case",
+   "https://kpmg.com/us/en/taxnewsflash/news/2024/10/tnf-india-procedural-disputes-within-revived-reassessment-proceedings-supreme-court-decision.html"
+  ],
+  "note": "Section 149 general bar of three years and three months (current text, substituted w.e.f. 1 September 2024) and the extended ten-year band for escaped income of Rs 50 lakh or more: independently confirmed from the Income Tax Department's own published Section 149 text. Section 148A inquiry/show-cause/speaking-order sequence as precondition to a Section 148 notice: confirmed. Union of India v Rajeev Bansal (3 October 2024) holding -- TOLA only relaxes the Section 149 time limit, does not revive the old procedure wholesale, notices in the April-June 2021 window treated as deemed Section 148A(b) notices with the Section 149 limitation defence preserved -- independently confirmed and correctly reconciles sources that otherwise describe the outcome from opposite angles (revenue-favourable on validity, taxpayer-favourable on procedure). The draft's own flags on unconfirmed items (five-year-three-month proposal; Finance Act 2025 Section 139(8A) restriction, single-sourced) remain appropriately hedged."
+ },
+ {
+  "file": "_drafts/daily/blog/163-geographical-indication-registration-infringement-india-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.indiacode.nic.in/bitstream/123456789/1981/1/a199948.pdf",
+   "https://en.wikipedia.org/wiki/Geographical_Indications_of_Goods_(Registration_and_Protection)_Act,_1999",
+   "https://www.worldtrademarkreview.com/article/scotch-whisky-gi-infringement-case-clarifies-independent-rights-of-registered-owners-following-madhya-pradesh-high-court-ruling",
+   "https://www.scconline.com/blog/post/2023/12/26/madhya-pradesh-high-court-upholds-registered-proprietors-independent-rights-in-scotch-whisky-gi-case-scc-blog/"
+  ],
+  "note": "GI Act 1999 commencement (15 September 2003, S.O. 1051(E)) and Section 18's ten-year renewable duration: independently confirmed from India Code/WIPO Lex. Scotch Whisky Association v. J.K. Enterprises & Ors., Misc. Petition No. 4543 of 2021, Madhya Pradesh High Court (Indore), 18 December 2023, 2023 SCC OnLine MP 5352: independently confirmed, including the exact case name (draft's 'JK Enterprises' matches) and the holding that the registered proprietor (SWA) has an independent right to sue without impleading the authorised user. No numeric or dated claim found to be wrong."
+ },
+ {
+  "file": "_drafts/daily/blog/164-open-access-cross-subsidy-surcharge-electricity-guide.json",
+  "verdict": "FIX",
+  "claims_checked": 7,
+  "evidence": [
+   "https://api.sci.gov.in/supremecourt/2022/36442/36442_2022_4_1501_61283_Judgement_29-Apr-2025.pdf",
+   "https://www.casemine.com/commentary/in/decoupling-cross-subsidy-surcharge-from-tariff-orders-%E2%80%93-commentary-on-jaipur-vidyut-vitaran-nigam-ltd.-v.-rajasthan-textile-mills-association-(2025-insc-592)/view",
+   "https://www.verdictum.in/court-updates/supreme-court/jaipur-vidyut-vitaran-nigam-limited-v-rajasthan-textile-mills-association-2025-insc-592-cross-subsidy-surcharges-1575763",
+   "https://www.livelaw.in/supreme-court/railways-consumer-under-electricity-act-not-deemed-distribution-licensee-supreme-court-533465"
+  ],
+  "note": "Jaipur Vidyut Vitaran Nigam Ltd v Rajasthan Textile Mills Association, 2025 INSC 592, was decided on 29 April 2025, not 30 April 2025 as the draft states in the body text and references. Confirmed by the Supreme Court's own API judgment filename (...Judgement_29-Apr-2025.pdf), and independently by casemine.com, verdictum.in and caseon.in, all giving 29 April 2025. Everything else checked out: Section 42(2)/(4) mechanism, the timing holding itself (surcharge need not be fixed within the tariff cycle), and the 2026 Indian Railways ruling (Indian Railways v. West Bengal State Electricity Distribution Co., 2026 INSC 464, decided 8 May 2026, Railways held to be a 'consumer' not a deemed distribution licensee, APTEL Feb 2024 order affirmed, draft Electricity (Amendment) Bill 2025 carve-out for Railways) were all independently confirmed and accurately stated.",
+  "fixes": [
+   {
+    "find": "decided on 30 April 2025 and reported as 2025 INSC 592",
+    "replace": "decided on 29 April 2025 and reported as 2025 INSC 592",
+    "reason": "Supreme Court's own judgment file and independent case reports give the decision date as 29 April 2025, not 30 April 2025."
+   },
+   {
+    "find": "Jaipur Vidyut Vitaran Nigam Ltd v Rajasthan Textile Mills Association, 2025 INSC 592, decided 30 April 2025",
+    "replace": "Jaipur Vidyut Vitaran Nigam Ltd v Rajasthan Textile Mills Association, 2025 INSC 592, decided 29 April 2025",
+    "reason": "Same date correction in the references list."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/blog/165-contract-farming-agreements-india-law-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.indiacode.nic.in/bitstream/123456789/16976/1/A2021-40.pdf",
+   "https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021",
+   "https://www.tribuneindia.com/news/nation/lok-sabha-passes-bill-to-repeal-farm-laws-344211",
+   "https://www.indiafilings.com/learn/farmers-agreement-on-price-assurance-and-farm-services-dispute-resolution-rules-2020"
+  ],
+  "note": "Farm Laws Repeal Act, 2021 (Act No. 40 of 2021) passed by Lok Sabha and Rajya Sabha on 29 November 2021, repealing the three 2020 farm laws: independently confirmed. Confirmed the repeal also omitted the new sub-section (1A) that the Essential Commodities (Amendment) Act, 2020 had inserted into Section 3 of the Essential Commodities Act, 1955, matching the draft's claim that the stock-limit relaxation was reversed. Confirmed the repealed 2020 Act's three-level dispute mechanism (conciliation board, Sub-Divisional Magistrate, Appellate Authority). No numeric or dated claim found to be wrong."
  }
 ]

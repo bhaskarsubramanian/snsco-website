@@ -919,8 +919,8 @@
   "note": "The core holding is confirmed: NHAI's Section 34 challenge succeeded in setting aside the Rs 911.13 crore termination payment component (tribunal used a Rs 1045.5 crore Total Project Cost figure exceeding the Rs 650 crore Article 48.1 cap), and that result was upheld on 28 September 2026. But the draft materially mischaracterises the 28 September event: independent sources (SupremeToday.ai, LiveLawBiz) show the 28 July 2026 order was a single-judge Section 34 ruling by Justice Sachin Datta, and KEPL's challenge to it was a Section 37 appeal heard and dismissed by a Division Bench of Justices Anil Kshetarpal and Shail Jain on 28 September 2026, not a reconsideration/recall request decided by 'the same court'. The neutral citation 2026:DHC:5961 (per Verdictum, discussing 'Court Restraint; Tribunal's Fidelity to Contract') attaches to the single judge's 28 July order, not the Division Bench's 28 September order.",
   "fixes": [
    {
-    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
-    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
+    "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
+    "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
     "reason": "The 28 September 2026 ruling was a Division Bench dismissing KEPL's Section 37 appeal, not the same court declining to recall its own order."
    },
    {
@@ -4845,7 +4845,7 @@
   "evidence": [
    "https://delhihighcourt.nic.in/app/showFileJudgment/75217112026ARBACOMM772026_195111.pdf"
   ],
-  "note": "Primary court order read directly in this run. Every fact in the draft \u2014 case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions \u2014 matches the order's text exactly."
+  "note": "Primary court order read directly in this run. Every fact in the draft — case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions — matches the order's text exactly."
  },
  {
   "file": "_drafts/daily/news/50-up-rera-two-thirds-consent-building-plan-changes-2026.json",
@@ -6467,5 +6467,119 @@
    "https://supremetoday.ai/delhi-high-court-cghs-retirees-ruling-20261126069"
   ],
   "note": "Independently confirmed: Delhi HC, Justice Amit Mahajan, order around 26 November 2026, dismissing a former IIPA employee's claim to continued CGHS coverage after retirement; held the 2014 OM lets a 'desirous' autonomous body extend CGHS to retirees on accepting the cost, not create an automatic entitlement; IIPA's Rs 20+ crore ten-year cost estimate and rejection of the parity claim both confirmed. No duplicate found on live site (the CGHS-named housing society item at updates/84 is a different, unrelated matter)."
+ },
+ {
+  "file": "_drafts/daily/news/113-delhi-hc-lawrence-school-tigerfire-never-give-in-trademark.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.barandbench.com/news/delhi-high-court-allows-sanjay-dutts-vodka-brand-to-use-lawrence-schools-motto",
+   "https://www.livelawbiz.com/trademark/use-of-schools-registered-motto-as-motivational-slogan-not-trademark-infringement-delhi-high-court-560611",
+   "https://lawchakra.in/high-court/delhi-high-court/lawrence-school-motto/",
+   "https://courtbook.in/posts/delhi-high-court-allows-sanjay-dutts-tigerfire-vodka-brand-to-use-lawrence-schools-never-give-in-motto"
+  ],
+  "note": "Independently confirmed: Delhi HC, Justice Jyoti Singh, 23 November 2026, vacated the March ad interim injunction against Tigerfire and dismissed the school's own interim injunction application in CS(COMM) 246/2026 (2026:DHC:10371 per one secondary report). A separate search specifically resolved the case-number ambiguity the draft itself flagged: CS(COMM) 245/2026 is confirmed as the distinct, earlier Meta-takedown suit (16 March 2026), not this one, so 246/2026 is correct. Reasoning on Class 16/41 registrations and absence of standalone trademark reputation/dilution evidence confirmed by LiveLawBiz and LawChakra."
+ },
+ {
+  "file": "_drafts/daily/news/114-cci-samara-calyx-associated-road-carriers-logistics-merger.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelawbiz.com/competition-law/cci/competition-commission-of-india-clears-proposed-combination-samara-aif-calyx-container-terminals-associated-road-carriers-560052",
+   "https://www.barandbench.com/law-firms/dealstreet/trilegal-jsa-solicis-lex-act-on-samara-capitals-stake-acquisition-in-associated-road-carriers-calyx-container-terminals",
+   "https://www.tribuneindia.com/news/business/cci-approves-samara-funds-stake-acquisition-in-calyx-merger-with-associated-road-carriers",
+   "https://dealroom.co/news/176676-india-s-cci-clears-samara-capital-s-1-200-crore-logistics-merger/"
+  ],
+  "note": "Independently confirmed via multiple outlets (Businessworld, Tribune, Newsable/ANI, Dealroom, press release coverage dated 27 Nov 2026 referencing a Wednesday approval, consistent with 25 Nov 2026 clearance date = Wednesday). Deal structure confirmed exactly: Samara's two AIFs take stakes in Calyx, Calyx acquires a stake in ARC and merges into it with ARC surviving. Calyx incorporation year 2006 confirmed (EMIS: 12/12/2006); ARC's 1972 incorporation confirmed. Deal value correctly omitted by the draft given conflicting press figures (~Rs 1,200 crore vs ~$130M), which independent search also found conflicting and unconfirmed by the CCI's own release."
+ },
+ {
+  "file": "_drafts/daily/news/115-delhi-hc-teri-pachauri-posh-icc-jurisdiction-local-committee.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.barandbench.com/news/delhi-high-court-sets-aside-teri-icc-report-against-rk-pachauri-in-sexual-harassment-case-orders-fresh-probe",
+   "https://www.verdictum.in/delhi-high-court/ax-v-union-of-india-2026dhc10377-internal-committee-posh-act-jurisdiction-local-committee-1626379",
+   "https://lawchakra.in/high-court/delhi-high-court/rk-pachauri-icc-report/",
+   "https://www.nationalheraldindia.com/national/delhi-high-court-sets-aside-sexual-harassment-inquiry-findings-against-former-teri-chief-rk-pachauri"
+  ],
+  "note": "Independently confirmed by Bar & Bench, Verdictum, LawChakra and National Herald: AX v. Union of India & Ors., 2026:DHC:10377, Justice Amit Mahajan, 17 November 2026. Quashed TERI's ICC report (19 May 2015) and the Industrial Tribunal judgment (3 July 2023) for want of jurisdiction, holding Pachauri fell within the Act's definition of employer so the complaint belonged before the Local Committee under Section 6, not the Internal Committee. Cross-examination-not-absolute-right / fair-opportunity-to-rebut holding also independently confirmed."
+ },
+ {
+  "file": "_drafts/daily/news/116-delhi-hc-nhai-bscpl-arbitral-award-upheld.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://delhihighcourt.nic.in/app/showFileJudgment/75223112026OMPCOMM1682016_191341.pdf",
+   "https://courtkutchehry.com/judgments/national-highways-authority-of-india-vs-bscpl-infrastructure-limited"
+  ],
+  "note": "Independently confirmed against the Delhi High Court's own judgment file (near-primary source) and CourtKutchehry's case summary: O.M.P.(COMM) 168/2016, Justice Om Prakash Shukla, 23 November 2026, petition dismissed. Contract date 12.04.2006, claim heads (financing charges, overheads, bonus, lost profit), awarded sum of Rs 6,86,95,108 with 10% p.a. interest compounded monthly, and NHAI's narrow public-policy argument all confirmed directly from the judgment text."
+ },
+ {
+  "file": "_drafts/daily/news/117-supreme-court-ganesh-benzoplast-state-trading-corporation-ibc-sica.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelaw.in/supreme-court/ibc-cannot-be-invoked-to-recover-full-dues-contrary-to-binding-sica-rehabilitation-scheme-supreme-court-558804",
+   "https://www.taxscan.in/corporate-laws/unsecured-creditors-bound-by-approved-rehabilitation-scheme-cannot-claim-full-dues-supreme-court-read-order",
+   "https://lawchakra.in/supreme-court/sica-rehabilitation-scheme/",
+   "https://www.multibagg.ai/market-pulse/articles/ganesh-benzoplast-ibc-scheme-dues-cmwkm99nw000k2do20xnv4vbm"
+  ],
+  "note": "Independently confirmed by LiveLaw, Taxscan, LawChakra and Multibagg: Ganesh Benzoplast Ltd v. State Trading Corporation of India Ltd, Civil Appeal No. 3097 of 2026, 2026 INSC 1223, decided 16 November 2026 by Justices Sanjay Kumar and Sanjeev Sachdeva. Set aside NCLAT's order reviving STC's Section 9 petition and restored NCLT Mumbai's 2020 order. Confirmed that the SICA-sanctioned scheme (Delhi HC, Dec 2015) bound STC to 25% of principal dues (~Rs 2.19 crore, with minor digit variation across sources, correctly handled by the draft using only the rounded figure), and Section 9 could not be used to recover beyond that."
+ },
+ {
+  "file": "_drafts/daily/updates/106-delhi-hc-deity-dda-nursery-plot-laxmi-nagar-encroachment.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.barandbench.com/news/god-resides-in-hearts-not-bricks-delhi-high-court-orders-removal-of-laxmi-narayan-deity-temple",
+   "https://www.verdictum.in/delhi-high-court/deity-shri-laxmi-narayan-v-delhi-development-authority-nazul-property-god-resides-heart-and-soul-mortar-bricks-1627122",
+   "https://www.newsgram.com/law-order/2026/12/05/delhi-high-court-laxmi-narayan-temple-removal-dda",
+   "https://indialegallive.com/constitutional-law-news/courts-news/delhi-high-court-rejects-regularisation-of-temple-built-on-nursery-school-plot/"
+  ],
+  "note": "Independently confirmed: Deity Shri Laxmi Narayan & Anr. v. DDA & Ors., 2026:DHC:10847, 4 December 2026 (Justice Jasmeet Singh per secondary reports; the draft itself states no bench). Plot of about 926 sq.m in A-Block, Priyadarshini Vihar, Laxmi Nagar, earmarked for a nursery school, two-week removal order, rejection of the deity's juristic-personality and alternative-allotment arguments, all confirmed by multiple independent outlets. Distinguished from an unrelated but similarly-themed Sanmati Sabha v DDA ruling (2026:DHC:7548) that some search results surfaced; not the same case."
+ },
+ {
+  "file": "_drafts/daily/updates/107-cbdt-form-173b-non-resident-schedule-iv-exemption.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-156-2026-pdf",
+   "https://www.taxscan.in/income-tax/cbdt-introduces-form-173b-for-nris-seeking-income-tax-exemption-know-due-date-other-requirements-read-notification",
+   "https://blog.saginfotech.com/cbdt-introduces-rule-281b-form-173b-non-residents-claiming-tax-exemption",
+   "https://calcguru.in/tax-updates/cbdt-notification-156-2026-form-173b-rule-281b-non-resident-exemption/"
+  ],
+  "note": "Independently confirmed from the Income Tax Department's own notification PDF and multiple tax-update outlets: Notification No. 156/2026 inserting Rule 281B and Form 173B for non-residents claiming the Schedule IV, Sl. No. 13B exemption under the Income-tax Act, 2025; notified 30 November 2026, gazetted 1 December 2026 as G.S.R. 1020(E); yearly filing by the return due date, electronic filing with digital signature and CA verification. The draft's own flag of a minor F.No. discrepancy across secondary sources (370142/36 vs /28) is consistent with what independent search also found."
+ },
+ {
+  "file": "_drafts/daily/updates/108-delhi-hc-ncdrc-two-member-bench-mercedes-benz.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.verdictum.in/delhi-high-court/mercedes-benz-india-private-limited-v-universal-consortium-of-engineers-private-limited-2026dhc10894-1627241",
+   "https://www.verdictum.in/pdf_upload/2026/12/07/mercedes-v-universal-consortium-1789015.pdf"
+  ],
+  "note": "Independently confirmed: Mercedes-Benz India Pvt. Ltd. v. Universal Consortium of Engineers Pvt. Ltd., 2026:DHC:10894, W.P.(C) 14307/2023, 3 December 2026, setting aside a single-member NCDRC order dismissing Mercedes-Benz's first appeal and remanding for hearing before a two-member bench. The Ankita Developers v. Pramod Ghate precedent the draft attributes to the Bombay High Court is confirmed as actually relied on by the Delhi HC in this ruling per the Verdictum report itself, though an independent second report was not found (consistent with the draft's own verification_notes, which already flag this as a near-primary, single-source-family point)."
+ },
+ {
+  "file": "_drafts/daily/updates/109-calcutta-hc-maintenance-strict-proof-of-marriage-not-required.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-restores-maintenance-order-for-wife-holds-strict-proof-of-marriage-not-required-us-125-crpc-561567",
+   "https://www.barandbench.com/news/strict-proof-marriage-not-precondition-maintenance-section-125-crpc-calcutta-high-court",
+   "https://lawchakra.in/high-court/calcutta-high-court/strict-proof-of-marriage/"
+  ],
+  "note": "Independently confirmed: Calcutta HC, Justice Chaitali Chatterjee Das, CRR 4878 of 2024, 7 December 2026, restoring a Rs 7,000/month maintenance order, holding Section 125 proceedings are quasi-civil so strict proof of marriage (as a matrimonial suit would require) is not needed. Confirmed across LiveLaw, Bar & Bench and LawChakra."
+ },
+ {
+  "file": "_drafts/daily/updates/110-calcutta-hc-plant-variety-gg-511-rice-seeds-injunction.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.barandbench.com/news/litigation/heres-why-calcutta-high-court-restrained-sale-of-gg-511-rice-seeds",
+   "https://lawchakra.in/high-court/calcutta-high-court/plant-variety-infringement/",
+   "https://indiankanoon.org/doc/64331342/"
+  ],
+  "note": "Independently confirmed: UACI Seeds and Biotech Pvt. Ltd. v. GG Crop Science, IP-COM/52/2025, Calcutta HC IP Division, order of 1 December 2026 restraining sale of GG 511 rice seeds after finding 100% genetic similarity to UACI's registered SS 511 variety. Justice Arindam Mukherjee (matching the later-stage judge per case-status records; the February 2026 DNA-expert order was by Justice Ravi Krishan Kapur, consistent with the draft's own account of procedural history). MTU-1153/Chandra defence and its rejection for lack of a DUS report independently confirmed. The 'GG Crop Science' vs 'GG Corp Science' naming inconsistency the draft already flags was also found independently."
  }
 ]
