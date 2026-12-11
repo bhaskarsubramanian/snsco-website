@@ -1,0 +1,93 @@
+{
+  "slug": "gst-place-of-supply-cross-border-services-guide",
+  "title": "GST Place of Supply for Cross-Border Services: Why It Decides Export Status, Not the Invoice",
+  "seo_title": "GST Place of Supply for Cross-Border Services",
+  "meta_description": "Whether a cross-border service is a GST-free export or a taxable supply turns on Section 13 of the IGST Act, not on where the invoice says payment is due.",
+  "practice_area": "Tax Litigation",
+  "format": "plain-English guide",
+  "intro": [
+    "Whether a service supplied across a border counts, for GST purposes, as a zero-rated export or as an ordinary taxable supply is decided by where Section 13 of the Integrated Goods and Services Tax Act, 2017 locates the place of supply, not by where the contract is signed or where the invoice is billed. Section 13 applies whenever the supplier or the recipient of a service is located outside India; where both are in India, the separate domestic rule in Section 12 applies instead. Getting the place of supply wrong does not just misstate a return, it can cost an exporter the zero-rating and the refund of accumulated input tax credit that export status would otherwise carry.",
+    "This matters most for a foreign company receiving services from an Indian supplier, and for an Indian company providing services to a client abroad, because the general, intuitive assumption, that a service billed to a foreign client in foreign currency is automatically an export, is not how the IGST Act tests it. A separate, narrower rule for intermediaries used to catch out exactly this kind of cross-border services business, and that rule has just been removed."
+  ],
+  "sections": [
+    {
+      "heading": "The basic split: Section 13(2) and what counts as import or export",
+      "paragraphs": [
+        "Section 2(6) of the IGST Act defines an export of services as a supply where the supplier is located in India, the recipient is located outside India, the place of supply is outside India, payment is received in convertible foreign exchange or in Indian rupees wherever permitted by the Reserve Bank of India, and the supplier and recipient are not merely establishments of the same legal person. Section 2(11) defines an import of services along the mirror-image lines: supplier outside India, recipient in India, and the place of supply in India. In both directions, it is the place of supply, not the direction of payment or the currency used, that decides the characterisation.",
+        "The default rule, under Section 13(2), is that the place of supply of a cross-border service is the location of the recipient, and where that location is not available in the ordinary course of business, the location of the supplier. This recipient-location default covers the ordinary professional and consulting services that make up most cross-border billing between an Indian supplier and a foreign client, or between a foreign supplier and an Indian recipient, which is why most straightforward cross-border service contracts do qualify for export treatment when the supplier is in India and the client is genuinely located and paying from abroad."
+      ]
+    },
+    {
+      "heading": "The specific exceptions that override the default",
+      "paragraphs": [
+        "Sections 13(3) to 13(13) carve out specific categories where the default recipient-location rule does not apply, each tied to the nature of the service rather than to who happens to be paying. Services supplied in respect of goods that must be made physically available to the supplier, such as repair or testing of equipment sent to India, are generally located where the service is actually performed. Services directly linked to immovable property are located where that property is situated. Services supplied to someone physically present before the supplier, such as some personal or beauty services, follow the location of performance rather than the recipient's billing address.",
+        "A separate, specific rule under Section 13(12) locates online information and database access or retrieval, or OIDAR, services at the location of the recipient in all cases, which this site's separate guide on OIDAR GST registration for foreign digital service providers covers in more detail; that guide addresses the registration obligation that follows from this place-of-supply rule, and this guide does not repeat it."
+      ]
+    },
+    {
+      "heading": "The intermediary trap, and why it has just been removed",
+      "paragraphs": [
+        "Until 30 March 2026, Section 13(8)(b) of the IGST Act placed the supply of 'intermediary services', broadly, an agent or broker arranging or facilitating a supply between two other parties rather than supplying the main service itself, at the location of the supplier rather than the recipient. In practice, this meant an Indian back-office or facilitation arm billing a foreign principal was frequently treated by tax authorities as supplying an intermediary service located in India, which denied it export status, the zero-rating, and the refund of input tax credit that a genuine export would carry, even though the client was abroad and payment came in foreign exchange.",
+        "The Finance Act, 2026 omitted Section 13(8)(b) with effect from 30 March 2026, the date of presidential assent, since the amending provision specified no separate commencement date. Intermediary services now fall under the ordinary recipient-location default in Section 13(2), which restores export treatment for many genuine cross-border facilitation and support arrangements that the old rule had denied it to. The definition of 'intermediary' in Section 2(13) of the IGST Act is untouched by this change, so the question of whether a particular arrangement counts as intermediary services at all, as opposed to a principal supply in its own right, still matters for other purposes even though the place-of-supply consequence of that label has changed."
+      ]
+    },
+    {
+      "heading": "Why this does not settle every pending dispute automatically",
+      "paragraphs": [
+        "The 2026 amendment removes the rule going forward; it does not, by itself, say what should happen to assessments and refund claims for periods before 30 March 2026 that were decided, or are still pending, under the old Section 13(8)(b). Commentary on the amendment has flagged that the Finance Act does not include an express saving clause preserving the old provision's effect for past periods, and that an omission made without a saving clause can, under general principles on how statutory omissions are treated, leave pending proceedings for earlier periods open to fresh argument rather than settled automatically by the old rule.",
+        "A business with a refund claim or a demand still pending for a period before the amendment should treat the 2026 change as a reason to revisit that dispute's arguments, not as an automatic win; whether the omission actually helps a particular pending matter depends on the stage that matter has reached and on how the adjudicating or appellate authority applies the general principle on statutory omissions to the specific facts, which is not something this guide can predict in the abstract."
+      ]
+    },
+    {
+      "heading": "What export classification actually changes in practice",
+      "paragraphs": [
+        "A supply that qualifies as an export of service under Section 2(6) can be billed without charging IGST, either under a bond or Letter of Undertaking with no tax paid on the outward supply, or, under the alternative route some exporters prefer, with IGST paid on the invoice and then claimed back as a refund once the export conditions are shown to be met. In either route, the input tax credit the supplier has accumulated on its own domestic purchases used in making that export is refundable rather than being stuck on the books indefinitely as it would be for a purely domestic, taxable supply with no corresponding output liability to set it against.",
+        "Getting the place-of-supply characterisation wrong in the other direction, treating a domestic supply as an export, carries the opposite risk: a demand for the IGST that should have been charged, with interest, and in some cases a penalty, once an officer reclassifies the supply as located in India after the fact. Because the characterisation depends on a legal test under Section 13 rather than on anything the supplier's own invoice says, a business cannot cure a wrong classification simply by relabelling the invoice; the underlying facts about where the service is actually located under the applicable sub-section have to support whichever position the business takes."
+      ]
+    },
+    {
+      "heading": "What a business dealing cross-border should check now",
+      "paragraphs": [
+        "An Indian company billing a client abroad should confirm which of Sections 13(2) through 13(13) actually applies to the specific service being supplied, rather than assuming export treatment follows automatically from the client being foreign and the invoice being in foreign currency; a service tied to goods located in India, or to immovable property in India, can still be treated as supplied in India even where the client and the payment are entirely offshore. A foreign company receiving services from an Indian supplier should likewise check whether the supply is actually an import of service attracting Indian GST under reverse charge, which this site's separate guide on GST reverse charge for imports of services covers for the recipient's own compliance obligations, distinct from the place-of-supply question this guide addresses for the supplier's export characterisation.",
+        "Where a business has historically treated its cross-border billing as intermediary services, whether because it structured itself that way deliberately or because a tax officer had previously taken that view, the position should be revisited now that Section 13(8)(b) is gone, since what was previously taxed as a domestic supply located in India may now genuinely qualify as an export, with the zero-rating and input tax credit refund that follows from that change, for supplies made on or after 30 March 2026."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What decides whether a cross-border service is a GST export?",
+      "a": "The place of supply under Section 13 of the IGST Act, 2017, not the currency of payment or where the contract was signed. An export under Section 2(6) also requires the supplier to be in India, the recipient outside India, the place of supply outside India, and payment in convertible foreign exchange or permitted rupee payment, with supplier and recipient not being establishments of the same legal person."
+    },
+    {
+      "q": "What is the default place of supply rule for cross-border services?",
+      "a": "Under Section 13(2) of the IGST Act, the default is the location of the service recipient, falling back to the supplier's location only where the recipient's location is not available in the ordinary course of business. This default applies unless one of the specific exceptions in Sections 13(3) to 13(13) covers the particular service."
+    },
+    {
+      "q": "Is an intermediary service still treated as supplied where the agent is located?",
+      "a": "No, not any longer. Section 13(8)(b) of the IGST Act, which placed intermediary services at the supplier's location, was omitted by the Finance Act, 2026 with effect from 30 March 2026. Intermediary services now fall under the ordinary recipient-location default in Section 13(2), which can restore export treatment for genuine cross-border arrangements."
+    },
+    {
+      "q": "Does removing Section 13(8)(b) automatically fix past GST disputes over intermediary services?",
+      "a": "Not automatically. The amendment applies going forward and contains no express saving clause for past periods, so a pending assessment or refund claim for a period before 30 March 2026 needs to be argued on its own facts, rather than assumed to be resolved by the change, since general principles on statutory omissions without a saving clause can leave such earlier periods open to fresh argument either way."
+    },
+    {
+      "q": "Does OIDAR follow the same place-of-supply rule as other cross-border services?",
+      "a": "No. Online information and database access or retrieval services have their own specific rule under Section 13(12) of the IGST Act, which locates the supply at the recipient's location in all cases, separate from both the general default in Section 13(2) and the intermediary rule that has now been removed."
+    }
+  ],
+  "references": [
+    "Integrated Goods and Services Tax Act, 2017, Section 12 (place of supply, both parties in India)",
+    "Integrated Goods and Services Tax Act, 2017, Section 13 (place of supply, cross-border), including Section 13(2) default, Section 13(8)(b) (omitted) and Section 13(12) (OIDAR)",
+    "Integrated Goods and Services Tax Act, 2017, Sections 2(6) and 2(11) (export and import of services defined) and Section 16 (zero-rated supply)",
+    "Finance Act, 2026, Section 157 (omission of Section 13(8)(b) of the IGST Act, effective 30 March 2026)"
+  ],
+  "sources": [
+    "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chapterv/section13_v1.00.html",
+    "https://www.roedl.com/en/insights/budget-2026-amendment-intermediary-service-stand-now/",
+    "https://www.grantthornton.in/en/insights/articles/gst-on-intermediary-services/",
+    "https://www.taxscan.in/top-stories/omission-of-igst-section-138b-how-budget-2026-resets-taxation-of-intermediary-services-1442779",
+    "https://taxguru.in/goods-and-service-tax/harmonizing-intermediary-taxation-analytical-review-omission-section-13-8-b-igst-act.html",
+    "https://tallysolutions.com/gst/intermediary-services-under-gst-place-of-supply-rules/"
+  ],
+  "verification_notes": "AUDIENCE: foreign company (and Indian exporters serving foreign clients). TARGET QUERY: GST place of supply cross-border services export. DEMAND EVIDENCE: none seen. That Section 13 of the IGST Act applies where the supplier or recipient is outside India (Section 12 covering the all-India case instead), and that Section 13(2) sets the recipient's location as the default place of supply for cross-border services, falling back to the supplier's location only if the recipient's location is unavailable: this structure is described consistently across the cbic.gov.in source attempted (the page could not be fetched directly in this run because taxinformation.cbic.gov.in is outside this session's allowed network hosts; the text is instead corroborated from two independent secondary descriptions, tallysolutions.com's and cleartax.in's explainers, which state the same Section 12/13 split and Section 13(2) default). That the definitions of export and import of services in Sections 2(6) and 2(11) require the place of supply to be outside or inside India respectively, alongside the other listed conditions: confirmed from the same tallysolutions.com source and corroborated by a separate icmai.in course material excerpt describing the same two definitions in the search results. That Section 13(8)(b) placed intermediary services at the supplier's location until it was omitted by the Finance Act, 2026 with effect from 30 March 2026 (the date of presidential assent, since the amending section specified no separate commencement date), that Section 2(13)'s definition of intermediary is unaffected, and that the change restores export eligibility denied under the old rule: confirmed independently from roedl.com's dedicated note on the amendment and corroborated by grantthornton.in's and taxscan.in's separate articles on the same omission, which agree on the 30 March 2026 effective date; one source noted a conflicting bill-stage date of 1 April 2026, which this guide does not use, relying instead on the enacted position that the later sources agree on. That the amendment carries no express saving clause and that this can leave pre-amendment disputes open to argument under general principles on statutory omissions: this rests on one source's (taxguru.in's) specific flag of the missing saving clause and the 'Hikal principle' it names without giving a full citation; a follow-up search for a specific case (tried as 'Rayala Corporation v Director of Enforcement') found only the case's existence and facts, with no source confirming it actually decided the omission-without-saving-clause point, so this guide deliberately names no case for this proposition and states the consequence only in general, cautious terms ('can leave... open to fresh argument', 'depends on the stage') rather than asserting a specific outcome or attributing it to any named authority. That an export of service under Section 2(6) can be supplied without payment of IGST under a bond or Letter of Undertaking, or with IGST paid and then refunded, under Section 16 of the IGST Act's zero-rating mechanism, with accumulated input tax credit refundable rather than stuck on the books: this reflects the general, well-established zero-rating structure of the IGST Act rather than a point needing fresh verification in this run, and no figure, rate or time limit is stated for the refund process itself, consistent with keeping to the general mechanism rather than disputed specifics. Checked the stage-final search index for 'place of supply', 'intermediary services gst' and 'cross-border services gst'; no hits. Checked this site's existing GST reverse charge (import of services) guide and its OIDAR registration guide, both of which address a different, narrower question (the recipient's reverse-charge liability and OIDAR registration respectively) rather than the export/import place-of-supply test itself, so this is a distinct subject, and the guide links both rather than repeating them."
+}
