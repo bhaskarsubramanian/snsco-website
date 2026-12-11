@@ -1,0 +1,93 @@
+{
+  "slug": "pathological-arbitration-clause-defects-india-guide",
+  "title": "Pathological Arbitration Clauses: When Will an Indian Court Save a Defective Clause?",
+  "seo_title": "Pathological Arbitration Clauses in India",
+  "meta_description": "A badly worded arbitration clause is not automatically dead in India. Courts cure some defects and strike down others. Where that line falls.",
+  "practice_area": "Arbitration & Dispute Resolution",
+  "format": "case-law explainer",
+  "intro": [
+    "A defectively worded arbitration clause does not automatically fail in India. A court asked to appoint an arbitrator or refer a dispute under Section 7 of the Arbitration and Conciliation Act, 1996 will first try to read the clause in a way that gives effect to what the parties plainly meant, as the Supreme Court did in Enercon (India) Ltd v Enercon GmbH, [2014] 2 SCR 855, where a muddled seat-and-venue clause was held workable rather than void. The clause fails only where its wording shows no genuine agreement to refer disputes to a neutral arbitral tribunal at all, which is what the Supreme Court held in South Delhi Municipal Corporation of Delhi v SMS Limited, 2025 INSC 693, about a clause that sent disputes to the Municipal Commissioner rather than an independent arbitrator.",
+    "Foreign counterparties drafting contracts with Indian parties run into this problem often, usually because a boilerplate dispute-resolution clause from one jurisdiction's template is dropped into a contract governed by Indian law without checking whether its seat, its institution, or its appointing mechanism still makes sense here. Knowing which defects a court will fix and which ones kill the clause outright changes how much time gets spent litigating the forum before anyone gets to the merits."
+  ],
+  "sections": [
+    {
+      "heading": "What 'pathological' actually means",
+      "paragraphs": [
+        "The word is not used in the Arbitration and Conciliation Act, 1996. It comes from international arbitration writing, describing a clause so badly drafted that it cannot operate exactly as written, whether because the parties never settled on one seat, borrowed language that contradicts itself, or named a mechanism that cannot practically function. An Indian court does not ask whether the clause is elegant. It asks whether, read as a whole, the clause still shows an intention to arbitrate before a neutral tribunal, and whether that intention can be given effect without the court having to invent terms the parties never agreed to.",
+        "The commonest defects seen in cross-border contracts with an Indian party are naming two different cities as the arbitration's location without saying which one is the seat, using 'may refer to arbitration' alongside a separate clause giving a named court exclusive jurisdiction over the same disputes, naming an arbitral institution that has since closed or never administered the stated rules, and routing the dispute to an officer or department of one of the contracting parties rather than to an independent arbitrator."
+      ]
+    },
+    {
+      "heading": "Courts try to rescue a clause before they strike it down",
+      "paragraphs": [
+        "In Enercon, the contract's dispute clause referred to arbitration in London under English institutional rules while the substantive contract was governed by Indian law, and a separate clause gave Indian courts jurisdiction over certain matters. The Supreme Court, applying its earlier ruling in Bharat Aluminium Co v Kaiser Aluminium Technical Services Inc, (2012) 9 SCC 552 (BALCO), held that the seat of the arbitration was India, not London, because the substantive governing law was Indian and the parties' overall intention pointed to Indian-seated arbitration with London used only as a convenient venue for hearings. It followed that English courts had no concurrent supervisory jurisdiction over the arbitration.",
+        "The general approach the Court took, reading the clause as a whole rather than seizing on one inconsistent phrase to defeat the parties' evident intention to arbitrate, is the method Indian courts apply across similar disputes: they ask what the clause was trying to achieve before deciding that it cannot be made to work at all."
+      ]
+    },
+    {
+      "heading": "Where rescue fails: internal review dressed up as arbitration",
+      "paragraphs": [
+        "South Delhi Municipal Corporation of Delhi v SMS Limited, 2025 INSC 693, decided on 15 May 2025, concerned concession agreements for a multi-storeyed parking facility built on a design-build-finance-operate-transfer basis. Article 20 of the agreements referred disputes for 'mediation' by the Municipal Commissioner, and the High Court had read this as an arbitration clause in one connected case while refusing to do so in another. The Supreme Court held that Article 20 was not a Section 7 arbitration agreement at all: a reference to the Corporation's own officer, with no independent tribunal and no clearly binding adjudicatory procedure, does not show the consensus to arbitrate before a neutral decision-maker that Section 7 requires, whatever label the clause uses.",
+        "The Court drew on its earlier ruling in South Delhi Municipal Corporation v SMS AAMW Tollways (P) Ltd, (2019) 11 SCC 776, and used the occasion to warn that public-sector contracts in particular should not leave this kind of ambiguity in their dispute clauses. The practical lesson for a private contract is the same: calling a process 'arbitration', 'mediation' or 'adjudication' does not settle its legal character; what matters is whether the clause actually sets up a neutral tribunal whose decision the parties have agreed in advance to treat as final and binding on the merits."
+      ]
+    },
+    {
+      "heading": "Seat versus venue: the defect that causes the most litigation",
+      "paragraphs": [
+        "BALCO fixed the modern Indian position that the seat of arbitration determines which country's courts have supervisory jurisdiction over the arbitration, including the power to entertain a challenge to the award, while the venue is only the physical place where hearings happen to be held and carries no legal consequence of its own. A clause that names a city as the 'venue' while never naming a seat, or that uses 'seat' and 'venue' as if they were interchangeable, invites exactly the kind of dispute Enercon had to resolve: both sides end up arguing, months into the relationship going wrong, about which country's courts even have the power to hear a Section 34 challenge or a Section 9 application for interim relief.",
+        "This is also the point where cross-border contracts most often fail, because many institutional model clauses drafted outside India use 'place of arbitration' loosely, and an Indian party or counsel unfamiliar with the seat and venue distinction carries that looseness straight into the executed contract."
+      ]
+    },
+    {
+      "heading": "What follows once a clause is held pathological",
+      "paragraphs": [
+        "If a court holds, as in the SDMC case, that there is no valid Section 7 arbitration agreement, the party that wanted arbitration cannot get an arbitrator appointed under Section 11, and a party sued in the ordinary courts cannot have the suit referred out under Section 8. The dispute proceeds in the civil courts, or before whatever specific mechanism the contract actually did create, subject to that mechanism's own legal character being examined on its own terms rather than assumed from the label the parties gave it.",
+        "Where the defect is one a court is willing to cure, the remedy is narrower than striking the whole clause down. A court exercising its Section 11 power, or the tribunal once constituted, can read an ambiguous seat reference the way Enercon did, and a workable part of the clause can survive even where one specific mechanism in it, such as a flawed appointment procedure, is severed and replaced by the statutory default. This site's guide on unilateral appointment of arbitrators under Article 14 of the Arbitration and Conciliation Act covers how that severance plays out when the appointment mechanism itself is the defective part, and the guide on Section 9 interim relief covers what a party can still do while the forum question is being argued out."
+      ]
+    },
+    {
+      "heading": "Drafting lessons for a cross-border contract",
+      "paragraphs": [
+        "Name the seat expressly and separately from the venue, using the words 'seat of arbitration' rather than 'place of arbitration' and stating outright that hearings may be held elsewhere without changing the seat. Use mandatory language, 'shall be referred to and finally resolved by arbitration', rather than 'may refer to arbitration', and if a separate clause is meant to preserve a party's right to approach a court for interim relief pending the constitution of the tribunal, say so explicitly rather than leaving two clauses to contradict each other on jurisdiction generally.",
+        "If the clause names an arbitral institution, confirm that the institution still exists and still administers disputes under the specific rules named, since institutions do merge, rename themselves or wind down, and a dead institution in the clause creates exactly the kind of workability problem courts have to resolve case by case. If the point of the clause is to keep the decision-maker neutral, do not substitute an employee or officer of one of the contracting parties for an arbitrator, however convenient that might look at the drafting stage; South Delhi Municipal Corporation shows what a court does with that kind of clause once a dispute actually arises."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a pathological arbitration clause?",
+      "a": "It is a term from arbitration practice, not the statute, for a dispute clause so badly drafted that it cannot work exactly as written, for example by naming no seat, using only discretionary language, or naming a defunct institution. Indian courts try to read such a clause to give effect to the parties' evident intention before concluding it cannot function at all."
+    },
+    {
+      "q": "Can an Indian court fix a badly drafted arbitration clause?",
+      "a": "Often, yes. In Enercon (India) Ltd v Enercon GmbH the Supreme Court read a clause that confused the seat and the venue of arbitration in a way that let the arbitration proceed in India, relying on its earlier ruling in BALCO on how the seat is determined. The cure has limits, and a clause that shows no real agreement to arbitrate before a neutral tribunal will not be saved."
+    },
+    {
+      "q": "Does calling a process 'mediation' instead of 'arbitration' defeat the clause?",
+      "a": "The label used in the contract is not decisive either way. In South Delhi Municipal Corporation of Delhi v SMS Limited the Supreme Court looked past the word 'mediation' to ask whether the clause actually created a neutral arbitral tribunal under Section 7 of the Arbitration and Conciliation Act, 1996, and held that a reference to the municipal body's own Commissioner did not."
+    },
+    {
+      "q": "What is the difference between the seat and the venue of arbitration?",
+      "a": "The seat fixes which country's courts have supervisory jurisdiction over the arbitration, including over a challenge to the award. The venue is only the physical location of hearings and has no legal consequence of its own. BALCO established this distinction for Indian law, and confusing the two in a clause is the most common drafting defect that ends up litigated."
+    },
+    {
+      "q": "What happens if a court decides the arbitration clause never created a valid agreement to arbitrate?",
+      "a": "The party wanting arbitration cannot get an arbitrator appointed under Section 11 of the Act, and a suit cannot be referred out under Section 8. The dispute is decided in the ordinary civil courts, or before whatever other mechanism the contract actually set up, examined on its own legal character rather than on the label the contract gave it."
+    }
+  ],
+  "references": [
+    "Arbitration and Conciliation Act, 1996, Sections 7, 8 and 11",
+    "Bharat Aluminium Co v Kaiser Aluminium Technical Services Inc, (2012) 9 SCC 552 (BALCO)",
+    "Enercon (India) Ltd v Enercon GmbH, [2014] 2 SCR 855 / AIR 2014 SC 3152",
+    "South Delhi Municipal Corporation of Delhi v SMS Limited, 2025 INSC 693 / 2025 LiveLaw (SC) 568",
+    "South Delhi Municipal Corporation v SMS AAMW Tollways (P) Ltd, (2019) 11 SCC 776"
+  ],
+  "sources": [
+    "https://indiacorplaw.in/2014/02/18/enercon-v-enercon-indian-supreme-cour/",
+    "https://www.livelaw.in/supreme-court/2025-livelaw-sc-568-south-delhi-municipal-corporation-of-delhi-vs-sms-ltd-292342",
+    "https://chambers.com/articles/dispute-resolution-clauses-in-commercial-contracts-lessons-from-the-supreme-court-s-ruling-in-south",
+    "https://www.verdictum.in/court-updates/supreme-court/arbitration-clauses-worded-with-piercing-precision-2025-insc-693-south-delhi-municipal-corporation-of-delhi-v-sms-limited-1577679",
+    "https://www.mondaq.com/india/trials-appeals-compensation/1639182/supreme-court-reiterates-the-distinctive-features-of-a-valid-arbitration-agreement"
+  ],
+  "verification_notes": "AUDIENCE: foreign company. TARGET QUERY: pathological arbitration clause India enforceability. DEMAND EVIDENCE: none seen; chosen as a fresh drafting-risk angle inside the firm's Arbitration & Dispute Resolution area for parties drafting cross-border contracts with Indian counterparties. That BALCO, (2012) 9 SCC 552, fixed the seat/venue distinction for Indian-seated arbitration and that Enercon (India) Ltd v Enercon GmbH applied it to read a confused seat clause as fixing the seat in India: confirmed from indiacorplaw.in's contemporaneous case note and corroborated by the independent summary in the hsfkramer.com note on the same ruling; the SCC citation (2014) 5 SCC 1 appeared only in one secondary source without independent confirmation of the reporter volume, so this guide cites the neutral [2014] 2 SCR 855 and AIR citation instead, both of which were corroborated across sources. That South Delhi Municipal Corporation of Delhi v SMS Limited, 2025 INSC 693, decided 15 May 2025, held the 'Mediation by Commissioner' clause in Article 20 was not a Section 7 arbitration agreement, and relied on the 2019 SMS AAMW Tollways ruling: confirmed independently from livelaw.in's own case report and from the casemine.com and chambers.com commentaries on the same judgment, which agree on the holding, the date and the facts; the alternative citation 2025 SCC OnLine SC 1138 appearing in some commentary is noted but this guide uses the INSC and LiveLaw citations, which were consistently reported. A third case sometimes cited in this area (referred to only as 'Pricol' in one source, without a verifiable citation) was dropped entirely because it could not be confirmed from a second source. No specific statutory section number is given for the general severability of a defective appointment mechanism, since that point rests on established arbitration practice rather than a single confirmed citation in this run; the guide instead points to this site's own separately verified Article 14 unilateral-appointment guide (36-section:64) for that narrower question. Checked this site's existing coverage: the group-of-companies-doctrine, emergency-arbitrator, Section 31A arbitrator-fees, Section 9 interim-relief, seat-vs-venue and anti-arbitration-injunction guides all address different, narrower questions and none covers which drafting defects make a clause unenforceable, so this is a distinct subject. Checked the stage-final search index for 'pathological', 'defective arbitration clause' and 'void arbitration agreement'; no hits."
+}

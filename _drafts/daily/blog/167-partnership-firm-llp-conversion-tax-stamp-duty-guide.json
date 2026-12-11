@@ -1,0 +1,94 @@
+{
+  "slug": "partnership-firm-llp-conversion-tax-stamp-duty-guide",
+  "title": "Converting a Partnership Firm Into an LLP: What the Tax and Stamp Duty Position Actually Is",
+  "seo_title": "Partnership Firm to LLP Conversion: Tax Position",
+  "meta_description": "Converting a firm to an LLP vests its assets by operation of law, not by transfer. What that means for capital gains tax, stamp duty and old debts.",
+  "practice_area": "Corporate Law & M&A",
+  "format": "myth versus fact",
+  "intro": [
+    "Converting a partnership firm into a limited liability partnership under Section 55 and the Second Schedule of the Limited Liability Partnership Act, 2008 does not, on registration, create a new instrument of transfer: the firm's assets and liabilities vest in the LLP by operation of law under Section 58(4), which is why the Himachal Pradesh High Court held in Sozin Flora Pharma LLP v State of Himachal Pradesh, AIR 2021 HP 44, that no stamp duty or registration fee could be charged on the conversion. The income tax position is less settled, and the provision most people reach for, Section 47(xiiib) of the Income-tax Act, 1961, does not even apply to a firm's conversion at all.",
+    "Family-owned partnership firms converting to an LLP, usually to cap a partner's personal liability without losing the flexibility of a partnership deed, tend to assume the tax and stamp treatment is identical to a company converting to an LLP. It is not, and the gap between the two routes is worth understanding before signing off on the conversion."
+  ],
+  "sections": [
+    {
+      "heading": "Myth: Section 47(xiiib) exempts a firm's conversion from capital gains",
+      "paragraphs": [
+        "It does not. Section 47(xiiib) is written for the conversion of a private company or an unlisted public company into an LLP under Section 56 and the Third Schedule of the LLP Act, 2008, not for a partnership firm converting under Section 55 and the Second Schedule. The provision sets out conditions on the conversion, including that the aggregate profit-sharing ratio of the former shareholders in the new LLP must not fall below fifty per cent and must stay that way for a period the section fixes, and that the company's turnover in any of the three years before conversion must not have exceeded sixty lakh rupees, among other conditions in the same proviso. None of this has anything to do with a firm.",
+        "The confusion is understandable, since most online commentary on 'LLP conversion tax' discusses company conversions, which is the scenario most litigated and most written about. A firm converting into an LLP needs a different, and less codified, basis for saying the conversion does not attract capital gains tax."
+      ]
+    },
+    {
+      "heading": "Fact: a firm's conversion is argued to avoid capital gains for a different reason",
+      "paragraphs": [
+        "The usual professional position is that a firm converting into an LLP does not trigger Section 45(1) capital gains at all, not because of any specific exemption like Section 47(xiiib), but because there is no 'transfer' in the first place: the firm is not dissolved, its business continues uninterrupted in the hands of what is now called an LLP rather than a firm, and the Second Schedule vesting under Section 58(4) is treated as a statutory continuation of the same entity rather than a disposal of assets to a new one. Income tax law treats a firm and an LLP as broadly equivalent for most purposes except specific recovery provisions aimed at outstanding tax dues.",
+        "This position is widely followed by practitioners but, unlike the company-to-LLP route, it does not rest on a dedicated statutory exemption built around conditions and a clawback provision. A firm considering conversion should treat this as the generally accepted reading rather than a guaranteed statutory shelter, and should keep the partners' capital accounts, profit-sharing ratios and the firm's books carried over into the LLP without restructuring them at the same time, since any contemporaneous restructuring that looks like a disposal for consideration invites the tax department to argue there was a transfer after all."
+      ]
+    },
+    {
+      "heading": "Myth: stamp duty is settled and will not be charged anywhere",
+      "paragraphs": [
+        "Sozin Flora Pharma LLP is a Himachal Pradesh High Court ruling, not a Supreme Court one, and the Ministry of Corporate Affairs' own guidance on this point says plainly that stamp duty is a state subject and the LLP Act itself says nothing about it, so the position depends on the stamp legislation of the particular state where the conversion is being registered or where the firm's immovable property sits. The Sozin Flora Pharma reasoning, that there is no separate instrument of transfer because the vesting happens by statute, has persuasive force and has not been contradicted in any ruling found for this guide, but a firm with property in a different state should not assume that state's stamp authority will take the same view without being asked.",
+        "The practical step is to get the position confirmed, or at least checked against that state's current Stamp Act schedule, before the conversion is registered, particularly where the firm holds immovable property whose value would make a wrong assumption expensive. Where a state's stamp department does attempt to levy duty on the conversion by characterising it as a conveyance, the Sozin Flora Pharma reasoning is the authority to rely on in resisting that demand, but it is a persuasive High Court ruling from one state, not a binding rule across India."
+      ]
+    },
+    {
+      "heading": "What happens to the firm's existing debts and contracts",
+      "paragraphs": [
+        "Section 58(4) of the LLP Act vests the firm's property, interests, rights, privileges, liabilities and obligations in the LLP on registration of the conversion, without any further act or deed, and the LLP takes over pending contracts, employment relationships and litigation in the firm's place. This is the same vesting provision that defeated the stamp duty argument in Sozin Flora Pharma LLP, since there is no separate conveyance for a stamp authority to tax.",
+        "A lender, landlord, licensor or key customer may still have its own view on whether its contract with the firm continues automatically with the LLP, particularly where the contract has a clause restricting assignment or requiring consent on a change in the identity of the counterparty. The statutory vesting answers the stamp and property-law question; it does not override a properly drafted contractual consent requirement that a counterparty is entitled to insist on separately."
+      ]
+    },
+    {
+      "heading": "The conversion procedure in outline",
+      "paragraphs": [
+        "Conversion under Section 55 and the Second Schedule starts with obtaining Director Identification Numbers for the individuals who will become designated partners, since the LLP Act requires at least one resident designated partner, followed by a name reservation and the filing of an incorporation document along with a statement from every partner of the firm consenting to the conversion. All partners of the firm immediately before the conversion must become partners of the LLP on the same terms, which is the mechanism that is supposed to make the exercise a continuation rather than a fresh start; a conversion that leaves out an existing partner or brings in a new one at the same time sits uneasily with that premise and is best done as a separate, later step.",
+        "Once the Registrar is satisfied and issues a certificate of registration, the LLP Agreement is filed, and the firm is required to inform the Registrar of Firms where it was originally registered, and every authority with which it held a registration, of the conversion within the time the LLP Act's rules allow. The firm's own registration under the Indian Partnership Act, 1932, if it had one, does not need to be separately cancelled by a court order; it lapses once the business has in substance moved to the LLP, though the firm should still make the intimation rather than leave the old registration looking live on paper."
+      ]
+    },
+    {
+      "heading": "Before converting: the practical checklist",
+      "paragraphs": [
+        "Confirm the LLP agreement mirrors the partners' existing capital contribution and profit-sharing arrangement rather than using the conversion as an occasion to also renegotiate those terms, since a simultaneous restructuring makes it harder to argue later that nothing was transferred for tax purposes. Check the stamp position in every state where the firm holds immovable property or has its registered office, rather than assuming the Himachal Pradesh ruling travels automatically to a different state's revenue authority.",
+        "Review loan agreements, leases, licences and any government approval or registration (GST, FSSAI, import-export code, professional licences) the firm currently holds, because several of these require a fresh application or at least an intimation in the LLP's name rather than transferring automatically, regardless of how Section 58(4) treats the firm's own assets and liabilities. Notify the firm's bankers early, since account mandates and existing credit facilities are usually tied to the firm's registration and PAN, and a delay here is the most common operational hold-up reported in practice once the conversion itself is done."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Section 47(xiiib) of the Income-tax Act exempt a partnership firm's conversion into an LLP?",
+      "a": "No. Section 47(xiiib) applies only to the conversion of a private company or an unlisted public company into an LLP under Section 56 and the Third Schedule of the LLP Act, 2008. A firm converts under Section 55 and the Second Schedule, which is a different route, and that section's conditions on turnover and profit-sharing ratio do not apply to it."
+    },
+    {
+      "q": "Is a partnership firm's conversion into an LLP liable to capital gains tax?",
+      "a": "The generally followed professional view is no, on the basis that there is no 'transfer' at all, since the firm continues and its assets vest in the LLP by operation of law under Section 58(4) of the LLP Act, 2008. This rests on the general scheme of the law rather than a dedicated exemption provision, so it is a widely accepted position rather than a guaranteed one."
+    },
+    {
+      "q": "Will stamp duty be charged on converting a firm into an LLP?",
+      "a": "In Himachal Pradesh, the High Court held in Sozin Flora Pharma LLP v State of Himachal Pradesh that no stamp duty or registration fee applies, because the vesting happens by statute and not by a separate instrument. Stamp duty is a state subject, so the position should still be checked against the current Stamp Act of the state where the conversion is registered or where the firm's property is located."
+    },
+    {
+      "q": "Do the firm's existing loans and contracts automatically continue with the LLP?",
+      "a": "The firm's assets, liabilities, rights and obligations vest in the LLP on registration under Section 58(4) of the LLP Act, without a further deed. A lender or counterparty's own contract may still require consent on a change in the contracting entity, so existing facility agreements and leases should be checked and, where needed, formally novated or re-intimated."
+    },
+    {
+      "q": "What licences need a fresh application after converting a firm into an LLP?",
+      "a": "Registrations and licences issued in the firm's name, such as a GST registration, an FSSAI licence, an import-export code or a professional registration, typically need a fresh application or at least a formal intimation of the change in entity, since these are not covered by the LLP Act's vesting provision the way the firm's own assets and liabilities are."
+    }
+  ],
+  "references": [
+    "Limited Liability Partnership Act, 2008, Sections 55, 56 and 58, and the Second and Third Schedules",
+    "Income-tax Act, 1961, Section 47(xiiib) and Section 47A(4)",
+    "Income-tax Act, 1961, Section 45(1)",
+    "Sozin Flora Pharma LLP v State of Himachal Pradesh, AIR 2021 HP 44 (CWP No. 4019 of 2020, decided 7 January 2021)",
+    "Ministry of Corporate Affairs guidance on conversion of entities into LLPs and vice versa"
+  ],
+  "sources": [
+    "https://www.mca.gov.in/MinistryV2/conversionofotherentitiesintollpsandviceversa.html",
+    "https://itatonline.org/digest/sozin-flora-pharma-llp-v-state-of-himachal-pradesh-air-2021-himachal-pradesh-44",
+    "https://www.grantthornton.in/en/insights/blogs/conversion-of-company-into-llp-tax-implications/",
+    "https://www.advocatekhoj.com/library/bareacts/limited/section58.php",
+    "https://www.taxmann.com/post/blog/legal-provisions-process-for-conversion-to-llp/",
+    "https://blog.ipleaders.in/legal-guide-to-convert-a-partnership-firm-into-llp/"
+  ],
+  "verification_notes": "AUDIENCE: HNI/family business. TARGET QUERY: partnership firm conversion to LLP tax stamp duty. DEMAND EVIDENCE: none seen. KEY CORRECTION: an initial search suggested Section 47(xiiib) might govern firm-to-LLP conversion generally; a second, more targeted search confirmed from the MCA's own guidance page and from taxmann.com/advocatekhoj.com's reproduction of Sections 55, 56 and 58 that Section 47(xiiib) and the Third Schedule apply only to company-to-LLP conversion under Section 56, while a firm converts under the separate Section 55/Second Schedule route; this correction is the central point of the guide. That Section 47(xiiib) requires the former shareholders' aggregate profit-sharing ratio in the LLP to stay at fifty per cent or more for a period the section specifies, and sets a turnover threshold of sixty lakh rupees in any of the three preceding years: confirmed from a taxmanagementindia.com forum reproduction of the clause text and corroborated independently by a separate itatonline.org case digest describing the same fifty-per-cent and turnover conditions; this guide does not state the exact number of years the fifty-per-cent condition must hold, since the two sources did not consistently confirm that figure, and does not apply these conditions to firms in any event since they are irrelevant to a firm's conversion. That a firm's conversion is generally treated as not attracting Section 45(1) capital gains because there is no transfer, the firm continuing rather than dissolving: this is reported consistently as the professional view across a grantthornton.in blog and a business-standard.com opinion piece noting 'tax uncertainty continues on LLP conversions', and this guide flags it as the generally followed position rather than a secured statutory exemption, precisely because the two sources disagree on how settled the point is. The Sozin Flora Pharma LLP holding and citation (AIR 2021 HP 44, CWP No. 4019 of 2020, decided 7 January 2021) and the Section 58(4) vesting mechanism it relied on: confirmed from itatonline.org's case digest and corroborated by advocatekhoj.com's text of Section 58 describing vesting without further assurance, act or deed; this guide notes explicitly that this is a Himachal Pradesh High Court ruling, not a Supreme Court one, and that stamp duty remains a state subject per the MCA's own page. Checked the stage-final search index for 'LLP conversion', 'partnership to LLP' and 'firm to LLP'; no hits, and the existing LLP-related guides on site (foreign partner designated partner DPIN, LLP to private company conversion) address different conversion directions, so this is a distinct subject. The outline of the Section 55 conversion procedure (DIN, name reservation, incorporation document with partners' consent, the requirement that all existing partners become LLP partners on conversion, and the post-registration intimation to the Registrar of Firms) is drawn from the consistent description in the taxmann.com and blog.ipleaders.in process guides, both of which describe the same sequence; this guide does not state a specific number of days for the post-registration intimation since the two sources were not precise and consistent on that figure."
+}
