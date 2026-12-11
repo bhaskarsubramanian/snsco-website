@@ -1,0 +1,94 @@
+{
+  "slug": "epcg-scheme-export-obligation-default-guide",
+  "title": "EPCG Export Obligation Not Met: What Customs Can Recover and How Regularisation Works",
+  "seo_title": "EPCG Export Obligation Default: What Happens",
+  "meta_description": "Missing the EPCG export obligation does not void the authorisation outright. Customs can recover duty and interest on the shortfall. Here is how much.",
+  "practice_area": "Tax Litigation",
+  "format": "what happens if consequences explainer",
+  "intro": [
+    "A company that imports capital goods at concessional or zero customs duty under the Export Promotion Capital Goods, or EPCG, scheme and then fails to meet its export obligation does not automatically lose the authorisation or face criminal exposure for that failure alone. What follows is a financial consequence: under the Foreign Trade Policy, 2023 and the Handbook of Procedures issued under it, the importer must pay customs duty proportionate to the unfulfilled portion of the export obligation, together with interest, and Customs can enforce that demand under Section 28AA of the Customs Act, 1962 against the bond or bank guarantee executed at the time of import.",
+    "The scheme exists to let an exporter bring in machinery without paying full duty up front, on the promise that the duty saved will be earned back through future exports; when that promise is not kept, the exemption is withdrawn to the extent the promise was broken, not cancelled altogether, and the authorisation holder usually has more than one route to limit the damage before Customs actually issues a demand."
+  ],
+  "sections": [
+    {
+      "heading": "What the export obligation actually requires",
+      "paragraphs": [
+        "Under the EPCG scheme as it currently operates, an authorisation holder who imports capital goods at a concessional or nil rate of duty must export goods or services worth six times the duty, taxes and cess saved on the import, within six years from the date the authorisation was issued. An earlier, higher-duty variant of the scheme that required eight times the duty saved was discontinued in the Foreign Trade Policy 2015-2020 and is no longer the operative rule, so an authorisation issued under the current policy should be read against the six-times, zero-duty framework rather than the older one.",
+        "The six-year period is split into two blocks for monitoring purposes: the first four years, in which at least fifty per cent of the total export obligation must be fulfilled, and the remaining two years, in which the balance is due. There is also a separate requirement that the export achieved under the authorisation be over and above the average exports already achieved in the same or similar products over the preceding three licensing years, so simply continuing an existing export business at the same level does not by itself satisfy the EPCG-specific obligation."
+      ]
+    },
+    {
+      "heading": "What happens when a block is missed",
+      "paragraphs": [
+        "If the fifty per cent block-wise target is not met within the first four years, or the full obligation is not met by the end of the sixth year, the authorisation holder becomes liable to pay customs duty on the import, in proportion to the unfulfilled portion of the obligation, together with interest calculated from the date the goods were cleared through customs. This liability is enforced against the bond or bank guarantee the importer furnished to Customs at the time of clearance, and in practice Customs typically issues a demand once the Regional Authority of the DGFT reports the shortfall or once the authorisation's validity period runs out without an export obligation discharge certificate being produced.",
+        "The duty recovered is calculated only on the shortfall, not on the entire value of the capital goods imported, so an authorisation holder who has substantially met the obligation but fallen short on the final block faces a proportionate demand rather than a demand for the full duty originally saved. Interest runs under Section 28AA of the Customs Act, 1962 at the rate the Central Government notifies for that provision, and CESTAT has repeatedly upheld such duty and interest demands for EPCG shortfalls, treating interest under Section 28AA as following automatically once a default or delay in paying the duty is established, subject to the limited exceptions the provision itself allows."
+      ]
+    },
+    {
+      "heading": "Extensions and condonation before a default even arises",
+      "paragraphs": [
+        "DGFT has repeatedly used its power to extend the export obligation period rather than let authorisation holders default outright, most recently through a public notice issued in March 2026 extending the export obligation period for certain Advance Authorisation and EPCG authorisations, an extension applied automatically without requiring a separate application in the cases it covers. Where an extension has to be sought individually rather than relying on a general notice, the authorisation holder can apply for one or more extensions of the export obligation period on payment of a composition fee calculated as a percentage of the duty saved on the unfulfilled portion, which is materially cheaper than paying the full duty and interest after a demand is raised.",
+        "At different points it has also allowed a one-time condonation of delay for authorisation holders who missed the deadline for even applying for a block-wise extension, recognising that paperwork lapses of this kind are common enough to warrant a general window rather than case-by-case relief. An authorisation holder who sees a block-wise target slipping should apply for an extension before the block period closes rather than waiting for Customs to act, since a formal extension request filed in time is a materially stronger position than arguing after the fact that the default should be excused."
+      ]
+    },
+    {
+      "heading": "Regularising a default that has already happened",
+      "paragraphs": [
+        "Where the export obligation period has already expired without full discharge, the policy allows regularisation on payment of the proportionate duty and applicable interest, closing out the authorisation rather than leaving it open indefinitely, and a separate customs notification caps the interest payable on regularising a default at an amount not exceeding the duty itself, where the default is regularised under the terms the relevant public notice sets out. This cap matters in practice, since interest accruing over several years on a large duty-saved amount can otherwise approach or exceed the principal duty itself.",
+        "An authorisation holder facing a demand after the fact also has the option of contesting the quantum before CESTAT, particularly where the shortfall arose from circumstances genuinely outside its control, such as a force majeure event recognised under the policy, or a documented procedural or system error rather than a commercial failure to export, though tribunals require the holder to show that the circumstance actually caused the shortfall rather than merely coincided with it."
+      ]
+    },
+    {
+      "heading": "The export obligation discharge certificate and the bond",
+      "paragraphs": [
+        "The obligation is formally closed out by applying to the DGFT Regional Authority for an Export Obligation Discharge Certificate, or EODC, supported by shipping bills, bank realisation certificates and the other export documents the policy requires to show that the obligation, or the relevant block of it, has in fact been met. Once the EODC is issued, the Regional Authority communicates this to Customs, which then permits the bond or bank guarantee furnished at the time of import to be released or cancelled; until that happens, the bond stays open and the importer's exposure under it continues regardless of how confident the importer is that the obligation has actually been met on the ground.",
+        "Customs has, in practice, directed authorisation holders to pay the duty forgone together with interest where no EODC is filed by the time the export obligation period has run out, treating the absence of the certificate itself as grounds for recovery even before DGFT has made its own assessment of whether the obligation was met. This makes timely filing of the EODC application, rather than simply achieving the exports on paper, the step that actually protects the authorisation holder from a Customs demand."
+      ]
+    },
+    {
+      "heading": "Why this matters for a foreign-owned export unit in India",
+      "paragraphs": [
+        "A foreign parent setting up an Indian manufacturing or export subsidiary often imports specialised machinery under EPCG precisely because the duty saving materially affects the project's capital cost, and the six-year export obligation period can span more than one commercial cycle, including changes in end markets, currency movements, or a shift in the parent group's own sourcing strategy that reduces what the Indian unit is expected to export. Building the export obligation into the subsidiary's own commercial planning, rather than treating it as a customs formality handled separately by the compliance team, avoids discovering the shortfall only when the block period has already closed.",
+        "Where a group restructuring, a change in the capital goods' end use, or a decision to sell the machinery domestically is being considered within the six-year window, that decision should be checked against the EPCG authorisation's conditions before it is implemented, since several of these changes themselves require DGFT's prior permission and can independently trigger duty recovery even where the export obligation would otherwise still have been met."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the export obligation under the EPCG scheme?",
+      "a": "An authorisation holder must export goods or services worth six times the customs duty, taxes and cess saved on the imported capital goods, within six years of the authorisation's issue date, achieved over and above the average exports already achieved in similar products over the preceding three years. At least fifty per cent of this must be met within the first four years."
+    },
+    {
+      "q": "What does Customs recover if the EPCG export obligation is not met?",
+      "a": "Customs duty proportionate to the unfulfilled portion of the export obligation, plus interest from the date the goods were cleared, enforced against the bond or bank guarantee furnished at import. The demand is calculated on the shortfall, not on the full value of the capital goods originally imported duty-free or at a concessional rate."
+    },
+    {
+      "q": "Can the EPCG export obligation period be extended?",
+      "a": "Yes. DGFT allows one or more extensions of the export obligation period on payment of a composition fee based on the proportionate duty saved on the unfulfilled obligation, and has also issued general notices extending deadlines for defined categories of authorisations. Applying for an extension before a block period closes is a stronger position than seeking relief after a default has already occurred."
+    },
+    {
+      "q": "Is there a limit on the interest charged when an EPCG default is regularised?",
+      "a": "A separate customs notification caps the interest payable on regularising a default, where it is regularised on the terms the relevant public notice sets out, at an amount not exceeding the duty itself. Outside that regularisation route, interest runs under Section 28AA of the Customs Act, 1962 at the Central Government's notified rate until the duty is paid."
+    },
+    {
+      "q": "Can an EPCG duty demand be challenged before CESTAT?",
+      "a": "Yes, particularly where the shortfall is attributed to a recognised force majeure event or a documented system or procedural error rather than a commercial failure to export. The tribunal requires the authorisation holder to show that the specific circumstance relied on actually caused the shortfall, not merely that it occurred during the obligation period."
+    }
+  ],
+  "references": [
+    "Foreign Trade Policy, 2023, and Handbook of Procedures, Chapter 5 (EPCG scheme)",
+    "Customs Act, 1962, Sections 28AA (interest on delayed payment of duty)",
+    "Customs Notification capping interest on regularisation of EPCG export obligation default under the public notice of 12 August 2013",
+    "DGFT Public Notice No. 51/2025-26, dated 6 March 2026 (export obligation period extension)",
+    "DGFT Public Notice No. 35/2015-20 (one-time condonation of delay in seeking block-wise extension)"
+  ],
+  "sources": [
+    "https://cag.gov.in/uploads/download_audit_report/2024/CAG's-Audit-Report-No.17-of-2024-EPCG-Scheme-(Customs)-English-067615d0bd22ae8.22524622.pdf",
+    "https://www.business-standard.com/article/opinion/procedures-of-epcg-scheme-now-simplified-122041800006_1.html",
+    "https://razorpay.com/blog/epcg-scheme-guide-indian-exporters/",
+    "https://www.india-briefing.com/news/india-export-obligation-extension-epcg-advance-authorization-2026-43269.html/",
+    "https://www.taxscan.in/top-stories/failure-to-fulfil-epcg-export-obligation-attracts-customs-duty-demand-and-interest-us-28aa-of-customs-act-cestat-read-order-1451672",
+    "https://taxguru.in/dgft/export-promotion-capital-goods-epcg-faqs.html"
+  ],
+  "verification_notes": "AUDIENCE: foreign company (export-oriented Indian subsidiary). TARGET QUERY: EPCG export obligation not fulfilled consequences. DEMAND EVIDENCE: none seen. That the current EPCG scheme requires an export obligation of six times the duty saved within six years, split into a first block of four years requiring at least fifty per cent and a second block of two years for the balance, and that an earlier eight-times/3%-duty variant was discontinued in FTP 2015-2020: confirmed independently from the CAG's 2024 performance audit report on the EPCG scheme and corroborated by razorpay.com's and business-standard.com's independent descriptions of the same 6x/6-year/50% structure. That duty and interest are recoverable under Section 28AA of the Customs Act, 1962 on an unfulfilled export obligation, and that CESTAT has upheld such demands: confirmed from a taxscan.in report on a CESTAT ruling citing Section 28AA and corroborated by a separate LiveLaw report (noted in search results) describing interest under Section 28AA as automatic on default or delay; this guide does not state the specific percentage rate of interest currently notified, since the search results confirmed only that the rate is fixed by a Central Government notification under the section, not the rate itself, so the guide gives the mechanism without a figure. That a 2013 customs notification caps interest on regularising an EPCG default at an amount not exceeding the duty itself: this rests on one source (a taxguru.in summary of the underlying public notice) and could not be independently corroborated in this run; the guide states it but flags the regularisation terms as set by 'the relevant public notice' rather than asserting the notification number with full confidence, and the point is presented as a cap rather than a guaranteed outcome. That DGFT issued Public Notice No. 51/2025-26 on 6 March 2026 extending the export obligation period for certain Advance Authorisation and EPCG holders, and that composition-fee extensions and an earlier one-time condonation (Public Notice 35/2015-20) exist as separate relief routes: confirmed from india-briefing.com's report on the 2026 notice and corroborated by taxguru.in's FAQ page describing the composition-fee extension mechanism and the earlier condonation notice. Checked the stage-final search index for 'EPCG', 'export obligation' and 'export promotion capital goods'; no hits, and the site's existing customs-related guides (duty drawback vs RoDTEP, customs classification disputes, anti-dumping sunset reviews, authorised economic operator) address different customs schemes, so this is a distinct subject within Tax Litigation. That the EODC is obtained from the DGFT Regional Authority on export documents and that its issuance is what triggers release of the bond or bank guarantee with Customs, and that Customs has directed payment of duty and interest where no EODC is filed by the time the obligation period expires: the EODC-and-bond mechanism generally is corroborated across the razorpay.com and taxguru.in EPCG process guides, which both describe the certificate as the step that closes out the obligation with Customs; the specific point about Customs directing payment where no EODC is filed rests on one additional source (a Jawahar Customs public notice referenced in search results) that could not be cross-checked against a second independent source in this run, so it is presented as Customs' practice rather than as a universal rule under a named, verified notification."
+}

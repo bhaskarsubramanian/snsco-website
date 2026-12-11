@@ -1,0 +1,91 @@
+{
+  "slug": "hypothecation-pledge-mortgage-loan-security-guide",
+  "title": "Hypothecation, Pledge or Mortgage: What Changes in Who Holds the Asset and Who Can Seize It",
+  "seo_title": "Hypothecation vs Pledge vs Mortgage in India",
+  "meta_description": "The three loan securities differ mainly on who keeps possession and which law governs enforcement. A borrower's practical guide to each, and to charges.",
+  "practice_area": "Banking & Finance",
+  "format": "glossary of terms",
+  "intro": [
+    "The three forms of loan security differ mainly on one question: who keeps possession of the asset while the loan is outstanding. A pledge under Section 172 of the Indian Contract Act, 1872 requires the borrower to hand over possession of movable property to the lender as security; a hypothecation leaves the borrower in possession while giving the lender a right to seize the asset on default; and a mortgage under Section 58 of the Transfer of Property Act, 1882 transfers an interest in specific immovable property to secure repayment, with physical possession depending on the type of mortgage chosen rather than automatically passing either way.",
+    "A borrower who signs loan documents without registering which of these three is actually being created, and what that choice does to enforcement rights if the loan goes bad, tends to find out the difference only when a default has already happened and the lender is explaining what it can and cannot do next."
+  ],
+  "sections": [
+    {
+      "heading": "Pledge: possession moves, title does not",
+      "paragraphs": [
+        "Section 172 of the Indian Contract Act, 1872 defines a pledge as the bailment of goods as security for a debt or the performance of a promise, with the party giving the goods called the pawnor and the party receiving them the pawnee. Possession of the goods passes to the lender for the duration of the security, but ownership does not; the pawnor remains the owner throughout, which is why a pawnee who sells pledged goods without following the default procedure the Contract Act sets out, rather than simply keeping them, exposes itself to a claim for wrongful conversion.",
+        "Gold loans and loans against securities held in a demat account structured as a pledge are the commonest examples, precisely because the asset is easy to physically or electronically transfer into the lender's control and easy to value and sell quickly if the borrower defaults. A pledge is generally the fastest security to enforce for exactly that reason: the lender already has possession and does not need a separate seizure step before it can proceed to sale on default, subject to the notice the Contract Act requires before an actual sale."
+      ]
+    },
+    {
+      "heading": "Hypothecation: possession stays, only a right to seize is created",
+      "paragraphs": [
+        "Hypothecation is not separately defined in the Indian Contract Act the way a pledge is; its clearest statutory definition sits in Section 2(1)(n) of the SARFAESI Act, 2002, which describes it as a charge on movable property, existing or future, created by a borrower in favour of a secured creditor without delivery of possession, and which extends to a floating charge and its later crystallisation into a fixed charge on specific movable property. The borrower keeps using the asset, which is what makes hypothecation the natural structure for a vehicle loan, a loan against inventory, or a working-capital facility secured against stock and receivables that the borrower needs to keep trading with.",
+        "Because the lender does not hold the asset, a hypothecation does not give the lender an automatic right to walk in and take it the moment a default happens; enforcement typically requires either a court or tribunal order, or, where the lender is a bank or financial institution covered by the SARFAESI Act, the specific statutory notice and possession procedure that Act sets out. A hypothecation is, in substance, a charge rather than a transfer of any interest in the property, and it needs to be perfected and, where the borrower is a company, registered to be effective against the company's other creditors and a liquidator in the way described below."
+      ]
+    },
+    {
+      "heading": "Mortgage: an interest in land, not just a charge over it",
+      "paragraphs": [
+        "A mortgage under Section 58 of the Transfer of Property Act, 1882 is a transfer of an interest in specific immovable property to secure the repayment of money, which is a materially stronger security than a mere charge because it gives the lender an actual proprietary interest in the property rather than only a right to look to it for repayment. Section 58 recognises several types, including a simple mortgage, where possession stays with the borrower and the lender's remedy on default is to sue for sale through court; a usufructuary mortgage, where possession does pass to the lender, who recovers the debt out of the property's rents and profits; and an English mortgage, where the property is transferred absolutely to the lender subject to a condition of reconveyance on repayment.",
+        "Which variant a particular home loan or property-backed facility actually uses matters enormously for what happens on default, since a simple mortgage requires the lender to go to court for a sale, while other forms can give faster or slower routes depending on their structure; a borrower should read the mortgage deed itself rather than assume all property-backed loans work the same way, and a secured creditor eligible to use the SARFAESI Act can, in any event, usually bypass a slow court-sale route for an equitable or registered mortgage, subject to that Act's own notice and borrower-objection procedure."
+      ]
+    },
+    {
+      "heading": "Where 'charge' fits, and why company borrowers cannot ignore it",
+      "paragraphs": [
+        "Under the Companies Act, 2013, 'charge' is defined broadly in Section 2(16) to mean an interest or lien created on a company's property or assets as security, and the definition expressly includes a mortgage, so a company creating a pledge, a hypothecation or a mortgage over its own assets is, for registration purposes, always creating a 'charge' in the Companies Act sense regardless of which of the three underlying forms it has chosen. Section 77 requires the company to register that charge with the Registrar of Companies within a time limit the section and the Companies (Registration of Charges) Rules, 2014 set out, on the prescribed form.",
+        "A charge a company fails to register in time is void against the liquidator and against the company's other creditors, meaning the lender can still enforce it against the company directly, but loses priority over other claimants if the company later goes into liquidation or if another creditor's properly registered charge competes for the same asset. This is the point at which the distinction between pledge, hypothecation and mortgage stops mattering as much as the much simpler question of whether the charge was registered with the Registrar of Companies at all, and lenders dealing with a corporate borrower check this registration independently rather than relying on the borrower's own assurance that it has been done."
+      ]
+    },
+    {
+      "heading": "Priority between lenders holding security over the same asset",
+      "paragraphs": [
+        "Where more than one lender holds security over the same company asset, the order in which charges were created and registered usually decides priority between them, which is why a second lender taking a hypothecation over stock already charged to an existing working-capital lender will typically insist on a pari passu or second-charge arrangement spelled out in writing rather than assume its own, later-registered charge ranks equally by default. A company raising secured debt from more than one lender over the years should keep a simple internal record of what is charged to whom and in what order, since the Registrar's public record answers the priority question in principle but is not always consulted carefully enough before a second facility is negotiated."
+      ]
+    },
+    {
+      "heading": "What a borrower should actually check before signing",
+      "paragraphs": [
+        "Read the security clause to see which of the three forms the document actually creates, since loan paperwork sometimes uses the words loosely, describing what is really a hypothecation as a 'pledge' of inventory the borrower never hands over, or calling a charge a 'mortgage' over an asset that is not even immovable property. The label in the heading of a clause does not control; what the clause actually does, in terms of possession and the interest created, decides which law governs enforcement if the relationship breaks down.",
+        "Where the borrower is a company, confirm separately that the charge has actually been filed with the Registrar of Companies and that the filed particulars match the security document, since a mismatch or an unfiled charge can leave the lender, and by extension the borrower's own understanding of its obligations, in a weaker position than either side assumed at the time of signing. A borrower negotiating a facility secured by more than one type of asset, for instance a working-capital hypothecation over stock alongside a mortgage over a factory building, should expect the lender to enforce each security under its own separate procedure rather than treating the whole facility as a single undifferentiated claim."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the main difference between a pledge and a hypothecation?",
+      "a": "Possession. A pledge under Section 172 of the Indian Contract Act, 1872 requires the borrower to hand over the goods to the lender. A hypothecation, as defined in Section 2(1)(n) of the SARFAESI Act, 2002, leaves the borrower in possession and gives the lender only a charge and a right to seize the asset if the borrower defaults."
+    },
+    {
+      "q": "Is a mortgage the same as a charge?",
+      "a": "No, though the Companies Act, 2013 definition of 'charge' in Section 2(16) is drafted broadly enough to include a mortgage. A mortgage under Section 58 of the Transfer of Property Act, 1882 transfers an actual interest in specific immovable property, which is a stronger right than a charge that merely secures a debt without transferring any interest in the asset."
+    },
+    {
+      "q": "Can a lender seize hypothecated goods immediately on default?",
+      "a": "Not automatically. Since the lender never had possession, taking the asset generally requires a court or tribunal order, or, where the lender is a bank or financial institution covered by the SARFAESI Act, 2002, the specific statutory notice and possession procedure that Act lays down, rather than simply walking in and taking the goods the day a payment is missed."
+    },
+    {
+      "q": "Does a company have to register every pledge, hypothecation or mortgage it creates?",
+      "a": "Yes, as a 'charge' under Section 77 of the Companies Act, 2013, within the time limit that section and the Companies (Registration of Charges) Rules, 2014 allow, regardless of which of the three underlying forms was used. An unregistered charge is void against the company's liquidator and its other creditors, though it can still be enforced against the company itself."
+    },
+    {
+      "q": "Which type of security is fastest to enforce if a loan defaults?",
+      "a": "A pledge is usually fastest, since the lender already holds the asset and can move toward sale after giving the notice the Contract Act requires. Hypothecation and most forms of mortgage need an additional step, whether a court order or the SARFAESI Act's own possession procedure, before the lender can actually take or sell the secured asset."
+    }
+  ],
+  "references": [
+    "Indian Contract Act, 1872, Section 172 (pledge)",
+    "Transfer of Property Act, 1882, Section 58 (mortgage)",
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002, Section 2(1)(n) (hypothecation)",
+    "Companies Act, 2013, Sections 2(16) and 77, and the Companies (Registration of Charges) Rules, 2014"
+  ],
+  "sources": [
+    "https://www.casemine.com/in/column/section-172-of-the-indian-contract-act,-1872:-contemporary-analysis-of-the-law-of-pledge/view",
+    "https://aaptaxlaw.com/sarfaesi-act/2-sarfaesi-act-definitions-section-2-sarfaesi-act-2002.html",
+    "https://www.bajajhousingfinance.in/resources/difference-between-charge-vs-mortgage",
+    "https://taxguru.in/finance/comparative-study-mortgage-hypothecation-pledge.html",
+    "https://www.icsi.edu/media/portals/86/Geeta_Saar_vol_87.pdf"
+  ],
+  "verification_notes": "AUDIENCE: HNI (borrower taking a secured loan). TARGET QUERY: hypothecation vs pledge vs mortgage difference India. DEMAND EVIDENCE: none seen. That Section 172 of the Indian Contract Act, 1872 defines a pledge as bailment of goods as security with possession (not ownership) passing to the pawnee: confirmed from casemine.com's analysis quoting the section text and corroborated independently by drishtijudiciary.com's summary of the same section in the search results. That hypothecation is defined in Section 2(1)(n) of the SARFAESI Act, 2002 as a charge on movable property without delivery of possession, including a floating charge and its crystallisation: confirmed from aaptaxlaw.com's reproduction of the SARFAESI definitions section and corroborated by a separate ipleaders.in commentary describing hypothecation in the same terms (charge without possession or ownership transfer); this guide does not claim hypothecation is defined in the Indian Contract Act or the Transfer of Property Act, since the search results showed sources disagreeing on which statute to cite and the SARFAESI definition was the only one directly reproduced from statutory text. That Section 58 of the Transfer of Property Act, 1882 defines a mortgage as a transfer of an interest in specific immovable property, and recognises simple, usufructuary and English mortgages among others with different possession and enforcement consequences: confirmed from taxguru.in's comparative note quoting Section 58 and corroborated by bajajhousingfinance.in's and bajajfinserv.in's independent descriptions of the same mortgage types, though this guide avoids stating that a mortgage 'always' leaves possession with the borrower, since one source flagged that as an oversimplification given the usufructuary and English mortgage variants. That Section 2(16) of the Companies Act, 2013 defines 'charge' broadly enough to include a mortgage, and that Section 77 requires registration with the Registrar of Companies within a time limit set by that section and the 2014 Rules, with an unregistered charge void against the liquidator and other creditors: confirmed from an icsi.edu institute note on registration of charges and corroborated by a separate taxguru.in overview of Section 77; this guide does not state a specific number of days for the registration deadline or any late-filing grace period, since the two sources available in this run disagreed on whether the current outer limit is 120 days or longer, a discrepancy one source attributed to a 2018 amendment that the other source's commentary predates. Checked the stage-final search index for 'hypothecation', 'pledge vs mortgage' and 'charge vs mortgage'; the only close match was a separate existing guide on invoking a pledge of shares on default, which addresses enforcement of one specific pledge scenario rather than the general distinction between the three security types, so this is a distinct subject."
+}
