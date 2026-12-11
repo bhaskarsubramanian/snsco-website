@@ -3618,5 +3618,18 @@
       "https://ujala.uk.gov.in/files/Precepts-_Section_46_of_CPC.pdf"
     ],
     "note": "Fresh search independently confirms the central holding: Delhi HC (Bhambhani J.), 20 August 2025, in the Daiichi Sankyo v Malvinder Mohan Singh enforcement proceedings, held it cannot directly attach immovable property outside its own territorial jurisdiction (the dispute concerned Gurugram, Haryana property sought via Delhi execution) even though it is the executing court for the ICC Singapore award -- confirmed by Moneylife, Bar and Bench and JSA Prism's client note, all consistent. The Section 46 precept mechanics (two-month lapse unless extended or the decree is transferred first) and the Section 39/42 transfer framework are independently confirmed and match the draft exactly. Merla Ramanna v Nallaparaju, AIR 1956 SC 87, is confirmed as the correct citation for the mortgage-decree territorial exception the draft describes, though one secondary source suggests the case's precise ratio may be narrower (about mortgage rights vs underlying property) -- this does not affect the article's use of the case, which is the standard citation for this exception across the secondary literature. The draft's own honest flagging of the inconsistent reported award figures (Rs 2,562-3,562 crore / USD 500-550m) across outlets, stated as a range rather than a single number, is appropriate and consistent with what a fresh search also shows."
+  },
+  {
+    "file": "_drafts/articles/191-group-insolvency-substantive-consolidation-ibc-article.json",
+    "verdict": "PASS",
+    "claims_checked": 10,
+    "evidence": [
+      "https://www.bloombergquint.com/law-and-policy/in-a-first-nclt-allows-13-videocon-group-firms-to-be-consolidated",
+      "https://ibbi.gov.in/uploads/meetings/50__Report_of_WG_on_Group_Insolvency-30-09-2019.pdf",
+      "https://dailypioneer.com/news/nclat-upholds-separate-insolvency-processes-for-2-videocon-group-entities",
+      "https://www.verdictum.in/supreme-court/notice-on-venugopal-dhoots-plea-against-order-upholding-separate-insolvency-for-vil-vovl-1618208",
+      "https://www.taxmann.com/post/blog/group-insolvency-ibc-section-59a"
+    ],
+    "note": "Fresh search independently confirms every major load-bearing fact: the 2019 NCLT Mumbai order (dated 8 August 2019 per BloombergQuint) consolidating 13 of 15 Videocon group companies while excluding KAIL Ltd and Trend Electronics as independently viable; the IBBI Working Group on Group Insolvency's report recommending procedural coordination only, deferring substantive consolidation to a later phase; the NCLAT's 14 May 2026 ruling separating Videocon Industries Ltd and Videocon Oil Ventures Ltd on sectoral grounds (consumer electronics vs oil), confirmed by Daily Pioneer, The Week and Devdiscourse; Venugopal Dhoot's pending Supreme Court appeal with notice issued and no final ruling confirmed as of this writing, matching the draft's own careful 'as of this writing' framing; and Chapter VA/Section 59A's not-yet-in-force status, which the more detailed and recent sources (Taxmann, updated 16 November 2026; IndiaLaw) confirm, against one conflicting secondary source (CA2013) the draft's own verification notes do not appear to have surfaced but which does not outweigh the better-supported position. One minor, immaterial date variance: the IBBI Working Group report's submission date is given as 30 September 2019 by the IBBI's own filename/board note (which the draft uses) versus 23 September 2019 in PRS India's and Mondaq's summaries; since the primary IBBI source supports the draft's date, this does not warrant a fix."
   }
 ]
