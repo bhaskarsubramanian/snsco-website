@@ -1,0 +1,91 @@
+{
+  "slug": "interim-injunction-order-39-cpc-tests-guide",
+  "title": "The Three Tests for an Interim Injunction Under Order XXXIX CPC",
+  "seo_title": "Interim Injunction Tests Under Order 39 CPC",
+  "meta_description": "A court weighs prima facie case, balance of convenience and irreparable injury before granting an interim injunction under Order XXXIX, Rules 1 and 2 CPC.",
+  "practice_area": "Commercial Litigation",
+  "format": "plain-English guide",
+  "intro": [
+    "A civil court deciding whether to grant a temporary injunction under Order XXXIX, Rules 1 and 2 of the Code of Civil Procedure, 1908 weighs three things together: whether the applicant has a prima facie case, whether the balance of convenience favours granting the injunction, and whether the applicant would suffer irreparable injury if it is refused. The Supreme Court restated this in 2026 in Shruti Manav Sharma v. Sunanina Singh, holding that both trial courts and appellate courts must confine their enquiry at this stage to these three cardinal tests without deciding the final merits of the suit.",
+    "This test governs ordinary civil litigation, disputes over property, business contracts, family settlements, partnership disagreements, where a party needs the status quo preserved while the underlying suit is heard. It is a different route from interim relief under Section 9 of the Arbitration and Conciliation Act, 1996, which this guide does not cover, since that provision applies where the underlying dispute is itself going to arbitration rather than to a civil suit."
+  ],
+  "sections": [
+    {
+      "heading": "What a prima facie case actually requires",
+      "paragraphs": [
+        "A prima facie case means the applicant has shown enough, on the material placed before the court at this preliminary stage, to make out a case that deserves to go to trial, not that the applicant has proved its case or established its title on the merits. Commentary on this test is careful to separate a prima facie case from a prima facie title, noting that title, where it is actually in dispute, has to be established on evidence at trial rather than conclusively settled at the injunction stage; the court is only checking that the claim is not hopeless or frivolous on its face.",
+        "Satisfying this first test alone does not entitle an applicant to an injunction. Authorities on the point are clear that a court finding a prima facie case still has to go on and weigh the other two tests, and if the balance of convenience or the injury analysis comes out against the applicant, the injunction can still be refused even though the underlying claim looked arguable. The reverse is also true: if no prima facie case is made out at all, the balance of convenience and irreparable injury questions become irrelevant, because there is nothing left for them to support."
+      ]
+    },
+    {
+      "heading": "Balance of convenience: who is worse off if the court gets it wrong",
+      "paragraphs": [
+        "This test asks which party would suffer the greater hardship from an order that later turns out, after trial, to have been wrong, comparing the harm to the applicant if the injunction is refused and the defendant later loses, against the harm to the defendant if the injunction is granted and the applicant later loses. A court weighing this looks at practical consequences, who is in possession, what each side stands to lose in the interim, how reversible the disputed action is, rather than treating it as a formal checkbox separate from the facts of the specific dispute.",
+        "Even a party with a reasonably strong prima facie case can lose on this test if granting the injunction would impose a disproportionate hardship on the other side relative to the protection the applicant actually needs in the interim; the law report position is that even with a prima facie case made out, if the balance tilts against the applicant, no injunction should be granted. This is why a request for a narrower, more targeted interim order, protecting only what genuinely needs protection, often succeeds where a sweeping request covering more than necessary does not."
+      ]
+    },
+    {
+      "heading": "Irreparable injury: more than ordinary financial loss",
+      "paragraphs": [
+        "Irreparable injury does not mean injury that is impossible to compensate in money in an absolute sense; it means harm that cannot be adequately remedied by an award of damages at the end of the trial, because the harm is not the kind that money can realistically undo, loss of a unique property, destruction of evidence or a structure, disclosure of information that cannot be un-disclosed once it is out, or a situation that will have become irreversible by the time the suit is finally decided. Commentary notes that mere difficulty in proving the amount of injury does not by itself establish that the injury is irreparable; the two are different questions, and a court looks at the nature of the harm rather than only at how hard it would be to quantify it in rupees.",
+        "The Supreme Court's own language in this area has described these tests, prima facie case, balance of convenience and irreparable injury, as words of width and elasticity meant to meet a wide range of situations rather than as fixed formulas with one mechanical answer, which is also why outcomes on apparently similar facts can differ once the specific circumstances of possession, delay and hardship are weighed."
+      ]
+    },
+    {
+      "heading": "What the 2026 Supreme Court ruling adds on how courts should write these orders",
+      "paragraphs": [
+        "In Shruti Manav Sharma v. Sunanina Singh, decided on 12 August 2026 in a dispute over shares, LLP interests and a farmhouse sale within a family, the Supreme Court restored a single judge's 2022 interim injunction after a division bench of the Delhi High Court had set it aside, and in doing so disapproved the practice of writing lengthy, merits-laden orders when deciding temporary injunction applications. The Court held that an order at this stage should confine itself to the three cardinal tests rather than effectively deciding the underlying dispute in the course of granting or refusing interim relief.",
+        "The ruling also addressed how an appellate court should review a trial court's injunction order: appellate interference is not warranted merely because the appellate bench might have reached a different conclusion on the same facts, and an appellate court should not conduct what amounts to a mini-trial of the suit at the interim stage. An injunction order granted or refused in the proper exercise of the trial court's discretion should stand unless that discretion was exercised perversely, arbitrarily or on a wrong application of the three tests, not merely because a different view was also reasonably possible."
+      ]
+    },
+    {
+      "heading": "What this means for a party seeking or opposing an interim injunction",
+      "paragraphs": [
+        "A party applying for an interim injunction should address all three tests specifically in the application, rather than assuming that a strong-looking claim on the merits alone will carry the point, since a prima facie case without a corresponding showing on balance of convenience and irreparable injury is not enough on its own. Framing the relief sought as narrowly as the actual risk requires, rather than asking for the broadest possible restraint, also improves the balance-of-convenience analysis, since a narrower order is easier for a court to see as proportionate.",
+        "A party resisting an injunction, or appealing one that has been granted, should likewise engage with all three tests on their own facts rather than arguing the underlying merits of the suit at length, since the 2026 ruling's disapproval of merits-laden orders cuts both ways: an order that strays into deciding the case at the interim stage is vulnerable on appeal regardless of which side it favours, and an appellate challenge pitched mainly as relitigating the facts, rather than showing the trial court's discretion was exercised perversely or on a wrong legal test, faces the higher bar the Supreme Court has now restated."
+      ]
+    },
+    {
+      "heading": "Delay, ex parte orders and the undertaking as to damages",
+      "paragraphs": [
+        "Delay in approaching the court after becoming aware of the conduct sought to be restrained weighs against an applicant at the balance-of-convenience stage, since a party that waited without explanation before seeking urgent relief undercuts its own claim that the harm is pressing enough to justify an injunction now. This is a factual question answered on the specific timeline of each case rather than a fixed limitation period, but an applicant who delays without a reasonable explanation should expect the court to treat that delay as evidence against the urgency the application claims.",
+        "An ex parte injunction, granted before the other side is heard, is meant for genuinely urgent situations where notice to the other side would defeat the relief sought by giving them time to act before the order takes effect, and Order XXXIX, Rule 3 requires the applicant to disclose this, along with the application and supporting material, to the other side promptly once such an order is obtained, with an opportunity for that party to apply to have it vacated. Courts granting any interim injunction, ex parte or otherwise, also commonly require the applicant to furnish an undertaking to compensate the other side for loss caused by the order if the suit is finally decided against the applicant, which is the practical safeguard against an injunction being used to cause harm that the final judgment later shows was never justified."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are the three tests for an interim injunction in India?",
+      "a": "A court weighs whether the applicant has a prima facie case, whether the balance of convenience favours granting the injunction, and whether the applicant would suffer irreparable injury if it is refused. All three operate together under Order XXXIX, Rules 1 and 2 of the Code of Civil Procedure, 1908."
+    },
+    {
+      "q": "Does showing a prima facie case guarantee an injunction will be granted?",
+      "a": "No. A prima facie case is necessary but not sufficient; the court still has to weigh the balance of convenience and irreparable injury. If either of those comes out against the applicant, the injunction can still be refused even though the underlying claim appeared arguable."
+    },
+    {
+      "q": "What counts as irreparable injury for an interim injunction?",
+      "a": "Harm that an award of damages at the end of the trial cannot adequately remedy, such as loss of a unique property or an irreversible change in the status quo, rather than ordinary financial loss that can be compensated in money. Difficulty in proving the amount of harm is not the same as the harm being irreparable."
+    },
+    {
+      "q": "Can an appellate court overturn a trial court's interim injunction simply because it disagrees?",
+      "a": "The Supreme Court in Shruti Manav Sharma v. Sunanina Singh (2026) held that an appellate court should not substitute its own view for the trial court's discretion merely because a different conclusion was also possible, and should not conduct a mini-trial; interference needs the discretion to have been exercised perversely or on a wrong application of the tests."
+    },
+    {
+      "q": "Is this the same test used for interim relief in arbitration?",
+      "a": "The same three cardinal tests inform interim relief generally, but relief under Section 9 of the Arbitration and Conciliation Act, 1996 is a separate statutory route available where the underlying dispute is going to arbitration, distinct from an Order XXXIX application in an ordinary civil suit."
+    }
+  ],
+  "references": [
+    "Code of Civil Procedure, 1908, Order XXXIX, Rules 1 and 2 (temporary injunctions) and Rule 3 (notice and disclosure duty for an ex parte injunction)",
+    "Shruti Manav Sharma & Anr. v. Sunanina Singh & Ors., 2026 INSC 843, Supreme Court, decided 12 August 2026 (appellate review of interim injunction orders; disapproval of merits-laden orders at the interim stage)",
+    "Kashi Math Samsthan v. Shrimad Sudhindra Thirtha Swamy, (2010) AIR 2010 SC 296 (prima facie case, balance of convenience and irreparable injury as cumulative tests)"
+  ],
+  "sources": [
+    "https://www.verdictum.in/supreme-court/shruti-manav-sharma-anr-v-sunanina-singh-ors-2026-insc-843-injunction-orders-1619798",
+    "https://www.aaptaxlaw.com/supreme-court-judgments/supreme-court-appellate-interference-interim-injunction-wander-mini-trial-disapproved-shruti-manav-sharma-v-sunanina-singh.html",
+    "https://courtbook.in/posts/appellate-court-cannot-substitute-trial-judges-discretion-on-interim-injunction-unless-order-is-perverse-supreme-court",
+    "https://www.caseon.in/case/shruti-manav-sharma-anr-vs-sunanina-singh-ors",
+    "https://blog.ipleaders.in/temporary-injunctions-india/"
+  ],
+  "verification_notes": "AUDIENCE: foreign company and HNI/family business (parties to commercial and family-asset disputes needing interim relief in civil suits). TARGET QUERY: interim injunction tests India / prima facie case balance of convenience irreparable injury. DEMAND EVIDENCE: a fresh, on-point 2026 Supreme Court ruling (Shruti Manav Sharma v. Sunanina Singh, decided 12 August 2026) restating this test was found in this run, which is the kind of recent authority the research brief asks guides to be built around where available. That Order XXXIX, Rules 1 and 2 of the CPC govern temporary injunctions, and that courts apply the three-part test of prima facie case, balance of convenience and irreparable injury cumulatively, with a prima facie case alone being insufficient and the other two tests becoming irrelevant if no prima facie case is shown: confirmed from blog.ipleaders.in's dedicated explainer on temporary injunctions and corroborated independently by the secondary commentary on Kashi Math Samsthan (AIR 2010 SC 296) describing the same cumulative structure; I did not retrieve the full Kashi Math judgment text, so its citation and holding are stated as reported by secondary commentary rather than verified against the official report. That Shruti Manav Sharma & Anr. v. Sunanina Singh & Ors., reported as 2026 INSC 843 and decided 12 August 2026, restored a 2022 single-judge interim injunction after the Delhi High Court division bench had set it aside on 20 March 2026, that the dispute concerned shares, LLP interests and a farmhouse within a family, that the Supreme Court disapproved lengthy, merits-laden interim injunction orders, and that it held an appellate court should not substitute its discretion for the trial court's absent perversity or should not conduct a mini-trial: confirmed from verdictum.in's two separate reports of the judgment and corroborated independently by aaptaxlaw.com's and courtbook.in's separate summaries, all describing the same case number, date, parties, and holdings; caseon.in's posting of the full text was also checked as a fourth, primary-source corroboration for the case's existence and core facts. The 'words of width and elasticity' description of these tests is stated as a general characterisation drawn from commentary rather than attributed to a specific, directly-verified paragraph of a named judgment, since no source in this run gave a precise citation for that exact phrase that I could independently confirm, so the guide uses it descriptively without quoting it as a pinpointed holding. Checked the stage-final search index for 'interim injunction', 'Order 39' and 'temporary injunction': no dedicated page found; the closest existing page addresses interim relief under Section 9 of the Arbitration Act for arbitration-bound disputes specifically, which this guide distinguishes from the general civil-suit test and links to rather than repeats."
+}
