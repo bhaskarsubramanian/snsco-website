@@ -6691,5 +6691,112 @@
       "https://www.moneylife.in/article/sebi-warns-investors-against-unregulated-foreign-securities/82344.html"
     ],
     "note": "Fresh search independently confirms the 2 December 2026 SEBI advisory, the warning that overseas trading platforms and foreign exchanges fall outside SEBI's regulatory reach and grievance/investor-protection systems, and the background of complaints over suspected unauthorised access to foreign trading accounts, across Business Today, LiveLaw Biz and Moneylife."
+  },
+  {
+    "file": "_drafts/daily/news/123-delhi-hc-indian-bank-satish-kumar-gratuity-pending-criminal-case.json",
+    "verdict": "FIX",
+    "claims_checked": 7,
+    "evidence": [
+      "https://lawtrend.in/delhi-high-court-bank-cannot-withhold-gratuity-regulation-46-section-4-6/",
+      "https://advocategandhi.com/bank-cannot-withhold-retiral-gratuity-indefinitely-over-pending-cbi-case-alleging-irregular-loan-sanctions-delhi-high-court-upholds-employees-right-to-%E2%82%B97-83-lakh-gratuity-with-10-int/",
+      "https://indiankanoon.org/doc/23405986/",
+      "https://lawchakra.in/high-court/delhi-high-court/indian-bank-gratuity/"
+    ],
+    "note": "Ruling, bench, citation, decision date, gratuity figure, interest rate and the Section 4(6)/Regulation 46(2) holding are confirmed by multiple independent sources. However the draft's claim that no conviction or departmental finding was ever made against Kumar could not be confirmed; independent searches turned up a same-named, same-bank Assistant General Manager convicted by a CBI Special Court in Chennai in January 2018 in a matching loan-irregularity case (sentence suspended on appeal), though this could not be conclusively tied to this exact petitioner either given conflicting search results. Given the unresolved doubt, the specific 'no conviction ever' narrative is removed in favour of the independently confirmed basis for the holding (no termination, no departmental proceeding pending at retirement, no quantified loss).",
+    "fixes": [
+      {
+        "find": "No chargesheet had led to a conviction. No departmental inquiry had returned a finding against him. The case, at the relevant time, was still working its way through investigation and trial.",
+        "replace": "",
+        "reason": "Could not reliably confirm whether a conviction or departmental finding against Kumar existed at any point; independent searches produced conflicting signals, so this unconfirmed claim is removed rather than asserted."
+      },
+      {
+        "find": "The judgment draws a line that matters for every employer handling a retiring officer's file: the position is different once a conviction has actually been recorded and only an appeal against that conviction remains pending, because at that stage a court has already returned a finding against the employee, even if the finding could later be overturned. Nothing of that kind had happened to Kumar. No court, departmental or criminal, had made any finding against him at all. Treating the mere existence of a pending CBI case, filed years earlier and still at trial, as equivalent to an established act of moral turpitude would let an employer hold gratuity hostage for as long as a prosecution drags on, defeating the welfare purpose the 1972 Act exists to serve.",
+        "replace": "The judgment draws a line that matters for every employer handling a retiring officer's file: Section 4(6) forfeiture requires an actual termination for one of the two specified reasons, with the loss quantified, not merely an unresolved allegation. On the facts the court considered, no departmental proceeding was pending against Kumar at the time he retired and he was never terminated or removed from service. Treating the mere existence of a pending CBI case as a substitute for a termination and a quantified loss would let an employer hold gratuity hostage for as long as a prosecution drags on, defeating the welfare purpose the 1972 Act exists to serve.",
+        "reason": "The 'no conviction ever recorded' framing could not be independently confirmed and conflicting search signals suggest it may be wrong; replaced with the narrower, confirmed basis for the holding (no termination, no departmental proceeding pending at retirement)."
+      },
+      {
+        "find": "with no conviction or quantified loss",
+        "replace": "with no termination or quantified loss",
+        "reason": "Conviction status is unconfirmed; the confirmed, legally relevant fact under Section 4(6) is that Kumar was never terminated."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/news/124-delhi-hc-vasavi-jewellery-ivana-lifestyle-trademark-injunction.json",
+    "verdict": "PASS",
+    "claims_checked": 8,
+    "evidence": [
+      "https://www.livelawbiz.com/trademark/delhi-high-court-partly-restrains-ivana-jewellery-brand-in-ivanah-dispute-allows-use-only-with-by-jindal-on-equal-footing-561233",
+      "https://blog.primelegal.in/prime-legal-delhi-high-court-grants-interim-injunction-against-standalone-use-of-ivana-finds-prima-facie-deceptive-similarity-to-ivanah/",
+      "https://www.scconline.com/blog/post/2025/08/29/delhi-high-court-vasundhara-own-name-defence-trademark-legal-news/"
+    ],
+    "note": "Case name, bench (Justice Tejas Karia), citation CS(COMM) 271/2026, decision date 30 November 2026, the prima facie deceptive similarity finding, the 'by Jindal' equal-footing carve-out, the accounts-maintenance direction, and dismissal of the defendant's rejection/stay applications are all independently confirmed across LiveLawBiz, Prime Legal and a further search. Plaintiffs' word mark is pending (applications filed 10.01.2026), consistent with the draft; they separately hold an unrelated registered composite label mark, which the draft does not mischaracterize. Not found to duplicate any live search-index or legal-updates entry (checked 'Vasavi' and 'IVANA' on origin/main; the only 'Vasavi' hit is an unrelated Telangana RERA matter, Vasavi Realtors)."
+  },
+  {
+    "file": "_drafts/daily/news/125-supreme-court-sbi-loganathan-drt-recovery-certificate-territorial.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.livelaw.in/supreme-court/drt-issuing-recovery-certificate-can-execute-it-against-property-outside-its-jurisdiction-supreme-court-560352",
+      "https://www.deccanherald.com/india/drt-can-execute-recovery-certificates-beyond-territorial-limits-supreme-court-4235177",
+      "https://lawchakra.in/supreme-court/drt-recovery-certificate/",
+      "https://foxmandal.in/news/sc-lays-down-test-for-execution-of-recovery-certificates-beyond-drt-jurisdiction/"
+    ],
+    "note": "Case, citation 2026 INSC 1287, decision date 27 November 2026, the DRT Chennai/Madurai territorial split, the Madras HC transmission direction under Section 19(23), the adjudication-vs-execution distinction, the discretionary (not mandatory) nature of transmission, and the restoration of Chennai recovery proceedings are all confirmed by at least four independent reports. The draft correctly left the bench unnamed; independent search identifies it as Justices P.S. Narasimha and Alok Aradhe, which the editor may wish to add, though the draft's caution in not naming an unconfirmed bench was reasonable at the time of drafting."
+  },
+  {
+    "file": "_drafts/daily/news/126-nclat-bijay-murmuria-karnataka-bank-performance-guarantee-not-debt.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelawbiz.com/ibc/proceeds-from-invoked-performance-guarantees-are-not-debt-under-ibc-nclat-560782",
+      "https://www.oquilia.com/news/nclat-karnataka-bank-ecgc-payout-insolvency-dimension-steel"
+    ],
+    "note": "Case name, appeal number, decision date 27 November 2026, the Rs 45,90,206 ECGC payout dated 28 May 2020, the Dimension Steel/NCLT Kolkata origin, the moratorium (Section 14) argument, the Section 3(11) debt definition and Section 3(31) performance-guarantee carve-out reasoning, and the NCLT having left open only the fixed-deposit claim are all confirmed across both independent sources. Not found to duplicate any live search-index or legal-updates entry."
+  },
+  {
+    "file": "_drafts/daily/updates/116-rama-gera-divisional-commissioner-delhi-daughter-in-law-accommodation.json",
+    "verdict": "FIX",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.verdictum.in/delhi-high-court/rg-v-divisional-commissioner-delhi-ors-2026dhc10635-right-to-residence-1626919",
+      "https://courtbook.in/posts/daughter-in-law-entitled-to-alternate-accommodation-but-not-ownership-of-another-property-delhi-high-court",
+      "https://www.shadesofknife.in/rama-gera-vs-divisional-commissioner-delhi-and-ors-on-30-nov-2026/",
+      "https://lawstreet.co/judiciary/shelter-not-a-new-house-delhi-hc-lets-88-year-old-go-home"
+    ],
+    "note": "Case, citation 2026:DHC:10635, bench (Justice Amit Mahajan) and the holding (right of residence secures shelter, not ownership; comparable rented accommodation within four weeks substituted for the earlier direction to buy a house) are all confirmed by at least four independent sources. However, every source found gives the decision date as 30 November 2026, not 1 December 2026 as the draft states (the draft itself flagged this as a mid-week estimate rather than a confirmed date); corrected.",
+    "fixes": [
+      {
+        "find": "\"decision_date\": \"2026-12-01\",",
+        "replace": "\"decision_date\": \"2026-11-30\",",
+        "reason": "Independent sources (Verdictum, CourtBook, ShadesOfKnife, LawStreet) consistently date the judgment 30 November 2026, not 1 December 2026."
+      },
+      {
+        "find": "Decision falls within LiveLaw's Delhi High Court weekly round-up for 30 November to 6 December 2026 (2026 LiveLaw (Del) 1160), where it is the lead item; exact day within that week not separately confirmed, so 1 December 2026 is used as a mid-week estimate per that window.",
+        "replace": "Decision date confirmed as 30 November 2026 by Verdictum, CourtBook and ShadesOfKnife, each citing neutral citation 2026:DHC:10635; falls within LiveLaw's Delhi High Court weekly round-up for 30 November to 6 December 2026 (2026 LiveLaw (Del) 1160), where it is the lead item.",
+        "reason": "The decision date is independently confirmed, not merely estimated."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/updates/117-baidyanath-paul-sbi-calcutta-hc-arc-stressed-loan-transfer.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.livelawbiz.com/recovery-laws/high-court/rbi-master-directions-do-not-restrict-transfer-of-stressed-loans-to-arcs-under-sarfaesi-act-calcutta-high-court-560762",
+      "https://supremetoday.ai/calcutta-high-court-upholds-stressed-loan-transfer-rights-20261201109"
+    ],
+    "note": "Appeal number FMAT No. 320 of 2026, bench (Justices Sabyasachi Bhattacharyya and Sandip Kumar De), the guarantor's identity and underlying borrower (Devi Ispat Limited), and the holding that RBI's Master Directions do not require an NPA tag before a stressed loan can be sold to an ARC are confirmed across both independent sources cited in the draft."
+  },
+  {
+    "file": "_drafts/daily/updates/118-sebi-merchant-banker-separate-business-unit-deadline-extended-june-2027.json",
+    "verdict": "PASS",
+    "claims_checked": 4,
+    "evidence": [
+      "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+      "https://www.newkerala.com/news/a/sebi-extends-deadline-merchant-bankers-implement-separate-business-665.htm",
+      "https://www.taxmann.com/post/blog/sebi-extends-sbu-and-net-worth-compliance-deadlines-for-merchant-bankers/"
+    ],
+    "note": "The 9 December 2026 SEBI circular extending the merchant banker Separate Business Unit deadline to 30 June 2027, and the prior extension history (3 July 2026 to 31 December 2026), are confirmed directly from SEBI's own circular and corroborated independently by NewKerala and Taxmann."
   }
 ]

@@ -5301,5 +5301,88 @@
       "https://cajournal.icai.org/article-details/when-the-legislature-erases-a-law-do-omissions-count-as-a-repeal-under-the-general-clauses-act"
     ],
     "note": "Fresh search independently confirms Section 157 of the Finance Act, 2026 omitted Section 13(8)(b) of the IGST Act (the intermediary-services supplier-location rule) with effect from 30 March 2026, the date of presidential assent since no separate commencement date was specified, consistent with the General Clauses Act point the guide alludes to; the definition of 'intermediary' in Section 2(13) remains unaffected, and the change is prospective (confirmed independently), matching the guide's own cautious framing on pending pre-amendment disputes."
+  },
+  {
+    "file": "_drafts/daily/blog/171-encumbrance-certificate-property-india-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.advocatekhoj.com/library/bareacts/registration/57.php",
+      "https://courtbook.in/registration-act-1908/section-57"
+    ],
+    "note": "Section 51 (Book 1 for immovable property) and Section 57 (inspection and certified copies duty) of the Registration Act, 1908 are correctly described. The guide appropriately hedges on state-specific details (Form 22, fees, turnaround) rather than overstating a national rule, consistent with what independent searches show: EC mechanics vary by state. Section 58(f)/59 Transfer of Property Act and the CERSAI framework for mortgages by deposit of title deeds are standard, correctly stated law."
+  },
+  {
+    "file": "_drafts/daily/blog/172-advance-tax-interest-234b-234c-section-423-425-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 8,
+    "evidence": [
+      "https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-interest-under-section-423-424-425-426",
+      "https://taxguru.in/income-tax/advance-tax-income-tax-act-2025-liability-due-dates-interest.html",
+      "https://taxguru.in/income-tax-case-laws/interest-section-234b234c-mandatory-sc.html"
+    ],
+    "note": "The Section 234B->424 and Section 234C->425 renumbering under the Income-tax Act, 2025 (effective 1 April 2026) is confirmed directly from the official incometaxindia.gov.in FAQ document and corroborated by TaxGuru. CIT v. Anjum M.H. Ghaswala, (2001) 252 ITR 1 (SC), is confirmed to exist with the mandatory-interest holding and the CBDT-circular carve-out as described. The Rs 10,000 threshold, 90% sufficiency test, 1% per month rate, instalment percentages and the senior-citizen exemption all match standard, independently corroborated descriptions of these provisions."
+  },
+  {
+    "file": "_drafts/daily/blog/173-dormant-company-status-section-455-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 9,
+    "evidence": [
+      "https://www.mca.gov.in/content/dam/mca-aem-forms/instructionkits/Instruction%20Kit_MSC-1.pdf",
+      "https://ca2013.com/455-dormant-company/",
+      "https://www.advocatekhoj.com/library/bareacts/companies2013/455.php"
+    ],
+    "note": "The core eligibility criteria, the MSC-1/MSC-2/MSC-3/MSC-4 mechanism, the bars on listed or under-investigation companies, and the annual MSC-3 filing requirement are all confirmed. However, the draft's repeated claim of a 'Section 455(7)' linking two consecutive years of dormancy to a Section 248 strike-off could not be confirmed: every bare-act source found for Section 455 stops at subsection (6) (strike-off from the dormant-companies register only, which returns the company to active status), and one secondary source that does link prolonged dormancy to a Section 248 strike-off gives the period as five consecutive years, not two. Since this specific numeric trigger and sub-section citation is unconfirmed and possibly wrong, and it is repeated as a key practical point throughout the guide, the relevant passages are corrected to avoid asserting an unverified statutory trigger.",
+    "fixes": [
+      {
+        "find": "The more serious consequence sits in Section 455(7) and its link to Section 248: if a dormant company's status has remained dormant for a consecutive period of two financial years, the Registrar may initiate the process to strike the company's name off the register of companies altogether under Section 248, which is the Act's mechanism for removing a company from existence rather than merely from the dormant list.",
+        "replace": "A dormant company that stays non-compliant, or remains dormant for a prolonged period, also risks the Registrar separately initiating removal of the company's name from the register of companies altogether under Section 248, the Act's general mechanism for striking a company off the register, as distinct from merely being struck off the dormant-companies register under Section 455(6).",
+        "reason": "No bare-act source confirms a 'Section 455(7)' or a specific two-year trigger for Section 248 strike-off; sources are inconsistent (one cites five consecutive years), so the unverified sub-section and trigger are removed."
+      },
+      {
+        "find": "This two-year outer limit is the reason dormancy suits a company genuinely waiting on a specific future project, asset realisation, or a pause in operations that is expected to end within a reasonably short horizon, rather than a company that intends to sit inactive indefinitely. A foreign parent or a family group planning to keep an entity in reserve for longer than that should plan for either a fresh MSC-1 application cycle, reactivation and a later re-application, or accept that prolonged inactivity risks the company being struck off under Section 248 regardless of its dormant status.",
+        "replace": "This is why dormancy suits a company genuinely waiting on a specific future project, asset realisation, or a pause in operations expected to end within a reasonably short horizon, rather than a company intending to sit inactive indefinitely. A foreign parent or a family group planning to keep an entity in reserve for an extended period should keep its MSC-3 filings current and budget for the possibility that prolonged, uninterrupted dormancy could eventually expose the company to a Section 248 strike-off, the exact trigger for which should be confirmed against the Act's current text rather than assumed.",
+        "reason": "Removes the unverified 'two-year outer limit' framing while keeping the planning advice accurate."
+      },
+      {
+        "find": "No. Under Section 455(7) read with Section 248, if a company remains dormant for two consecutive financial years, the Registrar may initiate action to strike the company's name off the register altogether, so dormancy is suited to a defined pause, not indefinite inactivity.",
+        "replace": "Not safely. Non-compliance with Section 455's own requirements can see a company struck off the dormant-companies register under Section 455(6), and prolonged, uninterrupted dormancy risks the Registrar separately initiating removal of the company from the register of companies under Section 248; the exact trigger for that step should be checked against the Act's current text rather than assumed. Dormancy is best used for a defined pause, not indefinite inactivity.",
+        "reason": "Same as above; the FAQ repeated the unverified sub-section and two-year figure."
+      },
+      {
+        "find": "The two-year outer limit before a possible Section 248 strike-off means this works cleanly for a pause measured in months, and needs active management, including a possible MSC-4 reactivation and fresh MSC-1 cycle, for a longer one.",
+        "replace": "This works cleanly for a pause measured in months, and needs active management, including a possible MSC-4 reactivation and fresh MSC-1 cycle, the longer the project stays on hold, since prolonged dormancy carries its own risk of an eventual Section 248 strike-off.",
+        "reason": "Removes the unverified two-year figure while keeping the practical guidance."
+      },
+      {
+        "find": "the two-year clock toward a possible Section 248 strike-off",
+        "replace": "the risk of an eventual Section 248 strike-off if dormancy continues unchecked for too long",
+        "reason": "Removes the unverified two-year figure."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/blog/174-non-disclosure-agreement-enforceability-india-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://blog.ipleaders.in/enforceability-confidentiality-agreements-section-27-indian-contract-act-1872-2/",
+      "https://www.scconline.com/blog/post/2025/06/30/delhi-high-court-post-employment-restriction-void-section27-indian-contract-act-legal-news/",
+      "https://future.indiankanoon.org/doc/187332526/",
+      "https://www.mondaq.com/india/employee-rights-labour-relations/1643996/section-27-of-the-indian-contract-act-varun-tyagi-judgment-and-delhi-high-courts-ruling-on-non-compete-clauses"
+    ],
+    "note": "Varun Tyagi v. Daffodil Software Pvt. Ltd., FAO 167/2025, Delhi HC, decided 25 June 2025, is confirmed to exist with the holding described (post-termination restraint void under Section 27, no general reasonableness exception under Indian law, sale-of-goodwill the only statutory exception). Section 27, 73 and 74 of the Contract Act are correctly described. Note for the editor, not a correctness problem requiring a fix: this guide appears to substantially overlap with an existing live page, /blog/nda-breach-remedies-confidential-information-misuse-guide.html (on origin/main, dated 2026-05-28), which already covers NDA enforceability, the Contract Act basis, and the two main remedies; the draft's own duplicate check looked only at origin/stage-final and so missed this. Recommend the editor compare the two before publishing to avoid a near-duplicate page."
+  },
+  {
+    "file": "_drafts/daily/blog/175-interim-injunction-order-39-cpc-tests-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.verdictum.in/supreme-court/shruti-manav-sharma-anr-v-sunanina-singh-ors-2026-insc-843-injunction-orders-1619798",
+      "https://www.aaptaxlaw.com/supreme-court-judgments/supreme-court-appellate-interference-interim-injunction-wander-mini-trial-disapproved-shruti-manav-sharma-v-sunanina-singh.html",
+      "https://www.casemine.com/judgement/in/5609ae9fe4b01497114145b8",
+      "https://courtbook.in/posts/appellate-court-cannot-substitute-trial-judges-discretion-on-interim-injunction-unless-order-is-perverse-supreme-court"
+    ],
+    "note": "Shruti Manav Sharma & Anr. v. Sunanina Singh & Ors., 2026 INSC 843, decided 12 August 2026, bench Justices P.S. Narasimha and Alok Aradhe, is confirmed: restored a 2022 single-judge interim injunction after a Delhi HC division bench set it aside on 20 March 2026, in a family dispute over shares and LLP interests, disapproving merits-laden interim orders and mini-trials on appeal. Kashi Math Samsthan v. Shrimad Sudhindra Thirtha Swamy, AIR 2010 SC 296, decided 2 December 2009, is confirmed with the cumulative three-test holding as described. Order XXXIX CPC framework correctly described."
   }
 ]
