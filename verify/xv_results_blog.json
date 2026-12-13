@@ -5408,5 +5408,41 @@
       "https://www.deccanherald.com/india/uttar-pradesh/no-toll-for-commuters-on-delhi-noida-direct-flyway-supreme-court-rejects-review-plea-of-ntbcl-3533603"
     ],
     "note": "Own fresh searches independently confirm the neutral citation 2024 INSC 1027 (initially elusive, confirmed via a second targeted search), the 20 Dec 2024 decision, the bench (Surya Kant and Ujjal Bhuyan JJ.), the CAG-based cost-recovery finding, the delegation-of-toll-power holding, and the review dismissal around May 2025 by a different bench (Surya Kant and N. Kotiswar Singh JJ.) -- the draft already correctly distinguishes these two benches. No duplicate found on origin/main."
+  },
+  {
+    "file": "_drafts/daily/blog/178-landowner-liability-builder-delay-joint-development-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.livelaw.in/amp/supreme-court/landowners-not-liable-for-construction-delay-by-developer-supreme-court-524188",
+      "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-185-sriganesh-chandrasekaran-others-versus-ms-unishire-homes-llp-others-524189",
+      "https://www.mondaq.com/india/real-estate/1772474/landowners-not-always-promoters-supreme-court-adopts-control-test-in-real-estate-projects",
+      "https://courtbook.in/posts/supreme-court-says-landowners-not-liable-for-builders-6-year-delay-in-unishire-homes-project"
+    ],
+    "note": "Own fresh searches confirm the citation (2026 INSC 172 / 2026 LiveLaw (SC) 185), the 20 Feb 2026 decision date, the bench (Pamidighantam Sri Narasimha and Alok Aradhe JJ.), the 2012 JDA, the developer-only liability holding grounded in the agreement's indemnity/control allocation, and that title-transfer obligations remained with the landowners. The draft's careful distinction from the RERA promoter position in Wadhwa is consistent with independent commentary (Mondaq's 'control test' analysis) describing the two lines of authority as distinct. No duplicate found on origin/main."
+  },
+  {
+    "file": "_drafts/daily/blog/179-coal-block-cancellation-change-in-law-ppa-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-213-west-bengal-state-electricity-distribution-co-ltd-v-adhunik-power-natural-resource-ltd-ors-525464",
+      "https://lawchakra.in/supreme-court/coal-block-cancellation-compensation/",
+      "https://courtbook.in/posts/supreme-courts-big-decision-coal-block-cancellation-considered-a-change-in-law-compensation-upheld",
+      "https://www.verdictum.in/court-updates/supreme-court/west-bengal-state-electricity-distribution-co-ltd-v-adhunik-power-natural-resource-ltd-2026-insc-202-coal-block-ppa-change-in-law-1609236"
+    ],
+    "note": "Own fresh searches confirm the citation (2026 INSC 202), the 27 Feb 2026 decision date, the core Change-in-Law holding on the Ganeshpur block cancellation (compensation from 25 Aug 2014 with carrying costs), and -- resolving an apparent discrepancy on first search -- that the set-aside portion really was the 'tapering linkage shortfall' compensation for pre-cancellation e-auction/import coal, exactly as the draft states (confirmed by lawchakra.in's headline on this point and a CERC remand order). Cross-verification across LiveLaw, Verdictum, CourtBook and SupremeToday.ai also identifies the full bench, which the draft's own sources left unconfirmed. No duplicate found on origin/main.",
+    "fixes": [
+      {
+        "find": "A bench led by the Chief Justice, sitting with two other judges, held in Civil Appeal Nos. 2584-2585 of 2026 that the cancellation of the Ganeshpur coal block",
+        "replace": "A bench of Chief Justice Surya Kant and Justices B.V. Nagarathna and Joymalya Bagchi held in Civil Appeal Nos. 2584-2585 of 2026 that the cancellation of the Ganeshpur coal block",
+        "reason": "Cross-verification across multiple independent reports (LiveLaw, Verdictum, CourtBook, SupremeToday.ai) identifies the full bench, which the draft left unnamed for lack of confirmation."
+      },
+      {
+        "find": "The exact names of the two judges sitting with the Chief Justice on the bench could not be confirmed consistently across sources in this run, so the guide refers only to 'a bench led by the Chief Justice, sitting with two other judges' rather than naming them, consistent with the rule against stating a fact that is not confirmed by two agreeing sources.",
+        "replace": "The bench is confirmed on cross-verification as Chief Justice Surya Kant and Justices B.V. Nagarathna and Joymalya Bagchi, per LiveLaw, Verdictum, CourtBook and SupremeToday.ai reporting.",
+        "reason": "Updates the verification note now that the bench composition has been independently confirmed."
+      }
+    ]
   }
 ]
