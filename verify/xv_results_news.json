@@ -6833,5 +6833,41 @@
       "https://a2ztaxcorp.net/cbdt-notifies-uniform-tax-residency-verification-mechanism-for-dtaa-benefits-under-the-income-tax-act-1961/"
     ],
     "note": "Own fresh searches across many independent outlets (TaxGuru, Studycafe, a2ztaxcorp, ABCAUS, foxmandal, drishtiias, corplawupdates, calcguru, taxscan, thetaxtalk) confirm both notification numbers, dates (4 Dec 2026), G.S.R. 1032(E) / S.O. 6584(E) identifiers, the Rule 75 substitution and Form 41/41A split by the 1 April 2017 investment date, the binding effect once Form 41A is furnished, and Notification 162/2026 extending the same mechanism to pending 1961 Act assessments for AY 2026-27 and earlier. The draft correctly disregards one outlier source misattributing the Rule 75 substitution to 162/2026. incometaxindia.gov.in itself could not be reached from this session's allowed network (consistent with the draft's own note). No duplicate found on origin/main; the existing Form 10F/TRC guide predates this amendment."
+  },
+  {
+    "file": "_drafts/daily/news/130-delhi-hc-harbans-kaur-dda-flat-cancellation-wrong-address.json",
+    "verdict": "FIX",
+    "claims_checked": 8,
+    "evidence": [
+      "https://indiankanoon.org/doc/100243586/",
+      "https://supremetoday.ai/dda-ordered-to-allot-flat-after-mailing-wrong-notice-20261130106",
+      "https://www.livelaw.in/high-court/delhi-high-court/livelaw-delhi-high-court-weekly-round-up-november-30-to-december-06-2026-561754"
+    ],
+    "note": "Own fresh searches confirm the citation, the 25 Nov 2026 decision date, the 1979 NPRS registration, the 2002 Dwarka MIG allotment, both the demand and cancellation letters being misaddressed, the 2005 wrong-address policy, and the relief (a fresh similar MIG flat via mini-draw at the 2002/old cost, without interest). An Indian Kanoon copy of the judgment itself, corroborated by the LiveLaw Delhi HC weekly round-up (2026 LiveLaw (Del) 1155) for the same date and parties, names the coram as Justice Jasmeet Singh, which the draft's own sources left unconfirmed. No duplicate found on origin/main.",
+    "fixes": [
+      {
+        "find": "\"bench\": \"Coram not independently confirmed in available reports\",",
+        "replace": "\"bench\": \"Justice Jasmeet Singh\",",
+        "reason": "Cross-verification found the coram, confirmed by an Indian Kanoon copy of the judgment and a corroborating LiveLaw weekly round-up entry for the same case and date."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/news/131-delhi-hc-sube-singh-stepson-stepmother-agricultural-land-reforms-act.json",
+    "verdict": "FIX",
+    "claims_checked": 9,
+    "evidence": [
+      "https://www.livelaw.in/high-court/delhi-high-court/stepson-not-entitled-to-inherit-stepmothers-agricultural-land-under-delhi-land-reforms-act-high-court-560576",
+      "https://supremetoday.ai/delhi-court-bars-stepson-inheritance-claim-20261130100",
+      "https://ksandk.com/news/delhi-hc-stepson-stepmother-agricultural-land/"
+    ],
+    "note": "Own fresh searches confirm the writ number, the 12 Dec 1999 death, the Narela Revenue Assistant order (29 Nov 2000), the Collector's reversal (7 May 2004), the Financial Commissioner's 2007 order, the core holding that a stepson is not a 'male lineal descendant' under Section 53, the contrast with Section 50(e)'s express inclusion of a widowed stepmother, and the rejection of the Allahabad rent-control analogy. Cross-verification also identifies the presiding judge as Justice Prateek Jalan, which the draft's own sources left unconfirmed. The land-area figure and the one commentary describing the petitioner as legally adopted were correctly treated by the draft as uncorroborated. No duplicate found on origin/main.",
+    "fixes": [
+      {
+        "find": "\"bench\": \"Coram not independently confirmed in available reports\",",
+        "replace": "\"bench\": \"Justice Prateek Jalan\",",
+        "reason": "Cross-verification across LiveLaw, SupremeToday.ai and the King Stubb & Kasiva commentary identifies the presiding judge."
+      }
+    ]
   }
 ]
