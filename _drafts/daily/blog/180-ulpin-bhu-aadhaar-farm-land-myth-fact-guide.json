@@ -1,0 +1,85 @@
+{
+    "slug": "ulpin-bhu-aadhaar-farm-land-myth-fact-guide",
+    "title": "ULPIN or Bhu-Aadhaar for Farm Land: Myth Versus Fact",
+    "seo_title": "ULPIN Bhu-Aadhaar for Farm Land: Myth vs Fact",
+    "meta_description": "A ULPIN or Bhu-Aadhaar number identifies a farm land parcel, but it does not establish legal title. Here is what the scheme actually does and does not do.",
+    "practice_area": "Agricultural Industries",
+    "format": "myth versus fact",
+    "intro": [
+        "A Unique Land Parcel Identification Number, commonly called Bhu-Aadhaar, is a 14-digit code assigned to a surveyed land parcel based on its geographic coordinates, issued under the Digital India Land Records Modernisation Programme (DILRMP). It identifies which specific plot a record refers to. It does not, by itself, establish or prove who legally owns that plot.",
+        "That distinction gets lost in conversation, partly because the comparison to Aadhaar invites the assumption that a ULPIN works like an identity document that settles a question once and for all. For a farmer or landowner relying on revenue records, mutation entries and registered deeds to establish title, confusing a parcel identifier with proof of ownership can lead to real mistakes, particularly when a buyer or lender treats the presence of a ULPIN as a substitute for the title search those records were always meant to require."
+    ],
+    "sections": [
+        {
+            "heading": "Myth: a ULPIN proves you own the land",
+            "paragraphs": [
+                "A ULPIN is generated from the land parcel's geo-referenced boundary, fixed using its longitude and latitude coordinates, and is meant to give each parcel a permanent, unambiguous identity that survives even if the parcel is later subdivided or if the record-keeping system changes. What it records is the parcel, not a legal determination of who owns it.",
+                "Ownership in India continues to rest on the same sources it always has: a registered sale deed or other instrument of transfer, succession under the applicable personal law, and the entries in the State's record of rights, which is usually updated through mutation after a transfer. A ULPIN can sit alongside an incorrect or disputed ownership entry in those records just as easily as it can sit alongside a correct one, because the number identifies the plot rather than adjudicating a title dispute over it."
+            ]
+        },
+        {
+            "heading": "Fact: the number is tied to the Department of Land Resources' survey and coordinates",
+            "paragraphs": [
+                "The Department of Land Resources under the Ministry of Rural Development administers ULPIN as part of DILRMP, now in its third phase with an outlay running into several hundred crores for the 2026-31 period. The number is generated once a parcel has been properly surveyed and geo-referenced, which is also why rollout has been uneven: a parcel in a State or district where the underlying survey and digitisation work is incomplete may not have a ULPIN at all, regardless of how clear its ownership otherwise is.",
+                "Because the programme is still rolling out across States at different speeds, a landowner should treat the absence of a ULPIN on their record as a gap in digitisation rather than as a defect in their title, and should equally treat the presence of a ULPIN as confirmation only that the survey and geo-referencing exercise has reached that parcel, not as a statement about who holds valid title to it."
+            ]
+        },
+        {
+            "heading": "Myth: once a parcel has a ULPIN, mutation and revenue records stop mattering",
+            "paragraphs": [
+                "Some buyers and farmers treat a ULPIN entry as if it replaces the need to check the record of rights, the mutation register, or the chain of registered deeds behind a parcel. It does not. The record of rights, whatever a State calls it locally, Khatauni, Record of Rights, Jamabandi or similar, remains the document that actually states who the recorded owner or tenure-holder is, what the land use classification is, and what encumbrances, if any, are noted against it.",
+                "A ULPIN can be attached to a record that itself contains an uncorrected clerical error, an unresolved partition, or an unmutated transfer, and the number will not flag or correct any of that on its own. A purchaser doing due diligence on agricultural land should still pull the current record of rights and trace the chain of mutations back through at least the period required for the applicable limitation rules on title challenges, rather than treating a ULPIN as a shortcut past that work."
+            ]
+        },
+        {
+            "heading": "Fact: official material describes the ULPIN record as potentially including ownership details",
+            "paragraphs": [
+                "The Department of Land Resources' own material on ULPIN notes that the record associated with a parcel's unique number can carry ownership details alongside the plot's size and coordinates. That is a narrower statement than saying the ULPIN itself proves ownership; the ownership information displayed with a ULPIN is informational, drawn from whatever the underlying State record already says, and is only as reliable as that underlying record.",
+                "This is worth being precise about because it explains why two reasonable-sounding statements about ULPIN, that it carries ownership information and that it does not establish title, are not actually in tension. The number can display an ownership field for convenience while still deriving that field entirely from the record of rights, which means an error already present in the record of rights will show up, unchanged, next to the ULPIN."
+            ]
+        },
+        {
+            "heading": "What this means in practice for a seller, buyer or lender",
+            "paragraphs": [
+                "A seller of agricultural land who has a ULPIN on file should not expect it to speed up or substitute for the documents a buyer's lawyer will still ask for: the registered deed chain, the current record of rights, mutation entries, and, where relevant, a revenue department no-dues or encumbrance confirmation. The ULPIN is useful for confirming that the parcel being sold matches the parcel described in those documents, which matters when a plot has an irregular shape or when adjoining survey numbers have a history of being confused with one another, but it is not a substitute for any of them.",
+                "A bank or financial institution taking agricultural land as security should treat a ULPIN the same way: as a tool for confirming the identity and boundaries of the parcel being mortgaged, useful for avoiding the kind of description errors that cause enforcement difficulty years later, but not as a replacement for its own title verification process. Lenders financing land in a State where the ULPIN rollout is still incomplete should also not treat the absence of a number as a red flag on title, since it may simply reflect where the survey programme currently stands in that district.",
+                "Advocates drafting a sale or mortgage deed for agricultural land are increasingly asked to quote the ULPIN alongside the traditional survey or khasra number, and there is no harm in doing so once the number is available and matches the parcel being described. The practical caution is only that the ULPIN should be treated as an additional reference point stitched onto the existing description, not as a replacement for the survey number, the boundary description, or the chain of title that the deed has always needed to carry."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Does a ULPIN or Bhu-Aadhaar number prove that I own a piece of agricultural land?",
+            "a": "No. A ULPIN identifies a specific, geo-referenced land parcel so that it can be tracked consistently across records. Ownership still has to be established through the registered deed, succession documents and the applicable record of rights, not through the identification number itself."
+        },
+        {
+            "q": "What does ULPIN actually stand for and who issues it?",
+            "a": "Unique Land Parcel Identification Number, popularly called Bhu-Aadhaar, is a 14-digit code issued under the Digital India Land Records Modernisation Programme, administered by the Department of Land Resources, based on a parcel's surveyed boundary and geographic coordinates."
+        },
+        {
+            "q": "Why doesn't my agricultural land have a ULPIN yet?",
+            "a": "Rollout depends on each State or Union Territory completing the underlying survey and geo-referencing work for that area. Coverage has expanded significantly but remains uneven, so the absence of a ULPIN on a parcel usually reflects where the digitisation programme currently stands locally rather than a problem with the land itself."
+        },
+        {
+            "q": "Can I skip checking the record of rights if the land already has a ULPIN?",
+            "a": "No. The record of rights remains the document that actually states who the recorded owner or tenure-holder is and what land-use classification or encumbrance applies. A ULPIN can sit alongside an outdated or incorrect record of rights entry without correcting it, so the underlying record still needs to be checked."
+        },
+        {
+            "q": "If a ULPIN record shows ownership details, why isn't that enough?",
+            "a": "Official material notes that a ULPIN's associated record may display ownership information alongside the parcel's size and coordinates, but that information is drawn directly from the existing State land record. It is only as accurate as that underlying record, so it does not independently verify or guarantee title."
+        }
+    ],
+    "references": [
+        "Digital India Land Records Modernisation Programme (DILRMP), Department of Land Resources, Ministry of Rural Development (ULPIN concept and implementation)",
+        "ULPIN scheme material, Department of Land Resources (14-digit parcel identification based on geo-referenced coordinates; ownership field as an associated but separate data point)",
+        "State land revenue laws governing the record of rights, mutation and registration (e.g., State Land Revenue Codes, the Registration Act, 1908) as the actual source of title and tenure information"
+    ],
+    "sources": [
+        "https://dolr.gov.in/ulpin/",
+        "https://dolr.gov.in:443/sites/default/files/ULPIN%20or%20Bhu%20Aadhar%20Concept%20Note.pdf",
+        "https://theprint.in/india/governance/3-years-on-30-of-rural-land-parcels-have-bhu-aadhaar-centre-pushes-for-completion-by-2026/2325001",
+        "https://www.impriindia.com/insights/policy-update/digital-india-land-records-programme/",
+        "https://1acre.in/research/ulpin-what-the-aadhaar-for-land-means-for-buyers"
+    ],
+    "verification_notes": "AUDIENCE: domestic (farmers, agricultural landowners, buyers and lenders dealing in farm land, with Delhi NCR and Kolkata-area UP/WB land record systems as the firm's regional base). TARGET QUERY: does ULPIN prove ownership / Bhu-Aadhaar land ownership myth. DEMAND EVIDENCE: none seen (chosen as a current, actively-rolling-out DILRMP 3.0 topic that a search of the stage-final index and this branch's blog/ and _drafts/ for 'ULPIN', 'Bhu-Aadhaar' and 'DILRMP' showed is not yet covered anywhere on the site, despite the site already covering related revenue-record topics such as correcting clerical errors in the record of rights). That ULPIN is a 14-digit code generated from a parcel's geo-referenced coordinates under DILRMP, administered by the Department of Land Resources: confirmed directly from the Department of Land Resources' own ULPIN page and concept note, corroborated independently by ThePrint's and IMPRI's separate reporting on DILRMP 3.0 and the scheme's rollout figures. That coverage varies by State and is incomplete, with rollout figures differing across sources (one government page citing 26 States and UTs, a later report citing 29): both figures are reported in this guide only as evidence that rollout is uneven and ongoing, and no single coverage percentage or State count is stated as current fact, consistent with the rule against stating a number not confirmed by two agreeing sources; the guide instead describes the trend (expanding but incomplete) rather than citing either figure as the present state. That a ULPIN does not by itself establish or prove legal title, and that ownership continues to rest on registered deeds, succession and the record of rights: confirmed from a buyer-focused explainer (1acre.in) and corroborated independently by a separate land-records explainer making the same point about the record of rights being the actual source of ownership information, though I treated the Department of Land Resources' own material, which states the ULPIN record 'may include ownership details', as a narrower, hedged statement rather than as contradicting the secondary sources, and the guide is written to reconcile rather than overstate either position. I did not find, and have not stated, any claim that ULPIN has been given independent statutory force as proof of title under any enactment; where official material was ambiguous on this point, the guide states the more cautious, corroborated reading."
+}

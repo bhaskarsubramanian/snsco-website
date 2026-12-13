@@ -1,0 +1,85 @@
+{
+    "slug": "landowner-liability-builder-delay-joint-development-guide",
+    "title": "Is the Landowner Liable for the Builder's Delay in a Joint Development Project?",
+    "seo_title": "Landowner Liability for Builder Delay in a JDA",
+    "meta_description": "The Supreme Court held in February 2026 that a landowner is not automatically liable for a developer's delay under a joint development agreement.",
+    "practice_area": "Real Estate & RERA",
+    "format": "case-law explainer",
+    "intro": [
+        "A landowner who enters a joint development agreement (JDA) and hands over land to a developer is not automatically liable to a flat buyer for the developer's delay in finishing construction. The Supreme Court settled this, on the specific facts before it, on 20 February 2026 in Sriganesh Chandrasekaran & Others v. M/s Unishire Homes LLP & Others, holding that the landowners could not be made jointly liable for compensation that the National Consumer Disputes Redressal Commission (NCDRC) had ordered against the developer alone.",
+        "The question of who answers to a homebuyer when a joint development project runs late, the developer who built late, the landowner who provided the land, or both, comes up in almost every stalled project involving a JDA structure, and until this ruling the Supreme Court had not directly decided it. The answer the Court gave turns heavily on what the particular joint development agreement actually said about risk allocation, which makes this a case worth reading in full before assuming it protects every landowner in every JDA."
+    ],
+    "sections": [
+        {
+            "heading": "How the dispute reached the Supreme Court",
+            "paragraphs": [
+                "The dispute arose from a joint development agreement entered into in 2012 between a group of landowners and a developer, Unishire Homes LLP, for a residential project. Flat buyers who had booked units in the project complained to the NCDRC about delayed possession and sought compensation from both the developer and the landowners. The NCDRC initially passed an order against the developer, but later modified it to also hold the landowners jointly and severally liable for the delay compensation.",
+                "The landowners challenged that modification, and the matter first reached the Supreme Court on a narrower procedural point. In May 2024, the Supreme Court set aside the NCDRC's modified order because it had been passed without actually hearing the landowners before making them liable, a basic requirement of natural justice. The dispute went back for a hearing on the merits with the landowners properly before the forum, and it was the resulting appeals, Civil Appeal Nos. 10527-10528 of 2024, that produced the February 2026 ruling on the substance of the liability question."
+            ]
+        },
+        {
+            "heading": "What the Supreme Court actually held on liability",
+            "paragraphs": [
+                "A bench of Justices Pamidighantam Sri Narasimha and Alok Aradhe, delivering judgment on 20 February 2026 in 2026 INSC 172, upheld the NCDRC's original position that the developer alone was liable for the delay, dismissing the homebuyers' appeals against the landowners. The Court's reasoning centred on the terms of the joint development agreement itself: commentary on the ruling points to an indemnity structure under which the developer indemnified the landowners for construction-related defaults towards third parties, while a reciprocal provision expressly kept the landowners out of liability arising from the developer's own acts or omissions towards flat buyers.",
+                "Because the parties had themselves allocated that risk in the agreement, the Court was not persuaded that a flat buyer, who was not a party to the JDA, could override that allocation and treat the landowners as equally responsible for the developer's delay. At the same time, the judgment reportedly did not relieve the landowners of obligations that genuinely depend on their own participation, such as joining in or completing the transfer of title to buyers once the developer has performed its own obligations; the ruling draws a line between construction-stage liability, which rested with the developer, and title-stage obligations, which the landowners still had to honour."
+            ]
+        },
+        {
+            "heading": "Why this does not override the promoter definition under RERA",
+            "paragraphs": [
+                "This ruling can look, at first glance, like it conflicts with the well-established position that a landowner under a joint development arrangement is treated as a promoter for RERA purposes and can be made jointly liable to a buyer under Section 18 for a refund, a position the Bombay High Court applied in Wadhwa Group Housing Pvt. Ltd. v. Vijay Choksi, where the Supreme Court declined to interfere by dismissing a special leave petition against that ruling in April 2024. The two rulings are not actually inconsistent, because they answer different questions.",
+                "Wadhwa concerned a buyer's statutory refund remedy under RERA Section 18, where the Explanation to Section 2(zk) makes joint developers jointly and severally liable as promoters regardless of their internal arrangement. Sriganesh Chandrasekaran concerned a consumer forum's compensation order for construction delay, decided on the specific indemnity and risk-allocation terms the parties had written into their own joint development agreement, and the commentary around the ruling notes that the Court did not purport to displace RERA's promoter framework. A landowner should not read this case as a general shield against RERA liability; it is better read as confirming that where a JDA clearly allocates delay risk to the developer alone, a court will respect that allocation for a delay-compensation claim, even while a differently framed refund claim under RERA's promoter provisions could still succeed against the same landowner."
+            ]
+        },
+        {
+            "heading": "What this means for a landowner negotiating a JDA now",
+            "paragraphs": [
+                "The practical lesson for a landowner entering a joint development agreement is that an indemnity clause allocating construction-stage risk to the developer, and expressly excluding the landowner from liability for the developer's defaults towards buyers, is not just boilerplate. It is the single clause the Supreme Court actually relied on to keep these landowners out of a delay-compensation order, which makes its drafting worth real attention rather than treating it as a standard-form provision to be accepted without negotiation.",
+                "A landowner should also expect that this protection applies to delay and construction-quality claims rather than to every category of buyer grievance. A claim framed as a refund under RERA's promoter provisions, rather than as compensation for delay under consumer law, sits on a different legal footing after Wadhwa, and a landowner who assumes the Unishire Homes ruling closes off all buyer claims against them is likely to be surprised the first time a buyer frames the same underlying grievance as a RERA refund claim instead."
+            ]
+        },
+        {
+            "heading": "What this means for a homebuyer in a joint development project",
+            "paragraphs": [
+                "A buyer in a joint development project who is facing delay should not assume the landowner is automatically a co-defendant worth pursuing for compensation; whether the landowner can be held liable now depends on reading the specific joint development agreement between the landowner and the developer, a document the buyer is usually not a party to but can often obtain through the project's RERA filing or through discovery in the consumer or RERA proceeding itself.",
+                "Where that agreement does allocate construction risk to the developer alone, as it did here, a buyer's stronger route against the landowner, if one exists at all, is likely to be a refund claim grounded in the landowner's status as a joint promoter under RERA rather than a delay-compensation claim modelled on what succeeded, and then failed, in this case. A buyer should also keep in mind that this judgment arose in a consumer forum under the earlier consumer protection regime rather than before a RERA authority, and a RERA complaint raising the same facts is not bound to reach an identical result simply because the underlying agreement is the same."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Did the Supreme Court rule that landowners are never liable for a builder's delay in a joint development project?",
+            "a": "No. The Court held that these particular landowners were not liable because their joint development agreement's indemnity clauses expressly allocated liability for the developer's defaults to the developer alone. A landowner whose JDA does not contain a similar allocation, or a buyer pursuing a RERA refund claim rather than delay compensation, may face a different outcome."
+        },
+        {
+            "q": "Does this ruling affect a landowner's status as a promoter under RERA?",
+            "a": "Not directly. The ruling decided a consumer-forum delay-compensation claim based on the specific JDA's terms. Separately, under the Explanation to Section 2(zk) of RERA, joint developers remain jointly and severally liable as promoters for buyer refund claims under Section 18, a position the Bombay High Court applied in Wadhwa Group Housing Pvt. Ltd. v. Vijay Choksi."
+        },
+        {
+            "q": "What is the case citation and who decided it?",
+            "a": "Sriganesh Chandrasekaran & Others v. M/s Unishire Homes LLP & Others, Civil Appeal Nos. 10527-10528 of 2024, 2026 INSC 172, decided by a bench of Justices Pamidighantam Sri Narasimha and Alok Aradhe on 20 February 2026."
+        },
+        {
+            "q": "Are landowners free of all obligations to flat buyers after this ruling?",
+            "a": "No. Reporting on the ruling indicates the landowners still had obligations tied to transferring title once the developer performed its own obligations; the Court distinguished construction-stage delay liability, which rested with the developer, from title-related obligations that can still require the landowner's participation."
+        },
+        {
+            "q": "What should a landowner check before signing a joint development agreement?",
+            "a": "Whether the agreement contains a clear indemnity clause allocating liability for construction defaults and buyer-facing delay to the developer alone. This was the specific clause the Supreme Court relied on in Sriganesh Chandrasekaran, and a JDA without an equivalent provision offers the landowner no comparable protection."
+        }
+    ],
+    "references": [
+        "Real Estate (Regulation and Development) Act, 2016, Section 2(zk) and its Explanation (joint developers as promoters) and Section 18 (refund remedy)",
+        "Sriganesh Chandrasekaran & Others v. M/s Unishire Homes LLP & Others, Civil Appeal Nos. 10527-10528 of 2024, 2026 INSC 172, Supreme Court of India, decided 20 February 2026",
+        "Wadhwa Group Housing Pvt. Ltd. v. Vijay Choksi, Bombay High Court (joint and several liability of joint promoters under Section 18); special leave petition against this ruling dismissed by the Supreme Court by order dated 8 April 2024"
+    ],
+    "sources": [
+        "https://www.livelaw.in/amp/supreme-court/landowners-not-liable-for-construction-delay-by-developer-supreme-court-524188",
+        "https://www.azbpartners.com/bank/landowner-vs-developer-liability-in-joint-development-projects-analyzing-the-honble-supreme-courts-landmark-ruling-in-sriganesh-chandrasekaran-others-v-m-s-unishire-homes-llp-others/",
+        "https://www.taxmann.com/post/blog/landowners-not-liable-for-delay-under-jda-sc",
+        "https://www.verdictum.in/amp/court-updates/supreme-court/sriganesh-chandrasekaran-v-ms-unishire-homes-llp-2026-insc-172-landowners-construction-deficiency-service-developer-1608215",
+        "https://www.freepressjournal.in/amp/business/homebuyers-cannot-hold-landowners-responsible-for-builder-failures-rules-supreme-court",
+        "https://www.mondaq.com/india/real-estate/1772474/landowners-not-always-promoters-supreme-court-adopts-control-test-in-real-estate-projects"
+    ],
+    "verification_notes": "AUDIENCE: HNI/family business (landowners entering joint development arrangements) and domestic homebuyers in a JDA project. TARGET QUERY: can a landowner be held liable for builder delay in a joint development agreement / landowner liability RERA promoter. DEMAND EVIDENCE: none seen (topic chosen because this site's own existing article on redevelopment and JDA disputes, articles/redevelopment-joint-development-agreement-disputes-article.html, explicitly states that whether a landowner can be held liable for a developer's default 'has not yet been tested at the Supreme Court level', and this February 2026 ruling is the first Supreme Court answer to that exact open question; confirmed by searching the stage-final index and this branch's blog/ and _drafts/ for 'Sriganesh', 'Unishire' and 'landowner liability', none of which returned a match). That the Supreme Court held on 20 February 2026 in Civil Appeal Nos. 10527-10528 of 2024 (2026 INSC 172) that the landowners were not liable for the developer's delay, that the bench was Justices Pamidighantam Sri Narasimha and Alok Aradhe, and that the Court had earlier (May 2024) set aside an NCDRC order against the landowners for want of a hearing: confirmed independently from LiveLaw's report and corroborated separately by AZB Partners' client note, Taxmann's blog and Verdictum's case update, all of which agree on the case name, citation, bench, date and outcome. That the ruling turned on indemnity clauses in the JDA allocating developer-only liability for buyer-facing defaults, and that the Court distinguished this from title-transfer obligations that still involve the landowners: this reasoning is stated as reported by AZB Partners' and Taxmann's commentary, both describing the same indemnity-based reasoning independently, though I did not open the full judgment text myself, so the precise clause numbers given in some commentary (such as specific sub-clause references) are deliberately not repeated here since only one source gave them. That this decision does not disturb the RERA promoter framework applied in Wadhwa Group Housing Pvt. Ltd. v. Vijay Choksi is drawn from this site's own existing, separately verified article on redevelopment and JDA disputes, which independently confirmed the Wadhwa holding and the April 2024 SLP dismissal from primary reporting at the time that guide was written; this draft treats that as settled rather than re-verifying it from scratch, and is careful to present the two rulings as answering different questions rather than as being in tension, consistent with how the commentary describes the distinction."
+}
