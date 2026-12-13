@@ -5444,5 +5444,17 @@
         "reason": "Updates the verification note now that the bench composition has been independently confirmed."
       }
     ]
+  },
+  {
+    "file": "_drafts/daily/blog/180-ulpin-bhu-aadhaar-farm-land-myth-fact-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://dolr.gov.in/ulpin/",
+      "https://dolr.gov.in:443/sites/default/files/ULPIN%20or%20Bhu%20Aadhar%20Concept%20Note.pdf",
+      "https://theprint.in/india/governance/govt-launches-dilrmp-3-0-with-rs-565-5-crore-outlay-for-integrated-land-records/3039740/",
+      "https://www.impriindia.com/insights/policy-update/digital-india-land-records-programme/"
+    ],
+    "note": "Own fresh searches confirm the 14-digit ULPIN/Bhu-Aadhaar code generated from geo-referenced coordinates under DILRMP administered by the Department of Land Resources, the DILRMP 3.0 third phase with a confirmed Rs 565.5 crore outlay for 2026-31 (matching the draft's deliberately general 'several hundred crores' framing), uneven/incomplete rollout (sources diverge on exact state counts and village percentages, which the draft correctly avoids citing as a single figure), and that ownership fields shown alongside a ULPIN are drawn from, and no more reliable than, the underlying record of rights. No duplicate found on origin/main."
   }
 ]
