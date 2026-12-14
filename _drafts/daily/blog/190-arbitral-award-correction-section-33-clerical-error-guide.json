@@ -1,0 +1,84 @@
+{
+    "slug": "arbitral-award-correction-section-33-clerical-error-guide",
+    "title": "Correcting an Arbitral Award Under Section 33: When Reasons Are Not Required",
+    "seo_title": "Fixing an Award Under Section 33: Reasons Not Always Needed",
+    "meta_description": "The Bombay High Court holds that an arbitral tribunal need not give separate reasons for every clerical or computational correction made under Section 33.",
+    "practice_area": "Arbitration & Dispute Resolution",
+    "format": "case-law explainer",
+    "intro": [
+        "An arbitral tribunal correcting a clerical, computational or typographical slip in its award under Section 33 of the Arbitration and Conciliation Act, 1996 does not have to write out a separate explanation for every such correction, and the absence of elaborate reasons does not by itself make the corrected award invalid. That is what the Bombay High Court held in a ruling reported around 20 November 2026, arising out of the long-running arbitration between the Municipal Corporation of Greater Mumbai and the German contractor Walter Bau AG.",
+        "The ruling matters because Section 33 corrections are routine in Indian arbitration practice, and parties on the losing end of a correction often try to challenge it under Section 34 by arguing that the tribunal changed its mind without properly explaining itself. This ruling draws a line between that kind of complaint and a correction that genuinely falls within what Section 33 permits, and it does so by asking what the correction actually did rather than how much the tribunal wrote about it."
+    ],
+    "sections": [
+        {
+            "heading": "What Section 33 allows a tribunal to do after the award",
+            "paragraphs": [
+                "Section 33 of the Arbitration and Conciliation Act, 1996 allows a party, within thirty days of receiving the award unless a different period is agreed, to ask the arbitral tribunal to correct any computation error, clerical or typographical error, or any other error of a similar nature in the award. The tribunal may also make such corrections on its own initiative within thirty days of the award's date. The provision exists to let a tribunal fix slips of this kind without forcing the parties into a fresh Section 34 challenge over something that was never really a dispute about the merits.",
+                "What the provision does not allow is a tribunal using a Section 33 application as a route to reconsider or alter the substance of what it actually decided. A correction that changes the outcome the tribunal arrived at, as opposed to fixing an error in expressing that outcome correctly, goes beyond what Section 33 permits, and that distinction is exactly where most Section 33 disputes end up being fought."
+            ]
+        },
+        {
+            "heading": "The Walter Bau dispute and the correction at issue",
+            "paragraphs": [
+                "In the MCGM-Walter Bau arbitration, a majority of the tribunal had earlier rejected a separate request by the Corporation to alter a particular date in the award. The Corporation, dissatisfied with how the award and a subsequent correction under Section 33 had been handled, challenged the award, the correction and the majority's decision before the Bombay High Court under Section 34, arguing among other things that the tribunal had not given adequate reasons for the correction it had made.",
+                "The High Court treated the change at issue as a correction of a typographical error falling squarely within Section 33, and on that footing affirmed the tribunal's underlying mandate directing the Corporation to reimburse Walter Bau AG a sum reported at about Rs 5.50 crore. The Corporation's Section 34 challenge, including its objection to the correction, did not succeed.",
+                "The dispute itself had run for years before reaching this stage, as municipal arbitrations of this size often do, with the underlying contract, the award, a request for correction, a majority ruling on that request, and then a full Section 34 challenge each adding its own round of proceedings. By the time the matter reached the High Court on the correction point specifically, the substantive liability question, whether the Corporation owed Walter Bau AG the sum the tribunal had fixed, was no longer really in dispute; what remained was the narrower argument that the correction itself had not been properly reasoned, which is the point the High Court went on to reject."
+            ]
+        },
+        {
+            "heading": "Why the absence of elaborate reasons did not sink the correction",
+            "paragraphs": [
+                "The core of the ruling is the Court's holding that a tribunal correcting a clerical, computational or typographical error under Section 33 is not obliged to write a separate, detailed explanation justifying every such correction, and that the lack of elaborate reasons for the correction does not, by itself, invalidate the corrected award. The reasoning follows from what Section 33 corrections actually are: fixes to errors in expressing a decision the tribunal has already reached and already explained in the award itself, not fresh adjudications that need their own independent reasoning.",
+                "This does not mean a tribunal can correct anything it likes and call it clerical. The label a tribunal gives a correction does not control whether Section 33 actually permits it, and a party challenging a correction can still argue, as the Corporation tried to here, that what was changed went beyond a mere slip. What this ruling forecloses is the narrower argument that a correction otherwise within Section 33's scope becomes invalid merely because the tribunal did not separately justify it at length."
+            ]
+        },
+        {
+            "heading": "Where the line actually sits: substance versus slip",
+            "paragraphs": [
+                "Other recent rulings on Section 33 sharpen where that line sits. In one matter, a court held that the distinction between simple and compound interest in an award is not a clerical, computational or typographical matter at all, but forms part of the substantive adjudication the tribunal undertook, so a tribunal cannot change an award from simple to compound interest, or the reverse, by calling it a Section 33 correction. In another, a court treated an arbitral tribunal's omission to account for a statutory solatium in a land acquisition award as a computational error that could properly be corrected, once the point had actually been raised before the tribunal.",
+                "Read together, these rulings suggest the test is not how large or small a correction looks, but whether it fixes an error in expressing a conclusion the tribunal already reached, such as a wrong date, a mathematical slip, a typographical mistake, or a figure the tribunal plainly intended but misstated, as against a correction that changes what the tribunal actually decided on the merits, such as the basis on which interest runs. The first kind falls within Section 33 and does not need elaborate separate reasoning. The second kind does not belong in a Section 33 application at all, however it is labelled."
+            ]
+        },
+        {
+            "heading": "Practical points for parties facing a Section 33 correction",
+            "paragraphs": [
+                "A party on the receiving end of an unfavourable Section 33 correction should resist the temptation to challenge it simply because the tribunal's explanation was brief, since this ruling confirms that brevity alone is not a ground for setting the correction aside under Section 34. The stronger argument, where it is genuinely available, is that the correction changed the substance of what the tribunal decided rather than merely fixing how that decision was expressed, which is a different and higher bar to clear.",
+                "Anyone seeking a correction, or a tribunal making one on its own initiative, should still describe plainly what was wrong and what has been changed, even if an extended justification is not legally required, since a clear, if short, description of the error and the fix makes it far easier to defend the correction later as falling within Section 33 rather than as a disguised attempt to revisit the award's merits. Keeping the correction visibly tied to an identifiable slip, rather than to a reconsidered view on a contested point, remains the safest way to keep it within Section 33's limits."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "Does an arbitral tribunal have to give detailed reasons every time it corrects an award under Section 33?",
+            "a": "No. The Bombay High Court has held that a tribunal correcting a clerical, computational or typographical error under Section 33 does not need to write a separate, elaborate explanation for the correction, and the absence of such reasons does not by itself invalidate the corrected award."
+        },
+        {
+            "q": "Can a tribunal use Section 33 to change an award from simple interest to compound interest, or the reverse?",
+            "a": "Generally no. Courts have held that the choice between simple and compound interest is part of the substantive adjudication the tribunal undertook, not a clerical, computational or typographical matter, so changing it cannot properly be done by way of a Section 33 correction, however the tribunal describes the change."
+        },
+        {
+            "q": "What time limit applies to asking a tribunal for a Section 33 correction?",
+            "a": "A party must apply within thirty days of receiving the award, unless the parties have agreed to a different period, and the tribunal may also make a correction on its own initiative within thirty days of the date of the award, under Section 33 of the Arbitration and Conciliation Act, 1996."
+        },
+        {
+            "q": "If I disagree with a Section 33 correction, what should my Section 34 challenge actually argue?",
+            "a": "Arguing only that the tribunal gave insufficient reasons for the correction is unlikely to succeed on its own after this ruling. A stronger challenge shows the correction changed the substance of what the tribunal decided, for example the basis on which liability or interest was calculated, rather than fixing how an already-reached conclusion was expressed."
+        },
+        {
+            "q": "Can an omitted statutory solatium in a land acquisition award be added later as a Section 33 or Section 37 correction?",
+            "a": "Courts have treated an arbitral tribunal's omission to account for a statutory solatium as a computational error capable of correction, where the point was raised before the tribunal at the right stage, but whether a particular omission qualifies still depends on the specific facts and procedural history of that award."
+        }
+    ],
+    "references": [
+        "Arbitration and Conciliation Act, 1996, Section 33, on correction and interpretation of an arbitral award, including the thirty-day period for a party's application and for the tribunal's own-initiative correction",
+        "Arbitration and Conciliation Act, 1996, Section 34, under which the Municipal Corporation of Greater Mumbai challenged the award and the Section 33 correction in the Walter Bau arbitration",
+        "Municipal Corporation of Greater Mumbai v. Walter Bau AG, Bombay High Court, ruling reported around 20 November 2026, holding that a tribunal need not separately justify every clerical, computational or typographical correction made under Section 33",
+        "Bombay High Court ruling holding that the distinction between simple and compound interest in an arbitral award is a matter of substantive adjudication, not a clerical, computational or typographical error correctable under Section 33"
+    ],
+    "sources": [
+        "https://www.livelawbiz.com/arbitration/arbitrators-can-fix-clerical-errors-without-separately-explaining-each-change-bombay-high-court-559782",
+        "https://supremetoday.ai/bombay-high-court-upholds-mcgm-refund-award-20261125025",
+        "https://www.legal500.com/developments/thought-leadership/post-award-corrections-under-section-33-of-the-arbitration-act-drawing-the-line-between-correction-and-modification/"
+    ],
+    "verification_notes": "AUDIENCE: domestic, relevant to parties and counsel in any arbitration where a post-award correction under Section 33 is sought or contested. TARGET QUERY: does an arbitrator need to give reasons for correcting an award under Section 33, clerical error correction arbitration India. DEMAND EVIDENCE: none seen; chosen because it is a freshly reported November 2026 ruling on a routine but frequently disputed point of arbitration practice that the firm's existing, extensive arbitration guides had not yet covered from this angle. The core holding, that a tribunal need not separately justify every Section 33 correction and that the absence of such reasons does not by itself invalidate the correction, together with the underlying facts (Municipal Corporation of Greater Mumbai, Walter Bau AG, the April 2019 majority rejection of a separate date-alteration request, and the approximately Rs 5.50 crore reimbursement upheld) is reported by LiveLawBiz and corroborated by the SupremeToday.ai listing of the same ruling under a similar date. The contrasting line on simple versus compound interest not being a Section 33 matter, and on a solatium omission being treated as a computational error in a separate land acquisition matter, is drawn from search snippets referencing other rulings located in this research and is stated here in general terms as supporting context for where the correction/modification line sits, rather than as a fully verified account of those other judgments' facts, since their full texts were not opened in this run; no case name or citation is asserted for either beyond what the snippets themselves indicated. Checked against the live site's search index for 'Section 33' and 'arbitral award correction' and found an existing item on the limitation clock running from Section 33 disposal, which concerns a different question (when the Section 34 limitation period starts) and is not a duplicate of this guide's subject, which concerns whether reasons are required for the correction itself."
+}
