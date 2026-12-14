@@ -3815,5 +3815,39 @@
     ],
     "note": "Core claims independently confirmed: the May 2021 circular making BRSR mandatory for the top 1,000 under Reg 34(2)(f), the 12 July 2023 BRSR Core circular (SEBI/HO/CFD/CFD-SEC-2/P/CIR/2023/122) with its nine KPIs and 150/250/500/1000 FY23-24 to FY26-27 assurance glide path, the Regulation 30 Second Amendment's 30-minute/12-hour/24-hour disclosure timelines, and the 2023 ESG Rating Provider chapter added to the SEBI Credit Rating Agencies Regulations, 1999. The draft already appropriately hedges the one genuinely unsettled point found (the exact current status of value chain assessment/assurance timing for later tiers after a 2025 amendment), consistent with its own verification notes.",
     "fixes": []
+  },
+  {
+    "file": "_drafts/articles/202-carried-interest-taxation-aif-fund-managers-article.json",
+    "verdict": "FIX",
+    "claims_checked": 11,
+    "evidence": [
+      "https://www.lexology.com/library/detail.aspx?g=4b39d126-0a35-48a9-bf70-169547de8c13",
+      "https://www.nishithdesai.com/NewsDetails/14931",
+      "https://www.dhruvaadvisors.com/wp-content/uploads/2024/03/Managing-investors-money-under-trust-structure-is-not-liable-for-service-tax.pdf",
+      "https://www.business-standard.com/amp/budget/news/budget-boost-for-aifs-securities-reclassified-as-capital-assets-125020101367_1.html"
+    ],
+    "note": "Core claims (Finance Act 2025 amendment to Section 2(14), the Sundaram ITAT Chennai pass-through ruling, SEBI's Fifth Amendment Regulations 2024 notified 18 Nov 2024 and the 13 Dec 2024 pro-rata carve-out circular, and the GIFT City provisions) are all independently confirmed. But the article materially understates a key development: the 2021 CESTAT Bangalore ruling against ICICI Econet (treating carried interest as a taxable performance fee) was reversed by the Karnataka High Court in early 2024 (reported as TS-52-HC-2024(KAR)-ST), which held that a trust-structured fund is a pass-through vehicle, not a service provider, so service tax does not apply to carried interest. The draft explicitly says 'the results available did not confirm the final appellate outcome' and leaves the adverse CESTAT finding standing unqualified in three places (a key_point, the GST section, and an FAQ); in fact the appellate outcome is confirmed and favours the taxpayer, though commentary notes it does not fully foreclose a GST-specific assessment.",
+    "fixes": [
+      {
+        "find": "a pre-GST CESTAT ruling involving the ICICI Econet fund treated carry as a taxable performance fee, and the risk of a similar recharacterisation for income tax and GST has not been authoritatively closed off.",
+        "replace": "a 2021 CESTAT Bangalore ruling involving the ICICI Econet fund had treated carry as a taxable performance fee, but the Karnataka High Court reversed that ruling in early 2024, holding that a trust-structured fund acts as a pass-through rather than a service provider, so the risk of a similar recharacterisation, while not entirely closed off for GST specifically, no longer rests on an unreversed adverse precedent.",
+        "reason": "The CESTAT ruling was reversed by the Karnataka High Court in early 2024 (TS-52-HC-2024(KAR)-ST); the draft states the appellate outcome was unconfirmed when it is in fact confirmed and favours the taxpayer."
+      },
+      {
+        "find": "Before GST, the Bangalore bench of the Customs, Excise and Service Tax Appellate Tribunal, in a ruling concerning the ICICI Econet and Internet Technology Fund structure, held that carried interest was, in substance, a performance fee for managing investors' money and was accordingly exposed to service tax, rejecting the argument that it was simply a share of investment profit outside the service tax net. Commentary reviewed for this piece describes that ruling as having been challenged further, but the results available did not confirm the final appellate outcome with enough certainty to state it here, and a fund relying on the current GST position should check the matter's ultimate disposition, and any later clarification from the tax authorities, directly rather than assume the original tribunal finding stands unmodified.",
+        "replace": "Before GST, the Bangalore bench of the Customs, Excise and Service Tax Appellate Tribunal, in a 2021 ruling concerning the ICICI Econet and Internet Technology Fund structure and ten other funds, held that carried interest was, in substance, a performance fee for managing investors' money and was accordingly exposed to service tax, rejecting the argument that it was simply a share of investment profit outside the service tax net. The Karnataka High Court reversed that ruling in early 2024 (reported as TS-52-HC-2024(KAR)-ST), holding that a trust-structured venture capital fund acts as a pass-through vehicle rather than a provider of services to its contributors, so service tax does not apply to carried interest or performance fees paid out of such a fund. Commentary on the High Court's decision notes it was decided under the erstwhile service tax regime and does not completely rule out a GST assessment on the same facts, so a fund relying on the current GST position should still confirm whether the revenue has sought to distinguish or appeal the ruling rather than assume it settles the GST question outright.",
+        "reason": "Same correction: the appellate outcome is confirmed (taxpayer-favourable reversal), contrary to the draft's statement that it could not be confirmed."
+      },
+      {
+        "find": "This remains disputed. A pre-GST tribunal ruling involving the ICICI Econet fund treated carried interest as a performance fee attracting service tax, and the same characterisation question carries into GST: if carry is consideration for a management service, GST applies; if it is a share of investment profit, it should not. No definitive government clarification settling this for GST was found, so funds commonly keep the management fee and carried interest invoiced and documented separately as a practical safeguard.",
+        "replace": "This remains disputed, though less one-sidedly than before 2024. A 2021 CESTAT Bangalore ruling involving the ICICI Econet fund treated carried interest as a performance fee attracting service tax, but the Karnataka High Court reversed that ruling in early 2024, holding that a trust-structured fund is a pass-through vehicle rather than a service provider. That reversal was decided under the service tax regime and does not fully resolve the GST question: if carry is consideration for a management service, GST applies; if it is a share of investment profit, it should not. No definitive government clarification settling this for GST specifically was found, so funds commonly keep the management fee and carried interest invoiced and documented separately as a practical safeguard.",
+        "reason": "Updates the FAQ to reflect the confirmed 2024 Karnataka High Court reversal rather than leaving the adverse 2021 CESTAT finding as the last word."
+      },
+      {
+        "find": "CESTAT Bangalore ruling on the ICICI Econet and Internet Technology Fund structure (service tax era, appellate outcome not confirmed for this piece)",
+        "replace": "CESTAT Bangalore ruling (2021) on the ICICI Econet and Internet Technology Fund structure, reversed by the Karnataka High Court in early 2024 (reported as TS-52-HC-2024(KAR)-ST)",
+        "reason": "Corrects the references list to reflect the confirmed appellate outcome."
+      }
+    ]
   }
 ]
