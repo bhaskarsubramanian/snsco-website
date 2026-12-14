@@ -3731,5 +3731,18 @@
   ],
   "note": "Independent searches confirm the Uttar Pradesh Data Centre Policy 2026 cabinet approval on 6 July 2026 and its specific figures (Rs 50 crore interest subsidy for parks, Rs 20 crore capital subsidy for units, up to 100% wheeling charge exemption). West Bengal's position is also confirmed as the draft describes it: no published successor to the 2021 policy was found, only reports of one being developed, matching the article's deliberately open framing. The ISTS waiver for green hydrogen/ammonia (25 years, commissioning by 31 December 2030, extended from an earlier 30 June 2025 deadline) is confirmed, and the article correctly distinguishes it from a data centre's own power procurement. The article is appropriately cautious about the still-draft central tax proposal and the absence of reported data-centre-specific case law. All six related_pages exist in the live search index. No client anecdote presented as fact (the 'this firm has seen' framing is generic industry-experience framing typical of the site's other articles, not a specific client story, and no marketing language/result claims appear).",
   "fixes": []
+ },
+ {
+  "file": "_drafts/articles/198-crs-fatca-nri-hni-foreign-account-reporting-article.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.steptoe.com/resources-detail-10583.html",
+   "https://www.incometaxindia.gov.in/documents/d/guest/notification-19-2026-pdf",
+   "https://kpmg.com/us/en/taxnewsflash/news/2026/04/tnf-india-implementation-of-crs2.html",
+   "https://www.incometaxindia.gov.in/w/section-271faa-6"
+  ],
+  "note": "Independent searches confirm: FATCA intergovernmental agreement signed 9 July 2015 as a Model 1 agreement; CRS 2.0 amendment (CBDT Notification 19/2026) to Rules 114F-114H effective 1 January 2026, expanding to crypto-assets and CBDCs via the Crypto-Asset Reporting Framework, matching the draft precisely including the operative dates for new vs pre-existing accounts; Section 271FA's Rs 500/day penalty (rising, confirmed as Rs 1,000/day after a Section 285BA(5) notice, a figure the draft deliberately omitted rather than risk stating unconfirmed) and Section 271FAA's Rs 50,000 base penalty plus Rs 5,000 per inaccurate account, both confirmed from the Income Tax Department's own site. All six related_pages exist in the live search index. The article appropriately flags genuine uncertainties (exact PPF/EPF exclusion scope, recovery mechanism specifics) rather than asserting them as settled. No marketing language or client anecdote presented as fact.",
+  "fixes": []
  }
 ]
