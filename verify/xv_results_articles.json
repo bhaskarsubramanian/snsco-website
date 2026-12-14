@@ -3888,5 +3888,18 @@
     ],
     "note": "All major citations independently confirmed: Shakti Yezdani v. Jayanand Jayant Salgaonkar (14 Dec 2023, 2023 INSC 1076, Civil Appeal No. 7107 of 2017) holding nomination under Section 72/Bye-law 9.11 does not confer beneficial ownership; Ram Chander Talwar v. Devender Kumar Talwar (2010) 10 SCC 671 on Section 45ZA bank nominees; the Banking Laws (Amendment) Act, 2025's four-nominee successive/simultaneous structure and new Section 45ZG, notified 15 April 2025 with nomination provisions effective 1 November 2025. The article's own hedge on the genuinely unsettled post-2015 insurance beneficiary-nominee question is appropriate and matches the mixed secondary commentary found.",
     "fixes": []
+  },
+  {
+    "file": "_drafts/articles/206-jan-vishwas-2026-decriminalisation-act-business-article.json",
+    "verdict": "PASS",
+    "claims_checked": 10,
+    "evidence": [
+      "https://pib.gov.in/PressReleasePage.aspx?PRID=2248925",
+      "https://www.newsonair.gov.in/lok-sabha-passes-jan-vishwas-amendment-of-provisions-bill-2026",
+      "https://conventuslaw.com/report/jan-vishwas-amendment-of-provisions-act-2026-further-rationalises-patent-and-copyright-offences-in-india/",
+      "https://www.business-standard.com/india-news/govt-introduces-jan-vishwas-amendment-bill-2025-in-ls-sent-to-committee-125081800386_1.html"
+    ],
+    "note": "All core facts confirmed, including details the article could not have known from pre-2026 training data: the 2025 Bill (introduced 18 Aug 2025) went to a Select Committee chaired by Tejasvi Surya, which reported on 13 March 2026; the 2025 Bill was then withdrawn (17/18 March 2026) and replaced by the broader Jan Vishwas (Amendment of Provisions) Bill, 2026, introduced 27 March 2026, passed by the Lok Sabha on 1 April 2026, covering 784 provisions across 79 Acts/23 Ministries with 717 decriminalised, matching the draft precisely. Section 119 of the Patents Act's omission is independently confirmed via the India Code consolidated text. The draft's own hedges (assent date reported as 7 vs 8 April by different sources, provision-count variance between PIB's 288 and other reporting's 355 for the 2025 Bill) match genuine inconsistency found in secondary sources.",
+    "fixes": []
   }
 ]
