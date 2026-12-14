@@ -3862,5 +3862,18 @@
     ],
     "note": "Core claims confirmed: SEBI Regulation 25(10)'s top-500 mandate from 1 October 2018 extended to the top 1,000 from 1 January 2022 via the 2021 LODR amendment, covering independent directors only with board-set quantum; Section 197(13)'s premium/remuneration treatment and its proven-contravention exception; Section 463's civil-only relief and honest-and-reasonable test (the proviso on criminal proceedings matches the draft's description exactly). The article's own hedges on softer points (Satyam's exact insured limits, current D&O pricing percentages, the precise statutory force of admitted-insurance for liability lines) are appropriately qualified rather than overstated.",
     "fixes": []
+  },
+  {
+    "file": "_drafts/articles/204-national-highways-act-land-acquisition-compensation-delhi-ncr-article.json",
+    "verdict": "PASS",
+    "claims_checked": 10,
+    "evidence": [
+      "https://api.sci.gov.in/supremecourt/2007/32180/32180_2007_3_1501_16353_Judgement_27-Aug-2019.pdf",
+      "https://www.verdictum.in/court-updates/supreme-court/union-of-india-and-another-v-tarsem-singh-and-others-2025-insc-146-solatium-interest-tarsem-singh-case-nhai-prospective-application-1567072",
+      "https://www.scconline.com/blog/post/2026/03/27/nhai-review-tarsem-singh-supreme-court-judgment/",
+      "https://www.verdictum.in/court-updates/high-courts/chhattisgarh-high-court/sanjay-kumar-baid-v-income-tax-officer-2025-cghc-47243-db-rfctlarr-act-nhai-compensation-land-acquisition-1591877"
+    ],
+    "note": "All major case citations independently confirmed: NHAI v. Sayedabad Tea Co. Ltd. (27 August 2019) holding Section 3G(5) overrides Section 11 of the Arbitration Act; Union of India v. Tarsem Singh (2019) holding Section 3J's exclusion of solatium/interest unconstitutional; the 2025 INSC 146 clarification extending relief to 1997-2015 acquisitions; the Supreme Court's 25 March 2026 dismissal of NHAI's review petition over the ~Rs 29,000 crore liability figure; and Sanjay Kumar Baid v. ITO, Chhattisgarh HC (2025) 480 ITR 259, holding NHAI compensation exempt under Section 96 RFCTLARR by analogy. The draft's own hedging on citation variance (multiple reported citations for Sayedabad Tea) and on the precise scope of the 2026 review order's finality carve-out matches the genuine inconsistency found across secondary sources on that narrower point.",
+    "fixes": []
   }
 ]
