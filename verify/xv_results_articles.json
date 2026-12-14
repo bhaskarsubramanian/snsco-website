@@ -3849,5 +3849,18 @@
         "reason": "Corrects the references list to reflect the confirmed appellate outcome."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/203-director-officer-liability-insurance-india-article.json",
+    "verdict": "PASS",
+    "claims_checked": 9,
+    "evidence": [
+      "https://ca2013.com/?p=23321",
+      "https://taxclue.in/blog/do-insurance-independent-directors-regulation-25-10",
+      "https://ca2013.com/463-power-of-court-to-grant-relief-in-certain-cases/",
+      "https://treelife.in/legal/directors-and-officers-liability-insurance"
+    ],
+    "note": "Core claims confirmed: SEBI Regulation 25(10)'s top-500 mandate from 1 October 2018 extended to the top 1,000 from 1 January 2022 via the 2021 LODR amendment, covering independent directors only with board-set quantum; Section 197(13)'s premium/remuneration treatment and its proven-contravention exception; Section 463's civil-only relief and honest-and-reasonable test (the proviso on criminal proceedings matches the draft's description exactly). The article's own hedges on softer points (Satyam's exact insured limits, current D&O pricing percentages, the precise statutory force of admitted-insurance for liability lines) are appropriately qualified rather than overstated.",
+    "fixes": []
   }
 ]
