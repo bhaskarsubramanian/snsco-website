@@ -3875,5 +3875,18 @@
     ],
     "note": "All major case citations independently confirmed: NHAI v. Sayedabad Tea Co. Ltd. (27 August 2019) holding Section 3G(5) overrides Section 11 of the Arbitration Act; Union of India v. Tarsem Singh (2019) holding Section 3J's exclusion of solatium/interest unconstitutional; the 2025 INSC 146 clarification extending relief to 1997-2015 acquisitions; the Supreme Court's 25 March 2026 dismissal of NHAI's review petition over the ~Rs 29,000 crore liability figure; and Sanjay Kumar Baid v. ITO, Chhattisgarh HC (2025) 480 ITR 259, holding NHAI compensation exempt under Section 96 RFCTLARR by analogy. The draft's own hedging on citation variance (multiple reported citations for Sayedabad Tea) and on the precise scope of the 2026 review order's finality carve-out matches the genuine inconsistency found across secondary sources on that narrower point.",
     "fixes": []
+  },
+  {
+    "file": "_drafts/articles/205-nominee-vs-legal-heir-bank-shares-insurance-article.json",
+    "verdict": "PASS",
+    "claims_checked": 10,
+    "evidence": [
+      "https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf",
+      "https://itatonline.org/digest/ram-chander-talwar-v-devender-kumar-talwar-2010-10-scc-671-159-comp-cas-646-manu-sc-0833-2010",
+      "https://pib.gov.in/PressReleasePage.aspx?PRID=2181734",
+      "https://en.vikaspedia.in/viewcontent/financial-education/banking/nomination-under-the-banking-laws-(amendment)-act,-2025"
+    ],
+    "note": "All major citations independently confirmed: Shakti Yezdani v. Jayanand Jayant Salgaonkar (14 Dec 2023, 2023 INSC 1076, Civil Appeal No. 7107 of 2017) holding nomination under Section 72/Bye-law 9.11 does not confer beneficial ownership; Ram Chander Talwar v. Devender Kumar Talwar (2010) 10 SCC 671 on Section 45ZA bank nominees; the Banking Laws (Amendment) Act, 2025's four-nominee successive/simultaneous structure and new Section 45ZG, notified 15 April 2025 with nomination provisions effective 1 November 2025. The article's own hedge on the genuinely unsettled post-2015 insurance beneficiary-nominee question is appropriate and matches the mixed secondary commentary found.",
+    "fixes": []
   }
 ]
