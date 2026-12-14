@@ -1,0 +1,23 @@
+{
+  "slug": "delhi-hc-bajaj-finance-facial-recognition-kyc-privacy",
+  "title": "Delhi HC Restrains Bajaj Finance From Using AI Facial Recognition Data Beyond KYC Verification",
+  "seo_title": "Delhi HC Curbs AI Facial Recognition Beyond KYC",
+  "practice_area": "Banking & Finance",
+  "court": "Delhi High Court",
+  "case_name": "Dhananjay Bhole v. Reserve Bank of India & Ors.",
+  "citation": "W.P.(C) 17468/2026",
+  "decision_date": "2026-11-27",
+  "reported_by": [
+    "LiveLaw",
+    "SCC Online Blog",
+    "Bar and Bench"
+  ],
+  "sources": [
+    "https://www.livelaw.in/high-court/delhi-high-court/profiling-customers-ai-enabled-facial-recognition-linked-to-aadhaar-privacy-560510",
+    "https://www.scconline.com/blog/post/2026/11/30/delhi-high-court-ai-facial-recognition-nbfcs-privacy-kyc/",
+    "https://courtbook.in/posts/delhi-hc-restricts-bajaj-finance-from-using-ai-facial-recognition-data-beyond-kyc-verification-citing-privacy-concerns"
+  ],
+  "card_summary": "The Delhi High Court restrained Bajaj Finance and its group stores from using AI-enabled facial recognition cameras for anything beyond KYC verification, and barred sharing that data with others. The petitioner said the cameras match customer faces with Aadhaar-sourced data without consent. The court held this profiling raises a serious privacy question and granted interim relief pending further orders.",
+  "card_tip": "Finance companies using facial recognition or Aadhaar-linked verification should confine it strictly to KYC, obtain clear consent, and not share the biometric data collected with other entities.",
+  "verification_notes": "Confirmed from LiveLaw, SCC Online Blog and courtbook.in (citing Bar and Bench reporting) independently on the Delhi High Court's 27 November 2026 interim order in W.P.(C) 17468/2026. All agree the court restrained the respondent NBFC group (Bajaj Finance and related entities) from using AI-enabled facial recognition data linked to Aadhaar for any purpose beyond KYC verification or sharing it with others, and that the RBI and Union of India accepted notice with the matter listed further on 4 December 2026 for the petitioner's remaining prayers against the RBI. Checked 'facial recognition', 'Bajaj Finance', 'Dhananjay Bhole' and 'Aadhaar' KYC privacy against origin/stage-final:assets/search-index.json, origin/main:legal-updates/index.html and legal-news/index.html, and every file under _drafts/daily/{news,updates,blog} on this branch and on research-batch-13/research-articles; no match. Meets REGIONAL_FOCUS (Delhi High Court)."
+}
