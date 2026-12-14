@@ -3802,5 +3802,18 @@
         "reason": "PIB's 4 January 2023 release and contemporaneous press reports give the approved outlay as Rs 19,744 crore, not Rs 19,500 crore."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/201-brsr-esg-disclosure-listed-companies-article.json",
+    "verdict": "PASS",
+    "claims_checked": 10,
+    "evidence": [
+      "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/SEBI_Circular_12072023.pdf",
+      "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/SEBI_Circular_10052021.pdf",
+      "https://assets.kpmg.com/content/dam/kpmg/in/pdf/2023/08/firstnotes-sebi-amends-disclosure-requirements-of-material-events-or-information.pdf",
+      "https://taxmann.com/post/blog/sebi-amends-credit-rating-agency-norms-to-include-provisions-relating-to-esg-rating-providers"
+    ],
+    "note": "Core claims independently confirmed: the May 2021 circular making BRSR mandatory for the top 1,000 under Reg 34(2)(f), the 12 July 2023 BRSR Core circular (SEBI/HO/CFD/CFD-SEC-2/P/CIR/2023/122) with its nine KPIs and 150/250/500/1000 FY23-24 to FY26-27 assurance glide path, the Regulation 30 Second Amendment's 30-minute/12-hour/24-hour disclosure timelines, and the 2023 ESG Rating Provider chapter added to the SEBI Credit Rating Agencies Regulations, 1999. The draft already appropriately hedges the one genuinely unsettled point found (the exact current status of value chain assessment/assurance timing for later tiers after a 2025 amendment), consistent with its own verification notes.",
+    "fixes": []
   }
 ]
