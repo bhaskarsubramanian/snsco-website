@@ -3655,5 +3655,18 @@
     "reason": "same omission flagged where the LinkedIn order is first discussed in detail, so a reader of this section alone also sees the current procedural status"
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/193-director-disqualification-section-164-167-restoration-article.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.casemine.com/commentary/in/delhi-high-court-upholds-section-164(2)-disqualifications-of-directors-without-prior-hearing/view",
+   "https://www.taxscan.in/disqualification-of-directors-under-section-1642-of-the-companies-act-2013-a-trajectory-of-the-litigations/79465",
+   "https://thelegalquorum.com/satya-narayan-banik-v-union-of-india/",
+   "https://www.barandbench.com/news/madras-high-court-upholds-validity-of-proviso-to-section-1671a-of-the-companies-act-2013"
+  ],
+  "note": "Independent searches confirm all checkable case law and statutory facts: Mukut Pathak v. UOI (Delhi HC, W.P.(C) 9088/2018, decided 4 Nov 2019, 265(2019) DLT 506, prospective operation, Section 167(1)(a) general trigger confined to Section 164(1)); Meethelaveetil Kaitheri Muralidharan (Madras HC DB, decided 9 Oct 2020, 2020 SCC OnLine Mad 1958, notice required, Registrar has no power to deactivate DIN); Satya Narayan Banik v. UOI (Calcutta HC, decided 11 Feb 2022, disqualification upheld without notice, but DIN reactivation still ordered). Proviso to Section 167(1)(a) effective 7 May 2018 confirmed. CODS 2018 dates (1 Jan-31 Mar 2018, extended to 30 Apr 2018, Rs 30,000 fee, General Circular 16/2017 dated 29 Dec 2017) confirmed. All four related_pages exist in the live search index. The article appropriately hedges single-source and unsettled points (parallel citations, Patna HC order) rather than overstating them. No client anecdote or marketing language present.",
+  "fixes": []
  }
 ]
