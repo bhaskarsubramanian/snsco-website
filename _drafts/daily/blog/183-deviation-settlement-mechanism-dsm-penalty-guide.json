@@ -1,0 +1,93 @@
+{
+    "slug": "deviation-settlement-mechanism-dsm-penalty-guide",
+    "title": "Deviation Settlement Mechanism: Grid Penalty Explained",
+    "seo_title": "DSM Charges in India: Grid Deviation Penalty Rules",
+    "meta_description": "The Deviation Settlement Mechanism charges a generator or discom for drawing or injecting power away from its schedule. How the pricing works.",
+    "practice_area": "Power, Energy & Mining",
+    "format": "plain-English guide",
+    "intro": [
+        "The Deviation Settlement Mechanism, framed by the Central Electricity Regulatory Commission under its Deviation Settlement Mechanism and Related Matters Regulations, 2024, charges a generator or distribution licensee whenever its actual injection or drawal of power departs from what it scheduled in advance. The scheme is not a punishment for breaking a contract; it is a pricing mechanism built to keep the grid's frequency stable by making deviation progressively more expensive the larger and more frequent it gets.",
+        "CERC notified these regulations on 5 August 2024, with effect from 16 September 2024, replacing an earlier framework, and has since issued further amendments through 2026 to adjust how renewable generators, energy storage and the reserve-based settlement mechanism fit into the scheme."
+    ],
+    "sections": [
+        {
+            "heading": "What counts as a 'deviation'",
+            "paragraphs": [
+                "Every generator and distribution licensee connected to the inter-state grid works to a day-ahead schedule, revised through the day in short time blocks, that states how much power it will inject or draw. A deviation is simply the gap between that scheduled quantity and what actually happened on the ground in a given time block, whether the entity drew more than it scheduled, drew less, injected more, or injected less.",
+                "A small deviation within a tolerance band attracts little or no charge, because minor mismatches are unavoidable given how electricity actually flows and how forecasting works. The regulations set that tolerance band and the charge rates that apply once an entity's deviation moves outside it, and CERC has adjusted both the band and the rates more than once as it tries to balance grid stability against the practical limits of ramping a plant up or down quickly."
+            ]
+        },
+        {
+            "heading": "Why the charge rises with grid frequency, not just the size of the deviation",
+            "paragraphs": [
+                "The charge for a deviation is not a flat penalty per unit; it is linked to how far the grid's operating frequency has moved from its target band at the time the deviation occurred. A generator that over-injects when the frequency is already high, or a distribution licensee that over-draws when the frequency is already sagging, is pushing the system in the wrong direction at the worst possible moment, and the regulations price that more heavily than a deviation that happens to help stabilise the frequency instead.",
+                "This frequency-linked design is why industry stakeholders pushed back hard on the 2024 draft. Renewable generators argued that CERC's proposal to tighten the tolerance band from ten percent to five percent, and to raise the under-injection penalty, would significantly increase their commercial losses, since wind and solar output cannot be ramped the way a thermal or hydro plant can respond to a dispatch instruction."
+            ]
+        },
+        {
+            "heading": "Generators have raised practical objections to how fast the rules expect them to respond",
+            "paragraphs": [
+                "A recurring complaint from thermal generators in the 2024 consultation was that the regulations assume a speed of response plants cannot actually deliver. One generator's submission pointed out that an instant response to a frequency change as small as 0.01 Hz is not technically achievable, and asked CERC to keep the existing arrangement for a narrow frequency band rather than tightening it further.",
+                "Separately, commentators flagged an asymmetry in how penalties and incentives are priced against each other, arguing that if the scheme is meant to be self-financing rather than a one-way tax on generators, the money collected from deviation charges in one direction should roughly balance what is paid out as incentives in the other over time. Whether the final 2024 regulations and later amendments fully resolved that asymmetry is not settled in the public record, and a business affected by these charges should check the currently notified text rather than rely on the original draft's structure."
+            ]
+        },
+        {
+            "heading": "A 10-day settlement cycle, and a shift toward reserves for renewables",
+            "paragraphs": [
+                "Deviation charges are settled on a short cycle rather than left to accumulate; CERC's regulatory design keeps a ten-day payment timeline for deviation settlement, and reporting on the 2026 amendment process indicates the Commission chose to retain that timeline even after a draft had proposed dropping it. A generator or licensee that disputes a deviation charge still has to pay within that window and raise the dispute separately, rather than withholding payment until the dispute is resolved.",
+                "CERC has also been moving wind and solar generators toward the same reserve-based settlement framework that applies to other sellers, rather than leaving renewables on a separate, softer regime indefinitely. A suo motu order extended the older Regulation 9(7) arrangement for infirm and under-development capacity up to a stated cut-off date in 2026, after which the revised, reserve-based mechanism was meant to take over unless the Commission notified otherwise; whether that transition in fact occurred on schedule is not confirmed in the sources available, so a generator should check CERC's current orders rather than assume the transition date held."
+            ]
+        },
+        {
+            "heading": "The Third Amendment Regulations of 2026",
+            "paragraphs": [
+                "The Commission issued a draft of the CERC (Deviation Settlement Mechanism and Related Matters) (Third Amendment) Regulations, 2026 after a public hearing on 30 June 2026 that drew forty-one stakeholder submissions, and reporting on the final text describes it as notified in August 2026 and effective from the end of that month, later than the 1 July 2026 date the draft had originally proposed.",
+                "This amendment brings future wind and solar projects under the same general seller deviation framework that other generators already follow, rather than a bespoke renewables-only set of rules, and adds specific provisions for standalone energy storage systems and pumped hydro storage, which did not fit cleanly into the 2024 regulations as first written. A generator commissioning a new renewable or storage project in the period after this amendment should check which deviation framework now applies to it, since the transition changes which rules a newly commissioned plant falls under compared to one commissioned before the cut-off."
+            ]
+        },
+        {
+            "heading": "What this means for a generator, distribution licensee or open-access consumer",
+            "paragraphs": [
+                "A generator selling power under a long-term power purchase agreement needs to track its own scheduling accuracy separately from the commercial terms of that agreement, because deviation charges sit on top of, and apart from, whatever the PPA itself says about payment. A plant that schedules loosely and relies on deviation settlement to absorb the gap will find that cost rising as CERC tightens tolerance bands and penalty rates over successive amendments.",
+                "For a distribution licensee, deviation charges are a real cost that factors into the price of power procurement and can show up in tariff petitions before the State regulator, so accurate forecasting of demand carries a direct financial consequence and not just an operational one. Anyone structuring a new generation or storage project, or negotiating a PPA that assigns scheduling responsibility between buyer and seller, should build deviation exposure into the commercial model rather than treating it as a contingency to be dealt with later."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "What is the Deviation Settlement Mechanism in simple terms?",
+            "a": "It is CERC's scheme for charging a generator or distribution licensee when the power it actually injects or draws differs from what it scheduled in advance. The charge rises with how far the grid's frequency has moved from its target range, so deviation becomes more expensive when it pushes an already-strained grid further out of balance."
+        },
+        {
+            "q": "Why do renewable generators object to the current deviation rules?",
+            "a": "Wind and solar output cannot be ramped up or down the way a thermal plant can respond to instructions, so a tighter tolerance band and higher under-injection penalties fall more heavily on them. Generators argued in the 2024 consultation that CERC's proposed changes would significantly increase their commercial losses for reasons outside their operational control."
+        },
+        {
+            "q": "How quickly must deviation charges be paid?",
+            "a": "CERC's framework runs on a ten-day settlement cycle for deviation charges, and reporting on the 2026 amendment process indicates this timeline was retained even though a draft had proposed removing it. A party disputing a charge still needs to pay within that window and raise its objection separately."
+        },
+        {
+            "q": "Do the same deviation rules apply to wind and solar generators as to thermal plants?",
+            "a": "Increasingly, yes. The Third Amendment Regulations of 2026 move future wind and solar projects onto the same general seller deviation framework that other generators follow, rather than keeping them on a separate regime, while adding specific provisions for energy storage systems."
+        },
+        {
+            "q": "When did the current Deviation Settlement Mechanism Regulations take effect?",
+            "a": "CERC notified the Deviation Settlement Mechanism and Related Matters Regulations, 2024 on 5 August 2024, effective from 16 September 2024, and has amended them more than once since, including a Third Amendment process completed in 2026."
+        }
+    ],
+    "references": [
+        "CERC (Deviation Settlement Mechanism and Related Matters) Regulations, 2024, notified 5 August 2024, effective 16 September 2024",
+        "CERC (Deviation Settlement Mechanism and Related Matters) (Third Amendment) Regulations, 2026 (draft notified following a public hearing on 30 June 2026)",
+        "CERC order on deviation charges for infirm power under Regulation 8(1) of the 2022 regulations (May 2024)",
+        "Stakeholder comments on the Draft DSM Regulations 2024 filed before CERC (AGEL, Ayana Renewable, Tata Power and others)"
+    ],
+    "sources": [
+        "https://www.cercind.gov.in/regulations/SOR-199.pdf",
+        "https://cercind.gov.in/2024/draft_reg/comments-DSM Reg2024/Comments/41. AGEL.pdf",
+        "https://cercind.gov.in/2024/draft_reg/comments-DSM Reg2024/Comments/72. Tata Power.pdf",
+        "https://powerline.net.in/2026/05/29/cerc-notifies-draft-cerc-deviation-settlement-mechanism-and-related-matters-third-amendment-regulations-2026/",
+        "https://www.mercomindia.com/cerc-notifies-phased-move-to-schedule-based-deviation-for-wind-solar-under-dsm",
+        "https://www.saurenergy.com/solar-energy-news/cerc-defers-rollout-of-reserve-based-dsm-settlement-norms-to-october-2026-11438124"
+    ],
+    "verification_notes": "AUDIENCE: domestic (power generators, distribution licensees, project developers and their counsel). TARGET QUERY: deviation settlement mechanism penalty explained / dsm charges for generators. DEMAND EVIDENCE: none seen; chosen because the existing Power, Energy & Mining guides on the site cover PPA change-in-law, curtailment compensation, open access and tariff true-up but none address the Deviation Settlement Mechanism directly, confirmed by a keyword search of the stage-final index and this branch's drafts for 'deviation settlement' and 'dsm', which returned no result. That CERC notified the DSM and Related Matters Regulations, 2024 on 5 August 2024, effective 16 September 2024: confirmed from a CERC order summary (SOR-199) referencing the notification number and dates, and corroborated independently by a law.asia explainer on India's renewable energy deviation settlement rules describing the same framework. That the draft proposed tightening the tolerance band from ten percent to five percent and raising the under-injection penalty, and that generators including AGEL and Ayana Renewable objected on commercial-loss grounds: confirmed directly from the stakeholder comment PDFs filed with CERC (AGEL's and Ayana's own submissions), which are primary filings rather than secondary commentary. That a generator (Tata Power) objected that an instant response to a 0.01 Hz frequency change is not technically achievable: confirmed directly from Tata Power's own comment filing to CERC on the draft regulations. That the Third Amendment Regulations, 2026 followed a public hearing on 30 June 2026 with forty-one stakeholder submissions, were notified in August 2026 and took effect from end-August 2026 rather than the originally proposed 1 July 2026 date, and move future wind and solar sellers onto the general seller deviation framework while adding storage provisions: confirmed from a Powerline.net report and corroborated independently by a Mercom India report describing the same amendment and effective date. That the ten-day settlement timeline was retained in the final 2026 amendment despite a draft proposal to drop it, and that a separate suo motu order had extended Regulation 9(7) arrangements toward an October 2026 cut-off for the reserve-based mechanism: both points are reported only in a single source each (one Mercom report on the ten-day timeline, one Saurenergy report on the suo motu order) without a second independent confirmation, so this guide states both as reported positions rather than as settled fact, and explicitly tells the reader to verify the current position against CERC's own orders rather than relying on this guide's description of a fast-moving 2026 regulatory process."
+}

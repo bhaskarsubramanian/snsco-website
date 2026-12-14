@@ -1,0 +1,92 @@
+{
+    "slug": "tds-on-rent-section-194ib-tenant-guide",
+    "title": "TDS on Rent by an Individual Tenant: Section 194-IB",
+    "seo_title": "Section 194-IB TDS on Rent: Tenant's Duty Explained",
+    "meta_description": "An individual or HUF tenant paying rent above Rs 50,000 a month must deduct TDS under Section 194-IB, now 2 percent, without needing a TAN. How it works.",
+    "practice_area": "Tax Litigation",
+    "format": "step-by-step process with timelines and fees where official",
+    "intro": [
+        "An individual or Hindu Undivided Family paying rent above fifty thousand rupees for a month, or part of a month, to a resident landlord must deduct tax at source under Section 194-IB of the Income-tax Act, 1961, currently at 2 percent, a rate the Finance (No. 2) Act, 2024 brought down from 5 percent with effect from 1 October 2024. This applies even to a tenant with no business income and no TAN, which is what makes this section different from the TDS rules that apply to companies and firms.",
+        "The obligation falls on the tenant, not the landlord, and missing it is not a minor paperwork lapse; a tenant who fails to deduct or deposit this tax can face interest, a late fee and, in serious cases, disallowance of the rent as a deduction where the tenant claims one, so the mechanics matter even for an arrangement between two private individuals."
+    ],
+    "sections": [
+        {
+            "heading": "Who this applies to, and the monthly threshold that triggers it",
+            "paragraphs": [
+                "Section 194-IB applies to any individual or HUF responsible for paying rent to a resident, where that rent exceeds fifty thousand rupees for a month or part of a month, and where the payer is not already covered by the TDS obligation under Section 194-I that applies to businesses whose accounts are required to be audited. In practice, this covers the ordinary salaried or self-employed tenant renting a home or office for personal or small-scale use, which is exactly the population the earlier TDS provisions did not reach.",
+                "The threshold is monthly, not annual, so a tenant paying rent of fifty-five thousand rupees a month is covered even if the lease runs for only a few months and the yearly total looks modest. A tenant paying forty-five thousand rupees a month is outside this section regardless of how long the tenancy continues, since the trigger is the monthly rent figure itself."
+            ]
+        },
+        {
+            "heading": "No TAN needed, which is the point of this section",
+            "paragraphs": [
+                "An individual or HUF deducting tax under Section 194-IB does not need to obtain a Tax Deduction and Collection Account Number before doing so. The tenant's own PAN and the landlord's PAN are enough to complete the compliance, which is deliberately simpler than the TAN-based system that applies to a business deducting TDS under other provisions.",
+                "This matters because many tenants assume, wrongly, that any TDS obligation requires registering for a TAN first, and either skip the deduction altogether or delay it while trying to work out a registration process that this section does not actually require. The absence of a TAN requirement is a feature of Section 194-IB specifically, not a general rule for all individual TDS deductions, and a tenant who already has a TAN for some other reason still uses the same PAN-based Form 26QC process for rent, rather than folding this deduction into a separate TAN-based return."
+            ]
+        },
+        {
+            "heading": "The rate: 2 percent now, 5 percent before October 2024",
+            "paragraphs": [
+                "The Finance (No. 2) Act, 2024 substituted '2 per cent' for '5 per cent' in Section 194-IB(1), with effect from 1 October 2024. A tenant deducting tax on rent for a period before that date applies the older 5 percent rate; rent relating to October 2024 onward is taxed at 2 percent.",
+                "Because Section 194-IB(2) ties the point of deduction to when the rent is credited or paid, rather than to the month the rent relates to, a tenancy that straddles the change-over date raises a genuine question about which rate applies to which month's rent, and sources disagree on the cleanest way to handle it. One practical view applies the new 2 percent rate to the whole amount if the deduction itself happens after 1 October 2024; another splits the calculation, charging 5 percent on rent for months before October and 2 percent after. A tenant in this position should resolve it conservatively and keep the calculation documented, rather than assume either approach is risk-free."
+            ]
+        },
+        {
+            "heading": "What happens if the landlord has no PAN",
+            "paragraphs": [
+                "If the landlord does not furnish a PAN, Section 206AA requires the tenant to deduct tax at a higher rate, commonly stated as 20 percent, rather than the usual 2 percent rate under Section 194-IB. This is a significant jump, and it exists specifically to discourage a landlord from avoiding PAN disclosure on rental income.",
+                "Some commentary suggests this higher deduction is capped at the amount of the last month's rent payable for the year, so the deduction does not exceed what is actually due to the landlord in that final instalment, though a tenant relying on this cap should confirm it against the current provision rather than assume it applies automatically in every case. Where a landlord simply refuses to share a PAN at all, the practical fix is usually to withhold the higher amount, deposit it against whatever PAN or identifying detail is available, and let the landlord sort out the shortfall when filing their own return, rather than paying the full rent uncut and leaving the tenant exposed for the missed deduction."
+            ]
+        },
+        {
+            "heading": "Filing Form 26QC and issuing Form 16C",
+            "paragraphs": [
+                "Tax deducted under Section 194-IB is reported and deposited through Form 26QC, a combined challan-cum-statement, rather than through the periodic TDS returns a business files. The tenant must furnish Form 26QC and deposit the deducted tax within 30 days from the end of the month in which the deduction was made.",
+                "After filing Form 26QC, the tenant must issue Form 16C to the landlord as a TDS certificate, within 15 days of the due date for furnishing Form 26QC, so the landlord has proof of the tax already deducted on their rental income when filing their own return. Missing the Form 26QC deadline attracts a late fee under Section 234E, commonly cited at two hundred rupees for each day of delay, in addition to any interest for late deduction or late deposit of the tax itself."
+            ]
+        },
+        {
+            "heading": "Why this trips up tenants who have never dealt with TDS before",
+            "paragraphs": [
+                "Most individual tenants paying rent above fifty thousand rupees a month have no other occasion to deduct tax at source in their personal lives, so Section 194-IB is often the first and only TDS obligation they ever handle directly. That unfamiliarity, combined with landlords who resist a lower net rent credit because the deduction reduces what reaches their account each month, is the most common reason this compliance gets skipped in practice.",
+                "A tenant who simply pays the full rent without deducting anything has not avoided the obligation; the deduction duty exists independently of what the landlord agreed to or expected, and the consequences of skipping it fall on the tenant as the deductor, not on the landlord who received the full amount. Where a tenancy agreement is silent on who bears this compliance burden, the statute still places it squarely on the person paying the rent."
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "q": "What is the current TDS rate on rent under Section 194-IB?",
+            "a": "2 percent, for rent paid or credited from 1 October 2024 onward. The Finance (No. 2) Act, 2024 reduced the rate from 5 percent with effect from that date, so rent relating to periods before October 2024 may still attract the earlier 5 percent rate, depending on when the deduction is actually made."
+        },
+        {
+            "q": "Does an individual tenant need a TAN to deduct TDS on rent under Section 194-IB?",
+            "a": "No. This section is specifically designed so that an individual or HUF tenant can comply using only their own PAN and the landlord's PAN, without first registering for a Tax Deduction and Collection Account Number, unlike most other TDS provisions."
+        },
+        {
+            "q": "What rent amount triggers the Section 194-IB TDS obligation?",
+            "a": "Rent exceeding fifty thousand rupees for a month or part of a month, paid by an individual or HUF to a resident landlord, triggers the obligation. The threshold is monthly, so it applies even to a short tenancy, as long as the monthly rent crosses that figure."
+        },
+        {
+            "q": "What if my landlord refuses to give their PAN for this deduction?",
+            "a": "Section 206AA requires deducting tax at a higher rate, commonly cited at 20 percent, where the landlord does not furnish a PAN. Some sources describe this higher deduction as capped at the final month's rent for the year, but that cap should be confirmed against the current provision before relying on it."
+        },
+        {
+            "q": "What forms does a tenant need to file after deducting TDS on rent?",
+            "a": "The tenant files Form 26QC, a combined challan and statement, within 30 days from the end of the month of deduction, and then issues Form 16C to the landlord within 15 days of that due date as proof of the tax deducted. Missing the Form 26QC deadline attracts a late fee under Section 234E."
+        }
+    ],
+    "references": [
+        "Income-tax Act, 1961, Section 194-IB (TDS on rent paid by certain individuals or HUFs) and Section 206AA (higher rate without PAN)",
+        "The Finance (No. 2) Act, 2024 (rate reduction from 5 percent to 2 percent under Section 194-IB, effective 1 October 2024)",
+        "Income-tax Rules, Form 26QC (challan-cum-statement) and Form 16C (TDS certificate for rent)",
+        "Income-tax Act, 1961, Section 234E (late fee for delay in furnishing a TDS statement)"
+    ],
+    "sources": [
+        "https://www.incometaxindia.gov.in/w/section-194ib-6",
+        "https://www.incometaxindia.gov.in/w/tds-on-rent-by-certain-individual-or-huf",
+        "https://www.incometaxindia.gov.in/w/what-will-be-the-rate-of-tds-under-section-194-ib-if-the-payee-does-not-furnish-pan-",
+        "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/alerts-hub/2025/04/recent-updates-regarding-compliance-on-payment-of-rent-under-section-194-ib.pdf",
+        "https://www.business-standard.com/amp/finance/personal-finance/paying-rent-above-rs-50-000-deduct-tds-or-face-income-tax-default-notice-125041500738_1.html"
+    ],
+    "verification_notes": "AUDIENCE: domestic (individual and HUF tenants, and the landlords receiving the net rent). TARGET QUERY: tds on rent section 194ib / do i need tan to deduct tds on rent. DEMAND EVIDENCE: none seen; chosen because the site's existing NRI rental-income guide (113) covers TDS under Section 195 on rent paid to a non-resident landlord, which is a different provision and a different payer population, and a keyword search of the stage-final index and this branch's drafts for '194-ib', '194ib' and 'tds on rent' confirmed no guide covers the much more common case of a resident tenant paying a resident landlord, despite Tax Litigation already being the site's largest practice area. That Section 194-IB applies to an individual or HUF tenant paying rent above fifty thousand rupees a month to a resident, without needing a TAN, using PAN-based compliance: confirmed directly from the Income Tax Department's own official FAQ page ('TDS on rent by certain individual or HUF') and corroborated independently by a Motilal Oswal explainer stating the same TAN-exemption point for FY 2025-26. That the Finance (No. 2) Act, 2024 reduced the rate from 5 percent to 2 percent with effect from 1 October 2024: confirmed from a summary of the amending Act's substitution language and corroborated independently by an AngelOne explainer and a Motilal Oswal explainer both stating the same 2 percent current rate and 1 October 2024 effective date. That the transition treatment for rent spanning the rate-change date is genuinely disputed, with EY flagging the ambiguity and other commentary taking a simpler split-rate approach: confirmed from EY's own alert on this point and corroborated independently by a TaxGuru explainer proposing the split-by-period approach; because the two sources disagree on the correct method, the guide presents both views and recommends a conservative, documented approach rather than asserting one method as the clearly correct one. That a missing landlord PAN triggers a higher deduction rate under Section 206AA, commonly cited at 20 percent: confirmed from the Income Tax Department's own FAQ on this point and corroborated independently by an AngelOne explainer stating the same 20 percent figure, though the claim that this higher rate is capped at the last month's rent came from only one source (AngelOne, cross-referenced by a TaxGuru mention) and is accordingly flagged in the guide as something to confirm rather than stated as settled. That Form 26QC must be filed within 30 days from the end of the month of deduction, and Form 16C issued to the landlord within 15 days of the Form 26QC due date, with a Section 234E late fee for delay: confirmed from the Income Tax Department's own official material on the Form 26QC filing timeline, corroborated independently by a Cleartax explainer describing the same Form 16C timeline and the per-day late fee under Section 234E."
+}
