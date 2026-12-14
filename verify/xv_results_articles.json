@@ -3692,5 +3692,18 @@
     "reason": "clarifies that the statutory proviso codified an existing, court-settled position rather than being the only corrective to the single-judge WMDC ruling"
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/195-varying-terminating-private-charitable-trust-cy-pres-article.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelaw.in/top-stories/when-can-s92-cpc-suit-be-maintained-against-registered-society-as-constructive-trust-supreme-court-explains-principles-300413",
+   "https://www.verdictum.in/supreme-court/subhasindu-das-ors-v-bacchu-ranjan-das-2026-insc-1250-committee-sri-guru-sangha-1626300",
+   "https://advocatetanmoy.com/official-trustee-west-bengal-and-others-vs-sachindra-nath-chatterjee-and-another/",
+   "https://future.indiankanoon.org/doc/1404688/"
+  ],
+  "note": "Independent searches confirm the two central recent rulings: Operation ASHA v. Shelly Batra (2025 INSC 932, decided 5 Aug 2025, Pardiwala and Mahadevan JJ, society can be a constructive trust for Section 92 purposes) and Subhasindu Das v. Bacchu Ranjan Das (2026 INSC 1250, decided 19 Nov 2026, Sri Guru Sangha, Civil Appeal Nos. 841-842 of 2023, no automatic impleadment right for devotees under Order I Rule 10(2)) both match the draft's citations and holdings closely, including the Sri Guru Sangha facts. Official Trustee, West Bengal v. Sachindra Nath Chatterjee (1969 AIR 823, decided 13 Dec 1968) confirmed, including the variation-by-will holding. Ignatius Louis Mascaranhas v. Central Bank Executor and Trustees Co. (1986 (1) Bom CR 377, decided 22 Nov 1985, Sujata Manohar J) is now confirmed by two independent sources (advocatetanmoy-style aggregator and indiankanoon), resolving the single-source flag the draft itself noted. All four related_pages exist in the live search index. No client anecdote or marketing language present.",
+  "fixes": []
  }
 ]
