@@ -6966,5 +6966,112 @@
       "https://delhihighcourt.nic.in/app/showFileJudgment/SKS19112026CW114722026_180943.pdf"
     ],
     "note": "Independent search confirms W.P.(C) 11472/2026 / neutral citation 2026:DHC:10249, Justice Swarana Kanta Sharma, 19 Nov 2026, the CUET (UG) 2025 Oswaal books subject matter, the 24 Sep 2025 CCPA closure as an individual grievance, NCDRC's non-appealability finding, and the holding that a single complainant does not by itself make a grievance individual. Checked main search-index.json for 'Rupesh Kumar Jha' and 'CCPA': CCPA hits are unrelated enforcement actions (walkie-talkie licensing, Britannia labelling), not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/updates/122-delhi-hc-bajaj-finance-facial-recognition-kyc-privacy.json",
+    "verdict": "PASS",
+    "claims_checked": 4,
+    "evidence": [
+      "https://www.livelaw.in/high-court/delhi-high-court/profiling-customers-ai-enabled-facial-recognition-linked-to-aadhaar-privacy-560510",
+      "https://www.scconline.com/blog/post/2026/11/30/delhi-high-court-ai-facial-recognition-nbfcs-privacy-kyc/",
+      "https://courtbook.in/posts/delhi-hc-restricts-bajaj-finance-from-using-ai-facial-recognition-data-beyond-kyc-verification-citing-privacy-concerns"
+    ],
+    "note": "Same ruling as the companion news item 132, independently confirmed there (W.P.(C) 17468/2026, 27 Nov 2026, Justice Jasmeet Singh, restraint beyond KYC use). This shorter card version states the same facts accurately. Not a duplicate of live content."
+  },
+  {
+    "file": "_drafts/daily/updates/123-delhi-hc-adoptee-biological-mother-privacy-cara.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.verdictum.in/delhi-high-court/ss-v-union-of-india-cara-biological-mother-right-to-privacy-1627370",
+      "https://www.barandbench.com/amp/story/news/adopted-person-can-be-informed-of-biological-parents-identity-only-after-obtaining-their-consent-delhi-high-court",
+      "https://lawchakra.in/high-court/delhi-high-court/adoptee-biological-parent/"
+    ],
+    "note": "Independent search confirms W.P.(C) 11028/2021, Justice Swarana Kanta Sharma, 3 Dec 2026, the holding that disclosure of a biological mother's identity requires her consent, reliance on the Adoption Regulations 2022 and the Calcutta HC's Fabian Ricklin ruling, and the continuing-search direction to CARA. Checked main search-index.json for 'CARA' and 'adoptee': the two CARA hits are generic adoption-process guides, not this case. Not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/updates/124-calcutta-hc-foreign-national-mother-custody-grandmother.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-directs-children-of-foreign-national-mother-to-remain-with-grandmother-cites-religious-conversion-concerns-561912",
+      "https://lawtrend.in/calcutta-high-court-directs-children-to-remain-with-grandmother-after-they-express-fear-of-religious-conversion/",
+      "https://courtbook.in/posts/children-to-remain-with-maternal-grandmother-citing-welfare-and-religious-conversion-concerns"
+    ],
+    "note": "Independent search confirms the 9 Dec 2026 Division Bench order (Justices Debangsu Basak and Aryak Dutt), children remaining with the maternal grandmother, the children's stated fear of forced religious conversion, the finding that the mother (a foreign national) suppressed a material fact (an earlier deed of separation), and the direction barring removal without approaching the court. One search pass surfaced a possible petitioner name and a possible citation (WPA(H) 111/2026) from a single aggregated result, but WebFetch could not reach the underlying pages to cross-confirm against a second independent reading (network-blocked), so this is noted but not added as a fix; the draft's own choice to leave case_name descriptive and citation blank, pending confirmation, is the more conservative and correct call. Checked main search-index.json: no duplicate (the one 'grandmother' hit is an unrelated transnational-custody habeas corpus case)."
+  },
+  {
+    "file": "_drafts/daily/updates/125-delhi-hc-havells-shenzhen-reolink-trademark-injunction.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.livelawbiz.com/trademark/delhi-high-court-grants-havells-injunction-against-shenzhen-reolink-for-likely-confusion-with-reo-brand-560677",
+      "https://supremetoday.ai/delhi-high-court-restrains-reolink-trademark-use-20261201032"
+    ],
+    "note": "Independent search confirms CS(COMM) 16/2026, 30 Nov 2026, the restraint on 'REOLINK'/'REO-LINK' use, the four-week Amazon takedown and sales-disclosure directions, the court treating Shenzhen Reolink's foreign use since 2009 as not establishing Indian priority despite its own Indian registration, and the pending Trade Marks Registry rectification being left open. Checked main search-index.json for 'Havells' and 'Reolink': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/updates/126-itat-kolkata-mintu-das-acit-pecuniary-jurisdiction-reassessment.json",
+    "verdict": "PASS",
+    "claims_checked": 4,
+    "evidence": [
+      "https://taxguru.in/income-tax/section-148-notice-acit-lacking-pecuniary-jurisdiction-invalid-itat-kolkata.html",
+      "https://www.taxscan.in/income-tax/notice-issued-in-violation-of-cbdt-monetary-limits-invalid-itat-quashes-reassessment-for-lack-of-jurisdiction-read-order"
+    ],
+    "note": "Same ruling as companion news item 134, independently confirmed there (ITA No. 2705/Kol/2026, ~Rs 16.5 lakh declared income, CBDT Instruction 1/2011 pecuniary-jurisdiction defect). This card version states the same facts accurately and adds the Revenue's administrative-instruction argument and its rejection, also confirmed in both sources. Not a duplicate of live content."
+  },
+  {
+    "file": "_drafts/daily/updates/127-delhi-hc-union-of-india-vedanta-rajasthan-oil-arbitral-award-set-aside.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.barandbench.com/news/litigation/setback-to-vedanta-as-delhi-high-court-partly-sets-aside-arbitral-award-in-166-billion-dispute-with-government",
+      "https://theprint.in/india/hc-sets-aside-vedanta-arbitration-win-on-rajasthan-oil-costs-backs-govt-in-1-66-bn-dispute/3124192/",
+      "https://www.livelawbiz.com/arbitration/high-court/rajasthan-oil-block-dispute-delhi-high-court-sets-aside-award-allowing-vedanta-to-recover-post-exploration-costs-562028"
+    ],
+    "note": "Independent search confirms O.M.P.(COMM) 125/2024, Justice Jasmeet Singh, the 10 Dec 2026 order (ThePrint's PTI wire carried it a day later, a reporting-lag discrepancy not a factual one), the partial set-aside of the Final Partial Award's post-exploration-period cost recovery as rewriting rather than interpreting the contract, and no specific repayment sum ordered. Checked main search-index.json for 'Vedanta' and 'Rajasthan oil block': the only Vedanta hits are unrelated buyback/PFUTP and Ravva arbitral-award matters. Not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/updates/128-delhi-code-on-wages-rules-2026-notified.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://foxmandal.in/news/delhi-government-notifies-code-on-wages-delhi-rules-2026/",
+      "https://www.india-briefing.com/news/delhi-code-on-wages-rules-2026-employer-compliance-48139.html/",
+      "https://teamleaseregtech.com/updates/article/61865/code-on-wages-delhi-rules-2026/"
+    ],
+    "note": "Independent search confirms Section 67 Code on Wages 2019 source of power, Delhi Gazette Extraordinary Part IV No. 348, e-Gazette ID SG-DL-E-03122026-278390 (exact match), 3 Dec 2026 publication/commencement, the Delhi State Advisory Board on Wages, and that the rules largely track the Central Rules notified 8 May 2026. Checked main search-index.json for 'Code on Wages (Delhi)': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/updates/129-nclat-sunstar-syska-led-refund-order-set-aside.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.livelawbiz.com/ibc/syska-led-cirp-nclat-sets-aside-780-crore-refund-order-against-sunstar-561120",
+      "https://supremetoday.ai/nclat-overturns-sunstar-refund-order-20261204038"
+    ],
+    "note": "Independent search confirms Company Appeal (AT)(Insolvency) No. 1411 of 2026, 1 Dec 2026 order, the Rs 7.80 crore figure paid by third parties/suspended director rather than from Syska's own assets, bank-record support, and the finding against a preferential-transaction or moratorium breach. Checked main search-index.json for 'Sunstar' and 'Syska': the one 'Syska' hit is an unrelated generic CIRP-liquidation guide. Not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/updates/130-supreme-court-amruta-mills-liquidation-unregistered-leasehold-deed.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelaw.in/supreme-court/supreme-court-rejects-claim-of-company-in-liquidation-for-perpetual-lease-rights-through-unregistered-assignment-deed-561356",
+      "https://www.livelawbiz.com/ibc/supreme-court/supreme-court-company-in-liquidation-cannot-retain-land-without-valid-leasehold-rights-561225",
+      "https://taxguru.in/corporate-law/unregistered-lease-assignment-cannot-establish-long-term-leasehold-rights-supreme-court.html"
+    ],
+    "note": "Independent search confirms Civil Appeal No. 15195 of 2026, Justices Pardiwala and Vinod Chandran, 26 Nov 2026, the unregistered/no-consideration 1965 assignment deed, the Gujarat High Court judgments set aside, and a direction to the Official Liquidator to return possession to the heirs within one month (separately re-confirmed by a second targeted search after an initial source only said 'immediately'). Checked main search-index.json for 'Amruta Mills' and 'Fakirchand': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/updates/131-itat-delhi-ekatm-manavdarshan-12a-registration-advertisement-income.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://taxguru.in/?p=1106579",
+      "https://www.livelawbiz.com/income-tax/advertisement-and-magazine-income-doesnt-negate-societys-charitable-status-itat-delhi-560407",
+      "https://www.taxscan.in/income-tax/can-income-from-advertisements-and-magazine-sales-defeat-charitable-status-itat-directs-registration-us-12a-of-income-tax-act-read-order"
+    ],
+    "note": "Independent search confirms ITA No. 7202/Del/2026, pronounced 23 Nov 2026, VP Mahavir Singh, the CIT(E)'s 28 June 2026 rejection over advertisement/magazine/hall-booking receipts exceeding 20% of total income, and the direction to grant Section 12A registration with provisional-registration cancellation set aside. Checked main search-index.json for 'Ekatm Manavdarshan': no hits, not a duplicate."
   }
 ]
