@@ -5511,5 +5511,59 @@
       "https://taxguru.in/income-tax/section-194-ib-tds-rate-reduced-rent-2percent-wef-01st-october-2024.html"
     ],
     "note": "Independent search of the Income Tax Department's own site and EY's alert confirms the Finance (No. 2) Act, 2024 rate cut from 5% to 2% effective 1 Oct 2024, the TAN-free PAN-based compliance, the genuine rate-transition ambiguity for FY 2024-25 EY itself flags (matching the draft's dual-view treatment), and the Section 206AA higher-rate-without-PAN provision. Checked main search-index.json for '194-IB'/'194IB': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/blog/186-specific-performance-decree-rescinded-photocopy-demand-draft-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.livelaw.in/top-stories/supreme-court-forwarding-photocopy-demand-draft-constitute-payment-562169",
+      "https://www.barandbench.com/news/litigation/sending-demand-draft-photocopy-is-not-payment-supreme-court-sets-aside-land-sale-decree",
+      "https://lawtrend.in/photocopy-demand-draft-not-valid-tender-supreme-court/"
+    ],
+    "note": "Independent search confirms Pritam Lal Yadav v. Qiyamuddin Ahmed (bench: Justices Aravind Kumar and Vipul M. Pancholi), the photocopy-is-not-payment holding, Section 28 rescission, the Rs 55 lakh/two-month decree terms and the January 2020 photocopy letter, and the appeal by judgment-debtor Yadav being allowed against the Chhattisgarh High Court's orders (the guide itself never misattributes 'buyer' or 'seller' to either named party, so this additional detail does not create an inconsistency). One gap in the draft's own dedup check: its verification_notes cite a sale-deed-cancellation guide as the closest existing page, but the site also carries /blog/specific-performance-decree-missed-deposit-deadline-guide.html, a closer Section 28 guide on missed deposit deadlines (extension/rescission mechanics, Anand Narayan Shukla v. Jagat Dhari). Checked that page directly: its FAQs cover readiness-and-willingness and who may apply, not the mode-of-tender question (photocopy vs. original instrument) this new draft answers, so the two guides do not duplicate each other in substance despite the citation gap."
+  },
+  {
+    "file": "_drafts/daily/blog/187-copyright-design-twin-test-section-15-2-cryogas-inox-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelaw.in/amp/supreme-court/supreme-court-lays-down-twin-test-to-resolve-copyrightdesign-conflict-under-s152-of-copyright-act-289433",
+      "https://www.barandbench.com/news/litigation/supreme-court-lays-down-two-pronged-test-to-distinguish-copyright-works-from-industrial-designs",
+      "https://spicyip.com/2025/04/part-i-cryogas-judgment-supreme-court-stops-copyright-from-gaslighting-design.html"
+    ],
+    "note": "Independent search confirms Cryogas Equipment Pvt Ltd v. Inox India Ltd, 15 April 2025 (Justices Surya Kant and N. Kotiswar Singh), and the Supreme Court upholding the Gujarat High Court's refusal of the Order VII Rule 11 application. One search pass returned a materially different, garbled description of the twin test itself ('artistic work'/'dominant purpose'/'functional utility'), but this conflicts with the consistent registrability-plus-fifty-reproductions formulation given by four independently-named outlets in the draft's own sources (LiveLaw, Bar and Bench, SpicyIP, Mondaq) and is not adopted here; the draft's formulation is treated as correct. Checked main search-index.json for 'Cryogas'/'Inox India': no hits, not a duplicate ('twin test' elsewhere on the site refers to an unrelated electricity-licensee test)."
+  },
+  {
+    "file": "_drafts/daily/blog/188-rera-violation-lender-criminal-prosecution-edelweiss-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.barandbench.com/news/litigation/builders-rera-violations-cannot-make-lenders-criminally-liable-supreme-court",
+      "https://www.livelawbiz.com/rera/supreme-court/rera-violations-alone-no-ground-for-criminal-prosecution-of-lenders-without-specific-ingredients-supreme-court-559278",
+      "https://www.aaptaxlaw.com/supreme-court-judgments/supreme-court-quashes-fir-against-lenders-edelweiss-arc-l-and-t-finance-raheja-landowners-rera-156-3-reasons.html"
+    ],
+    "note": "Independent search confirms Edelweiss Asset Reconstruction Company Ltd v. State of NCT of Delhi (2026 INSC 1236, Justices Vikram Nath and Sandeep Mehta), the FIR quashed against Edelweiss ARC and L&T Finance, continuation of proceedings against Raheja Developers and its CMD, and the 2019-acquisition-versus-2016-agreement timing point. Checked main search-index.json for 'Edelweiss' and 'Raheja': the one Edelweiss hit is an unrelated put/call-option guide. Not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/blog/189-sarfaesi-mpid-depositor-priority-larger-bench-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.psuconnect.in/legal-updates/supreme-court-refers-sarfaesi-vs-mpid-act-priority-dispute-to-a-larger-bench-freezes-5-51-crore",
+      "https://www.livelawbiz.com/recovery-laws/supreme-court/does-sarfaesi-act-prevail-over-mpid-act-in-recovery-of-dues-supreme-court-refers-issue-to-larger-bench-560180",
+      "https://courtbook.in/posts/supreme-court-refers-sarfaesi-vs-mpid-act-priority-dispute-to-larger-bench-freezes-551-crore-in-sbi-case"
+    ],
+    "note": "Independent search confirms State Bank of India v. State of Maharashtra, 2026 INSC 1279, decided 26 Nov 2026, referred (not finally decided) to a larger bench, the Rs 5.51 crore frozen pending that decision, and the referring bench's own disagreement with the 2025 National Spot Exchange ruling ((2025) 8 SCC 393) that currently governs. One search pass's loose phrasing made it sound like a final holding in SARFAESI's favour, but every outlet's own headline ('...refers...to a larger bench') and the draft's own framing (referred, unresolved, 2025 position still binds) are consistent, so this is not a contradiction. Checked main search-index.json for 'SARFAESI' and 'MPID': no existing page on this priority question, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/blog/190-arbitral-award-correction-section-33-clerical-error-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelawbiz.com/arbitration/arbitrators-can-fix-clerical-errors-without-separately-explaining-each-change-bombay-high-court-559782",
+      "https://supremetoday.ai/bombay-high-court-upholds-mcgm-refund-award-20261125025"
+    ],
+    "note": "Independent search confirms MCGM v. Walter Bau AG (Commercial Arbitration Petition No. 1493 of 2019, Justice Aarti Sathe), the core holding that a tribunal need not separately justify each Section 33 clerical correction, and that the correction at issue was an interest-start-date typographical fix (not the simple/compound-interest point the guide separately discusses as contrasting authority). One search pass flagged a further 2026 Supreme Court ruling (2026 INSC 228) on a Section 37 appeal in this same dispute, whose content was not confirmed in this run; this is noted as a gap to watch rather than a contradiction of what the guide states about the Bombay HC's Section 33 reasoning itself. Checked main search-index.json for 'Walter Bau' and 'Section 33': the three 'Section 33' hits concern unrelated CIRP-liquidation and limitation-clock subjects. Not a duplicate."
   }
 ]
