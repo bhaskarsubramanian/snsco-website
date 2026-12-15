@@ -1,0 +1,19 @@
+{
+  "slug": "gstat-raipur-poonam-rice-ca-certificate-gst-refund",
+  "title": "GSTAT Raipur: A CA Certificate Without Transaction-Level Proof Cannot Establish GST Refund Eligibility",
+  "seo_title": "GSTAT: CA Certificate Alone Can't Prove GST Refund",
+  "practice_area": "Tax Litigation",
+  "court": "GST Appellate Tribunal, Raipur State Bench",
+  "case_name": "Poonam Rice Industries v. Commissioner of Central Tax",
+  "citation": "APL/90/RPR/2026 and connected appeals",
+  "decision_date": "2026-12-01",
+  "reported_by": ["LiveLawBiz", "Taxscan", "Jurishour", "TaxGuru"],
+  "sources": [
+    "https://www.livelawbiz.com/pdf_upload/2026/12/03/poonam-rice-industries-715568.pdf",
+    "https://www.taxscan.in/gst/gstat-rules-ca-certificates-without-transactional-correlation-cannot-prove-gst-refund-eligibility-us-544a-read-order",
+    "https://www.jurishour.in/gst/ca-certificates-insufficient-goods-value-limit-refund-gst-paddy-milling-pds/"
+  ],
+  "card_summary": "The GST Appellate Tribunal's Raipur bench dismissed four appeals by a rice miller doing custom milling for the public distribution system. The orders under challenge had allowed the department's refund appeals. The miller's CA certificates showed only aggregate figures, not transaction-level proof. The tribunal held such a certificate alone cannot establish refund eligibility under Section 54(4)(a) of the CGST Act.",
+  "card_tip": "A CA certificate alone will not support a GST refund claim; keep records tying its figures to specific transactions and invoices, since a certificate with only aggregate or inconsistent figures can be rejected.",
+  "verification_notes": "AUDIENCE: domestic (GST-registered businesses claiming refunds, particularly custom millers and similar job-work suppliers). TARGET QUERY: 'is a CA certificate enough for a GST refund claim' / 'GST refund rejected despite CA certificate'. DEMAND EVIDENCE: none seen; no search-volume figure stated. Facts confirmed from four independent reports (LiveLawBiz, which hosts a copy of the order, Taxscan, Jurishour and TaxGuru), consistent on the Raipur State Bench, the 1 December 2026 decision date, the dismissal of the miller's four appeals, the Section 54(4)(a) CGST Act basis, and the holding that CA certificates lacking transaction-level correlation cannot prove refund eligibility or the 25% goods-value condition for PDS custom milling. This is a Chhattisgarh GSTAT ruling rather than a Delhi NCR or Kolkata item; it is included as the firm's REGIONAL_FOCUS instruction allows up to one in five items to fall outside Delhi NCR and Kolkata, and no equally well-verified regional item on a distinct, non-duplicate subject could be confirmed in this run. DUPLICATE_SUBJECT_RULE and closest existing page checked: searched origin/stage-final's and origin/main's search-index.json and legal-updates/index.html for 'Poonam Rice', 'GSTAT', 'CA certificate' and 'custom milling refund'; the only existing GSTAT card on this branch (file 75, Expedia India, on export of services) covers an unrelated subject. Also checked every file under _drafts/daily/{news,updates,blog} on this branch and the files under origin/research-batch-13 and origin/research-articles; no match, so this is a distinct, novel item."
+}
