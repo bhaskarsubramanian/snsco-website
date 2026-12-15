@@ -3901,5 +3901,17 @@
     ],
     "note": "All core facts confirmed, including details the article could not have known from pre-2026 training data: the 2025 Bill (introduced 18 Aug 2025) went to a Select Committee chaired by Tejasvi Surya, which reported on 13 March 2026; the 2025 Bill was then withdrawn (17/18 March 2026) and replaced by the broader Jan Vishwas (Amendment of Provisions) Bill, 2026, introduced 27 March 2026, passed by the Lok Sabha on 1 April 2026, covering 784 provisions across 79 Acts/23 Ministries with 717 decriminalised, matching the draft precisely. Section 119 of the Patents Act's omission is independently confirmed via the India Code consolidated text. The draft's own hedges (assent date reported as 7 vs 8 April by different sources, provision-count variance between PIB's 288 and other reporting's 355 for the 2025 Bill) match genuine inconsistency found in secondary sources.",
     "fixes": []
+  },
+  {
+    "file": "_drafts/articles/207-reverse-mortgage-india-senior-citizens-nri-article.json",
+    "verdict": "PASS",
+    "claims_checked": 8,
+    "evidence": [
+      "https://www.businesstoday.in/personal-finance/real-estate/story/capital-gains-tax-relief-how-senior-citizens-can-monetise-property-smartly-with-reverse-mortgage-loan-481964-2025-06-26",
+      "https://www.moneylife.in/article/no-tax-for-senior-citizens-on-annuity-earned-through-reverse-mortgage/34976.html",
+      "https://www.nhb.org.in/RML/FAQs.php",
+      "https://housing.com/news/reverse-mortgage-tax-liabilities/"
+    ],
+    "note": "Independent search confirms Section 10(43) exemption for the loan amount, Section 47(xvi) non-transfer treatment on mortgaging (with CBDT Circular 1/2009 adding that capital gains arise only when the mortgagee eventually alienates the property, a nuance consistent with but not asserted by the draft), the RML-eA structure and its Central Bank of India/Star Union Dai-ichi origin, and that the RML-eA annuity (unlike the loan itself) is taxable since no corresponding amendment was made to Section 10(43) for annuity receipts. NHB's own FAQ page confirms the current 60-year minimum age (with 62 as an outdated Lok Sabha figure, as the draft itself flags) and a joint-applicant spouse minimum of 55, a figure the draft deliberately left unstated rather than guessed -- correctly, since this is exactly the kind of lender-variable detail the draft repeatedly and appropriately hedges throughout. This article is unusually well self-verified and candid about its own gaps (NPA/SARFAESI treatment, Income-tax Act 2025 section number, post-death redemption capital-gains point); none of those hedges were resolved by this independent search either, so they remain correctly flagged as open rather than stated as settled. Checked all three related_pages paths against origin/main:assets/search-index.json: all three exist. Checked 'reverse mortgage' against the same index: no hits, not a duplicate."
   }
 ]
