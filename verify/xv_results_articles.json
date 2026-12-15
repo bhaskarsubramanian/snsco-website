@@ -4012,5 +4012,17 @@
         "reason": "Same correction, in the conclusion, which repeated the inaccurate claim that FPI investment limits were unaffected."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/212-sebi-pms-regulations-2026-accredited-investor-article.json",
+    "verdict": "FAIL",
+    "claims_checked": 10,
+    "evidence": [
+      "https://www.moneylife.in/article/sebis-new-pms-rules-allow-ipo-investments-unlisted-debt-and-a-25-lakh-mutual-fund-portfolio-route/81926.html",
+      "https://foxmandal.in/news/sebis-settlement-regulations-2026-come-into-effect/",
+      "https://thetaxcorp.in/article/sebi-settlement-regulations-2026-now-operational-practical-guide-timelines-and",
+      "https://www.lkslaw.com/insights/articles/sebi-s-board-approves-changes-to-the-regulatory-framework-for-accredited-investors"
+    ],
+    "note": "The substantive figures (Rs 5 crore/Rs 20 crore accredited-investor thresholds, the 10% unlisted-debt allocation, the foreign-securities permitted list, PRIM's Rs 25 lakh ticket size, the Rs 10 lakh settlement fast-track threshold, the 60-to-90-day show-cause filing extension) all check out against independent reporting. But the article's central, pervasively repeated premise -- stated in the standfirst, multiple key_points, a dedicated section and several FAQ answers -- that as of 14 December 2026 'the board has approved these changes... but the final regulations had not been notified' is wrong and was wrong well before the article's own as-on date. In fact: the SEBI (Portfolio Managers) Regulations, 2026 and the new Settlement of Administrative and Civil Proceedings Regulations, 2026 were both notified in the Official Gazette around 7-8 October 2026 (the Settlement Regulations took effect 7 November 2026 and multiple sources describe them as already 'in effect'; the PMS Regulations were notified but with a 1 April 2027 commencement date for most operative provisions); and the revised Accredited Investor framework was issued as a SEBI circular on 5 November 2026 and came into force immediately. So by the time this article was written, the settlement framework (with its 90-day transitional window) and the accredited-investor framework were already operative law, not board-approved proposals awaiting notification, and the PMS Regulations had a confirmed notification and a specific April 2027 effective date rather than an open-ended 'not yet notified' status. This is not a matter of a figure or two needing correction -- the article's organizing premise about what is confirmed versus pending is incorrect throughout, so it needs to be substantially rewritten around the actual notification and effective dates (7 Oct 2026 for PMS/Settlement Regulations, 1 April 2027 PMS commencement, 7 Nov 2026 Settlement Regulations effective date, 5 Nov 2026 Accredited Investor circular with immediate effect) rather than patched with isolated find/replace fixes."
   }
 ]
