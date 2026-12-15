@@ -3957,5 +3957,17 @@
         "reason": "Same CSR/MCA correction, in the FAQ answer."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/209-sebi-sme-ipo-eligibility-reform-2026-article.json",
+    "verdict": "PASS",
+    "claims_checked": 10,
+    "evidence": [
+      "https://taxguru.in/sebi/sebi-proposes-market-cap-eligibility-rs-1-lakh-sme-ipo-applications.html",
+      "https://www.moneylife.in/article/sebi-proposes-sweeping-overhaul-of-sme-ipo-framework/81956.html",
+      "https://www.outlookbusiness.com/markets/sebi-boards-tightens-framework-for-sme-ipos-to-introduce-profitability-criteria",
+      "https://www.business-standard.com/amp/markets/news/sebi-proposes-market-cap-based-sme-listing-norms-lower-application-size-126101400870_1.html"
+    ],
+    "note": "Independently confirmed the core figures from the 14 October 2026 SEBI consultation paper: Regulation 229(1)/(2) market-cap bands of Rs 1,000 crore and Rs 4,000 crore replacing the paid-up capital test, the proposed Rs 3 crore three-year average operating profit test (up from Rs 1 crore single-year), the new Regulation 229(7) 75% QIB allocation route with full refund on shortfall, and SEBI's own SME-platform statistics (1,496 listings, 365 migrations, Rs 40,222 crore raised, Rs 4,70,984 crore market cap as of 31 July 2026) -- all match across at least two independent sources. As of today (15 Dec 2026) found no evidence this has been notified as final law; it remains a consultation-stage proposal, matching the article's own framing. The article's caution about a conflicting 'board approved a stricter framework' report is well placed: that Outlook Business-style report appears to describe an earlier, already-notified 2024-25 SME IPO reform (EBITDA Rs 1 crore in 2 of 3 years, OFS capped at 20%) rather than this October 2026 package, and my own search turned up exactly that separate, earlier framework, so the article's hedge against conflating the two is correct rather than evasive. All five related_pages paths exist on the live site's search-index.json. No material errors found."
   }
 ]
