@@ -3913,5 +3913,49 @@
       "https://housing.com/news/reverse-mortgage-tax-liabilities/"
     ],
     "note": "Independent search confirms Section 10(43) exemption for the loan amount, Section 47(xvi) non-transfer treatment on mortgaging (with CBDT Circular 1/2009 adding that capital gains arise only when the mortgagee eventually alienates the property, a nuance consistent with but not asserted by the draft), the RML-eA structure and its Central Bank of India/Star Union Dai-ichi origin, and that the RML-eA annuity (unlike the loan itself) is taxable since no corresponding amendment was made to Section 10(43) for annuity receipts. NHB's own FAQ page confirms the current 60-year minimum age (with 62 as an outdated Lok Sabha figure, as the draft itself flags) and a joint-applicant spouse minimum of 55, a figure the draft deliberately left unstated rather than guessed -- correctly, since this is exactly the kind of lender-variable detail the draft repeatedly and appropriately hedges throughout. This article is unusually well self-verified and candid about its own gaps (NPA/SARFAESI treatment, Income-tax Act 2025 section number, post-death redemption capital-gains point); none of those hedges were resolved by this independent search either, so they remain correctly flagged as open rather than stated as settled. Checked all three related_pages paths against origin/main:assets/search-index.json: all three exist. Checked 'reverse mortgage' against the same index: no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/articles/208-social-stock-exchange-zczp-india-npo-article.json",
+    "verdict": "FIX",
+    "claims_checked": 14,
+    "evidence": [
+      "https://www.scconline.com/blog/post/2026/01/22/sebi-issued-master-circular-social-stock-exchange/",
+      "https://www.taxmann.com/post/blog/sebi-extends-sse-npo-registration-to-3-years-eases-fundraising-norms",
+      "https://www.tribuneindia.com/news/business/companies-allowed-to-deploy-up-to-10-of-csr-spend-through-social-stock-exchange-instruments/",
+      "https://business-standard.com/markets/news/social-stock-exchange-sees-first-listing-with-unnati-foundation-1st-entity-123121301099_1.html"
+    ],
+    "note": "Sound overall and well hedged on genuinely unsettled points (80G donor treatment, exact NPO track-record wording). Confirmed: Chapter X-A/Sept 2022 circular, ZCZP as SCRA security, 13 Dec 2023 first listing and ~Rs1.8cr raise, 67% test narrowed to for-profit social enterprises only (June 2025 board, Sept 2025 gazette), Rs50 lakh minimum issue size (down from Rs1cr), 19 Jan 2026 master circular, April 2026 subscription/validity relaxations. Found and fixed: (1) the 'five million units at Re 1 each' detail attached to the Dec 2023 listing is inconsistent with the well-corroborated ~Rs1.8cr raise (50 lakh units x Re1 = Rs50 lakh, not Rs1.8cr) and appears to belong to a later Unnati round; replaced with the corroborated 90%-of-target figure. (2) the 2-to-3-year registration validity extension is not unconditional -- the third year requires the Social Stock Exchange's own approval per the April 2026 circular; added that nuance in three spots. (3) the CSR/MCA route was hedged as untraceable when it is in fact confirmed and citable: MCA notifications G.S.R. 415(E) and 416(E) dated 27 May 2026 (new Rule 4A, new Schedule VII item (xiii)), capped at 10% of CSR expenditure, 3-year project limit, impact-assessment exemption -- added these specifics to the CSR section and FAQ since they are directly relevant to the article's own CSR-committee audience.",
+    "fixes": [
+      {
+        "find": "raising approximately 1.8 crore rupees across both the NSE and BSE Social Stock Exchange segments through an issue of five million units priced at one rupee each.",
+        "replace": "raising approximately 1.8 crore rupees, about 90 per cent of its roughly 2 crore rupee targeted issue size, across both the NSE and BSE Social Stock Exchange segments.",
+        "reason": "The 'five million units at Re 1 each' figure (= Rs 50 lakh) does not match the corroborated Rs 1.8 crore raise and appears to belong to a later Unnati listing, not the December 2023 first issue."
+      },
+      {
+        "find": "an NPO's registration validity without having raised funds was extended from two years to three.",
+        "replace": "an NPO's registration validity without having raised funds was extended from two years to up to three, the third year available only with the exchange's own approval.",
+        "reason": "The April 2026 circular makes the third year conditional on Social Stock Exchange approval, not an automatic flat extension to three years."
+      },
+      {
+        "find": "from two years to three years, which gives a newly registered NPO materially more time to prepare a well-designed, properly costed ZCZP issue",
+        "replace": "from two years to up to three years, with the third year available only on the Social Stock Exchange's own approval, which gives a newly registered NPO materially more time to prepare a well-designed, properly costed ZCZP issue",
+        "reason": "Same conditional-third-year correction."
+      },
+      {
+        "find": "extended how long an NPO's registration remains valid without having raised funds from two years to three, both changes aimed",
+        "replace": "extended how long an NPO's registration remains valid without having raised funds from two years to up to three, the third year subject to the exchange's own approval, both changes aimed",
+        "reason": "Same conditional-third-year correction, in the FAQ answer."
+      },
+      {
+        "find": "This article has not independently traced the specific Ministry of Corporate Affairs notification establishing this route, and a company's CSR committee considering it should confirm the current position, including how a ZCZP-routed CSR contribution is actually counted and reported against the company's own CSR obligation, with its company secretary or counsel before relying on secondary reporting.",
+        "replace": "The Ministry of Corporate Affairs enabled this route through two notifications dated 27 May 2026, G.S.R. 415(E), which added a new Rule 4A to the CSR Rules, and G.S.R. 416(E), which added a new item (xiii) to Schedule VII of the Companies Act, 2013. A company's CSR committee should note that this route is capped at 10 per cent of the company's total CSR expenditure for the financial year, that the funded project must run for no more than three succeeding financial years, and that a subscribing company is exempt from the separate CSR impact-assessment requirement that would otherwise apply, while still confirming the current position with its company secretary or counsel before relying on this summary.",
+        "reason": "The MCA notification is in fact traceable and confirmed; the specific 10% cap and other conditions are material for the article's own CSR-committee audience and were omitted."
+      },
+      {
+        "find": "Some reporting describes a route allowing companies to direct a portion of their Section 135 Companies Act CSR obligation through ZCZP instruments issued by an eligible NPO. This article has not independently traced the specific Ministry of Corporate Affairs notification establishing this, and a company's CSR committee should confirm the current position and how such a contribution is counted against its CSR obligation before relying on it.",
+        "replace": "Yes. The Ministry of Corporate Affairs enabled this through two notifications dated 27 May 2026, G.S.R. 415(E) and G.S.R. 416(E), adding a new Rule 4A to the CSR Rules and a new item (xiii) to Schedule VII of the Companies Act, 2013. The route is capped at 10 per cent of the company's total CSR expenditure for the year, the funded project must run for no more than three succeeding financial years, and a subscribing company is exempt from the separate CSR impact-assessment requirement. A company's CSR committee should confirm the current position with its company secretary or counsel before relying on this summary.",
+        "reason": "Same CSR/MCA correction, in the FAQ answer."
+      }
+    ]
   }
 ]
