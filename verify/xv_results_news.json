@@ -919,8 +919,8 @@
     "note": "The core holding is confirmed: NHAI's Section 34 challenge succeeded in setting aside the Rs 911.13 crore termination payment component (tribunal used a Rs 1045.5 crore Total Project Cost figure exceeding the Rs 650 crore Article 48.1 cap), and that result was upheld on 28 September 2026. But the draft materially mischaracterises the 28 September event: independent sources (SupremeToday.ai, LiveLawBiz) show the 28 July 2026 order was a single-judge Section 34 ruling by Justice Sachin Datta, and KEPL's challenge to it was a Section 37 appeal heard and dismissed by a Division Bench of Justices Anil Kshetarpal and Shail Jain on 28 September 2026, not a reconsideration/recall request decided by 'the same court'. The neutral citation 2026:DHC:5961 (per Verdictum, discussing 'Court Restraint; Tribunal's Fidelity to Contract') attaches to the single judge's 28 July order, not the Division Bench's 28 September order.",
     "fixes": [
       {
-        "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
-        "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's ₹911 Crore Termination Payment\",",
+        "find": "\"title\": \"Delhi HC Refuses to Recall Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
+        "replace": "\"title\": \"Delhi HC Division Bench Upholds Order Cutting NHAI Concessionaire's \u20b9911 Crore Termination Payment\",",
         "reason": "The 28 September 2026 ruling was a Division Bench dismissing KEPL's Section 37 appeal, not the same court declining to recall its own order."
       },
       {
@@ -4845,7 +4845,7 @@
     "evidence": [
       "https://delhihighcourt.nic.in/app/showFileJudgment/75217112026ARBACOMM772026_195111.pdf"
     ],
-    "note": "Primary court order read directly in this run. Every fact in the draft — case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions — matches the order's text exactly."
+    "note": "Primary court order read directly in this run. Every fact in the draft \u2014 case name, CNR No. DLHC010545442026, bench (Om Prakash Shukla, J.), 17.11.2026 hearing date and reason for the 16 Nov shift, debarment date 06.05.2026, tribunal order 19.09.2026, the three named authorities, the connected NCC Limited v. Airports Authority of India appeal (FAO(OS)(COMM) 171/2026, disposed 28.10.2026), and the one-week/four-week directions \u2014 matches the order's text exactly."
   },
   {
     "file": "_drafts/daily/news/50-up-rera-two-thirds-consent-building-plan-changes-2026.json",
@@ -6901,5 +6901,70 @@
       "https://studycaller.com/news/ibbi-issues-new-panel-guidelines-ips-with-fewer-assignments-now-ranked-first"
     ],
     "note": "Own fresh searches confirm the 4 Dec 2026 issuance with immediate effect, the ranking change to ascending order of ongoing assignments, the two six-month panel periods, the 4-24 December consent/withdrawal window, and that declining an appointment makes a professional ineligible for the next panel. No duplicate found on origin/main."
+  },
+  {
+    "file": "_drafts/daily/news/132-delhi-hc-bajaj-finance-facial-recognition-kyc-privacy-bhole.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.barandbench.com/news/delhi-high-court-bars-bajaj-finance-from-using-ai-facial-recognition-cameras-to-profile-visitors-without-consent",
+      "https://www.livelaw.in/high-court/delhi-high-court/profiling-customers-ai-enabled-facial-recognition-linked-to-aadhaar-privacy-560510",
+      "https://www.scconline.com/blog/post/2026/11/30/delhi-high-court-ai-facial-recognition-nbfcs-privacy-kyc/",
+      "https://courtbook.in/posts/delhi-hc-restricts-bajaj-finance-from-using-ai-facial-recognition-data-beyond-kyc-verification-citing-privacy-concerns"
+    ],
+    "note": "Independent search confirms case number W.P.(C) 17468/2026, Justice Jasmeet Singh, 27 Nov 2026 interim order, the three named Bajaj NBFCs restrained from use beyond KYC, RBI's pending-representation stance, and the 4 Dec 2026 Division Bench listing. Checked main search-index.json for 'Bhole' and 'Bajaj Finance': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/news/133-cestat-kolkata-balco-vedanta-sez-cp-coke-joint-demand-quashed.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.livelawbiz.com/custom-excise-service-tax/cestat-kolkata-sets-aside-156-crore-customs-duty-demand-against-balco-vedanta-over-sez-procurement-561796",
+      "https://taxguru.in/custom-duty/customs-duty-cannot-demanded-jointly-assessees-cestat-kolkata.html",
+      "https://www.jurishour.in/indirect-taxes/customs-duty-demand-jointly-assessees/"
+    ],
+    "note": "Independent search confirms appeal numbers 75223/75224 of 2024, the Rs 1.56 crore demand and Rs 1.26 crore redemption fine set aside for failure to fix which company was liable, the DTA-purchase/export-not-import finding under Section 2(m) of the SEZ Act, and Rule 49(4) inapplicability. Checked main search-index.json for 'BALCO' and 'Vedanta': both produce only unrelated matters (a seat-of-arbitration case and separate Vedanta buyback/arbitral-award cases), not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/news/134-itat-kolkata-mintu-das-acit-pecuniary-jurisdiction-reassessment-quashed.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://taxguru.in/income-tax/section-148-notice-acit-lacking-pecuniary-jurisdiction-invalid-itat-kolkata.html",
+      "https://www.taxscan.in/income-tax/notice-issued-in-violation-of-cbdt-monetary-limits-invalid-itat-quashes-reassessment-for-lack-of-jurisdiction-read-order"
+    ],
+    "note": "Independent search confirms ITA No. 2705/Kol/2026, declared income of about Rs 16.5 lakh placing the case with an ITO under CBDT Instruction 1/2011, the ACIT's lack of pecuniary jurisdiction, that faceless completion does not cure the defect, and reliance on the Calcutta HC's own PCIT v. Mintu Das ruling for the same assessee. Sourcing remains two independent outlets only (no primary order text located), consistent with what the draft itself discloses. Checked main search-index.json for 'Mintu Das' and 'pecuniary jurisdiction': no matching hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/news/135-nclat-new-delhi-sumiran-foods-restoration-limitation-section-61.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.livelawbiz.com/ibc/liberty-granted-by-supreme-court-to-re-approach-nclat-cannot-extend-ibc-appeal-limitation-period-nclat-562007",
+      "https://www.livelawbiz.com/pdf_upload/2026/12/10/sumiran-foods-pvt-ltd-716819.pdf"
+    ],
+    "note": "Independent search confirms Restoration Application No. 38 of 2026 in Company Appeal (AT) (Ins.) No. 1946 of 2024, the 14 Nov 2024 dismissal on limitation, the Section 61(2) 45-day outer limit, and the holding that SC liberty to re-approach does not amount to condonation or extend limitation. Sourcing remains confined to livelawbiz.com (order PDF plus its own report), as the draft itself discloses; no independent second publisher found. Checked main search-index.json for 'Sumiran Foods': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/news/136-delhi-hc-tasleem-bank-of-baroda-sarfaesi-sale-certificate-consent.json",
+    "verdict": "PASS",
+    "claims_checked": 7,
+    "evidence": [
+      "https://www.livelawbiz.com/recovery-laws/high-court/bank-cannot-cancel-concluded-auction-sale-over-subsequent-higher-offer-delhi-high-court-562220",
+      "https://lawchakra.in/high-court/delhi-high-court/reserve-price-sale/",
+      "https://www.livelawbiz.com/pdf_upload/2026/12/11/document-b1940af8-8086-4e17-bb54-86554dd8b4ed-717085.pdf"
+    ],
+    "note": "Independent search confirms W.P.(C) 11502/2026, Justices Vivek Chaudhary and Renu Bhatnagar, 10 Dec 2026, the Rs 4.80 lakh reserve/bid and Rs 5.15 lakh later offer, the DRT/DRAT orders permitting a fresh auction being set aside, and reliance on Mahipal Singh Yadav v. Union Bank of India. Checked main search-index.json for 'Tasleem' and 'Bank of Baroda': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/news/137-delhi-hc-rupesh-kumar-jha-ccpa-individual-grievance-reasons.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelaw.in/high-court/delhi-high-court/consumer-protection-authority-must-give-reasons-before-treating-complaint-as-individual-grievance-delhi-high-court-559226",
+      "https://www.verdictum.in/delhi-high-court/rupesh-kumar-jha-v-central-consumer-protection-authority-2026dhc10249-ccpa-communication-complaint-cuet-ug-2025-books-individual-1626135",
+      "https://delhihighcourt.nic.in/app/showFileJudgment/SKS19112026CW114722026_180943.pdf"
+    ],
+    "note": "Independent search confirms W.P.(C) 11472/2026 / neutral citation 2026:DHC:10249, Justice Swarana Kanta Sharma, 19 Nov 2026, the CUET (UG) 2025 Oswaal books subject matter, the 24 Sep 2025 CCPA closure as an individual grievance, NCDRC's non-appealability finding, and the holding that a single complainant does not by itself make a grievance individual. Checked main search-index.json for 'Rupesh Kumar Jha' and 'CCPA': CCPA hits are unrelated enforcement actions (walkie-talkie licensing, Britannia labelling), not a duplicate."
   }
 ]
