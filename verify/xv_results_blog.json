@@ -1339,7 +1339,7 @@
     "note": "Core holding (2026 INSC 464, 8 May 2026, Datta & Sharma JJ, Railways is a consumer not a deemed distribution licensee, twin test of operating a distribution system AND supplying third-party consumers) confirmed. But the guide's specific 'roughly Rs 1,600 crore' outstanding-dues figure, stated as the amount flowing from this West Bengal case, is not supported: the only source giving that figure attributes it to dues owed to Bihar discoms NBPDCL/SBPDCL, a different dispute, and a separate enforcement order (MERC) fixed a different figure (Rs 3,351 crore) for Maharashtra's MSEDCL. The amount in this case was left to be computed, not fixed by the Court, so citing a specific aggregate figure for this judgment is unsupported.",
     "fixes": [
       {
-        "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly \u20b91,600 crore. The case is reported as 2026 INSC 464.",
+        "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly ₹1,600 crore. The case is reported as 2026 INSC 464.",
         "replace": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, with Railways given a reasonable opportunity to respond to that computation before payment falls due. The case is reported as 2026 INSC 464.",
         "reason": "The specific 'roughly Rs 1,600 crore' figure could not be confirmed as belonging to this case; the only source found for that figure attributes it to a different Railways surcharge dispute involving Bihar discoms, and the Court itself left the amount to be computed rather than fixing a sum."
       }
@@ -5565,5 +5565,86 @@
       "https://supremetoday.ai/bombay-high-court-upholds-mcgm-refund-award-20261125025"
     ],
     "note": "Independent search confirms MCGM v. Walter Bau AG (Commercial Arbitration Petition No. 1493 of 2019, Justice Aarti Sathe), the core holding that a tribunal need not separately justify each Section 33 clerical correction, and that the correction at issue was an interest-start-date typographical fix (not the simple/compound-interest point the guide separately discusses as contrasting authority). One search pass flagged a further 2026 Supreme Court ruling (2026 INSC 228) on a Section 37 appeal in this same dispute, whose content was not confirmed in this run; this is noted as a gap to watch rather than a contradiction of what the guide states about the Bombay HC's Section 33 reasoning itself. Checked main search-index.json for 'Walter Bau' and 'Section 33': the three 'Section 33' hits concern unrelated CIRP-liquidation and limitation-clock subjects. Not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/blog/191-ancestral-property-issueless-hindu-absolute-owner-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelaw.in/supreme-court/property-inherited-by-hindu-man-without-male-issues-isnt-ancestral-he-can-deal-with-it-as-absolute-owner-supreme-court-561576",
+      "https://lawtrend.in/supreme-court-hindu-without-male-issue-ancestral-property-absolute-owner/",
+      "https://drishtijudiciary.com/current-affairs/property-inherited-by-an-issueless-hindu-male-is-not-ancestral",
+      "https://amlegals.com/nature-of-inherited-ancestral-property-in-the-hands-of-an-issueless-hindu-male/"
+    ],
+    "note": "Case name, Civil Appeal No. 11674 of 2024, decision date (7 Dec 2026), bench (Mehta and Upadhyaya, JJ.) and core holding (ancestral only qua the inheritor's male issue, absolute against collaterals) independently confirmed across four sources. The draft's hedge on whether the 2005 Section 6 amendment extends the same effect to a daughter's birth, flagged as open rather than answered, matches the sources, which also do not address that point. SEO_RULES: seo_title and meta_description lengths compliant, AUDIENCE/TARGET QUERY/DEMAND EVIDENCE lines present."
+  },
+  {
+    "file": "_drafts/daily/blog/192-bank-freeze-company-account-roc-management-dispute-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.livelaw.in/high-court/calcutta-high-court/bank-cant-feeeze-companys-account-solely-over-rocs-managemnt-dispute-tag-517995",
+      "https://www.taxscan.in/top-stories/axis-banks-freeze-based-on-thirdparty-letter-unjustified-calcutta-hc-restores-defreezing-of-company-accounts-1441655",
+      "https://www.millenniumpost.in/bengal/bank-cant-freeze-company-accounts-over-internal-disputes-cal-high-court-642933",
+      "https://www.caseon.in/public/case/ravindra-pratap-singh-and-another-vs-reserve-bank-of-india-and-others-2"
+    ],
+    "note": "Case (Ravindra Pratap Singh v. RBI, decided 5 Jan 2026 by a Calcutta HC Division Bench), the company (August Agents Limited), the bank (Axis Bank) and the core holding (ROC management-dispute marking has no bearing on the banker-customer relationship; marking was later removed) all independently confirmed. Only issue found is a SEO_RULES length violation: meta_description is 156 characters, 1 over the 120-155 limit.",
+    "fixes": [
+      {
+        "find": "A bank cannot freeze a company's accounts solely because the ROC flagged a management dispute, the Calcutta High Court holds in Ravindra Pratap Singh v RBI.",
+        "replace": "A bank cannot freeze a company's accounts just because the ROC flagged a management dispute, the Calcutta High Court holds in Ravindra Pratap Singh v RBI.",
+        "reason": "meta_description was 156 characters, 1 over the SEO_RULES 120-155 limit; trimmed to 154."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/blog/193-bank-pension-updation-rbi-pattern-bipartite-settlement-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.verdictum.in/supreme-court/mc-singla-v-union-of-india-rbi-pension-scheme-bipartite-1627597",
+      "https://lawtrend.in/supreme-court-bank-pension-updation-rbi-pattern-1993-bipartite-settlement/",
+      "https://www.barandbench.com/amp/story/news/litigation/supreme-court-orders-pension-revision-for-bank-retirees-on-par-with-ex-rbi-officers",
+      "https://www.deccanherald.com/india/pension-is-deferred-wage-sc-orders-higher-pensions-for-bank-retirees-4251148"
+    ],
+    "note": "Case (MC Singla and Others v. Union of India, decided 11 Dec 2026), bench (Vikram Nath and Sandeep Mehta, JJ.), the Punjab National Bank appellants, Clause 12 of the 1993 Bipartite Settlement, and the core holding (further-negotiation language only concerned implementation details, not whether parity applied) all independently confirmed. The draft's hedge on the retrospective arrears date (stated only as 'a date earlier than the Supreme Court's own order' rather than naming March 2019, which appeared in only one source) is appropriately cautious. SEO_RULES fields compliant."
+  },
+  {
+    "file": "_drafts/daily/blog/194-notional-reinstatement-pension-retirement-during-litigation-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 6,
+    "evidence": [
+      "https://taxguru.in/corporate-law/retirement-litigation-not-bar-notional-reinstatement-retiral-benefits-supreme-court.html",
+      "https://lawtrend.in/supreme-court-retirement-during-litigation-illegally-terminated-employee-notional-reinstatement-pension/",
+      "https://lawbeat.in/supreme-court-judgments/illegal-termination-cannot-cost-employee-pension-supreme-court-1660211",
+      "https://www.caseon.in/case/bn-singh-vs-ms-hindustan-antibiotic-ltd"
+    ],
+    "note": "Case (B.N. Singh v. M/s Hindustan Antibiotic Ltd., Civil Appeal Nos. 13114-13115 of 2026, 2026 INSC 1326, decided 8 Dec 2026), bench (Bhuyan and Chandurkar, JJ.), and the core holding (Delhi HC wrongly substituted a lump sum for reinstatement; retirement during pending litigation does not bar notional reinstatement and retiral benefits) all independently confirmed. Only issue found is a SEO_RULES length violation: meta_description is 157 characters, 2 over the 120-155 limit.",
+    "fixes": [
+      {
+        "find": "The Supreme Court holds in B.N. Singh v Hindustan Antibiotic that retirement during litigation does not bar notional reinstatement and full retiral benefits.",
+        "replace": "The Supreme Court holds in B.N. Singh v Hindustan Antibiotic that retirement during litigation does not bar notional reinstatement and retiral benefits.",
+        "reason": "meta_description was 157 characters, 2 over the SEO_RULES 120-155 limit; trimmed to 152."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/blog/195-lpg-cylinders-not-packing-material-entry-tax-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.verdictum.in/supreme-court/ms-indian-oil-corporation-limited-v-state-of-karnataka-2026-insc-1311-1626994",
+      "https://thefederal.com/category/business/lpg-cylinders-not-packing-materials-cannot-be-taxed-karnataka-law-sc-264785",
+      "https://www.livelawbiz.com/others-taxes/lpg-cylinders-not-liable-to-entry-tax-under-karnataka-act-as-they-are-not-packing-materials-supreme-court-561042",
+      "https://lawstreet.co/business/empty-lpg-cylinders-not-packing-material-under-karnataka-entry-tax-act-sc"
+    ],
+    "note": "Case (M/s Indian Oil Corporation Ltd. v. State of Karnataka, 2026 INSC 1311, decided 2 Dec 2026), bench (Pardiwala and Vinod Chandran, JJ.), Entry 66(ii) of the Karnataka Tax on Entry of Goods Act, 1979, the 1991-1998 disputed period, and the 'and the like' reasoning all independently confirmed; sources add that the Karnataka Sales Tax Act separately classified cylinders under 'Containers' rather than 'Packing materials', reinforcing the draft's analysis. Only issue found is a SEO_RULES length violation: meta_description is 156 characters, 1 over the 120-155 limit.",
+    "fixes": [
+      {
+        "find": "The Supreme Court holds in Indian Oil Corporation v State of Karnataka that empty LPG cylinders are not 'packing materials' under the state's entry tax law.",
+        "replace": "The Supreme Court holds in Indian Oil Corporation v State of Karnataka that LPG cylinders are not 'packing materials' under the state's entry tax law.",
+        "reason": "meta_description was 156 characters, 1 over the SEO_RULES 120-155 limit; trimmed to 150."
+      }
+    ]
   }
 ]
