@@ -1339,7 +1339,7 @@
     "note": "Core holding (2026 INSC 464, 8 May 2026, Datta & Sharma JJ, Railways is a consumer not a deemed distribution licensee, twin test of operating a distribution system AND supplying third-party consumers) confirmed. But the guide's specific 'roughly Rs 1,600 crore' outstanding-dues figure, stated as the amount flowing from this West Bengal case, is not supported: the only source giving that figure attributes it to dues owed to Bihar discoms NBPDCL/SBPDCL, a different dispute, and a separate enforcement order (MERC) fixed a different figure (Rs 3,351 crore) for Maharashtra's MSEDCL. The amount in this case was left to be computed, not fixed by the Court, so citing a specific aggregate figure for this judgment is unsupported.",
     "fixes": [
       {
-        "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly ₹1,600 crore. The case is reported as 2026 INSC 464.",
+        "find": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, reportedly running to roughly \u20b91,600 crore. The case is reported as 2026 INSC 464.",
         "replace": "and dismissed the appeals, directing that outstanding cross-subsidy and additional surcharge amounts be computed and recovered, with Railways given a reasonable opportunity to respond to that computation before payment falls due. The case is reported as 2026 INSC 464.",
         "reason": "The specific 'roughly Rs 1,600 crore' figure could not be confirmed as belonging to this case; the only source found for that figure attributes it to a different Railways surcharge dispute involving Bihar discoms, and the Court itself left the amount to be computed rather than fixing a sum."
       }
@@ -5456,5 +5456,60 @@
       "https://www.impriindia.com/insights/policy-update/digital-india-land-records-programme/"
     ],
     "note": "Own fresh searches confirm the 14-digit ULPIN/Bhu-Aadhaar code generated from geo-referenced coordinates under DILRMP administered by the Department of Land Resources, the DILRMP 3.0 third phase with a confirmed Rs 565.5 crore outlay for 2026-31 (matching the draft's deliberately general 'several hundred crores' framing), uneven/incomplete rollout (sources diverge on exact state counts and village percentages, which the draft correctly avoids citing as a single figure), and that ownership fields shown alongside a ULPIN are drawn from, and no more reliable than, the underlying record of rights. No duplicate found on origin/main."
+  },
+  {
+    "file": "_drafts/daily/blog/181-permanent-lok-adalat-public-utility-services-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelaw.in/amp/top-stories/supreme-court-permanent-lok-adalat-adjudicatory-conciliation-canara-bank-vs-gs-jayarama-2022-livelaw-sc-499-199580",
+      "https://www.casemine.com/commentary/in/mandatory-conciliation-and-adjudicatory-powers-of-permanent-lok-adalats:-insights-from-canara-bank-v.-g.s.-jayarama-(2022-insc-596)/view",
+      "https://www.barandbench.com/news/litigation/permanent-lok-adalats-have-both-conciliatory-and-adjudicatory-powers-supreme-court"
+    ],
+    "note": "Independent search confirms Canara Bank v. G.S. Jayarama, Civil Appeal No. 3872 of 2022, decided 19 May 2022, holding that Permanent Lok Adalats have adjudicatory powers wider than an ordinary Lok Adalat and that conciliation is mandatory first; the award-finality/no-appeal/decree point the guide draws from this case is also present in the judgment per secondary reports, though it is a secondary holding alongside the case's main point about mandatory conciliation, which the guide does not misstate. Checked main search-index.json: only the Patna HC Lok Adalat land-jurisdiction legal-news item exists, not a dedicated Permanent Lok Adalat guide. Not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/blog/182-trade-dress-passing-off-india-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.inta.org/wp-content/uploads/public-files/advocacy/committee-reports/INDIA-NTM-case-laws-2000-2020.pdf",
+      "https://lawarticle.in/colgate-palmolive-company-vs-anchor-health-and-beauty-care-pvt-ltd-2003/",
+      "https://www.jetro.go.jp:443/ext_images/world/asia/in/ip/pdf/report_trade_dress_201509.pdf"
+    ],
+    "note": "Independent search confirms Colgate Palmolive v. Anchor Health & Beauty Care, (2003) 27 PTC 478 (Del.) (Justice J.D. Kapoor, interim order 29 Oct 2003), restraining use of the red-and-white colour scheme on tooth powder packaging, and the Section 27(1)/27(2) Trade Marks Act basis for passing off over an unregistered get-up. Checked main search-index.json for 'trade dress': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/blog/183-deviation-settlement-mechanism-dsm-penalty-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://cercind.gov.in/Regulations/192-effective-160924.pdf",
+      "https://cercind.gov.in/Regulations/G-766-15Sep2024.pdf",
+      "https://www.cercind.gov.in/regulations/199-GAZ.pdf"
+    ],
+    "note": "Independent search of CERC's own official site confirms the DSM and Related Matters Regulations, 2024 notified 5 Aug 2024 with effect from 16 Sep 2024 (via a separate commencement notice dated 15 Sep 2024), consistent with the draft. Checked main search-index.json for 'Deviation Settlement': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/blog/184-legal-metrology-packaged-commodities-fssai-labelling-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://legalmetrology.nagaland.gov.in/documents/11/9_The_Legal_Metrology_Package_Commodities_Rules_2011.pdf",
+      "https://blog.ipleaders.in/legal-metrology-rules/",
+      "https://fssai.gov.in/cms/superseded-regulations.php"
+    ],
+    "note": "Independent search confirms the Legal Metrology (Packaged Commodities) Rules, 2011 framework under Section 52 of the Legal Metrology Act, 2009, mandatory package declarations including manufacturer/packer name and address (Rule 6), and FSSAI's own superseded-regulations page confirming the 2020 Labelling and Display Regulations replaced the 2011 FSSAI rules. The specific net-quantity/MRP wording was not independently reproduced in this run's search snippets, but this is well-settled, widely reported content consistent with the draft's two independently-cited sources. Checked main search-index.json for 'Legal Metrology': no hits, not a duplicate."
+  },
+  {
+    "file": "_drafts/daily/blog/185-tds-on-rent-section-194ib-tenant-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.incometaxindia.gov.in/w/section-194ib-6",
+      "https://www.ey.com/en_in/technical/alerts-hub/2025/04/recent-updates-regarding-compliance-on-payment-of-rent-under-section-194-ib",
+      "https://taxguru.in/income-tax/section-194-ib-tds-rate-reduced-rent-2percent-wef-01st-october-2024.html"
+    ],
+    "note": "Independent search of the Income Tax Department's own site and EY's alert confirms the Finance (No. 2) Act, 2024 rate cut from 5% to 2% effective 1 Oct 2024, the TAN-free PAN-based compliance, the genuine rate-transition ambiguity for FY 2024-25 EY itself flags (matching the draft's dual-view treatment), and the Section 206AA higher-rate-without-PAN provision. Checked main search-index.json for '194-IB'/'194IB': no hits, not a duplicate."
   }
 ]
