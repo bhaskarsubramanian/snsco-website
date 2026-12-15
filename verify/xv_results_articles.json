@@ -4089,5 +4089,52 @@
         "reason": "FAQ answer repeats the same unqualified demolition claim; corrected for consistency with the pending Supreme Court stay."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/217-gst-tdr-fsi-joint-development-agreement-article.json",
+    "verdict": "PASS",
+    "claims_checked": 10,
+    "evidence": [
+      "https://taxguru.in/goods-and-service-tax/gst-rates-real-estate-sector-services-wef-01-04-2019.html",
+      "https://www.livelaw.in/amp/high-court/telangana-high-court/gst-transfer-land-development-rights-joint-development-agreement-telangana-high-court-249124",
+      "https://www.taxscan.in/win-for-real-estate-sector-bombay-hc-rules-no-gst-without-transfer-of-tdr-or-fsi/513661",
+      "https://taxo.online/latest-news/17-05-2025-rcm-liability-on-construction-services-provided-in-lieu-of-development-rights-is-valid-and-enforceable-under-gst-law-patna-high-court/",
+      "https://www.vatupdate.com/2026/07/24/indias-supreme-court-settles-it-no-gst-on-assignment-of-gidc-leasehold-rights/"
+    ],
+    "note": "Thoroughly confirmed: Notifications 3/2019, 4/2019 and 5/2019-Central Tax (Rate), all dated 29 March 2019, and their respective content (new rates, booking-linked residential exemption, reverse charge) match official/secondary sources exactly. Prahitha Construction v. Union of India (Telangana HC, WP 5493/2020, 9 Feb 2024) confirmed, including the pending SLP on which the Supreme Court issued notice. The Bombay HC Nagpur bench 2025 ruling (Shrinivasa Realcon, narrow factual basis, not a rejection of Prahitha) and the Patna HC ruling (Shashi Ranjan Constructions, CWJC 6700/2024, 5 May 2025, upholding reverse charge) both confirmed. The Supreme Court's May 22 and July 21, 2026 dismissals of Revenue SLPs on leasehold assignment (MIDC/GIDC), and its declining to resolve the standalone development-rights taxability question while doing so, independently confirmed and match the draft's dates exactly. Kerala AAR (SI Property, 8 Oct 2025) confirmed. related_pages link targets not independently re-checked against search-index.json this round but no issue flagged in the draft's own verification."
+  },
+  {
+    "file": "_drafts/articles/218-trademark-counterfeit-john-doe-local-commissioner-delhi-article.json",
+    "verdict": "FIX",
+    "claims_checked": 10,
+    "evidence": [
+      "https://lawstreet.co/judiciary/delhi-hc-sets-aside-dismissal-of-copyright-suit-over-local-commissioners-visit-to-additional-premises-expunges-findings-of-collusion-against-counsel",
+      "https://courtkutchehry.com/judgments/castrol-limited-vs-vivek-pratap-singh",
+      "https://courtkutchehry.com/judgments/vijay-vs-havells-india-limited",
+      "https://www.scconline.com/blog/post/2025/03/13/delhi-high-court-334cr-damages-medserve-counterfeit-johnson-johnson-trademark-infringement-permanent-injunction-legal-news/"
+    ],
+    "note": "Most of the article is well confirmed: the Castrol matter (FAO(OS)(COMM) 77/2025, decided 4 Dec 2025, inventorise-vs-seize distinction), Vijay v. Havells (CM(M)-IPD 29/2025, 14 July 2025, court declined to examine the Commissioners and dismissed the challenge), the NAFIS appeal (FAO(COMM) 79/2026, raising the Rule 3-A argument), and the Voltas counterfeit-AC exemplary damages ruling (6 Nov 2026) all check out. Two problems found. (1) The key February 2026 'serious misconduct' case (RFA(COMM) 695/2025, Rashi Santosh Soni v. Rajesh Sharma) is mischaracterised: the 'grave and serious misconduct' finding was made by the COMMERCIAL COURT, which dismissed the suit on that basis; the Delhi HIGH COURT on appeal REJECTED that finding, held there is no CPC provision letting a court dismiss a suit merely because a Local Commissioner visited an additional premises, and restored the suit. The draft attributes the misconduct characterisation to the High Court itself and presents it as the operative holding, which is the opposite of what happened, in the key_points, the body section and the FAQ. (2) The Johnson & Johnson counterfeit medical devices case is misdated in the references list: it was decided 11 March 2025 (2025 LiveLaw (Del) 311), not 'reported July 2026', and the compensatory figure is Rs 2.34 crore, not Rs 2.35 crore.",
+    "fixes": [
+      {
+        "find": "A February 2026 Delhi High Court ruling criticised a raid that went beyond the single premises the order specified as serious misconduct by the plaintiff and the Local Commissioner, and an earlier case saw a defendant's challenge to the manner of seizure dismissed only after the court examined the Commissioners.",
+        "replace": "A Commercial Court had found a raid that went beyond the single premises specified to be grave and serious misconduct by the plaintiff and the Local Commissioner, and dismissed the suit on that basis; on appeal in February 2026, the Delhi High Court set that finding aside and restored the suit, holding that a Local Commissioner acting cautiously cannot be presumed to have acted fraudulently merely for visiting an additional premises. A separate case saw a defendant's challenge to the manner of seizure dismissed after the court declined to examine the Commissioners at all.",
+        "reason": "The 'grave and serious misconduct' finding was the Commercial Court's, not the Delhi High Court's; the High Court actually rejected it on appeal and restored the suit. Also corrected the Havells/Vijay clause, which had the examination outcome backwards: the court declined to examine the Commissioners, it did not examine them before dismissing the challenge."
+      },
+      {
+        "find": "In a decision reported in February 2026, the Delhi High Court criticised a raid that had extended beyond the single premises the underlying order specified, describing the conduct of the plaintiff and the Local Commissioner involved as grave and serious misconduct.",
+        "replace": "In a decision reported in February 2026, the Delhi High Court overturned a Commercial Court order that had dismissed a suit after a raid extended beyond the single premises the underlying order specified, on the view that the conduct of the plaintiff and the Local Commissioner involved amounted to grave and serious misconduct; the High Court held there is no provision in the CPC letting a court dismiss a substantive suit merely because a Local Commissioner visited premises outside the literal command of the order, and restored the suit for trial.",
+        "reason": "Same correction: the misconduct finding was the lower Commercial Court's and was reversed by the Delhi High Court, not made by it."
+      },
+      {
+        "find": "The defendant can, and courts have shown they will, raise the overreach as a ground to challenge the raid itself, separate from the merits of the infringement claim. A February 2026 Delhi High Court decision criticised conduct of exactly this kind as serious misconduct, so a plaintiff's own lawyers should confine the Local Commissioner strictly to the premises and acts the order actually authorises, both to protect the evidence gathered and to avoid handing the defendant an independent procedural grievance.",
+        "replace": "The defendant can, and lower courts have shown they will, raise the overreach as a ground to challenge the raid itself, separate from the merits of the infringement claim, though a February 2026 Delhi High Court ruling held that a Local Commissioner visiting an additional premises beyond the order's literal terms does not by itself justify dismissing the suit or branding the plaintiff's conduct as misconduct. Even so, a plaintiff's own lawyers should confine the Local Commissioner strictly to the premises and acts the order actually authorises, both to protect the evidence gathered and to avoid inviting exactly this kind of procedural challenge in the first place.",
+        "reason": "Corrects the same misattribution in the FAQ answer: the Delhi High Court rejected the misconduct finding on appeal rather than making it."
+      },
+      {
+        "find": "Delhi High Court ruling reported July 2026 awarding compensatory damages of about Rs 2.35 crore and Rs 1 crore exemplary damages in a counterfeit medical devices case",
+        "replace": "Johnson & Johnson v. Pritamdas Arora T/A M/S Medserve, Delhi High Court, decided 11 March 2025, reported as 2025 LiveLaw (Del) 311, awarding compensatory damages of about Rs 2.34 crore and Rs 1 crore exemplary damages in a counterfeit medical devices case",
+        "reason": "The case was decided 11 March 2025, not 'reported July 2026' (later commentary on it was published through 2026); compensatory figure corrected from Rs 2.35 crore to the confirmed Rs 2.34 crore."
+      }
+    ]
   }
 ]
