@@ -1,0 +1,208 @@
+{
+  "slug": "gst-tdr-fsi-joint-development-agreement-article",
+  "title": "GST on Transfer of Development Rights: What a JDA Landowner or Developer Actually Owes",
+  "subtitle": "A redevelopment deal in Delhi or Kolkata can look tax-free until the completion certificate arrives. It usually is not, and three High Courts disagree on how much of it is.",
+  "meta_description": "GST on transfer of development rights under a JDA: reverse charge, the exemption cap, commercial apartments, and the High Court split explained.",
+  "practice_area": "Real Estate & RERA",
+  "authors": [
+    {
+      "name": "Bhaskar Subramanian",
+      "role": "Partner, S&S Co. Advocates & Solicitors"
+    },
+    {
+      "name": "Subhradip Roy",
+      "role": "Partner, S&S Co. Advocates & Solicitors"
+    }
+  ],
+  "author": "Bhaskar Subramanian, Subhradip Roy",
+  "author_role": "Partner, S&S Co. Advocates & Solicitors; Partner, S&S Co. Advocates & Solicitors",
+  "as_on_date": "2026-12-15",
+  "seo_title": "GST on TDR in a Joint Development Agreement",
+  "standfirst": "A landowning family that signs a joint development agreement with a builder, in an old South Delhi colony plot or a Kolkata house being pulled down for flats, is also entering a GST relationship it rarely sees coming. The developer, not the landowner, usually ends up writing the cheque, the amount depends on how many flats remain unsold on the day the completion certificate is issued, and three High Courts have taken three different views of whether any of this is even a taxable event in the first place.",
+  "key_points": [
+    "A transfer of development rights, under a joint development agreement, is treated as a supply of service under paragraph 5(b) of Schedule II to the CGST Act, distinct from the sale of land itself, which Schedule III keeps outside GST altogether.",
+    "Three notifications issued together on 29 March 2019, amending the principal rate notifications of 2017, split the regime: Notification No. 3/2019-Central Tax (Rate) set the new 1 percent and 5 percent rates without input tax credit for residential construction, Notification No. 4/2019-Central Tax (Rate) carved out the exemption for development rights used in booked residential units, and Notification No. 5/2019-Central Tax (Rate) placed the GST liability for development rights, floor space index and long-term lease premium on the promoter under reverse charge.",
+    "For residential apartments, GST on the development rights is exempt to the extent those apartments are booked before the completion certificate or first occupation, whichever is earlier, and becomes payable only on the proportion that remains unbooked on that date, capped at 1 percent for affordable housing and 5 percent for other residential units.",
+    "For commercial apartments there is no exemption and no cap. The developer pays 18 percent on the value of development rights attributable to commercial space under reverse charge, whether or not those units are sold.",
+    "The Telangana High Court, in Prahitha Construction Private Limited v. Union of India (9 February 2024), upheld the levy squarely, holding that a joint development agreement transfers rights to develop, not land ownership, and that the transaction is a service.",
+    "A Bombay High Court (Nagpur bench) ruling in 2025, on facts where no development rights, floor space index or transferable development rights had actually passed from the landowner, went the other way and quashed the demand on that narrower basis, which is not the same as holding the reverse charge notification itself invalid.",
+    "A Patna High Court decision applying reverse charge on development rights transferred before a completion certificate, and a Kerala Authority for Advance Ruling decision in October 2025 holding GST payable on a developer's construction service rendered in exchange for a landowner's share of flats, sit on the same side as Telangana.",
+    "The question of whether a bare transfer of development rights, without an accompanying transfer of land, is taxable under GST at all remains open at the Supreme Court as of this writing, after the Court in 2026 twice declined the Revenue's invitation to decide it while disposing of related leasehold rights appeals on narrower grounds."
+  ],
+  "sections": [
+    {
+      "heading": "Why a redevelopment deal is a tax event before it is a construction project",
+      "paragraphs": [
+        "Most families who sign a joint development agreement think of it as swapping land for flats. A plot in Hauz Khas or a crumbling house off Southern Avenue goes to a builder, and some years later the landowning family gets back a defined share of the new building, with the builder keeping and selling the rest. Framed that way, the deal looks like a private exchange that the tax department has no obvious stake in.",
+        "GST law does not see it that way. The moment a landowner permits a developer to build on the plot and sell the resulting flats, the landowner has transferred development rights, and that transfer is itself a supply under the CGST Act, separate from whatever happens later when individual flats are sold to buyers. The flats sold to third-party buyers carry their own, better-known GST treatment at 1 percent or 5 percent without credit. The development rights transfer sits underneath that, taxed separately, and it is the part of the transaction that landowning families, and more than a few developers, routinely overlook until an assessment notice arrives.",
+        "This is not a theoretical trap. Redevelopment activity in Kolkata, where old Dayabhaga-era family houses and small apartment blocks are being replaced at a steady pace, and in Delhi, where DDA leasehold plots and crumbling Lutyens-era structures are going the same way, generates exactly the fact pattern this tax targets. A family that treats the JDA purely as a conveyancing document, and leaves the GST consequence to the developer's accountant without understanding what is actually being computed, can find out years later that the computation assumed something the family never agreed to."
+      ]
+    },
+    {
+      "heading": "The basic architecture: a service, not a sale of land",
+      "paragraphs": [
+        "Schedule III to the CGST Act, 2017 lists sale of land as one of the few transactions that is neither a supply of goods nor a supply of services, and so sits entirely outside GST. If a joint development agreement simply sold land outright for a price, GST would have nothing to do with it.",
+        "A joint development agreement rarely does that. The landowner keeps title to the land, or at least keeps it until the project is complete, and instead grants the developer the right to construct and sell. Paragraph 5(b) of Schedule II to the Act treats any transfer of the right to use land or building, or construction of a complex building intended for sale, as a supply of service. Courts and the tax department have read development rights into this category: what the landowner hands over is a bundle of rights to develop, not the underlying ownership, and a bundle of rights to develop is a service for GST purposes even though the document transferring it looks, on its face, like a property contract.",
+        "The distinction matters because the GST and stamp duty questions, which families often run together in their own minds, are answered by entirely different statutes. Stamp duty on a development agreement is a State subject, assessed under the relevant State's stamp Act on the value of the rights conveyed. GST is assessed separately, under the Central and State GST Acts, on the supply of service the agreement creates. Paying one does nothing to discharge the other, and an agreement drafted only with the sub-registrar's stamp duty requirements in mind, without separately pricing and documenting the GST position, is an agreement half done."
+      ]
+    },
+    {
+      "heading": "The 2019 reform and the three notifications that actually run the show",
+      "paragraphs": [
+        "Before 1 April 2019, developers paid GST at 12 percent on under-construction residential flats (effectively 8 percent for affordable housing) with the benefit of input tax credit, and the treatment of development rights supplied for a project tracked that older, credit-linked scheme. A builder who received development rights before that date, under a since-settled sale, still works through Notification No. 4/2018-Central Tax (Rate), which is why some ongoing projects that began before the reform continue to apply older rules to their original development-rights consideration even today.",
+        "The GST Council restructured the entire residential construction scheme with effect from 1 April 2019, and three rate notifications issued on the same day, 29 March 2019, carry the weight of that restructuring as it applies to development rights. Notification No. 3/2019-Central Tax (Rate) amended the principal services rate notification to introduce the new 1 percent rate for affordable residential apartments and 5 percent for other residential apartments, both without input tax credit, for projects that opted into the new scheme. Notification No. 4/2019-Central Tax (Rate) amended the exemption notification to exempt, subject to conditions, the supply of development rights, floor space index or a long-term lease premium to the extent used for constructing residential apartments that are booked before the completion certificate or first occupation. Notification No. 5/2019-Central Tax (Rate) amended the reverse charge notification to add development rights, floor space index and long-term lease premium, when supplied by any person to a promoter, to the list of supplies on which the recipient, not the supplier, must pay GST.",
+        "Put together, these three notifications answer the three questions that matter to a family on the landowner's side of a JDA: what rate applies once the exemption runs out, how much of the transfer is exempt in the first place, and who has to actually remit the tax to the government. None of the three notifications requires the landowner to register for GST or file a return on this transaction, because the reverse charge mechanism, discussed next, shifts that entire burden onto the developer."
+      ]
+    },
+    {
+      "heading": "Reverse charge: the developer pays, and that is deliberate",
+      "paragraphs": [
+        "Ordinarily, the person supplying a service charges and collects GST from the recipient and remits it to the government. Development rights work the other way round. Under reverse charge, the promoter, meaning the developer who receives the development rights and will construct and sell the project, is the one who must compute and pay the GST, even though the landowner is technically the supplier of the rights.",
+        "The policy reason is straightforward enough once stated. A landowning family transferring development rights under a single JDA is, in the overwhelming majority of cases, not in the business of supplying development rights repeatedly, has no GST registration, and has no practical means of valuing a supply whose consideration is a future, uncertain share of a building that does not yet exist. Putting the compliance burden on the developer, who is GST-registered as a matter of course and who alone controls the information needed to value the supply once the project nears completion, avoids forcing thousands of individual landowning families into GST registration for a one-off transaction.",
+        "This should not be read as meaning the landowning family has no stake in getting the position right. A JDA that is silent on how the GST liability on development rights will be absorbed, or one that simply assumes the developer will bear it without saying so, invites a dispute years later when the developer tries to pass the cost back to the landowner's share of the project, or deducts it from amounts otherwise due. Pricing the GST exposure, and allocating who bears it contractually, belongs in the JDA itself, drafted at the time the deal is struck, not worked out after a demand notice lands on the developer's desk."
+      ]
+    },
+    {
+      "heading": "Residential apartments: exempt until the units stop selling",
+      "paragraphs": [
+        "The exemption under Notification No. 4/2019 is not a blanket exemption for residential development rights. It is tied to booking. If a flat in the project is booked, meaning sold under an agreement to a buyer, before the completion certificate is issued or before the building is first occupied, whichever happens earlier, the portion of the development rights attributable to that flat is exempt from GST altogether.",
+        "The units that remain unbooked on that same date are a different story. The developer must then pay GST, under reverse charge, on the development rights proportionate to those unsold units, at a rate capped at 1 percent of the apartment's value for affordable housing and 5 percent for other residential apartments. The tax authorities' own published guidance frames this as tax on development rights to the extent of unsold residential apartments as on the date of issuance of completion certificate, and that single date, completion certificate or first occupation, is the hinge the entire calculation turns on.",
+        "This is why a developer's sales pace in the final months before a project is completed matters for reasons that go beyond cash flow. A building that is eighty percent sold out a year before completion and manages to close out the remaining twenty percent before the completion certificate issues can end up paying nothing at all on development rights. The same building, if ten percent of those final units remain unsold on completion day, carries a GST liability on that ten percent that did not exist the day before. Developers who time their marketing pushes around this date are not merely chasing sales targets; they are managing a tax exposure that only crystallises on that specific day."
+      ]
+    },
+    {
+      "heading": "Commercial apartments: no exemption, no cap, and it runs the other way",
+      "paragraphs": [
+        "Mixed-use redevelopment, common where an old Delhi or Kolkata plot carries both a residential tower and ground-floor or basement commercial space, gets none of the benefit of the residential scheme for the commercial portion. Development rights attributable to commercial apartments attract GST at 18 percent under reverse charge, with no exemption for units booked in advance and no 1 percent or 5 percent cap of the kind that applies to residential units.",
+        "Timing differs too. For development rights used in constructing commercial apartments, the liability is not deferred to the completion certificate date. Where floor space index is paid for in cash and is attributable to commercial space, the GST Council's own clarifications place the point of liability at the time that consideration becomes due, not at completion, which means a developer cannot plan around the commercial portion the way it can plan around the residential exemption.",
+        "A family negotiating a JDA that includes a commercial component, a row of shops facing the main road in a Kolkata redevelopment, or ground-floor retail in a Noida mixed-use plot, should treat the commercial share of the deal as carrying a materially heavier and earlier GST cost than the residential share, and should expect the developer's financial model to reflect that difference in how the overall split of flats, shops and cash is negotiated."
+      ]
+    },
+    {
+      "heading": "Valuation: pricing a supply that has no invoice",
+      "paragraphs": [
+        "A development rights transfer under a JDA rarely has a stated cash price. The landowner receives a share of constructed flats, not money, which raises the ordinary GST valuation problem of how to price a barter transaction. The accepted approach, drawn from the GST Council's published clarifications on real estate, values the development rights at the value of similar apartments charged by the developer to independent buyers nearest in time to the date the development rights are transferred, adjusted where necessary for differences such as floor level or stage of construction.",
+        "Where the landowner's flats are themselves sold on to third parties by the landowner within a defined period before the completion certificate issues, at a value that departs from that benchmark, the actual transaction value between the landowner and that third-party buyer can be taken as the reference instead, since it represents a real market price struck close to the relevant date rather than an administratively constructed one. Where no comparable sale exists close enough in time, valuation falls back on the general GST valuation rules, which look to the open market value of a comparable supply.",
+        "None of this produces the kind of certainty a family would get from a fixed cash sale price agreed at signing. A JDA that defers the entire GST valuation exercise to whatever the developer's own sales data shows years later, without the landowning family having any visibility into how that data is compiled or audited, leaves the family dependent on the developer's own books for a figure that can materially affect what the family's own share is worth after the developer passes on or deducts its GST cost."
+      ]
+    },
+    {
+      "heading": "Where the courts have disagreed: Telangana upholds the levy",
+      "paragraphs": [
+        "The clearest, most considered judicial statement on whether GST applies to development rights at all came from the Telangana High Court in Prahitha Construction Private Limited v. Union of India, decided on 9 February 2024 in Writ Petition No. 5493 of 2020. The petitioner argued that what it had received under its joint development agreement amounted to a transfer of land itself, and should fall within Schedule III's exclusion for sale of land, outside GST entirely.",
+        "The Division Bench of Justice P. Sam Koshy and Justice Laxmi Narayana Alishetty rejected that framing. The court reasoned that a joint development agreement, by its structure, transfers the right to develop and does not transfer ownership of the land, which stays with the landowner until the project is executed and the flats are handed over under separate conveyances. On that reasoning, the transaction is a supply of service under Schedule II, squarely within the reverse charge architecture described above, and the writ petition challenging the levy was dismissed.",
+        "This remains the most frequently cited precedent for the Revenue's position, and it is the one a developer or landowning family in Delhi or Kolkata should assume a tax officer will rely on first if a dispute arises, since no court has yet overturned it on its own facts."
+      ]
+    },
+    {
+      "heading": "Where the courts have disagreed: a narrower Bombay High Court relief",
+      "paragraphs": [
+        "A different result came out of the Bombay High Court's Nagpur bench in a 2025 ruling that quashed a GST demand on a development arrangement between a landowner and a builder. News reporting on the decision frames it as holding that no GST applies when a builder's rights under the development agreement do not amount to a transfer of transferable development rights, floor space index, or a long-term lease from any statutory authority to the builder.",
+        "Read carefully, this is not a ruling that the reverse charge entry for development rights is unconstitutional or that Prahitha Construction was wrongly decided. It is a ruling that, on the specific facts before that bench, what the builder received did not fall within the statutory description of development rights, floor space index or long-term lease premium at all, so the reverse charge notification had no application to that particular arrangement in the first place. The practical lesson for a Delhi or Kolkata family is that how the JDA itself describes and documents what is being transferred, not just the commercial substance both sides understand informally, can determine which side of this line a transaction falls on.",
+        "Relying on this Bombay ruling to assume that redevelopment deals generally escape GST would be a mistake. The ruling turned on the absence, on those particular facts, of the very rights that trigger the levy. A JDA that explicitly grants development rights, which is how the overwhelming majority of Delhi and Kolkata redevelopment agreements are in fact drafted, sits on the Prahitha Construction side of the line, not the Nagpur bench's side."
+      ]
+    },
+    {
+      "heading": "Patna, Kerala, and the weight of opinion so far",
+      "paragraphs": [
+        "The Patna High Court has also upheld the reverse charge levy, holding that GST applies where development rights pass from a landowner to a builder before a completion certificate is issued, which is the ordinary sequence in most redevelopment projects and leaves little room for a Prahitha-style factual escape. A Kerala Authority for Advance Ruling, in October 2025, held that GST applies to a developer's construction service supplied in exchange for the landowner's share of flats, reinforcing the Revenue's position from the construction-service side of the same transaction rather than the development-rights side.",
+        "An advance ruling binds only the applicant who sought it and the jurisdictional tax officer in that applicant's case, so the Kerala ruling is not a precedent a family elsewhere in the country can cite directly. It does, however, add to a weight of opinion, spanning Telangana, Patna and now a Kerala advance ruling, that runs against the taxpayer on the core question of taxability, with the Bombay Nagpur bench as the clearest outlier, and even that outlier turning on a narrow factual point rather than a broader rejection of the levy.",
+        "Families and developers negotiating new JDAs in late 2026 should plan around the expectation that GST on development rights will be assessed and will be payable, under reverse charge, substantially along the lines this article describes, and should treat the prospect of escaping the levy entirely on a Bombay-style factual argument as the exception rather than something to be assumed from the outset."
+      ]
+    },
+    {
+      "heading": "The open question at the Supreme Court",
+      "paragraphs": [
+        "The deeper constitutional question, whether a bare transfer of development rights, detached from any accompanying transfer of land, can be taxed as a service at all when the land itself is constitutionally excluded from GST, has reached the Supreme Court, which issued notice on a petition challenging the Telangana High Court's Prahitha Construction ruling. As of this writing, reporting available on that petition does not show it as finally decided.",
+        "The Supreme Court has, separately, dealt with the closely related but distinct question of GST on the assignment of long-term leasehold rights to industrial plots, dismissing the Revenue's appeals against taxpayer-favourable High Court rulings on that point in May and July 2026. Reports of those leasehold rulings note that the Court, when invited by the Government to go further and decide the broader question of whether a transfer of development rights, by itself, is taxable, declined to do so and disposed of those particular appeals on narrower grounds specific to leasehold assignment.",
+        "The result is that the core development rights question remains open at India's highest court even as 2026 draws to a close, while every High Court actually to have ruled on it, bar the fact-specific Bombay exception, has sided with the Revenue. A family or developer with an existing assessment or demand on this point should keep the Prahitha Construction special leave petition on their watch list, since a Supreme Court ruling either way will settle a question that has otherwise been left to a scatter of High Court decisions for close to three years."
+      ]
+    },
+    {
+      "heading": "What a family on the landowner's side of a Delhi or Kolkata redevelopment should actually do",
+      "paragraphs": [
+        "Before signing a JDA, a landowning family should insist on a written allocation, inside the agreement itself, of who bears the GST cost on development rights, rather than leaving the point to be sorted out between the developer's accountant and the tax department years later when the completion certificate is applied for. A clause that simply states the developer will bear all applicable taxes is better than silence, but it is weaker than a clause that identifies the specific notification scheme being relied on and sets out how any shortfall will be absorbed if the tax position turns out to be more expensive than either side expected.",
+        "A family should also ask, before signing, how the developer intends to value the development rights for GST purposes once the project nears completion, and should ask to see the comparable sale data the developer proposes to use for that valuation, since that data determines a figure that can be deducted from, or added as a cost against, the family's own share of the project.",
+        "Finally, a family should not assume that an older project, structured under the pre-2019 scheme, is governed by the rules described in this article without checking which scheme actually applies to that specific agreement. The 2019 reform did not retroactively convert every ongoing project onto the new rates and the new exemption structure, and an agreement signed, or a project still working through consideration received, before the cut-off date can remain on the older Notification No. 4/2018 regime even today."
+      ]
+    }
+  ],
+  "conclusion": [
+    "GST on development rights under a joint development agreement sits in an unusually unsettled corner of Indian tax law for a tax that has, by 2026, been in force for nearly a decade. The mechanics, reverse charge on the developer, an exemption tied to booking before completion, a cap for residential units and none for commercial ones, are reasonably well settled by the 2019 notifications and the GST Council's own published clarifications. Whether the underlying transaction should be taxable at all is not, and three High Courts reaching different results on facts that are not identical to each other is exactly the kind of split that tends to end up before the Supreme Court for a final word.",
+    "Until that word comes, a family or developer in Delhi, Noida or Kolkata entering a redevelopment deal should price the GST exposure into the transaction rather than hope the Bombay bench's narrow exception will apply to their own facts, and should document, in the JDA itself, how that exposure is valued, allocated and absorbed if an assessment arrives after the building is already standing."
+  ],
+  "faqs": [
+    {
+      "q": "Does a landowner have to register for GST when signing a joint development agreement?",
+      "a": "No. The reverse charge mechanism under Notification No. 5/2019-Central Tax (Rate) shifts the obligation to compute and pay GST on the development rights onto the promoter, meaning the developer, not the landowner. A landowning family that is not otherwise carrying on a business requiring GST registration does not need to register purely because it has transferred development rights under a single JDA."
+    },
+    {
+      "q": "Is GST on development rights the same as GST on the flats a buyer purchases?",
+      "a": "No, these are two separate supplies. The flat buyer's purchase of an under-construction flat is taxed at 1 percent (affordable) or 5 percent (other residential) without input tax credit, or 18 percent for commercial units. The development rights transfer between the landowner and the developer is a different supply, taxed under reverse charge on the developer, and is exempt for residential units booked before completion and taxable at a capped rate for units that remain unsold at completion."
+    },
+    {
+      "q": "What happens if all the residential units are sold before the completion certificate is issued?",
+      "a": "If every residential unit is booked before the completion certificate is issued or the building is first occupied, whichever is earlier, the exemption under Notification No. 4/2019-Central Tax (Rate) applies in full, and no GST becomes payable on the development rights attributable to those units. The liability arises only on the proportion of units that remain unbooked on that date."
+    },
+    {
+      "q": "Does the Telangana High Court's Prahitha Construction ruling bind courts outside Telangana?",
+      "a": "A High Court decision binds courts and authorities within that High Court's own jurisdiction and is persuasive, not binding, elsewhere in India. In practice, tax officers across the country have treated Prahitha Construction as the leading precedent for the Revenue's position because no other High Court has yet squarely rejected its reasoning, and the Bombay High Court's contrary result turned on different facts rather than disagreement with that reasoning."
+    },
+    {
+      "q": "Can a family structure a redevelopment deal to avoid GST on development rights entirely?",
+      "a": "Deliberately structuring a transaction to avoid a tax that would otherwise apply carries its own risk under the GST Act's general anti-avoidance and demand provisions, and courts have shown little patience for arrangements designed only to dodge the reverse charge entry. What a family can legitimately do is negotiate commercial terms, such as a faster sales timeline before completion, that reduce the unsold inventory on which the tax is actually computed, which is different from structuring around the levy itself."
+    },
+    {
+      "q": "Is the GST position different for a redevelopment in Kolkata compared to Delhi or Noida?",
+      "a": "The GST Act and the notifications discussed in this article are central legislation and apply uniformly across India, so the core mechanics, reverse charge, the booking-linked exemption and the commercial rate, are identical in Kolkata, Delhi and Noida. What can differ between cities is the pace of sales before completion, local stamp duty treatment of the development agreement, and which High Court's precedent a local tax officer will cite first, since Kolkata falls within the Calcutta High Court's jurisdiction and Delhi and Noida fall within the Delhi and Allahabad High Courts respectively, none of which has yet ruled directly on this specific question."
+    },
+    {
+      "q": "When exactly does the GST liability on development rights for commercial apartments arise?",
+      "a": "For development rights or floor space index attributable to commercial apartments, the point of liability is tied to when the related consideration becomes due, generally at or before the completion certificate for FSI received in kind and earlier where cash consideration for commercial-use FSI is payable, rather than being deferred wholesale to the completion certificate date the way the residential exemption is."
+    }
+  ],
+  "references": [
+    "Central Goods and Services Tax Act, 2017, Schedule II, paragraph 5(b): construction, or transfer of right to use land or building, treated as supply of service",
+    "Central Goods and Services Tax Act, 2017, Schedule III: sale of land excluded from the scope of supply",
+    "Notification No. 11/2017-Central Tax (Rate), dated 28 June 2017 (principal services rate notification, as amended)",
+    "Notification No. 12/2017-Central Tax (Rate), dated 28 June 2017 (principal exemption notification, as amended)",
+    "Notification No. 13/2017-Central Tax (Rate), dated 28 June 2017 (principal reverse charge notification, as amended)",
+    "Notification No. 4/2018-Central Tax (Rate), dated 25 January 2018 (pre-2019 scheme for development rights)",
+    "Notification No. 3/2019-Central Tax (Rate), dated 29 March 2019 (new 1 percent/5 percent residential rates without input tax credit)",
+    "Notification No. 4/2019-Central Tax (Rate), dated 29 March 2019 (exemption for development rights/FSI/long-term lease premium used for booked residential apartments)",
+    "Notification No. 5/2019-Central Tax (Rate), dated 29 March 2019 (reverse charge on development rights, FSI and long-term lease premium supplied to a promoter)",
+    "GST Council, Frequently Asked Questions on the Real Estate Sector (Second FAQ, 2019), questions on valuation, timing of liability and the unsold-units cap",
+    "Prahitha Construction Private Limited v. Union of India, Writ Petition No. 5493 of 2020, Telangana High Court, decided 9 February 2024",
+    "Bombay High Court (Nagpur Bench), 2025 ruling quashing a GST demand on a development agreement found not to involve transfer of development rights, FSI or long-term lease as defined",
+    "Patna High Court ruling upholding reverse charge GST on development rights transferred before issuance of a completion certificate",
+    "Kerala Authority for Advance Ruling, Order dated 8 October 2025, In re: SI Property (Kerala) Private Limited",
+    "Supreme Court of India, notice issued on special leave petition challenging the Telangana High Court's ruling in Prahitha Construction (status pending as of this writing)",
+    "Supreme Court of India, order dismissing Revenue's special leave petitions on GST treatment of assignment of long-term leasehold industrial plot rights, 22 May 2026",
+    "Supreme Court of India, order dismissing a further batch of Revenue appeals on leasehold rights assignment, 21 July 2026",
+    "Gujarat High Court ruling holding assignment of leasehold rights not liable to GST (basis for the Revenue appeals disposed of by the Supreme Court in 2026)",
+    "Transfer of Property Act, 1882, Section 105 (definition of lease, referenced for the land versus development rights distinction)"
+  ],
+  "related_pages": [
+    "/blog/joint-development-agreement-real-estate-tax-guide.html",
+    "/articles/redevelopment-joint-development-agreement-disputes-article.html",
+    "/articles/rera-ten-years-india-homebuyer-remedies-article.html"
+  ],
+  "sources": [
+    "https://taxguru.in/goods-and-service-tax/gst-real-estate-sector-41-faqs.html",
+    "https://taxguru.in/goods-and-service-tax/gst-transfer-development-rights-fsi.html",
+    "https://www.freepressjournal.in/amp/analysis/no-tdr-no-gst-new-bombay-hc-ruling-eases-redevelopment-burden",
+    "https://www.freepressjournal.in/amp/business/bombay-hc-relief-to-developers-gst-demand-on-tdr-quashed-in-key-ruling",
+    "https://www.livelaw.in/amp/high-court/telangana-high-court/gst-transfer-land-development-rights-joint-development-agreement-telangana-high-court-249124",
+    "https://livelaw.in/pdf_upload/prahithacontructionprivatelimitedvsunionofindiaand3otherson9february2024-540111.pdf",
+    "https://www.latestlaws.com/judgements/telangana-high-court/2024/february/2024-latest-caselaw-531-tel",
+    "https://www.caclubindia.com/judiciary/transfer-of-development-rights-would-be-considered-as-service-under-gst-law-5596.asp",
+    "https://www.patronaccounting.com/case-laws/aar/m-s-si-property-kerala-private-limited-advance-ruling-no-ker-30-2025-dated-08-10-2025",
+    "https://www.vatupdate.com/2025/05/10/high-court-rules-no-gst-on-rcm-for-development-rights-in-landowner-developer-agreement",
+    "https://www.constructionworld.in/latest-construction-news/real-estate-news/telangana-hc-dismisses-gst-challenge-reshaping-re-dynamics-nationwide/50838",
+    "https://www.caclubindia.com/news/gst-on-development-rights-faces-legal-pushback-from-landowners-24785.asp",
+    "https://www.taxmann.com/post/blog/sc-upholds-midc-leasehold-rights-transfer-not-taxable-under-gst/",
+    "https://www.vatupdate.com/2026/07/24/indias-supreme-court-settles-it-no-gst-on-assignment-of-gidc-leasehold-rights/",
+    "https://www.caclubindia.com/judiciary/no-gst-levy-on-assignment-of-leasehold-rights-of-industrial-plots-as-supreme-court-dismisses-revenue-s-slps-6048.asp"
+  ],
+  "verification_notes": "AUDIENCE: HNI/family business (landowning families and promoters in redevelopment transactions). TARGET QUERY: does GST apply to a joint development agreement / who pays GST on transfer of development rights. DEMAND EVIDENCE: none seen (no search-volume data observed); topic chosen because redevelopment is a live, recurring transaction type for Delhi and Kolkata landowning families and because GST on development rights is unsettled across High Courts as of December 2026, a genuine open question rather than a settled guide. CLOSEST EXISTING PAGES CHECKED: /articles/redevelopment-joint-development-agreement-disputes-article.html (live, covers society disputes, termination and forum, not GST); /blog/joint-development-agreement-real-estate-tax-guide.html (live, general JDA tax overview). A drafted (not yet live) article on this same branch covers the landowner's income-tax capital gains position under Section 45(5A), a different tax and a different question from the GST reverse-charge issue covered here. Neither live page covers the reverse-charge mechanism, the residential exemption cap tied to the completion certificate, or the High Court split described in this article, so this is treated as a distinct subject rather than a restated one. Checked against origin/main, origin/stage-final, all existing research-articles drafts (217 files), research-daily and research-batch-13 drafts; no overlapping headline question found. REGIONAL FOCUS applied: Delhi and Kolkata redevelopment used as the running examples throughout; Noida referenced for the commercial mixed-use point. BCI Rule 36 scan: no solicitation, results claims, client references or contact prompts included."
+}
