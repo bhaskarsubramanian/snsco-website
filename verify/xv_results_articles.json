@@ -3988,5 +3988,29 @@
         "reason": "The Dabur v Ashok Kumar ruling (CS(COMM) 135/2022, 2025:DHC:11862) was decided on 24 December 2025, not in 2026; the article correctly calls it 'the earlier Dabur litigation' elsewhere, so this FAQ answer was internally inconsistent."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/211-rbi-fema-debt-instruments-nri-oci-fifth-amendment-2026-article.json",
+    "verdict": "FIX",
+    "claims_checked": 11,
+    "evidence": [
+      "https://rbi.org.in/scripts/BS_CircularIndexDisplay.aspx?Id=13778",
+      "https://newsonair.gov.in/rbi-announces-additional-measures-to-ease-foreign-investment-in-india/",
+      "https://vinodkothari.com/2026/12/rbi-monetary-policy-dec-2026-debt-market-liberalisation-key-regulatory-reforms/",
+      "https://www.corpseed.com/law-update/rbi-fema-debt-instrument-amendment-2026"
+    ],
+    "note": "The core facts are strongly confirmed directly from RBI's own notification/circular index pages: FEMA.396(5)/2026-RB dated 4 December 2026, the companion A.P. (DIR Series) Circular No. 31 (RBI/2026-27/325) same date superseding the 7 January 2025 Master Direction, and NRIs/OCIs (and other individual non-residents) able to buy any FPI-eligible corporate debt instrument without limit and without FPI registration, on a repatriation basis -- all exactly as described. One material error found and fixed: the article's 'what this amendment does not change' section and its conclusion both assert that the FPI framework's General Route and Voluntary Retention Route 'continue to apply to FPIs as before' and that the amendment does not relax the separate limits governing FPI investment. This is wrong. RBI's own 4 December 2026 Statement on Developmental and Regulatory Policies, issued the same day as the Fifth Amendment, explicitly replaces the General Route and the Voluntary Retention Route with a new 'Single Access Route' for FPI investment in corporate debt securities (excluding money market instruments) for fresh investments, removing the 15% aggregate ceiling, issue-wise limits and minimum residual maturity requirement that the article describes as unchanged. This is directly relevant to the article's own advice to NRIs who also hold FPI registrations, so it needed correcting rather than left as a residual open question.",
+    "fixes": [
+      {
+        "find": "It also matters to flag plainly what the amendment does not appear to touch: the FPI framework itself, including the General Route's percentage ceiling and the Voluntary Retention Route's retention commitment, continues to apply to FPIs as before. This amendment adds a parallel, uncapped individual route; it does not, on the material reviewed for this article, remove or relax the separate limits that still govern FPI investment in corporate debt as an institutional category.",
+        "replace": "It also matters to flag plainly that the FPI framework itself changed on the very same day, as part of the same package: RBI's 4 December 2026 Statement on Developmental and Regulatory Policies replaces the General Route and the Voluntary Retention Route with a new 'Single Access Route' for fresh FPI investment in corporate debt securities, other than money market instruments, removing the 15% aggregate ceiling on outstanding corporate bond stock, issue-wise limits and the minimum residual maturity requirement that previously applied under the General Route. This amendment therefore adds a parallel, uncapped individual route alongside an FPI regime that was itself simultaneously liberalised, not alongside an unchanged one.",
+        "reason": "RBI's own 4 December 2026 monetary policy statement, issued the same day as the Fifth Amendment, replaced the General Route and Voluntary Retention Route with a 'Single Access Route' and removed the 15% cap, issue-wise limits and residual maturity requirement; the article incorrectly stated these FPI limits were untouched."
+      },
+      {
+        "find": "or change the separate limits that continue to govern FPI investment as an institutional category.",
+        "replace": "or undo the FPI framework's own simultaneous shift to a Single Access Route, which an NRI who also holds an FPI registration should separately factor in.",
+        "reason": "Same correction, in the conclusion, which repeated the inaccurate claim that FPI investment limits were unaffected."
+      }
+    ]
   }
 ]
