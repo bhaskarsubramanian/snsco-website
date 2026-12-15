@@ -4048,5 +4048,46 @@
       "https://trilegal.com/knowledge-repository/trilegal-update-india-brazil-double-taxation-avoidance-convention-key-changes-under-the-amending-protocol/"
     ],
     "note": "Every major holding and date independently confirmed: Tiger Global SC ruling 15 January 2026 (GAAR applied to 2018 sale despite pre-2017 acquisition, TRC held not conclusive, Mauritius entities found controlled from the US, residence-state taxability under Article 13(4) required); the Mumbai ITAT's India-Ireland PPT-needs-its-own-notification ruling (Sky High Appeal XLIII Leasing, August 2025), consistent with the Nestle SA MFN-notification logic; the India-Mauritius protocol's PPT in force 10 August 2026 and notified 13 October 2026 (notification number and dates match exactly); the India-Sri Lanka protocol in force 19 June 2026; and the India-Brazil protocol in force 18 October 2025, applicable from 1 April 2026 -- all matching the article's figures precisely. All five related_pages paths exist on the live site's search-index.json. The article is also appropriately hedged on the genuinely unresolved points (the CBDT circular vs. Mumbai Tribunal conflict, and the untested India-Singapore/Netherlands protocol question). No material errors found."
+  },
+  {
+    "file": "_drafts/articles/215-reverse-flip-foreign-startup-redomicile-india-merger-article.json",
+    "verdict": "PASS",
+    "claims_checked": 9,
+    "evidence": [
+      "https://www.ey.com/en_in/technical/alerts-hub/2026/06/rbi-amends-cross-border-merger-regulations-to-broaden-the-approving-authority",
+      "https://nishithdesai.com/research-and-articles/hotline/regulatory-hotline/fast-track-merger-unlocking-new-pathway-for-inbound-cross-border-merger-15154",
+      "https://www.deccanherald.com/business/companies/groww-reports-net-loss-of-rs-805-crore-in-fy24-pays-rs-1340-crore-tax-in-india-domicile-move-3241582",
+      "https://www.business-standard.com/article/companies/paid-most-of-1-bn-tax-for-phonepe-shifting-base-to-india-confirms-walmart-123010500647_1.html"
+    ],
+    "note": "Rule 25A(5) fast-track for foreign holding company into wholly owned Indian subsidiary (eff. Sept 2024), the FEMA 389(1)/2026-RB amendment of 29 May 2026 replacing 'NCLT' with 'Competent Authority' in Regulations 4/5/7/9, SEBI's June 2025 board decisions on reverse-flip ESOP/convertible-securities relief, the Groww (~Rs 1,340 crore US exit tax) and PhonePe (~$1bn Indian capital gains) figures, and Section 47/2(1B)/72A tax treatment all independently confirmed via fresh searches against RBI/EY, law-firm and business-press sources. All four related_pages exist in origin/main:assets/search-index.json."
+  },
+  {
+    "file": "_drafts/articles/216-kolkata-apartment-owners-association-maintenance-wbaoa-article.json",
+    "verdict": "FIX",
+    "claims_checked": 8,
+    "evidence": [
+      "https://www.scconline.com/blog/post/2023/10/25/competent-authority-enquire-alleged-irregularities-diamond-city-west-apartment-owners-association-calcutta-hc-scc-blog/",
+      "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-demolition-of-tower-at-elita-garden-vista-directs-inquiry-against-nkda-officers-who-signed-revised-sanction-plan-302525",
+      "https://www.millenniumpost.in/bengal/supreme-court-stays-demolition-of-elita-garden-vistas-tower-8-629191",
+      "https://housing.com/news/west-bengal-apartment-ownership-act-amended-to-enable-housing-associations-to-form-federations/"
+    ],
+    "note": "Core framework confirmed: Competent Authority = Estate Manager under the Housing Directorate; Section 16-B inserted 1996; Deepak Agarwal v. State of West Bengal, 2023 SCC OnLine Cal 3561, decided 12 Oct 2023, correctly described; 2019 amendment enabling federations confirmed; WBHIRA strike-down in Forum for People's Collective Efforts, (2021) 8 SCC 599, decided 4 May 2021, confirmed, as is the 1993 Act's repeal (not revived). However, the draft presents the Elita Garden Vista demolition (Calcutta HC Division Bench, 29 Aug 2025) as settled when the Supreme Court granted an interim stay of the demolition direction on 22 September 2025 pending further hearing (listed for 11 Nov 2025); no later reporting confirming a final outcome was found. The consent-based legal holding is accurate and still good law, but stating flatly that the tower 'was ordered demolished' without noting the pending Supreme Court stay overstates the current operative status as of the article's Dec 2026 as-on date.",
+    "fixes": [
+      {
+        "find": "ordering demolition of a sixteenth tower added to a New Town project without the existing flat owners' consent, confirms that the New Town Kolkata Development Authority Act, 2007 does not override the consent requirements built into the 1972 Act and the separate promoter-liability framework that now sits under the central RERA regime.",
+        "replace": "ordering demolition of a sixteenth tower added to a New Town project without the existing flat owners' consent, confirms that the New Town Kolkata Development Authority Act, 2007 does not override the consent requirements built into the 1972 Act and the separate promoter-liability framework that now sits under the central RERA regime; the Supreme Court stayed enforcement of the demolition direction in September 2025 pending further hearing, so the consent-based holding stands but the tower had not actually been demolished as of the last confirmed reporting.",
+        "reason": "Supreme Court granted an interim stay of the HC's demolition direction on 22 September 2025 pending a further hearing; the draft omits this and presents demolition as a settled fact."
+      },
+      {
+        "find": "The Court ordered the sixteenth tower demolished within two months, with buyers in that tower to be refunded with seven per cent annual interest, and directed an inquiry into the conduct of the New Town authority officers who had signed off on the revised sanction. For a flat owners' association anywhere in a New Town or similar authority-governed development,",
+        "replace": "The Court ordered the sixteenth tower demolished within two months, with buyers in that tower to be refunded with seven per cent annual interest, and directed an inquiry into the conduct of the New Town authority officers who had signed off on the revised sanction. On appeal, the Supreme Court granted an interim stay of the demolition direction on 22 September 2025 pending a further hearing, while leaving the refund direction for the affected buyers in place; no confirmed reporting of a final Supreme Court ruling on the demolition itself was found as of this article's writing. For a flat owners' association anywhere in a New Town or similar authority-governed development,",
+        "reason": "Same omission of the pending Supreme Court stay; added without disturbing the surrounding analysis."
+      },
+      {
+        "find": "The Court ordered the unauthorised tower demolished within two months and the buyers who had purchased flats in it refunded with interest, and directed an inquiry into the development authority officers who had signed off on the revised sanction in the first place.",
+        "replace": "The Court ordered the unauthorised tower demolished within two months and the buyers who had purchased flats in it refunded with interest, and directed an inquiry into the development authority officers who had signed off on the revised sanction in the first place. The Supreme Court stayed the demolition direction on appeal in September 2025 pending further hearing, so the consent-based holding is good law but the tower's physical demolition had not gone ahead as of the last confirmed reporting.",
+        "reason": "FAQ answer repeats the same unqualified demolition claim; corrected for consistency with the pending Supreme Court stay."
+      }
+    ]
   }
 ]
