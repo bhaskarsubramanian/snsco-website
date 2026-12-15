@@ -3969,5 +3969,24 @@
       "https://www.business-standard.com/amp/markets/news/sebi-proposes-market-cap-based-sme-listing-norms-lower-application-size-126101400870_1.html"
     ],
     "note": "Independently confirmed the core figures from the 14 October 2026 SEBI consultation paper: Regulation 229(1)/(2) market-cap bands of Rs 1,000 crore and Rs 4,000 crore replacing the paid-up capital test, the proposed Rs 3 crore three-year average operating profit test (up from Rs 1 crore single-year), the new Regulation 229(7) 75% QIB allocation route with full refund on shortfall, and SEBI's own SME-platform statistics (1,496 listings, 365 migrations, Rs 40,222 crore raised, Rs 4,70,984 crore market cap as of 31 July 2026) -- all match across at least two independent sources. As of today (15 Dec 2026) found no evidence this has been notified as final law; it remains a consultation-stage proposal, matching the article's own framing. The article's caution about a conflicting 'board approved a stricter framework' report is well placed: that Outlook Business-style report appears to describe an earlier, already-notified 2024-25 SME IPO reform (EBITDA Rs 1 crore in 2 of 3 years, OFS capped at 20%) rather than this October 2026 package, and my own search turned up exactly that separate, earlier framework, so the article's hedge against conflating the two is correct rather than evasive. All five related_pages paths exist on the live site's search-index.json. No material errors found."
+  },
+  {
+    "file": "_drafts/articles/210-dynamic-injunctions-rogue-websites-delhi-hc-2026-article.json",
+    "verdict": "FIX",
+    "claims_checked": 9,
+    "evidence": [
+      "https://supremetoday.ai/delhi-hc-functus-officio-bars-post-decree-dynamic-ip-injunctions-20260319008",
+      "https://torrentfreak.com/hbos-blocking-order-takes-out-popular-pirate-streaming-domains-including-streamzy-to/",
+      "https://www.barandbench.com/news/delhi-high-court-protects-zee-entertainments-broadcasting-rights-over-fifa-world-cup-2026",
+      "https://ip-adjutor.blogspot.com/2025/12/dabur-india-limited-vs-ashok-kumar.html"
+    ],
+    "note": "Mahindra v Diksha Sharma (CS(COMM) 209/2023, 16 March 2026, Justice Tushar Rao Gedela, functus officio holding, call for CPC/IT Rules reform) independently confirmed in detail across multiple sources. HBO v Streamzyto (2026 DHC 5967, Justice Bhambhani, 30 sites, court decides each mirror addition) confirmed. Zee v soccerboxme (CS(COMM) 657/2026, ex parte ad interim relief for FIFA World Cup 2026) confirmed. JioStar's March 2026 IPL dynamic injunctions (CS(COMM) 313/2026 for rogue websites and a related suit for Android apps including Abbasi TV, CricFY TV, CricPK, HD Streamz) confirmed, and the 'linked to Pakistan' detail is accurately hedged as reporting rather than a court finding. One factual slip found and fixed: the FAQ answer on trademark use describes Dabur India's case as one of the 'Delhi High Court rulings in 2026' alongside the HBO/Zee/JioStar line, but the Dabur v Ashok Kumar judgment (CS(COMM) 135/2022, 2025:DHC:11862) was decided by Justice Prathiba M. Singh on 24 December 2025, not in 2026 -- a point the article itself gets right elsewhere ('the earlier Dabur litigation' in the section distinguishing Mahindra's scope), making the FAQ answer internally inconsistent with the rest of the piece. Fixed to correctly date the ruling while noting its continued application through 2026.",
+    "fixes": [
+      {
+        "find": "Delhi High Court rulings in 2026, including in Dabur India's litigation against fraudulent lookalike websites, have extended the same affidavit-based mechanism to trademark misuse through fraudulent and lookalike domains, not just straightforward content piracy.",
+        "replace": "Dabur India's litigation against fraudulent lookalike websites, decided by the Delhi High Court on 24 December 2025, extended the same affidavit-based mechanism to trademark misuse through fraudulent and lookalike domains, not just straightforward content piracy, and courts have continued applying that extension through 2026.",
+        "reason": "The Dabur v Ashok Kumar ruling (CS(COMM) 135/2022, 2025:DHC:11862) was decided on 24 December 2025, not in 2026; the article correctly calls it 'the earlier Dabur litigation' elsewhere, so this FAQ answer was internally inconsistent."
+      }
+    ]
   }
 ]
