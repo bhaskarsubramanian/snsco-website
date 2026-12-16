@@ -4136,5 +4136,48 @@
         "reason": "The case was decided 11 March 2025, not 'reported July 2026' (later commentary on it was published through 2026); compensatory figure corrected from Rs 2.35 crore to the confirmed Rs 2.34 crore."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/219-renting-property-foreign-national-oci-delhi-kolkata-article.json",
+    "verdict": "FIX",
+    "claims_checked": 9,
+    "evidence": [
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/immigration-and-foreigners-act,-2025",
+      "https://theprint.in/india/delhi-police-issues-guidelines-for-property-owners-administrators-regarding-rental-to-foreigners/2542277",
+      "https://taxguru.in/wp-content/uploads/2025/09/New-Immigration-and-Foreigners-Rules-2025-Enacted.pdf",
+      "https://www.courtkutchehry.com/judgements/677553/dc-bhatia-and-others-vs-union-of-india-uoi-and-another"
+    ],
+    "note": "Core claims confirmed: Immigration and Foreigners Act 2025 in force 1 September 2025 replacing four older statutes including the Registration of Foreigners Act 1939 and Foreigners Act 1946; Section 8 keeper-of-accommodation duty and its structure; Form III replacing Form C under Rule 17(5) of the 2025 Rules; Delhi Police's March 2025 guidance (Form B register, 24-hour FRRO notification); Anthony v. K.C. Ittoop & Sons (2000) 6 SCC 394 on the effect of an unregistered compulsorily-registrable lease; and all four related_pages paths exist on the live search index. One reference citation is wrong: the Delhi Rent Control Act's rent threshold that exempts higher-rent premises is in Section 3(c) (inserted by Act No. 57 of 1988, effective 1 December 1988, premises above Rs 3,500/month rent), not 'Section 4 and the Second Schedule' as the references list states; Section 4 deals with recovery of rent in excess of standard rent and the Second Schedule with basic rent for pre-1944 premises, which is unrelated to the applicability threshold. The body text itself does not cite a wrong section, only the references list does.",
+    "fixes": [
+      {
+        "find": "Delhi Rent Control Act, 1958, Section 4 and the Second Schedule: rent threshold for the Act's applicability",
+        "replace": "Delhi Rent Control Act, 1958, Section 3(c) (inserted by Act No. 57 of 1988, effective 1 December 1988): premises with monthly rent exceeding Rs 3,500 exempted from the Act's applicability",
+        "reason": "The rent threshold that exempts higher-rent premises from the Act is in Section 3(c), not Section 4 (recovery of rent in excess of standard rent) or the Second Schedule (basic rent formula for pre-1944 premises)."
+      }
+    ]
+  },
+  {
+    "file": "_drafts/articles/220-fssai-import-licence-foreign-food-business-india-article.json",
+    "verdict": "FIX",
+    "claims_checked": 7,
+    "evidence": [
+      "https://fssai.gov.in/upload/media/5a9e73a763739FSSAI_News_Shelf_Life_FNB_16_02_2018.pdf",
+      "https://ficsuat.fssai.gov.in/pdf/FAQs_Import.pdf",
+      "https://fssai.gov.in/cms/imports.php",
+      "https://www.khaitanco.com/sites/default/files/2026-03/Legal%20Metrology%20%28Packaged%20Commodities%29%20Rules%202011.pdf"
+    ],
+    "note": "Core claims confirmed: the 60%-shelf-life-or-three-months-whichever-is-less import clearance rule (since 2018, measured from the Import General Manifest date) exists and works as described; the two-stage review route for a rejected consignment (first review, then a second review in Form 6 to the CEO, FSSAI) exists as described; FSSAI's central import licence is held by the Indian importer of record, not the foreign manufacturer; all three related_pages paths exist on the live search index. One recurring citation error: the article attributes the Legal Metrology (Packaged Commodities) Rules, 2011 declarations (net quantity, MRP, date of manufacture/import, importer's name and address) to Rule 18. Rule 18 actually governs the prohibition on selling above the printed MRP and related dealer conduct; the general mandatory declarations are in Rule 6, with the manner of declaring net quantity specifically in Rule 11. This appears once in the references list and once in the body text.",
+    "fixes": [
+      {
+        "find": "Rule 18 of the Packaged Commodities Rules sets out the information a pre-packaged commodity's label must carry",
+        "replace": "Rule 6 of the Packaged Commodities Rules sets out the information a pre-packaged commodity's label must carry",
+        "reason": "Rule 18 of the LMPC Rules 2011 governs the prohibition on selling above the printed MRP, not the mandatory label declarations; the general declarations (name/address, MRP, date of manufacture/import) are in Rule 6, with net quantity specifically in Rule 11."
+      },
+      {
+        "find": "Legal Metrology (Packaged Commodities) Rules, 2011, Rule 18: mandatory declarations on a pre-packaged commodity",
+        "replace": "Legal Metrology (Packaged Commodities) Rules, 2011, Rule 6: mandatory declarations on a pre-packaged commodity (net quantity under Rule 11)",
+        "reason": "Rule 18 of the LMPC Rules 2011 governs the prohibition on selling above the printed MRP, not the mandatory label declarations; those are in Rule 6 (net quantity in Rule 11)."
+      }
+    ]
   }
 ]
