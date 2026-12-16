@@ -1,0 +1,19 @@
+{
+  "slug": "sat-jane-street-sebi-trade-order-log-data",
+  "title": "SAT Grants Jane Street Entities Partial Relief, Orders SEBI to Share Trade and Order Log Data",
+  "seo_title": "SAT Orders SEBI to Share Trade Data With Jane Street",
+  "practice_area": "Corporate Law & M&A",
+  "court": "Securities Appellate Tribunal",
+  "case_name": "Jane Street group entities v. Securities and Exchange Board of India",
+  "citation": "Securities Appellate Tribunal, order dated 9 December 2026 (appeal reserved 21 October 2026)",
+  "decision_date": "2026-12-09",
+  "reported_by": ["Moneylife", "Oquilia", "LawChakra"],
+  "sources": [
+    "https://www.moneylife.in/article/jane-street-gets-partial-relief-from-sat-sebi-told-to-share-additional-documents/82403.html",
+    "https://www.oquilia.com/news/sat-directs-sebi-give-jane-street-entities-trade-data",
+    "https://lawchakra.in/other-courts/sebi-missing-trade-logs/"
+  ],
+  "card_summary": "The Securities Appellate Tribunal partly allowed an appeal by Jane Street group entities against SEBI's 2025 order impounding Rs 4,843 crore over alleged index options manipulation. The tribunal held that SEBI must share the trade and order log data it relied on so the entities can test the case against them. The manipulation finding itself remains open for final hearing.",
+  "card_tip": "A party facing a market manipulation order from SEBI can seek the underlying trade and order log data the regulator relied on; refusal of that access is itself an appealable ground before SAT.",
+  "verification_notes": "AUDIENCE: domestic (listed market intermediaries and HNI traders facing SEBI enforcement action). TARGET QUERY: 'SAT Jane Street SEBI order' / 'can I get SEBI's trade data in an enforcement appeal'. DEMAND EVIDENCE: none seen; no search-volume figure stated, but the order was covered the same week by multiple financial-news outlets. Facts cross-verified from Moneylife, Oquilia and LawChakra, which agree on the bench (Presiding Officer Justice P.S. Dinesh Kumar with two technical members), the 9 December 2026 pronouncement after the appeal was reserved on 21 October 2026, the background SEBI interim order of 3 July 2025 impounding Rs 4,843 crore from Jane Street entities over alleged Bank Nifty/Nifty index options manipulation, and the operative direction that SEBI share trade and order log data with the appellants. The tribunal's order does not decide the manipulation allegation itself, which is left open; the card states only the data-sharing direction, which all three sources confirm, and omits disputed or unconfirmed secondary detail (such as the exact entity names), since sources vary in how they list the appellants. DUPLICATE_SUBJECT_RULE and closest existing page checked: searched origin/stage-final and origin/main (assets/search-index.json, legal-updates/index.html, legal-news/index.html) and every file under _drafts/daily/{news,updates,blog} on this branch, plus origin/research-batch-13 and origin/research-articles, for 'Jane Street', 'SAT', 'Securities Appellate Tribunal' and 'trade log'; no existing page or draft covers this matter, so it is a distinct, novel item. This is a Mumbai-seated tribunal matter rather than a Delhi NCR or Kolkata item; included as the REGIONAL_FOCUS instruction allows up to one in five items to fall outside Delhi NCR and Kolkata, and no equally well-verified regional item on a distinct, non-duplicate subject could be confirmed in this run (several Delhi/Calcutta HC and ITAT/NCLAT candidates checked this run, such as Indian Bank v. Satish Kumar, the Karol Bagh tenant eviction case, the Narkeldanga KMC demolition order, the Shiva Mishra ITAT ruling and an IBC Section 96(4) Supreme Court matter, were found already drafted as news items or carried unresolved name discrepancies across sources and were dropped)."
+}
