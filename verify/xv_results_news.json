@@ -7287,5 +7287,45 @@
     "reason": "Corrects the verification note to match the now-confirmed bench composition."
    }
   ]
+ },
+ {
+  "file": "_drafts/daily/news/155-delhi-hc-qiagen-india-kaushal-kishoer-gupta-arbitration-clause-valid.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelawbiz.com/arbitration/delhi-high-court-holds-arbitration-agreement-valid-despite-reference-to-non-existent-institution-561914"
+  ],
+  "note": "Case (Qiagen India v. Kaushal Kishoer Gupta, ARB.P. 2116/2025, 2026 LLBiz HC (DEL) 1342), judge (Justice Tushar Rao Gedela, matches draft's cautious 'Gedela' surname), the three clause defects, the Varanasi Section 9 withdrawal, the Delhi-execution jurisdiction finding and the core holding confirmed from LiveLawBiz. Single-outlet reporting, appropriately flagged in the draft. No duplicate on live site."
+ },
+ {
+  "file": "_drafts/daily/news/156-calcutta-hc-tapan-giri-gangasagar-mela-land-acquisition.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.livelaw.in/high-court/calcutta-high-court/state-cannot-use-private-land-for-gangasagar-mela-by-merely-paying-rent-calcutta-high-court-orders-acquisition-562194",
+   "https://lawchakra.in/high-court/calcutta-high-court/gangasagar-mela-land/",
+   "https://supremetoday.ai/calcutta-high-court-orders-gangasagar-mela-land-acquisition-20261212010"
+  ],
+  "note": "Case (Tapan Giri v. State of WB, WPA 23644 of 2025), judge (Justice Partha Sarathi Sen), decision date (10 Dec 2026), Article 300A holding, direction to acquire under the 2013 Act, and the Rs 20 lakh (Rs 5 lakh/year x 4) past-use payment by 31 Mar 2027 confirmed across three independent outlets. No duplicate on live site."
+ },
+ {
+  "file": "_drafts/daily/news/157-cestat-kolkata-aakam-exim-betel-nut-fssai-rejection-report-penalty-set-aside.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelawbiz.com/custom-excise-service-tax/importer-cannot-be-penalised-for-goods-cleared-by-customs-despite-fssai-rejection-report-560994",
+   "https://taxguru.in/?p=1108738"
+  ],
+  "note": "Case (Aakam Exim v. Commissioner of Customs (Port), Kolkata, Customs Appeal No. 75813 of 2023), dates (BoE 25.9.2019, out of charge 19.3.2020, SCN 28.7.2021, adjudication 31.3.2022, Commissioner Appeals 7.7.2023), and the holding (customs' own clearance despite the rejection report defeats confiscation, no concealment shown, reliance on Mahabir Prasad Lait Kumar precedent) confirmed across LiveLawBiz and TaxGuru. Draft appropriately omits the exact fine/penalty rupee figures citing inconsistent secondary reports. No duplicate on live site."
+ },
+ {
+  "file": "_drafts/daily/news/158-calcutta-hc-national-peoples-party-reassessment-notice-stayed-section-151-approval.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelawbiz.com/income-tax/high-court/national-peoples-party-gets-interim-relief-as-calcutta-high-court-stays-reassessment-notice-over-1253-crore-563217",
+   "https://www.taxscan.in/income-tax/calcutta-hc-stays-reassessment-proceedings-against-national-peoples-party-over-1253-cr-escaped-income-seeks-report-on-s-151-approval-read-order"
+  ],
+  "note": "Case (National Peoples Party v. UoI, WPA 25901 of 2026), Rs 12.53 crore figure (Rs 12,53,06,220 per Taxscan), the disputed Gujarat small-finance-bank account, the Section 148A/151 approval-disclosure argument, the 15 Dec 2026 stay and 21 Jan 2027 next hearing confirmed across LiveLawBiz and Taxscan. Draft appropriately omits contested underlying notice/order dates. No duplicate on live site."
  }
 ]
