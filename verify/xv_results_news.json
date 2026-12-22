@@ -7234,5 +7234,58 @@
    "https://supremetoday.ai/delhi-high-court-sets-aside-bpcl-arbitral-award-20261209017"
   ],
   "note": "Case (BPCL v. Shri Bihari Ji, FAO(COMM) 80/2024), bench (Justices Avneesh Jhingan and Shail Jain), decision date (2 Dec 2026), Rs 64.33 lakh award, the missing-Section-21-notice holding, the Section 4 waiver rejection and the open unilateral-appointment/Section 12(5) questions confirmed across SCC Online, LiveLawBiz and SupremeToday. No duplicate found (unrelated Bharat Petroleum hit on the live site concerns a different dispute)."
+ },
+ {
+  "file": "_drafts/daily/news/151-delhi-hc-vedanta-cairn-rajasthan-oil-cost-recovery-award-set-aside.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.barandbench.com/news/litigation/setback-to-vedanta-as-delhi-high-court-partly-sets-aside-arbitral-award-in-166-billion-dispute-with-government",
+   "https://theprint.in/india/hc-sets-aside-vedanta-arbitration-win-on-rajasthan-oil-costs-backs-govt-in-1-66-bn-dispute/3124192/",
+   "https://www.livelawbiz.com/arbitration/high-court/rajasthan-oil-block-dispute-delhi-high-court-sets-aside-award-allowing-vedanta-to-recover-post-exploration-costs-562028"
+  ],
+  "note": "Case (UoI v. Vedanta, O.M.P.(COMM.) 125/2024), judge (Justice Jasmeet Singh), decision date (10 Dec 2026), the partial setting-aside on the post-exploration cost recovery point, the patent-illegality-unavailable-for-international-awards reasoning, and the $1.66bn figure confirmed across Bar and Bench, ThePrint and LiveLawBiz. No duplicate found on live site; the three 'Vedanta' hits there (SEBI buyback escrow, $99M Ravva award release, BALCO customs demand) are unrelated matters, not this RJ-ON-90/1 cost-recovery dispute."
+ },
+ {
+  "file": "_drafts/daily/news/152-itat-delhi-ekatm-manavdarshan-12a-registration-advertisement-income.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://taxguru.in/?p=1106579",
+   "https://www.taxscan.in/income-tax/can-income-from-advertisements-and-magazine-sales-defeat-charitable-status-itat-directs-registration-us-12a-of-income-tax-act-read-order"
+  ],
+  "note": "Case (ITA No. 7202/Del/2026), decision date (23 Nov 2026), the society's 1999 registration and Manthan magazine, the Section 12A(1)(ac)(vi)(B) Form 10AB application, the 28 June 2026 rejection, and the cost-based test for incidental ad/sale income confirmed across TaxGuru and Taxscan. Draft appropriately flags and excludes a conflicting SupremeToday account of the procedural history. No duplicate found on the live site."
+ },
+ {
+  "file": "_drafts/daily/news/153-delhi-hc-aztec-secret-purplle-jiomart-classic-derma-trademark-takedown.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelawbiz.com/trademark/delhi-high-court-directs-purplle-classic-derma-and-jiomart-to-comply-with-aztec-secret-takedown-orders-562662",
+   "https://www.rkdewan.com/case-study/r-k-dewan-co-successfully-restrains-the-infringers-on-behalf-of-aztec-secret-health-beauty-ltd/"
+  ],
+  "note": "Case (Aztec Secret v. Mohammad Akbar U Maniyar, CS(COMM) 474/2023), judge (Justice Vikas Mahajan), 4 Dec 2026 order enforcing the 17 Sep 2025 and 17 Mar 2026 takedown orders against Purplle/Classic Derma/JioMart, the 3-week deadline and the extension to Flipkart/Netmeds confirmed across LiveLawBiz and R K Dewan & Co.'s case study. Draft candidly notes single-outlet reporting of the December order itself. No duplicate found on the live site."
+ },
+ {
+  "file": "_drafts/daily/news/154-supreme-court-section-96-4-ibc-personal-guarantor-moratorium-retroactive.json",
+  "verdict": "FIX",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.livelawbiz.com/ibc/supreme-court/ibc-section-964-applies-to-pending-cirp-proceedings-supreme-court-dismisses-challenge-to-delhi-hc-ruling-560710",
+   "https://supremetoday.ai/sc-upholds-retroactive-ibc-amendment-20261201099"
+  ],
+  "note": "Core facts confirmed: SLP(C) No. 39090/2026, Sandeep Jain v. IDBI Trusteeship Services Ltd, arising from a Delhi HC order of 19 Aug 2026 in IA No. 32519/2025 (Jain's own matter, separate from the similarly-reasoned Manish Jain/CS(COMM) 800/2025 Delhi HC ruling by a different judge on the same point), dismissed 30 Nov 2026. However, the bench was in fact identified in the same LiveLawBiz report already cited in the draft's sources: Justices Aravind Kumar and Nongmeikapam Kotiswar Singh. The draft's claim that the bench was 'not identified in the reports reviewed' is incorrect and should be fixed. Also note for the editor (not a fix, since parties/court/date differ so this is not a live duplicate): the live site already carries /legal-news/nclat-equentia-personal-guarantor-moratorium-retroactive.html (dt 2026-11-10) on the same Section 96(4) retroactivity point from an NCLAT ruling; this SC item is a legitimate, distinct follow-on development (Supreme Court declining to interfere) rather than a repeat of that NCLAT story.",
+  "fixes": [
+   {
+    "find": "\"bench\": \"Not identified by name in the reports reviewed; order passed on a special leave petition\",",
+    "replace": "\"bench\": \"Justices Aravind Kumar and Nongmeikapam Kotiswar Singh\",",
+    "reason": "The bench was in fact reported by LiveLawBiz (already a cited source) as Justices Aravind Kumar and Nongmeikapam Kotiswar Singh; the draft wrongly said it was unidentified."
+   },
+   {
+    "find": "The exact Supreme Court bench (the names of the judges) was not identified in either report reviewed and is therefore stated as not identified rather than guessed.",
+    "replace": "The Supreme Court bench (Justices Aravind Kumar and Nongmeikapam Kotiswar Singh) is confirmed from the LiveLaw Biz report already cited.",
+    "reason": "Corrects the verification note to match the now-confirmed bench composition."
+   }
+  ]
  }
 ]
