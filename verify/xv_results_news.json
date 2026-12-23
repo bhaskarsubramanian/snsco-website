@@ -7594,5 +7594,64 @@
       "https://studycafe.in/gstat-sets-aside-rs-11-30-lakh-gst-demand-holds-gst-appeal-cannot-be-dismissed-merely-due-to-taxpayer-s-non-appearance-427998.html"
     ],
     "note": "Independently confirmed: GSTAT Pune Bench, Satyanarayan Kanhaiyalal Totala v. Commissioner of State Tax, Section 107(12) CGST Act requires a reasoned order even on non-appearance, Rs 11.30 lakh demand set aside and remanded, case citation correctly left blank as not stated in any report."
+  },
+  {
+    "file": "_drafts/daily/updates/147-tdsat-asianet-cable-agr-licence-fee.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.exchange4media.com/media-tv-news/tdsat-rules-in-favour-of-asianet-den-gtpl-hathway-in-dots-rs625-crore-agr-dispute-161388.html",
+      "https://bestmediainfo.com/mediainfo/television/tdsat-shields-cable-tv-revenues-from-agr-levy-asianet-den-alone-faced-rs-1253-cr-in-demands-12916949"
+    ],
+    "note": "Independently confirmed: TDSAT judgment of 16 Dec 2026 (bench of Chairperson Justice D N Patel and Member Dr Sanjeev Banzal), Asianet and connected AIDCF member operators (DEN, Hathway, GTPL Hathway, UCN, Fastway), holding that cable TV revenue authorised under the broadcasting licence cannot be clubbed with DoT telecom revenue for AGR/licence-fee purposes, demands of roughly Rs 625 crore for Asianet and over Rs 1,253 crore across Asianet and DEN. An unrelated aggregator timeline page showed a stray, apparently erroneous Oct 2023 date tag that conflicts with no primary source, so disregarded."
+  },
+  {
+    "file": "_drafts/daily/updates/148-rbi-rural-cooperative-banks-concentration-risk-directions-2026.json",
+    "verdict": "FIX",
+    "claims_checked": 5,
+    "evidence": [
+      "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13783&Mode=0",
+      "https://taxguru.in/rbi/rbi-rural-operative-banks-concentration-risk-management-directions-2026.html"
+    ],
+    "note": "Circular number, 10 Dec 2026 date, replacement of the Nov 2025 directions, core/non-core segmentation and the 20-times-share-capital-and-reserves PACS indebtedness cap are all confirmed by the RBI notification (RBI/2026-27/328, DOR.CRE.REC.No.273/07-03-006/2026-27) and TaxGuru. However, the PACS indebtedness ceiling is confirmed to apply only from 1 April 2028 (via a proviso to paragraph 6(1)), not from the general 1 April 2027 commencement date; the card_summary states the 20-times cap and then says Most provisions take effect from 1 April 2027 immediately after, which reads as if the cap is already in force from 2027. This should be clarified.",
+    "fixes": [
+      {
+        "find": "a borrowing primary agricultural credit society's total indebtedness is capped at 20 times its share capital and reserves net of accumulated losses. Most provisions take effect from 1 April 2027.",
+        "replace": "a borrowing primary agricultural credit society's total indebtedness is capped at 20 times its share capital and reserves net of accumulated losses, a cap that applies from 1 April 2028. Most other provisions take effect from 1 April 2027.",
+        "reason": "the 20-times PACS indebtedness cap applies only from 1 April 2028 under a proviso to paragraph 6(1), not from the general 1 April 2027 commencement date; placing it next to the 2027 date without this distinction is misleading"
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/updates/149-cbic-unified-customs-warehouse-licensing-regulations-2026.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://taxguru.in/chartered-accountant/analysis-notifications-circulars-week-13th-december-2026.html",
+      "https://a2ztaxcorp.net/cbic-notifies-unified-customs-warehouse-licensing-regulations-2026-to-simplify-licensing-promote-digitisation-and-enhance-ease-of-doing-business-effective-from-january-1-2027/",
+      "https://worldtradescanner.com/102-Cus(NT)-04.12.2026.htm"
+    ],
+    "note": "Independently confirmed: Notification No. 102/2026-Customs (N.T.) dated 4 Dec 2026 (with companion Notifications 103-106/2026 the same day), Customs Warehouse Licensing Regulations 2026 replacing the 2016 public/private/special warehouse regulations, effective 1 Jan 2027, and a roughly 3-month transition window for existing licensees to self-certify and disclose stock position, consistent with the drafts 31 March 2027 deadline."
+  },
+  {
+    "file": "_drafts/daily/updates/150-calcutta-hc-chhawchharia-kejriwal-wife-matrimonial-home-injunction.json",
+    "verdict": "PASS",
+    "claims_checked": 6,
+    "evidence": [
+      "https://www.livelaw.in/high-court/calcutta-high-court/wifes-right-to-reside-in-matrimonial-home-cannot-be-curtailed-through-injunction-regardless-of-ownership-calcutta-high-court-562956",
+      "https://www.verdictum.in/calcutta-high-court/sc-v-uk-hindu-marriage-right-to-residence-spouse-injunction-matrimonial-house-1627966"
+    ],
+    "note": "Independently confirmed: Shraddha Chhawchharia v. Uddhav Kejriwal, FMAT 522/2026 (with CAN 1 of 2026) and FMAT 533/2026 arising from Matrimonial Suit 2999/2026, Division Bench (Bhattacharyya and De, JJ.), judgment of 16 Dec 2026, holding that a wifes right to reside in the matrimonial home is independent of ownership and an exclusionary injunction needs extreme circumstances, operation of the judgment stayed for a fortnight on the husbands application."
+  },
+  {
+    "file": "_drafts/daily/updates/151-up-rera-promoter-dues-clearance-mandatory-fresh-registration.json",
+    "verdict": "PASS",
+    "claims_checked": 5,
+    "evidence": [
+      "https://www.uniindia.com/business-economy/real-estate-up-rera/281459",
+      "https://constrofacilitator.com/up-rera-makes-homebuyer-dues-clearance-mandatory/",
+      "https://www.outlookmoney.com/invest/up-rera-bars-developers-with-pending-homebuyer-dues-from-getting-fresh-project-approvals"
+    ],
+    "note": "Independently confirmed: UP RERA order barring fresh registration, extension or plan/inventory revision absent clearance of homebuyer dues arising from UP RERA orders (including recovery certificates), requiring 100% of principal, interest and compensation plus at least 30% of penalty for fresh registration/plan revision, 90% substantial compliance accepted for extensions, and group-company dues counted. Dated around 18 December 2026 per multiple trade outlets."
   }
 ]
