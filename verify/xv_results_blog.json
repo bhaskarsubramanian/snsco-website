@@ -5646,5 +5646,39 @@
         "reason": "meta_description was 156 characters, 1 over the SEO_RULES 120-155 limit; trimmed to 150."
       }
     ]
+  },
+  {
+    "file": "_drafts/daily/blog/196-nri-foreign-national-startup-india-dpiit-recognition-guide.json",
+    "verdict": "FIX",
+    "claims_checked": 15,
+    "evidence": [
+      "https://pib.gov.in/PressReleasePage.aspx?PRID=2224069",
+      "https://chambers.com/articles/india-resets-its-startup-definition-deep-tech-ventures-and-cooperative-societies-enter-framework",
+      "https://taxguru.in/corporate-law/comprehensive-guide-indias-2026-startup-redefinition.html",
+      "https://www.taxmann.com/post/blog/convertible-notes-india-startups-companies-act-fema",
+      "https://vinodkothari.com/wp-content/uploads/2022/04/FEM-NDI-Amendment-Rules-2022.pdf",
+      "https://taxguru.in/income-tax/deferring-tds-tax-payment-income-pertaining-esop-start-ups.html"
+    ],
+    "note": "Most claims hold up on fresh verification: the subsidiary/holding-company exclusion (including the express extension to a foreign subsidiary), the Companies Act Section 2(87) test, the convertible note Rs 25 lakh/tranche threshold and its 2022 extension from a 5-year to a 10-year conversion/repayment window (12 April 2022, Ministry of Finance notification, consistent with the draft, not the 2023 date one secondary source suggested), the Form CN 30-day filing, Section 149(3) resident-director rule, and the Section 192(1C) ESOP TDS deferral mechanics (48 months from end of assessment year of allotment, 14-day payment window) are all independently confirmed. However, one central, checkable number is now outdated: DPIIT raised the startup turnover ceiling from Rs 100 crore to Rs 200 crore by Gazette Notification G.S.R. 108(E) dated 4 February 2026, effective immediately, and simultaneously added a Deep Tech startup category (up to 20 years, Rs 300 crore turnover) and brought cooperative societies into the eligible entity types. The guide, which states it reflects the law as of 23 December 2026 (ten months after this notification), still gives the superseded Rs 100 crore figure and the three-entity-type list, which will mislead a reader applying today. The claimed interaction between this change and the separate Section 80-IAC turnover threshold is itself unsettled across secondary sources (one says 80-IAC retains Rs 100 crore, another cites a Finance Act 2026 move to Rs 300 crore from AY 2026-27), so no fix is proposed for that specific point; the guide already avoids stating an 80-IAC-specific turnover figure, which is correct caution.",
+    "fixes": [
+      {
+        "find": "DPIIT recognition under Startup India is open to an entity incorporated as a private limited company, a registered partnership firm or an LLP; a sole proprietorship does not qualify. The entity must not have crossed ten years from its date of incorporation, its turnover in any financial year since incorporation must stay below Rs 100 crore, and it has to be working towards innovation, development or improvement of products, processes or services, or have a scalable business model with a high potential for employment generation or wealth creation. None of these four tests mentions the nationality, residence or immigration status of a founder, director or shareholder.",
+        "replace": "DPIIT recognition under Startup India is open to an entity incorporated as a private limited company, a registered partnership firm, an LLP or, since a February 2026 revision, a cooperative society; a sole proprietorship does not qualify. For an ordinary startup the entity must not have crossed ten years from its date of incorporation, and its turnover in any financial year since incorporation must stay below Rs 200 crore, a ceiling DPIIT raised from Rs 100 crore with effect from 4 February 2026 (a separate Deep Tech category allows up to 20 years and Rs 300 crore turnover). It also has to be working towards innovation, development or improvement of products, processes or services, or have a scalable business model with a high potential for employment generation or wealth creation. None of these tests mentions the nationality, residence or immigration status of a founder, director or shareholder.",
+        "reason": "DPIIT raised the startup turnover ceiling from Rs 100 crore to Rs 200 crore (with a new Deep Tech category and cooperative societies as an eligible entity type) by notification dated 4 February 2026, well before this guides stated 23 December 2026 as-of date; the old Rs 100 crore figure and three-entity-type list are now superseded"
+      }
+    ]
+  },
+  {
+    "file": "_drafts/daily/blog/197-stridhan-rights-recovery-husband-family-guide.json",
+    "verdict": "PASS",
+    "claims_checked": 12,
+    "evidence": [
+      "https://www.livelaw.in/supreme-court/stridhan-is-wifes-absolute-property-husband-holds-no-title-over-it-supreme-court-reiterates-256133",
+      "https://www.verdictum.in/court-updates/supreme-court/maya-gopinathan-v-anoop-sb-2024-insc-334-gifts-made-to-bride-by-her-husband-parents-relatives-at-the-time-of-marriage-constitute-stridhan-1532439",
+      "https://www.livelaw.in/top-stories/woman-absolute-owner-of-stridhan-father-cannot-seek-its-recovery-from-in-laws-without-her-authorization-supreme-court-268060",
+      "https://www.scconline.com/blog/post/2015/12/02/retention-of-stridhan-by-husband-is-a-continuing-offence/",
+      "https://www.taxmann.com/post/blog/bns-section-316-criminal-breach-of-trust"
+    ],
+    "note": "Independently re-verified the central cases on fresh searches: Maya Gopinathan v. Anoop S.B., 2024 INSC 334 (24 Apr 2024, Khanna and Datta JJ, stridhan holding, Rs 25,00,000 enhanced award, criticism of the High Courts criminal standard of proof) matches exactly; Mulakala Malleshwara Rao v. State of Telangana, 2024 INSC 639 (29 Aug 2024, quashed for lack of the wifes authorisation to her father) matches; Pratibha Rani v. Suraj Kumar and the entrustment/dissent point hold up; Krishna Bhattacharjee v. Sarathi Choudhury (20 Nov 2015, continuing-wrong holding under Section 12 DV Act) matches. BNS Section 316 mapping of IPC 405-409 and the 5-year maximum for the general offence (316(2)) is supported by the majority of sources, consistent with the drafts own flagged discounting of a conflicting 3-year claim. Dowry Prohibition Act Section 3 (minimum 5 years/Rs 15,000 fine, post-1986 amendment) and Section 6 (3-month transfer duty) are stated in the well-established, standard current form of the Act. No central fact found to be wrong or outdated."
   }
 ]
