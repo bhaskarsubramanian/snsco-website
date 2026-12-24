@@ -4179,5 +4179,40 @@
         "reason": "Rule 18 of the LMPC Rules 2011 governs the prohibition on selling above the printed MRP, not the mandatory label declarations; those are in Rule 6 (net quantity in Rule 11)."
       }
     ]
+  },
+  {
+    "file": "_drafts/articles/221-foreign-law-firms-lawyers-india-bci-rules-article.json",
+    "verdict": "PASS",
+    "claims_checked": 10,
+    "evidence": [
+      "https://itatonline.org/archives/bar-council-of-indoa-vs-a-k-balaji-ors-supreme-court-foreign-law-firms-and-foreign-lawyers-cannot-practice-profession-of-law-in-india-either-in-the-litigation-or-in-non-litigation-side-though-they-can/",
+      "https://www.barandbench.com/view-point/cross-border-counsel-decoding-the-2025-amendment-to-bci-rules-on-practice-by-foreign-law-firms-and-lawyers-in-india",
+      "https://www.livelaw.in/law-firms/law-firm-articles-/cross-border-counsel-2025-amendment-bar-council-rules-foreign-law-firms-lawyers-in-india-law-firm-articles-293425"
+    ],
+    "note": "Independently confirmed: Bar Council of India v. A.K. Balaji, 2018 SCC OnLine SC 214 (13 Mar 2018), barring foreign lawyers/firms from Indian practice but permitting a casual fly-in fly-out visit; the 2022 Registration Rules (gazetted March 2023); the 13 May 2025 amendment introducing the 60-day-in-12-months fly-in fly-out cap and pre-arrival declaration; and the Narendra Sharma v. BCI petition, W.P.(C) 1556/2024, Delhi HC, notice issued 9 Feb 2024, still pending. All related_pages paths verified present in origin/main:assets/search-index.json. Article meets LONGFORM_22DEC length/structure spec (14 sections, 8 FAQs, 22 references, ~5,365 words). The draft's own disclosed hedges (gazette date 10 vs 13 March 2023, fee figures, automatic-route vs approval-required framing for Rule 9A-style swaps) match genuine conflicts found independently in this run's sources, so no fix is needed; the draft's practice of stating both readings rather than picking one is the correct approach here."
+  },
+  {
+    "file": "_drafts/articles/222-ancestral-nucleus-test-karta-property-joint-family-article.json",
+    "verdict": "PASS",
+    "claims_checked": 9,
+    "evidence": [
+      "https://www.verdictum.in/court-updates/supreme-court/dorairaj-v-doraisamy-2026-insc-126-ancestral-property-will-joint-family-1606659",
+      "https://www.livelaw.in/amp/supreme-court/properties-acquired-by-karta-presumed-to-be-joint-hindu-family-assets-unless-contrary-proved-supreme-court-522055",
+      "https://www.casemine.com/commentary/in/burden-of-proof-in-joint-hindu-family-property-disputes:-insights-from-d.s-lakshmaiah-v.-l.-balasubramanyam/view",
+      "https://www.scobserver.in/supreme-court-observer-law-reports-scolr/darubai-v-kamalabai-status-of-individual-property-under-section-8-of-hsa/"
+    ],
+    "note": "Independently confirmed: Dorairaj v. Doraisamy (Dead) through LRs, 2026 INSC 126 (Civil Appeal Nos. 2129-2130 of 2012), decided 5 Feb 2026 by Justices Sanjay Karol and Satish Chandra Sharma, affirming concurrent findings that most of a 79-item Tamil Nadu farmland holding (plaintiff's 5/16th share) was joint family property resting on an established ancestral nucleus, with limited third-party-purchased items held separate, and rejecting an unregistered will; also D.S. Lakshmaiah v. L. Balasubramanyam (AIR 2003 SC 3800/(2003) 10 SCC 310, 27 Aug 2003) on burden of proof, Appalaswami v. Suryanarayanamurti (AIR 1947 PC 189) and Shrinivas Krishnarao Kango (AIR 1954 SC 379) on the nucleus/burden-shift doctrine, and Darubai v. Kamalabai (2026 INSC 613, 1 Jun 2026) on Section 8 individual inheritance not being coparcenary property. Minor unresolved ambiguity (Tiruchirappalli district vs Perambalur Taluk for the suit land) appears in secondary sources themselves and is not a clear error. All related_pages paths verified present in origin/main:assets/search-index.json. Meets LONGFORM_22DEC spec (14 sections, 8 FAQs, 19 references, ~6,234 words)."
+  },
+  {
+    "file": "_drafts/articles/223-downstream-investment-fema-foreign-owned-subsidiary-india-article.json",
+    "verdict": "PASS",
+    "claims_checked": 9,
+    "evidence": [
+      "https://www.barandbench.com/law-firms/view-point/foreign-exchange-management-non-debt-instruments-fourth-amendment-rules-2024",
+      "https://www.mondaq.com/india/inward-foreign-investment/1614356/changes-brought-by-the-updated-master-direction-on-foreign-investment-in-india-dated-20-january-2025",
+      "https://www.businesstoday.in/latest/economy/story/rbi-releases-draft-foreign-investment-rules-to-simplify-fdi-framework-invites-public-comments-544337-2026-07-21",
+      "https://taxguru.in/rbi/rbi-master-directions-compounding-contraventions-fema-1999.html"
+    ],
+    "note": "Independently confirmed: the Fourth Amendment Rules, S.O. 3492(E) dated 16 Aug 2024, inserting Rule 9A (swap of equity instruments/equity capital) and relocating the 'control' definition to Rule 2; the RBI Master Direction on Foreign Investment updated 20 Jan 2025 extending deferred consideration/escrow to FOCC downstream investments; the draft Foreign Exchange Management (Foreign Investment) Rules, 2026 released 21 Jul 2026 (comments to 31 Aug 2026), not yet notified, proposing to replace the NDI Rules with a broader 'foreign controlled entity' concept; and the Foreign Exchange (Compounding Proceedings) Rules, 2024 (12 Sept 2024) with the RBI's Master Directions on Compounding dated 22 Apr 2025. All related_pages paths verified present in origin/main:assets/search-index.json. Meets LONGFORM_22DEC spec (13 sections, 8 FAQs, 17 references, ~5,709 words). Draft's disclosed inability to WebFetch primary RBI/law-firm sources (DNS blocked in this session's sandbox) matches this run's own experience; its hedging on open questions (pricing-guideline applicability, automatic-route vs approval for swaps) is appropriately stated as unsettled rather than asserted as fact."
   }
 ]
