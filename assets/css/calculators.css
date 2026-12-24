@@ -1,0 +1,12 @@
+/* calculators */
+.calc-disc{border:2px solid #c9a84c;background:#fdf8ea;color:#3a3320;padding:14px 18px;margin:0 0 24px;font-size:13.5px;line-height:1.7;border-radius:4px}
+.calc{margin:0 0 8px}
+.calc-row label{display:block;font-weight:600;font-size:13.5px;margin-bottom:6px;color:#0a1628}
+.calc-row input,.calc-row select{width:100%;max-width:420px;padding:10px 12px;border:1px solid #c7cdd8;border-radius:4px;font:inherit;background:#fff;color:#0a1628}
+.calc-mini{display:block;font-size:12px;color:#6b7280;margin-top:6px}
+.calc-out:not(:empty){border-left:4px solid #0a1628;background:#f4f6fa;padding:14px 18px;margin:0 0 28px}
+.calc-out p{margin:0 0 6px}
+.tbl-wrap{overflow-x:auto;margin:0 0 24px}
+.calc-table{border-collapse:collapse;width:100%;font-size:13.5px}
+.calc-table th,.calc-table td{border:1px solid #d9dee8;padding:8px 10px;text-align:left;vertical-align:top}
+.calc-table th{background:#0a1628;color:#fff}
