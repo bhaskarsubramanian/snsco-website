@@ -43,7 +43,25 @@
     if (debt <= 1000000) return 12000;
     return Math.min(150000, 12000 + 1000 * Math.ceil((debt - 1000000) / 100000));
   }
-  var api = { d: d, msme: msme, rera: rera, limitation: limitation, consumerFee: consumerFee, consumerForum: consumerForum, drtFee: drtFee, addMonths: addMonths };
+  // Ad valorem fee on a claim of value v. Each band: [lower limit, fee at the lower limit, fee per step, step size].
+  // step 0 means the third figure is a percentage of the excess.
+  var CIVIL = {
+    delhi: [[0, 0, 1.5, 10], [1000, 150, 12.2, 100], [5000, 638, 24.4, 250], [10000, 1126, 36.5, 500], [20000, 1856, 48.8, 1000], [30000, 2344, 48.8, 2000], [50000, 2832, 48.8, 5000]],
+    up: [[0, 0, 0.5, 5], [100, 10, 1.25, 10], [300, 35, 1.5, 10], [500, 65, 2.25, 10], [1000, 177.5, 12, 100], [5000, 657.5, 20, 200], [10000, 1157.5, 37.5, 500]],
+    haryana: [[0, 0, 2.5, 0], [15000, 375, 3.5, 0], [27000, 795, 4.5, 0], [39000, 1335, 5.5, 0], [51000, 1995, 6.5, 0], [63000, 2775, 7.5, 0], [75000, 3675, 6.5, 0], [500000, 31300, 5.5, 0], [1000000, 58800, 4.5, 0], [2000000, 103800, 3.5, 0], [3000000, 138000, 2.5, 0], [4500000, 176300, 1.5, 0], [6000000, 198800, 0.5, 0]],
+    wb: [[0, 0, 10, 100], [1000, 100, 8, 100], [7500, 620, 16, 250], [10000, 780, 30, 500], [20000, 1380, 50, 1000], [50000, 2880, 350, 5000], [100000, 6380, 370, 5000], [200000, 13780, 210, 5000], [300000, 17980, 100, 10000]]
+  };
+  function civilFee(state, v) {
+    if (state === 'delhi' && v < 1000) return null;
+    if (state === 'haryana' && v > 7500000) return null;
+    var t = CIVIL[state], b = t[0];
+    for (var i = 1; i < t.length; i++) if (v > t[i][0]) b = t[i];
+    var over = v - b[0];
+    var fee = b[1] + (b[3] ? Math.ceil(over / b[3] - 1e-9) * b[2] : over * b[2] / 100);
+    if (state === 'wb') fee = Math.min(fee, 50000);
+    return Math.round(fee * 100) / 100;
+  }
+  var api = { d: d, msme: msme, rera: rera, limitation: limitation, consumerFee: consumerFee, consumerForum: consumerForum, drtFee: drtFee, civilFee: civilFee, addMonths: addMonths };
   if (typeof module !== 'undefined') { module.exports = api; return; }
 
   function $(id) { return document.getElementById(id); }
@@ -88,6 +106,14 @@
       if (r.weekend) rows.push(['Note', 'That day falls on a weekend. If the court is closed, Section 4 of the Limitation Act allows filing on the day it reopens. Holidays and vacations are not checked by this tool.']);
       if (o.dataset.ext) rows.push(['Extension', o.dataset.ext]);
       show(rows);
+    },
+    civil: function () {
+      var v = num('val'), st = $('state').value;
+      if (!(v > 0)) return fail('Enter the value of the claim.');
+      var fee = civilFee(st, v);
+      if (fee === null) return fail(st === 'delhi' ? 'For Delhi this tool works from ₹1,000 upwards.' : 'For Haryana this tool stops at ₹75 lakh, because the top band of the statute does not read consistently. Check with the court registry.');
+      var o = $('state').selectedOptions[0];
+      show([['Indicative court fee', '₹' + fee.toLocaleString('en-IN', { minimumFractionDigits: fee % 1 ? 2 : 0 })], ['Scale applied', o.dataset.src], ['Check', o.dataset.note]]);
     },
     fee: function () {
       var v = num('val'); if (!(v > 0)) return fail('Enter an amount.');
