@@ -229,7 +229,7 @@
 
 [[redirects]]
   from = "/legal-news/income-tax-reassessment-section-148a-monetary-threshold-hc.html"
-  to = "/blog/income-tax-reassessment-section-148a-monetary-threshold-hc.html"
+  to = "/blog/income-tax-reassessment-section-147-148-post-2021-guide.html"
   status = 301
 
 [[redirects]]
@@ -374,7 +374,7 @@
 
 [[redirects]]
   from = "/legal-news/registered-gift-deed-irrevocable-fraud-exception-high-court.html"
-  to = "/blog/registered-gift-deed-irrevocable-fraud-exception-high-court.html"
+  to = "/blog/revoking-registered-gift-deed-property-guide.html"
   status = 301
 
 [[redirects]]
@@ -399,7 +399,7 @@
 
 [[redirects]]
   from = "/legal-news/specific-performance-suit-readiness-willingness-supreme-court.html"
-  to = "/blog/specific-performance-suit-readiness-willingness-supreme-court.html"
+  to = "/blog/specific-performance-agreement-to-sell-guide.html"
   status = 301
 
 [[redirects]]
@@ -866,7 +866,7 @@
 
 [[redirects]]
   from = "/legal-news/income-tax-reassessment-section-148a-monetary-threshold-hc"
-  to = "/blog/income-tax-reassessment-section-148a-monetary-threshold-hc.html"
+  to = "/blog/income-tax-reassessment-section-147-148-post-2021-guide.html"
   status = 301
 
 [[redirects]]
@@ -1011,7 +1011,7 @@
 
 [[redirects]]
   from = "/legal-news/registered-gift-deed-irrevocable-fraud-exception-high-court"
-  to = "/blog/registered-gift-deed-irrevocable-fraud-exception-high-court.html"
+  to = "/blog/revoking-registered-gift-deed-property-guide.html"
   status = 301
 
 [[redirects]]
@@ -1036,7 +1036,7 @@
 
 [[redirects]]
   from = "/legal-news/specific-performance-suit-readiness-willingness-supreme-court"
-  to = "/blog/specific-performance-suit-readiness-willingness-supreme-court.html"
+  to = "/blog/specific-performance-agreement-to-sell-guide.html"
   status = 301
 
 [[redirects]]
@@ -1439,3 +1439,65 @@
   from = "/*"
   to = "/404.html"
   status = 404
+
+# Merged duplicate pages, second batch (24 Dec 2026)
+[[redirects]]
+  from = "/blog/registered-gift-deed-irrevocable-fraud-exception-high-court.html"
+  to = "/blog/revoking-registered-gift-deed-property-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/registered-gift-deed-irrevocable-fraud-exception-high-court"
+  to = "/blog/revoking-registered-gift-deed-property-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/contract-farming-agreement-legal-guide.html"
+  to = "/blog/contract-farming-agreements-india-law-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/contract-farming-agreement-legal-guide"
+  to = "/blog/contract-farming-agreements-india-law-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/probate-after-section-213-repeal-guide.html"
+  to = "/blog/probate-no-longer-mandatory-section-213-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/probate-after-section-213-repeal-guide"
+  to = "/blog/probate-no-longer-mandatory-section-213-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/specific-performance-suit-readiness-willingness-supreme-court.html"
+  to = "/blog/specific-performance-agreement-to-sell-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/specific-performance-suit-readiness-willingness-supreme-court"
+  to = "/blog/specific-performance-agreement-to-sell-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/ecommerce-consumer-protection-rules-2020-guide.html"
+  to = "/blog/ecommerce-consumer-disputes-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/ecommerce-consumer-protection-rules-2020-guide"
+  to = "/blog/ecommerce-consumer-disputes-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/income-tax-reassessment-section-148a-monetary-threshold-hc.html"
+  to = "/blog/income-tax-reassessment-section-147-148-post-2021-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/income-tax-reassessment-section-148a-monetary-threshold-hc"
+  to = "/blog/income-tax-reassessment-section-147-148-post-2021-guide.html"
+  status = 301
+
