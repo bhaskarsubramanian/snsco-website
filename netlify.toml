@@ -134,7 +134,7 @@
 
 [[redirects]]
   from = "/legal-news/deficiency-service-vs-unfair-trade-practice-distinction.html"
-  to = "/blog/deficiency-service-vs-unfair-trade-practice-distinction.html"
+  to = "/blog/deficiency-service-vs-unfair-trade-practice-guide.html"
   status = 301
 
 [[redirects]]
@@ -771,7 +771,7 @@
 
 [[redirects]]
   from = "/legal-news/deficiency-service-vs-unfair-trade-practice-distinction"
-  to = "/blog/deficiency-service-vs-unfair-trade-practice-distinction.html"
+  to = "/blog/deficiency-service-vs-unfair-trade-practice-guide.html"
   status = 301
 
 [[redirects]]
@@ -1348,3 +1348,95 @@
   from = "/*"
   to = "/404.html"
   status = 404
+
+# Merged duplicate pages (24 Dec 2026)
+[[redirects]]
+  from = "/blog/commercial-suit-written-statement-120-day-deadline-guide.html"
+  to = "/blog/written-statement-120-day-deadline-commercial-suit-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/commercial-suit-written-statement-120-day-deadline-guide"
+  to = "/blog/written-statement-120-day-deadline-commercial-suit-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/dark-patterns-consumer-protection-ecommerce-compliance-guide.html"
+  to = "/articles/consumer-protection-ecommerce-ccpa-dark-patterns-platform-liability-article.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/dark-patterns-consumer-protection-ecommerce-compliance-guide"
+  to = "/articles/consumer-protection-ecommerce-ccpa-dark-patterns-platform-liability-article.html"
+  status = 301
+
+[[redirects]]
+  from = "/legal-news/consumer-protection-ecommerce-amendment-rules-2026-dark-patterns.html"
+  to = "/articles/consumer-protection-ecommerce-ccpa-dark-patterns-platform-liability-article.html"
+  status = 301
+
+[[redirects]]
+  from = "/legal-news/consumer-protection-ecommerce-amendment-rules-2026-dark-patterns"
+  to = "/articles/consumer-protection-ecommerce-ccpa-dark-patterns-platform-liability-article.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/deficiency-service-vs-unfair-trade-practice-distinction.html"
+  to = "/blog/deficiency-service-vs-unfair-trade-practice-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/deficiency-service-vs-unfair-trade-practice-distinction"
+  to = "/blog/deficiency-service-vs-unfair-trade-practice-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/nclt-oppression-mismanagement-guide.html"
+  to = "/articles/shareholder-oppression-mismanagement-nclt-article.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/nclt-oppression-mismanagement-guide"
+  to = "/articles/shareholder-oppression-mismanagement-nclt-article.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/nri-oci-inherit-agricultural-land-india-guide.html"
+  to = "/blog/nri-oci-agricultural-land-farmhouse-fema-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/nri-oci-inherit-agricultural-land-india-guide"
+  to = "/blog/nri-oci-agricultural-land-farmhouse-fema-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/legal-news/illegal-mining-penalty-dmf-compliance-high-court.html"
+  to = "/blog/illegal-mining-dmf-penalty-compliance-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/legal-news/illegal-mining-penalty-dmf-compliance-high-court"
+  to = "/blog/illegal-mining-dmf-penalty-compliance-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/legal-news/union-of-india-torrent-power-gst-interest-prospective-refund-cwf.html"
+  to = "/blog/gst-anti-profiteering-interest-refund-consumer-welfare-fund-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/legal-news/union-of-india-torrent-power-gst-interest-prospective-refund-cwf"
+  to = "/blog/gst-anti-profiteering-interest-refund-consumer-welfare-fund-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/legal-news/supreme-court-sudhir-dainik-bhaskar-working-journalists-act-delegation.html"
+  to = "/blog/working-journalists-act-dues-reference-delegation-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/legal-news/supreme-court-sudhir-dainik-bhaskar-working-journalists-act-delegation"
+  to = "/blog/working-journalists-act-dues-reference-delegation-guide.html"
+  status = 301
+
