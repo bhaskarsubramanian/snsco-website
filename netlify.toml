@@ -1344,11 +1344,6 @@
   to = "/blog/sugarcane-frp-arrears-recovery-guide.html"
   status = 301
 
-[[redirects]]
-  from = "/*"
-  to = "/404.html"
-  status = 404
-
 # Merged duplicate pages (24 Dec 2026)
 [[redirects]]
   from = "/blog/commercial-suit-written-statement-120-day-deadline-guide.html"
@@ -1440,3 +1435,7 @@
   to = "/blog/working-journalists-act-dues-reference-delegation-guide.html"
   status = 301
 
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
