@@ -5716,5 +5716,17 @@
     "reason": "Same fee conflict as in the body; the FAQ should flag it rather than assert 25,000/50,000 USD."
    }
   ]
+ },
+ {
+  "file": "_drafts/daily/blog/200-trademark-assignment-foreign-owner-india-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 8,
+  "evidence": [
+   "https://nishithdesai.com/research-and-articles/hotline/ip-hotline/sun-brightens-the-way-for-trademark-assignees-5808",
+   "https://www.legalserviceindia.com/Legal-Articles/trademark-right-justice-over-technicality/",
+   "https://www.advocatekhoj.com/library/bareacts/trademarks/42.php",
+   "https://www.taxmann.com/post/blog/permanent-transfer-of-iprs-would-be-subject-to-18-gst-notification/"
+  ],
+  "note": "Core claims confirmed: title passes on assignment under ss.37-39 regardless of registration (Sun Pharma v Cipla, THEOBID), Sun Pharma's reading of s.45(2) as discretionary rather than an absolute bar, Pathkind Diagnostics' Rs 10,000 costs and the directed acceptance/advertisement of TM application 5347179, s.42's three-month aggregate cap on extensions (confirmed against the bare act text), and the current 18% GST rate on permanent IP transfers following the 45th GST Council change. The draft's deliberate hedging on the exact stamp duty percentage and current TM-P filing fee (sources conflicted) is appropriate rather than a defect."
  }
 ]
