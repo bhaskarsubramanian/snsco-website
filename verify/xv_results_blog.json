@@ -5739,5 +5739,17 @@
    "https://www.tribuneindia.com/news/punjab/kapurthala-maharaja-property-dispute-supreme-court-says-private-properties-not-subject-to-primogeniture/"
   ],
   "note": "Fresh searches confirm the case name, 2026 INSC 571 citation (decided 27 May 2026, which the draft conservatively states only as 'May 2026'), the bench, the core holding confining primogeniture to the Gaddi under the 1948 merger covenant, and the preliminary decree of partition over the Mussoorie and Kapurthala properties. No inaccuracies found; no fixes needed."
+ },
+ {
+  "file": "_drafts/daily/blog/202-non-resident-taxable-person-gst-registration-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 12,
+  "evidence": [
+   "https://tutorial.gst.gov.in/userguide/registration/Registration_-_Non-Resident_Foreign_Taxpayer.htm",
+   "https://comtax.wb.gov.in/GST/GST_FAQ/NON-RESIDENT_TAXPAYER_UNDER_GST.pdf",
+   "https://cleartax.in/s/extension-registration-period-casual-non-resident-taxpayer",
+   "https://www.caclubindia.com/articles/non-resident-taxable-person-42337.asp"
+  ],
+  "note": "Fresh searches confirm Section 2(77)/24 CGST Act (no threshold, mandatory registration), Rule 13/Form GST REG-09 five-day lead time, the three identifier options and the India-resident PAN-holding authorised signatory, Section 27(2) advance deposit with ARN after payment, Forms GST REG-02/REG-06, the 90-day-or-requested-period validity, Form GST REG-11 extension before expiry with a further deposit, GSTR-5 filing, ITC barred on local procurement except imported goods, and Section 54(13)s all-returns-filed condition for refund of the balance deposit. SEO_RULES check: seo_title (49 chars) and meta_description (149 chars) are within range; verification_notes opens with the required AUDIENCE/TARGET QUERY/DEMAND EVIDENCE lines. Checked stage-final and main search-index.json: the three guides the draft says it links (OIDAR GST registration, GST reverse charge on import of services, GST place of supply for cross-border services) all exist on the live/staged site, and no existing page covers the non-resident taxable person registration route itself, so this is not a duplicate."
  }
 ]
