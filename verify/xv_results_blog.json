@@ -5751,5 +5751,17 @@
    "https://www.caclubindia.com/articles/non-resident-taxable-person-42337.asp"
   ],
   "note": "Fresh searches confirm Section 2(77)/24 CGST Act (no threshold, mandatory registration), Rule 13/Form GST REG-09 five-day lead time, the three identifier options and the India-resident PAN-holding authorised signatory, Section 27(2) advance deposit with ARN after payment, Forms GST REG-02/REG-06, the 90-day-or-requested-period validity, Form GST REG-11 extension before expiry with a further deposit, GSTR-5 filing, ITC barred on local procurement except imported goods, and Section 54(13)s all-returns-filed condition for refund of the balance deposit. SEO_RULES check: seo_title (49 chars) and meta_description (149 chars) are within range; verification_notes opens with the required AUDIENCE/TARGET QUERY/DEMAND EVIDENCE lines. Checked stage-final and main search-index.json: the three guides the draft says it links (OIDAR GST registration, GST reverse charge on import of services, GST place of supply for cross-border services) all exist on the live/staged site, and no existing page covers the non-resident taxable person registration route itself, so this is not a duplicate."
+ },
+ {
+  "file": "_drafts/daily/blog/203-tax-equalisation-expatriate-india-taxable-guide.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://itatonline.org/archives/cit-vs-jaydev-h-raja-bombay-high-court-hypothetical-tax-of-expatriate-employee-is-not-assessable-as-salary-income/",
+   "https://www.incometaxindia.gov.in/w/schedule-iii-7",
+   "https://upstox.com/news/personal-finance/tax/income-tax-act-2025-section-17-1-becomes-section-16-what-counts-as-salary/article-204260/",
+   "https://www.incometaxindia.gov.in/w/section-17-225"
+  ],
+  "note": "CIT v. Jaydev H. Raja (Bombay HC, 25 Sep 2012, ITA No. 87/2000) and its hypothetical-tax-not-taxable holding, Section 10(10CC)'s limitation to non-monetary perquisites, the Section 40(a)(v) employer disallowance, the single-vs-multiple-stage gross-up distinction, and the ITA 2025 renumbering (old s.17(2) to new s.17, effective 1 April 2026) are all independently confirmed; the Income Tax Department's own Schedule III page (incometaxindia.gov.in/w/schedule-iii-7) directly confirms the Section 10(10CC) successor entry the draft placed at Schedule III, which the draft itself had only sourced to two secondary commentaries. Title (59 chars), meta_description (155 chars) and FAQ count meet SEO_RULES. DUPLICATE_SUBJECT_RULE check against /articles/expatriate-employment-india-visa-frro-tax-article.html (which covers visas/FRRO/residency but not equalisation mechanics) is correct that this is a distinct subject."
  }
 ]
