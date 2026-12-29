@@ -1,0 +1,119 @@
+{
+ "slug": "tax-equalisation-expatriate-india-taxable-guide",
+ "title": "Is Tax Equalisation Pay for an Expatriate Taxable in India?",
+ "seo_title": "Tax Equalisation for Expats: What India Taxes",
+ "meta_description": "Is hypothetical tax under an expat's tax equalisation policy taxable salary in India. What Section 17 and the Section 10(10CC) gross-up rules actually tax.",
+ "practice_area": "Tax Litigation",
+ "format": "plain-English guide",
+ "intro": [
+  "The notional amount an employer withholds under a tax equalisation policy, usually called hypothetical tax, is not part of an expatriate's taxable salary in India. The Bombay High Court settled this in CIT v. Jaydev H. Raja, decided on 25 September 2012, holding that hypothetical tax never accrues to the employee and so cannot be taxed as income. What the tax department can reach instead is the real tax the employer then pays to the Indian exchequer on the assignee's behalf, and how much of that gets added back as salary depends on a narrower question: whether the payment counts as a monetary or a non-monetary perquisite under Section 17 of the Income-tax Act.",
+  "Assessing officers routinely miss that distinction and add the entire contractual tax-equalisation deduction back to salary in one shot, treating the policy as a disguised full payout dressed up in tax language. Foreign companies sending staff into an Indian subsidiary or branch, and Indian groups seconding executives abroad on mirror-image policies, run into this at almost every assessment cycle unless the equalisation policy, its calculation methodology and its payroll trail are set up correctly from the first pay run rather than reconstructed after a notice arrives."
+ ],
+ "sections": [
+  {
+   "heading": "What a tax equalisation policy is actually doing",
+   "paragraphs": [
+    "A tax equalisation policy exists to stop an international assignment from turning into a tax lottery for the employee. The employer works out what the assignee would have paid in tax had they stayed in their home country on their home salary, calls that figure the hypothetical tax, and deducts it from gross pay every month as if it were an ordinary tax withholding. The employer then separately carries the real Indian tax liability on the assignee's actual India-sourced and India-taxable income, which is usually higher than the home-country figure once housing, a cost-of-living top-up and other assignment allowances are folded into the compensation package.",
+    "The outcome the policy is built to produce is a flat result for the employee: the same net pay, after tax, that they would have taken home without the assignment, whichever country's tax rate turns out higher. For the employer, the real cost moves every year with the Indian tax rate, the exchange rate used to convert the home-country comparison, and how the assignment letter is drafted, which is exactly why payroll and tax teams get this wrong when they treat equalisation as a bookkeeping line rather than a documented contractual mechanism that has to be applied consistently from month one.",
+    "Multinational groups usually run this through a standard home-and-host policy that HR negotiates once and then applies to every assignee on the same template, with only the hypothetical tax table and the host-country tax inputs changing from case to case. That consistency is what makes the arrangement defensible later; a one-off deduction invented for a single executive's payslip, without the underlying policy document to point to, does not carry the same protection even if the arithmetic is identical."
+   ]
+  },
+  {
+   "heading": "Why the hypothetical tax itself escapes the salary net",
+   "paragraphs": [
+    "The recurring Revenue argument is straightforward: the assignee's offer letter and compensation structure promised a certain gross figure, so the full amount should be brought to tax, and the hypothetical tax deduction is just the employer dressing up extra pay as a notional liability to shrink the taxable base. In Jaydev H. Raja the Bombay High Court rejected that reading on the facts before it. The Tribunal's finding, which the High Court upheld, was that the hypothetical tax amount was carved out of the employee's entitlement from the start under the terms of the tax equalisation agreement, so the employee never had a vested right to receive it and nothing ever accrued that could be added back as income.",
+    "That reasoning only holds up where the policy document and the payroll records actually show the hypothetical tax being withheld under a pre-existing agreement, calculated on a stated and consistently applied methodology, rather than appearing as an after-the-fact adjustment once an assessment is already underway. The timing matters as much as the number: a hypothetical tax figure that first surfaces in a reply to a notice, with no earlier payslip trail, invites exactly the finding the taxpayer in Jaydev H. Raja managed to avoid.",
+    "Tribunals before and after this ruling have reached the same conclusion on broadly similar facts, so the position on the hypothetical tax deduction itself can be treated as settled rather than contested. The live dispute in most assessments today has moved on from whether hypothetical tax is taxable to the next question, which is what happens to the real tax the employer actually pays on the employee's behalf, and that is where the exemption's limits start to bite."
+   ]
+  },
+  {
+   "heading": "The tax the employer pays: monetary or non-monetary perquisite",
+   "paragraphs": [
+    "Once the employer pays India tax on the assignee's behalf, that payment is itself a benefit flowing to the employee and has to be valued and taxed as a perquisite under Section 17 of the Income-tax Act, 1961, restated as Section 17 of the Income-tax Act, 2025, in force for income of the tax year beginning 1 April 2026. The question that decides how much of that payment gets added back a second time is whether the employer's payment counts as a monetary perquisite or a non-monetary one, and the Act does not treat the two the same way.",
+    "Section 10(10CC) of the 1961 Act, which now sits as an exemption entry in Schedule III, Table, Serial No. 10, of the 2025 Act, exempts tax paid by an employer only where it is paid on a non-monetary perquisite. A tax equalisation reimbursement that is simply handed over or credited as a sum of money to settle the employee's India tax does not fit that description on a plain reading of the clause, and the exemption has consistently been read not to extend to it. Tax paid on a non-cash perquisite, employer-provided housing being the standard example, does get the benefit of the exemption.",
+    "The practical consequence is that an employer cannot assume every rupee it pays towards an assignee's India tax bill is exempt simply because the policy is labelled tax equalisation. The label tells you nothing about whether a specific line item is monetary or non-monetary; that has to be worked out payment by payment, and getting it wrong in either direction either overstates the tax saving shown to the employee or understates the employer's real funding commitment for the assignment."
+   ]
+  },
+  {
+   "heading": "Single-stage gross-up against multiple-stage gross-up",
+   "paragraphs": [
+    "Gross-up is the arithmetic of working out how much pre-tax income corresponds to a fixed net amount, since adding tax paid by the employer back to salary itself creates more tax, which would in turn need to be added back again if left unchecked. Where Section 10(10CC)'s exemption genuinely applies, the calculation stops after one pass: the non-monetary perquisite's value, plus the tax the employer paid on it, is added to income once, and there is no second round of tax-on-tax because the exemption absorbs the circularity.",
+    "Where the exemption does not apply, as with a cash tax-equalisation payment, the employer's tax payment is itself taxable income, the tax on that addition is also a benefit the employer ends up funding, and that cycle repeats until it converges, which produces a cascading or multiple-stage gross-up calculation rather than a single pass. The two methods are not a rounding difference; on the same nominal tax-equalisation figure, the multiple-stage result can run meaningfully higher than the single-stage one, because each additional round of tax-on-tax compounds on the figure before it.",
+    "This is exactly why payroll providers and in-house tax teams need to classify a given reimbursement line, as monetary or built into a non-monetary perquisite, before the first pay cycle rather than at year end. Reclassifying a payment stream midway through an assignment, once the cost difference becomes visible in a reconciliation, is far harder to defend to an assessing officer than getting the structure right from the assignment letter onward."
+   ]
+  },
+  {
+   "heading": "What the employer cannot write off",
+   "paragraphs": [
+    "The relief under Section 10(10CC) runs only to the employee's side of the ledger. On the employer's side, Section 40(a)(v) of the 1961 Act specifically disallows a deduction for any tax the employer has paid under an arrangement that falls within Section 10(10CC), so the company cannot both secure the employee's exemption and claim the same tax payment as a deductible business expense in computing its own income. The 2025 Act carries the same disallowance logic forward under its restated provisions on amounts not deductible in computing business income, though the exact clause and sub-clause numbering under the new Act should be checked against the current text before it is relied on in a return or in assessment proceedings, since this renumbering could not be confirmed from two independent sources in this review.",
+    "This point gets missed in cost projections more often than the gross-up mechanics themselves get missed. A finance team that models the cost of sending an executive to India purely on the gross-up arithmetic, without factoring in that the company's own corporate tax deduction for the payment is blocked, will understate the real cost of the assignment by roughly the corporate tax rate applied to the disallowed amount, which on a multi-year secondment adds up to a figure worth modelling properly rather than discovering at the tax audit stage.",
+    "Groups that run secondments both ways, sending Indian executives abroad and bringing foreign executives into India on the same template policy, sometimes assume the disallowance is symmetrical across both directions. It is not automatically so; the host country's own rules on deductibility of employer-borne tax have to be checked separately, because Section 40(a)(v) is a provision of Indian law and governs only what an Indian taxpayer can deduct in India."
+   ]
+  },
+  {
+   "heading": "Why the paperwork decides the outcome more than the arithmetic",
+   "paragraphs": [
+    "Every one of these rulings turns on the existence of a written tax equalisation policy or agreement that predates the payroll deduction, sets out the hypothetical tax calculation methodology, and is actually followed month on month rather than adjusted retrospectively. An assessing officer who cannot find that document, or who finds a hypothetical tax figure that does not match what the policy says it should produce, has an easy factual basis to treat the whole deduction as contrived and add it back in full. None of the case law discussed above helps an employer that cannot produce the underlying agreement when asked.",
+    "A workable file for each assignee should hold the signed tax equalisation policy or letter of assignment incorporating it, the home-country hypothetical tax calculation and the basis for it, the monthly payslip showing the hypothetical tax deduction, and an annual reconciliation prepared once the assignee's actual Indian tax return has been filed, since most equalisation policies true up the running estimate against the final filed liability after the return goes in and either refund the employee or recover a shortfall.",
+    "Keeping this file together at the time of the assignment, updated as each year's return is filed, rather than reconstructing it from memory once a scrutiny notice lands two or three years later, is what makes the legal position described above actually available to rely on. Groups with assignees across several years often find the gap between policy and practice widened over time as HR staff changed, which is reason enough to audit the paper trail periodically rather than only when a notice forces the question."
+   ]
+  },
+  {
+   "heading": "Where residency status changes the starting point",
+   "paragraphs": [
+    "None of the equalisation analysis above matters until the assignee's residential status and the scope of taxable income in India are settled first. An assignee who qualifies as a non-resident for the relevant tax year, or whose income for services rendered in India but received abroad falls within the short-stay exemption, may have a materially smaller base to equalise against in the first place, which changes every number downstream of it. Relief available under a double taxation avoidance agreement between India and the assignee's home country can also exempt or credit part of the liability before the equalisation calculation is even run.",
+    "This residency and treaty exercise is separate from the equalisation mechanics covered in this guide, and it has to be done first, not worked out alongside the gross-up arithmetic, because getting the residency position or the treaty claim wrong changes the very figure that the hypothetical tax deduction and the subsequent gross-up are meant to be calculated against. A policy that is mechanically correct on paper will still produce the wrong net result for the assignee if it is applied to the wrong taxable base."
+   ]
+  },
+  {
+   "heading": "Where employers and their advisers go wrong in practice",
+   "paragraphs": [
+    "The most common failure is having no written policy at all, or a policy that exists only as an internal HR memo that payroll never actually saw, so the hypothetical tax figure appearing on the payslip cannot be tied to any document when a question is asked. Close behind it is treating every tax-equalisation reimbursement as if it automatically qualifies for the Section 10(10CC) exemption without checking whether that specific payment is structured as monetary or non-monetary, which overstates the tax saving shown to the employee and understates the employer's real funding cost.",
+    "A third recurring mistake is skipping the annual reconciliation between the hypothetical tax withheld through the year and the assignee's actual filed tax liability, which both the employee, who wants any over-withholding refunded, and the Revenue, who will eventually want to see the workings, expect to exist. A fourth mistake, and one worth flagging given how recently the point has come up, is assuming the Income-tax Act, 2025 changed the substance of any of this; it mainly moved the provisions, with Section 17(2) now Section 17 and Section 10(10CC) now sitting in Schedule III, and the underlying tests for what counts as a perquisite and what is exempt have not changed with the renumbering.",
+    "A fifth mistake worth naming separately is letting the equalisation policy and the residency or treaty position be handled by two different teams that never compare notes, so the equalisation gross-up is run against a taxable base that the tax team has not yet confirmed. On a first-year assignment in particular, the residency determination can take months to settle, and running payroll equalisation off an assumed base in the meantime without flagging it for correction once residency is confirmed is a routine source of year-end surprises for both the employer and the assignee."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is hypothetical tax in a tax equalisation policy?",
+   "a": "It is the notional tax the employee would have paid in their home country on their home salary, calculated under the employer's tax equalisation policy and deducted from gross pay each month. It is a contractual deduction, not an actual tax payment, and exists only to work out the employee's equalised net pay."
+  },
+  {
+   "q": "Is the hypothetical tax deducted from my pay taxed again in India?",
+   "a": "No. The Bombay High Court in CIT v. Jaydev H. Raja held that hypothetical tax withheld under a tax equalisation agreement never accrues to the employee, so it cannot be added back to taxable salary, provided the deduction is made under a genuine pre-existing written policy."
+  },
+  {
+   "q": "Does Section 10(10CC) exempt all the tax my employer pays on my behalf?",
+   "a": "No. The exemption, now in Schedule III of the Income-tax Act, 2025, covers only tax the employer pays on a non-monetary perquisite. A cash tax-equalisation reimbursement is treated as a monetary payment and falls outside it, so it has to be grossed up and taxed in full."
+  },
+  {
+   "q": "What is the difference between single-stage and multiple-stage gross-up?",
+   "a": "Single-stage gross-up applies once Section 10(10CC)'s exemption covers the payment, so the perquisite and the tax on it are added to income only once. Multiple-stage gross-up applies where the exemption does not apply, because the employer's tax payment is itself taxable, producing a cascading calculation that typically costs the employer more."
+  },
+  {
+   "q": "Has the Income-tax Act, 2025 changed how tax equalisation is taxed?",
+   "a": "Not in substance. Section 17(2) of the 1961 Act is restated as Section 17 of the 2025 Act, and Section 10(10CC) now sits as an exemption entry in Schedule III, Table Serial No. 10. The underlying tests for what is a perquisite and what is exempt have not changed with the renumbering."
+  },
+  {
+   "q": "Does a tax equalisation policy have to be in writing to get this tax treatment?",
+   "a": "The case law does not impose a formal requirement in so many words, but every reported ruling in the employer's favour rests on a written policy that predates the deduction and is actually followed. Without that document, an assessing officer has an easy basis to treat the deduction as contrived and add it back."
+  }
+ ],
+ "references": [
+  "CIT v. Jaydev H. Raja, Bombay High Court, decided 25 September 2012, Income Tax Appeal No. 87 of 2000",
+  "Section 17 (erstwhile Section 17(2)), Income-tax Act, 2025 / Income-tax Act, 1961",
+  "Section 10(10CC), Income-tax Act, 1961, restated in Schedule III, Table, Serial No. 10, Income-tax Act, 2025",
+  "Section 40(a)(v), Income-tax Act, 1961 (employer disallowance for tax paid under Section 10(10CC))",
+  "Income-tax Act, 2025 (in force for income of the tax year beginning 1 April 2026)"
+ ],
+ "sources": [
+  "https://itatonline.org/archives/cit-vs-jaydev-h-raja-bombay-high-court-hypothetical-tax-of-expatriate-employee-is-not-assessable-as-salary-income/",
+  "https://www.cainindia.org/news/12_2012/hypothetical_tax_deductible_from_salary_income_in_india.html",
+  "https://www.caclubindia.com/articles/analysis-of-section-10-10cc-whether-beneficial--33758.asp",
+  "https://www.incometaxindia.gov.in/w/section-17-225",
+  "https://cleartax.in/s/income-tax-act-2025-section-numbers-old-vs-new",
+  "https://commerciallawpublishers.com/cdn/shop/files/SAMPLE_CHAPTER_Income_Tax_Act_2025.pdf"
+ ],
+ "verification_notes": "AUDIENCE: foreign company (also Indian groups seconding staff abroad on mirror policies). TARGET QUERY: is tax equalisation taxable in India / hypothetical tax expatriate salary India. DEMAND EVIDENCE: none seen as a volume figure; chosen because the firm's own expatriate-employment article covers visas, FRRO and treaty/short-stay relief but leaves the tax-equalisation mechanics (hypothetical tax, Section 10(10CC) gross-up, employer disallowance) untouched, and the renumbering under the Income-tax Act, 2025 makes this a live compliance question for payroll now. DUPLICATE CHECK: closest existing page is /articles/expatriate-employment-india-visa-frro-tax-article.html (origin/main), whose sections cover the Employment Visa, the Business Visa trap, FRRO's 14-day rule, residential status, withholding, the short-stay exemption and treaty relief; it does not discuss hypothetical tax, tax equalisation agreements, Section 10(10CC) or gross-up mechanics, so this guide is a distinct subject, not a rewording. Also checked origin/stage-final and origin/research-batch-13 blog folders and origin/research-articles for 'tax equalisation', 'hypothetical tax' and '10(10CC)': no match found in the search index or file listings reviewed. CIT v. Jaydev H. Raja (Bombay HC, 25 Sep 2012, ITA No. 87/2000): court, date and holding confirmed from itatonline.org's publication of the order and independently from cainindia.org's case note; both agree the hypothetical tax never accrued to the employee and is not taxable salary. A later ITAT ruling in the taxpayer's own subsequent year cites this High Court decision by name (via an Indian Kanoon copy), corroborating the citation. A second, separately named case commonly cited on the same point (often referred to as Dr. Percy Batlivala) was deliberately left out of this guide because two search results disagreed on which forum decided it, one describing it as a Delhi High Court ruling and another as an ITAT order, so it is not cited here and is referred to only in general terms as earlier Tribunal authority on the same point. Section 10(10CC) covering only non-monetary perquisite tax, and the single-stage versus multiple-stage gross-up distinction turning on that line: confirmed from caclubindia.com's analysis of Section 10(10CC) read with Sections 15 and 17(2), corroborated independently by a second commentary thread on the same mechanics found in the same search round; a specific Special Bench case name initially considered for this point could not be confirmed as being about this issue on a second check, so no Tribunal case is named for the gross-up mechanics themselves, only the statutory provisions and the settled commentary on how they interact. Section 40(a)(v) disallowance for the employer: text of the 1961 clause confirmed from the search results' quotation of the provision; its precise successor clause and number under the Income-tax Act, 2025 could not be confirmed from two independent sources, so this guide states only that the disallowance logic carries forward under the new Act's restated provisions on amounts not deductible, without naming an unconfirmed new section number, and tells the reader to check the current text before relying on it. Section 17(2) to Section 17 renumbering: confirmed from the Income Tax Department's own page for the new Section 17 and independently from a second commentary (Upstox) describing the same renumbering and its sub-clause restructuring. Section 10(10CC) to Schedule III, Table Serial No. 10 renumbering: confirmed from two independent secondary sources, a published sample chapter from Commercial Law Publishers and a CA Club India comparison table, both of which place the same entry at the same schedule and serial number; no official Income Tax Department concordance page was located in this run to add as a primary source for this specific mapping, so it is treated as corroborated by two secondary sources rather than primary-confirmed, and the body text phrases it as 'restated in' rather than as a bare assertion. No figure, rate, threshold or fee is stated anywhere in this guide; none could be confirmed as applicable and unchanged across the 1961-to-2025 transition in the time available, so none is given."
+}
