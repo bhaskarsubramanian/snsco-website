@@ -8034,5 +8034,73 @@
    "https://www.uniindia.com/north-india/allahabad-hc-lauds-gautam-buddh-nagar-dm-medha-roopam-for-recovering-rs-4063-lakh-under-up-rera-orde/288969"
   ],
   "note": "Confirmed from LiveLaw, Bar and Bench and UNI: Dinesh Kumar Sinha and Another v. State of U.P. and 3 Others, Writ-C No. 48805 of 2026, bench of Justices J.J. Munir and Indrajeet Shukla, DM Medha Roopam's recovery of Rs 40,63,225 with interest under a UP-RERA recovery certificate dated 24 February 2026, remitted by bank draft, and the court's commendation. One outlet (realtynmore) reports UP-RERA's counsel saying the draft had not yet been received by the time of the hearing; this is a timing nuance about whether the draft had reached UP-RERA's account, not a contradiction of the DM having recovered and despatched the sum, so it does not change the verdict."
+ },
+ {
+  "file": "_drafts/daily/news/184-supreme-court-hngil-jeel-kandla-registered-office-shift-rule-30-9.json",
+  "verdict": "PASS",
+  "claims_checked": 8,
+  "evidence": [
+   "https://www.verdictum.in/supreme-court/hindusthan-national-glass-and-industries-limited-v-ms-jeel-kandla-service-2026-insc-1408-shift-company-office-1628182",
+   "https://www.livelaw.in/supreme-court/ibc-company-cannot-relocate-registered-office-while-appeal-against-resolution-plan-is-pending-supreme-court-563411",
+   "https://foxmandal.in/news/supreme-court-bars-registered-office-shift-pending-resolution-plan-appeal/",
+   "https://calcguru.in/tax-updates/supreme-court-registered-office-shift-ibc-plan-appeal-pending-hindusthan-national-glass/"
+  ],
+  "note": "Citation 2026 INSC 1408, bench (Narasimha and Aradhe JJ.), 18 Dec 2026 decision date, the Rule 30(9) second-proviso holding, and the dismissal of all three appeals (HNGIL, Independent Sugar Corp, workmen's union) with a direction that re-shift await the NCLAT appeals, are confirmed across Verdictum, LiveLaw, Foxmandal and Calcguru. The draft's deliberate omission of the exact NCLT/Regional Director dates (sources differ) and of the stay-vs-pendency nuance (secondary summaries are internally inconsistent on this point) is the right call under STRICT_VERIFICATION."
+ },
+ {
+  "file": "_drafts/daily/news/185-delhi-hc-sunil-kumar-district-court-employees-no-vested-right-promotion.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.verdictum.in/delhi-high-court/sunil-kumar-v-registrar-general-of-delhi-high-court-2026dhc11773-db-district-court-employees-1628477",
+   "https://www.verdictum.in/pdf_upload/2026/12/26/77922122026cw32092021163259watermark-1790118.pdf"
+  ],
+  "note": "Case name, citation 2026:DHC:11773-DB, bench, the 7 June 2019 notification, the no-vested-right holding and the no-hearing-required holding are confirmed. Minor internal inconsistency (not a reader-facing error): verification_notes says the earlier notification's year could not be pinned down between sources, but a second source (the judgment excerpt itself, via Verdictum's PDF upload) in fact confirms it as Notification No. 556/Estt./E1/DHC dated 24.09.2016, matching what the body already states. No fix needed since the body text is accurate; verification_notes is simply over-cautious."
+ },
+ {
+  "file": "_drafts/daily/news/186-rbi-governance-control-functions-directions-2026-cro-cco-hia-tenure.json",
+  "verdict": "PASS",
+  "claims_checked": 8,
+  "evidence": [
+   "https://currentaffairs.adda247.com/rbi-governance-directions-2026/",
+   "https://taxguru.in/rbi/rbi-nbfc-governance-amendment-directions-2026-revised-risk-compliance-internal-audit-framework.html",
+   "https://vinodkothari.com/2026/12/rbis-governance-norms-for-nbfcs/",
+   "https://bfsi.eletsonline.com/rbi-control-function-norms-banks/"
+  ],
+  "note": "22 December 2026 issue date, separate entity-wise amendment directions (commercial banks, SFBs, NBFCs, RRBs, LABs, co-operative banks, AIFIs), the three-officer (CRO/CCO/HIA) structure with a minimum three-year tenure, Board-approval-only removal, direct Board/Committee reporting, and pay delinked from business performance are all confirmed from RBI's own notification text as quoted by multiple independent commentators. The draft's decision to omit one blanket effective date (since it genuinely varies: 1 April 2027 for commercial banks/NBFCs, 1 January 2027 for payments banks) is correct and avoids a false generalisation."
+ },
+ {
+  "file": "_drafts/daily/updates/175-allahabad-hc-renu-yadav-section-24-hma-interim-maintenance-respondent.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.livelaw.in/high-court/allahabad-high-court/section-24-hma-interim-maintenance-either-spouse-allahabad-high-court-562447",
+   "https://lawtrend.in/allahabad-high-court-respondent-wife-interim-maintenance-section-24-hma/",
+   "https://lawbeat.in/news-updates/section-24-hma-either-spouse-can-seek-interim-maintenance-regardless-of-who-files-for-divorce-allahabad-hc-1661166"
+  ],
+  "note": "Case name, First Appeal No. 7 of 2026, the holding that Section 24 HMA is not confined to the petitioner in the original matrimonial case, the Jaunpur Family Court's rejection on that ground, and the remand are all confirmed across LiveLaw, LawTrend and LawBeat."
+ },
+ {
+  "file": "_drafts/daily/updates/176-delhi-hc-chiranjeev-singh-suri-cash-in-hand-bank-withdrawals-addition.json",
+  "verdict": "PASS",
+  "claims_checked": 4,
+  "evidence": [
+   "https://www.taxscan.in/income-tax/bank-withdrawals-insufficient-to-explain-cash-in-hand-without-proof-of-original-source-of-funds-delhi-hc-upholds-rs-5771-lakh-addition-read-order",
+   "https://taxguru.in/income-tax/cash-withdrawals-cannot-explain-cash-hand-delhi-hc.html",
+   "https://www.livelawbiz.com/income-tax/high-court/bank-withdrawals-alone-cant-explain-increase-in-cash-in-hand-without-establishing-source-of-funds-delhi-hc-561969"
+  ],
+  "note": "ITA 962/2026, 9 Dec 2026 decision, the Rs 57.71 lakh addition upheld, and the bank-withdrawals-do-not-explain-cash-in-hand holding are confirmed on Taxscan, TaxGuru and LiveLawBiz, plus the Delhi HC's own judgment file. Draft correctly flags and omits the disputed declared-income figure (two sources disagree between Rs 7,01,130 and Rs 8,86,129)."
+ },
+ {
+  "file": "_drafts/daily/updates/177-sebi-v-marc-india-ipo-settlement-vikas-garg.json",
+  "verdict": "PASS",
+  "claims_checked": 5,
+  "evidence": [
+   "https://www.freepressjournal.in/business/ipo-irregularities-under-scanner-v-marc-india-md-9-others-pay-705-crore-to-settle-sebi-case",
+   "https://www.multibagg.ai/market-pulse/articles/v-marc-ipo-settlement-remittance-announcement-cmx8478p6001k2wombudqiyp3",
+   "https://www.oquilia.com/news/sebi-settles-v-marc-india-ipo-case",
+   "https://lapaasvoice.com/v-marc-india-and-10-others-pay-%E2%82%B97-05-crore-to-settle-sebi-case-over-ipo-irregularities/"
+  ],
+  "note": "The settlement order dated 3 Dec 2026, 11 applicants (V-Marc India, MD Vikas Garg and 9 others) paying Rs 7.05 crore, the no-admission settlement, and the roughly Rs 7.35 crore returned to the company (confirmed as Rs 4.77 crore principal plus Rs 2.58 crore interest, consistent with the company's own Rs 7.36 crore disclosure) are all confirmed. Draft correctly discards the outlier Rs 9.63 crore combined figure from a single source (Moneylife) per the two-source rule."
  }
 ]
