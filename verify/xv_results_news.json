@@ -8102,5 +8102,73 @@
    "https://lapaasvoice.com/v-marc-india-and-10-others-pay-%E2%82%B97-05-crore-to-settle-sebi-case-over-ipo-irregularities/"
   ],
   "note": "The settlement order dated 3 Dec 2026, 11 applicants (V-Marc India, MD Vikas Garg and 9 others) paying Rs 7.05 crore, the no-admission settlement, and the roughly Rs 7.35 crore returned to the company (confirmed as Rs 4.77 crore principal plus Rs 2.58 crore interest, consistent with the company's own Rs 7.36 crore disclosure) are all confirmed. Draft correctly discards the outlier Rs 9.63 crore combined figure from a single source (Moneylife) per the two-source rule."
+ },
+ {
+  "file": "_drafts/daily/news/187-calcutta-hc-amina-begum-muslim-daughters-maintenance-till-marriage.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.livelaw.in/high-court/calcutta-high-court/muslim-father-must-pay-maintenance-to-unmarried-daughters-till-their-marriage-not-just-majority-calcutta-high-court-563895",
+   "https://www.verdictum.in/calcutta-high-court/a-v-the-state-of-west-bengal-muslim-father-maintain-minor-daughters-married-1628397",
+   "https://lawchakra.in/high-court/calcutta-high-court/muslim-daughters-maintenance/",
+   "https://supremetoday.ai/muslim-father-must-support-daughters-until-marriage-calcutta-high-court-20261224056"
+  ],
+  "note": "Case name, CRR 1935 of 2025, Calcutta HC, Justice Jay Sengupta, father's non-appearance, enhancement from Rs 1,500 to Rs 3,000 per daughter (Rs 6,000 total) running till marriage instead of majority, and reliance on Noor Saba Khatoon v. Mohd. Quasim (AIR 1997 SC 3280) are all confirmed across LiveLaw, Verdictum, LawChakra and SupremeToday. Draft's choice to leave out the precise Supreme Court precedent attribution as unreconciled between sources is reasonable; Noor Saba Khatoon is in fact the case multiple reports cite, but the draft's caution was not misplaced given conflicting source framing. No duplicate found on origin/main search-index.json or legal-updates/index.html."
+ },
+ {
+  "file": "_drafts/daily/news/188-nclat-delhi-mujjakar-khan-jsm-devcons-belated-homebuyer-claim.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://www.livelawbiz.com/ibc/homebuyer-claim-based-on-allotment-letter-and-receipts-must-be-filed-within-prescribed-time-for-verification-by-rp-nclat-563527",
+   "https://supremetoday.ai/nclat-upholds-rejection-of-belated-homebuyer-claim-20261222023"
+  ],
+  "note": "Case name, Company Appeal (AT)(Insolvency) No. 839 of 2026, bench (Justice Rajesh Bindal and Barun Mitra), 14 December 2026 decision, Khan's March 2025 claim filed long after the 5 August 2023 CoC approval (87% voting share), the allotment letter and cash receipts with no corresponding entry in JSM Devcons' books, the 30 January 2026 NCLT Indore order, and dismissal of the appeal are all confirmed by LiveLawBiz and SupremeToday. No duplicate found on the live site."
+ },
+ {
+  "file": "_drafts/daily/news/189-delhi-hc-smithkline-anantaa-gsk-trademark-injunction.json",
+  "verdict": "PASS",
+  "claims_checked": 8,
+  "evidence": [
+   "https://www.livelawbiz.com/trademark/delhi-high-court-restrains-11-entities-from-using-gsk-mark-in-smithkline-trademark-suit-563723",
+   "https://courtkutchehry.com/blog/gsk-cannot-be-used-in-healthcare-company-names-delhi-high-court-grants-interim-injunction-9c144fe5-93a9-4a37-b14c-43a06936f90d",
+   "https://supremetoday.ai/delhi-high-court-restrains-gsk-trademark-infringement-20261223010"
+  ],
+  "note": "Case name, CS(COMM) 25/2024, Justice Purushaindra Kumar Kaurav, 21 December 2026 order, the ten companies plus GSK Foundation Trust, promoters Hemant Kumar Sharma and Arti Sharma, the prima facie infringement/dilution finding and irreparable-harm reasoning are confirmed across LiveLawBiz, CourtKutchehry and SupremeToday. The draft's claim that some defendant entities operate in sectors unrelated to healthcare (described generally rather than named) is corroborated: CourtKutchehry reports the businesses span healthcare, medical device trading, drone technology and infrastructure, so entities such as IDronetechs and Infraconect support the draft's framing even though the lead defendant itself trades in medical/surgical products. Citation (2026) 12 DEL CK 4495 matches CourtKutchehry's reporting; LiveLawBiz uses a different neutral citation for the same order, a normal multi-reporter variance. No duplicate found on the live site."
+ },
+ {
+  "file": "_drafts/daily/updates/178-itat-delhi-prampara-buildcon-reassessment-pecuniary-jurisdiction.json",
+  "verdict": "FIX",
+  "claims_checked": 5,
+  "evidence": [
+   "https://taxguru.in/income-tax/reassessment-invalid-lack-pecuniary-jurisdiction-specific-disclosure-failure-itat-delhi.html",
+   "https://thetaxcorp.in/article/itat-delhi-annuls-reassessment-for-ay-2012-13-for-want-of-pecuniary"
+  ],
+  "note": "Case name, ITA No. 6315/Del/2026, AY 2012-13, the 22 December 2026 order, and the second ground (reopening beyond four years rested on a bare recital of the first proviso to Section 147 without a specific failure-to-disclose) are confirmed by TaxGuru and TheTaxCorp. But the draft's card_summary mischaracterises the first ground: both sources describe it as the ACIT, Circle 20(1), Delhi having lacked pecuniary jurisdiction over the case when issuing the Section 148 notice (the assessed income fell below the Rs 30 lakh threshold for an ACIT to handle), not as a mismatch between the officer who issued the notice and the officer who passed the final order.",
+  "fixes": [
+   {
+    "find": "The officer who issued the Section 148 notice was not the one who passed the reassessment order.",
+    "replace": "The Assessing Officer who issued the Section 148 notice, the ACIT of Circle 20(1), Delhi, lacked pecuniary jurisdiction over the case.",
+    "reason": "Sources describe the first ground as a pecuniary-jurisdiction defect in the notice-issuing officer, not a mismatch between the notice-issuing and order-passing officers."
+   }
+  ]
+ },
+ {
+  "file": "_drafts/daily/updates/179-nclat-delhi-oil-india-fabtech-claim-frozen-resolution-plan.json",
+  "verdict": "FIX",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelawbiz.com/ibc/nclat-dismisses-oil-indias-appeal-seeking-rs-8694-crore-in-project-cost-overruns-from-fabtech-projects-563693",
+   "https://www.sahi.com/news/oil-india-recovery-claim-of-86-94-crore-rejected-by-nclat-in-fabtech-case",
+   "https://supremetoday.ai/nclat-rejects-oil-india-fabtech-claim-20261223001"
+  ],
+  "note": "Company Appeal (AT) (Insolvency) No. 336 of 2022, the 18 December 2026 decision, the Rs 86.94 crore claim filed in July 2021 after the February 2021 CoC approval, the earlier Rs 63.65 crore claim rejected by the RP and never challenged, and the finality/clean-slate reasoning are all confirmed by LiveLawBiz, Sahi and SupremeToday. But the draft's case_name wrongly names the opposing party as the corporate debtor itself: the actual respondent is the Resolution Professional, reported as Oil India Limited vs Vijay Pitamber Lulla & Ors. (2026 LLBiz NCLAT 491), not 'Fabtech Projects and Engineers Pvt. Ltd. & Ors.'",
+  "fixes": [
+   {
+    "find": "\"case_name\": \"Oil India Limited v. Fabtech Projects and Engineers Pvt. Ltd. & Ors.\",",
+    "replace": "\"case_name\": \"Oil India Limited v. Vijay Pitamber Lulla (Resolution Professional of Fabtech Projects and Engineers Pvt. Ltd.) & Ors.\",",
+    "reason": "The formal respondent in this appeal is the Resolution Professional, Vijay Pitamber Lulla, not Fabtech Projects and Engineers Pvt. Ltd. directly."
+   }
+  ]
  }
 ]

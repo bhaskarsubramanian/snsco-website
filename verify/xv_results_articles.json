@@ -4274,5 +4274,54 @@
    "https://www.mondaq.com/india/financial-services/1810008/rbi-opens-the-exit-door-for-low-risk-nbfcs-but-the-fine-print-demands-attention"
   ],
   "note": "The Unregistered Type I NBFC category (Amendment Directions dated 29 April 2026, in force 1 July 2026), the Rs 1,000 crore asset ceiling, the group-aggregation rule, the exemption's limit to Sections 45-IA/45-IC only, the overseas-investment restriction (barred for non-financial, registration+prior approval required for financial), the board-resolution/auditor-exception-report conditions, and the 31 December 2026 PRAVAAH deregistration deadline are all confirmed across at least two independent secondary sources that quote the RBI notification directly (Legal500, Mondaq, Business Standard, TaxGuru, RSM, corporateprofessionals.com). The Section 45-IA Rs 10 crore minimum net owned fund figure with the 31 March 2027 glide path for existing companies is also independently confirmed. The draft correctly identifies and discards a conflicting '30 September 2026' deregistration date found in one source as an apparent holdover from the February 2026 draft. All three related_pages paths verified present in both origin/main and origin/stage-final search indexes. No duplicate found on stage-final or among the other 227 article drafts."
+ },
+ {
+  "file": "_drafts/articles/229-parsi-succession-intestate-wills-probate-article.json",
+  "verdict": "FIX",
+  "claims_checked": 11,
+  "evidence": [
+   "https://www.khaitanco.com/thought-leadership/Probate-no-longer-mandatory-Impact-of-the-Repealing-and-Amending-Act-2025-on-Testamentary-Succession",
+   "https://en.vikaspedia.in/viewcontent/social-welfare/the-repealing-and-amending-act-2025-social-welfare-3?lgn=en",
+   "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-542-bai-avabai-hormusji-tata-trust-versus-shernaz-faroukh-lawyer-ors-535739",
+   "https://www.verdictum.in/supreme-court/bai-avabai-hormusji-tata-trust-v-shernaz-faroukh-lawyer-2026-insc-540-high-court-can-order-probate-dispute-protect-estate-fraud-1614715"
+  ],
+  "note": "The Section 50-56 Parsi intestate scheme (Section 51 equal spouse/child shares, Section 53 representation for a predeceased child's issue, Sections 54-56 for remoter relatives), the exclusion of Parsis from Chapter II of Part V, the 1962 extension of Section 213 to certain Parsi wills and its 2025 repeal, and the Bai Avabai Hormusji Tata Trust v. Shernaz Faroukh Lawyer (2026 INSC 540, 25 May 2026, Justices Pankaj Mithal and Prasanna B. Varale) ruling are all independently confirmed. However, multiple independent sources (Khaitan & Co, Vikaspedia's record of the Act, SCC Online) agree the Repealing and Amending Act, 2025 both received presidential assent AND came into force on 20 December 2025, with 21 December 2025 being at most a notification/publication date in one source, not the commencement date. The draft states throughout (standfirst, a key point, two body paragraphs, the conclusion, one FAQ, the references list and its own verification_notes) that the repeal took effect 'on' or 'from' 21 December 2025, which is one day off the date every source for the Act's commencement actually gives.",
+  "fixes": [
+   {
+    "find": "and from 21 December 2025, after Parliament's Repealing and Amending Act, 2025 omitted Section 213, an executor",
+    "replace": "and from 20 December 2025, after Parliament's Repealing and Amending Act, 2025 omitted Section 213, an executor",
+    "reason": "Sources agree the Act's Section 213 omission came into force on 20 December 2025 (the same date as presidential assent), not 21 December."
+   },
+   {
+    "find": "The Repealing and Amending Act, 2025 omitted Section 213 with effect from 21 December 2025, ending the requirement that an executor or legatee under certain Parsi, Hindu, Buddhist, Sikh or Jain wills made in the former presidency towns first obtain probate before enforcing the will in court.",
+    "replace": "The Repealing and Amending Act, 2025 omitted Section 213 with effect from 20 December 2025, ending the requirement that an executor or legatee under certain Parsi, Hindu, Buddhist, Sikh or Jain wills made in the former presidency towns first obtain probate before enforcing the will in court.",
+    "reason": "Commencement date is 20 December 2025, not 21 December."
+   },
+   {
+    "find": "the repeal operates going forward on wills enforced after 21 December 2025, not on grants already made.",
+    "replace": "the repeal operates going forward on wills enforced after 20 December 2025, not on grants already made.",
+    "reason": "Commencement date is 20 December 2025, not 21 December."
+   },
+   {
+    "find": "the old Section 213 regime would have required probate before 21 December 2025 to enforce it in court",
+    "replace": "the old Section 213 regime would have required probate before 20 December 2025 to enforce it in court",
+    "reason": "Commencement date is 20 December 2025, not 21 December."
+   },
+   {
+    "find": "the probate position changed meaningfully on 21 December 2025, and either answer",
+    "replace": "the probate position changed meaningfully on 20 December 2025, and either answer",
+    "reason": "Commencement date is 20 December 2025, not 21 December."
+   },
+   {
+    "find": "The Repealing and Amending Act, 2025 omitted Section 213 of the Indian Succession Act with effect from 21 December 2025, so an executor or legatee",
+    "replace": "The Repealing and Amending Act, 2025 omitted Section 213 of the Indian Succession Act with effect from 20 December 2025, so an executor or legatee",
+    "reason": "Commencement date is 20 December 2025, not 21 December."
+   },
+   {
+    "find": "Repealing and Amending Act, 2025 (Act No. 37 of 2025), presidential assent 20 December 2025, in force 21 December 2025.",
+    "replace": "Repealing and Amending Act, 2025 (Act No. 37 of 2025), presidential assent and entry into force 20 December 2025.",
+    "reason": "Sources agree assent and commencement were the same date, 20 December 2025."
+   }
+  ]
  }
 ]
