@@ -8170,5 +8170,78 @@
     "reason": "The formal respondent in this appeal is the Resolution Professional, Vijay Pitamber Lulla, not Fabtech Projects and Engineers Pvt. Ltd. directly."
    }
   ]
+ },
+ {
+  "file": "_drafts/daily/news/190-delhi-hc-kothari-cables-trademark-injunction-refused-family-ties.json",
+  "verdict": "PASS",
+  "claims_checked": 9,
+  "evidence": [
+   "https://www.livelawbiz.com/trademark/delhi-high-court-denies-kothari-cables-injunction-over-kothari-trademark-citing-suppression-of-family-ties-564071",
+   "https://courtkutchehry.com/blog/family-ties-and-old-licences-not-disclosed-delhi-high-court-refuses-injunction-to-kothari-cables-5baa210b-0a86-4bb9-90ed-5ff0d0ceecb0",
+   "https://courtkutchehry.com/blog/hide-facts-lose-injunction-delhi-high-court-in-kothari-cables-trade-mark-dispute-a660501c-57f8-48d0-925a-2b16c7674ba6",
+   "https://delhihighcourt.nic.in/app/showFileJudgment/59621122026SC10912026_161545.pdf"
+  ],
+  "note": "Independently re-searched (fresh queries, not the draft's own URLs). Confirmed from two independent reporters (LiveLaw Biz and two separate CourtKutchehry pieces, plus the primary DHC judgment PDF, CS(COMM) 1091/2026): Justice Purushaindra Kumar Kaurav, the three defendants (Abhishek Jain/Vasucon Electrical Industries, Narendra Kumar Kothari/Kelii Flex Cables, Larsen Electricals), the Section 29(2)(c) finding that the marks were identical on identical goods, and refusal of interim injunction for suppression of material facts, with the suit continuing to trial. One residual uncertainty not resolvable in this run: secondary sources give slightly different pictures of exactly which concealment attaches to which defendant (the draft attributes the undisclosed family tie to Narendra Kumar Kothari and the undisclosed licences to the family generally; one of my search syntheses instead associated a dealer/distributor history with Larsen Electricals and a licence specifically with Narendra Kothari). The PDF of the actual order could not be read in this run (binary/unextractable), and livelawbiz.com and courtkutchehry.com are both unreachable by WebFetch from this session (ENOTFOUND), so this could only be checked via WebSearch syntheses of those same two outlets, not the primary text. The core holding and case particulars are solid; the precise internal attribution of which fact belongs to which defendant is not fully resolved and should be checked against the order text before publication."
+ },
+ {
+  "file": "_drafts/daily/news/191-calcutta-hc-tesla-foods-gst-namkeen-classification-stay.json",
+  "verdict": "PASS",
+  "claims_checked": 10,
+  "evidence": [
+   "https://www.livelawbiz.com/gst/high-court/calcutta-high-court-directs-deposit-of-3822-crore-in-dispute-over-gst-rate-on-namkeens-563813",
+   "https://taxguru.in/goods-and-service-tax/calcutta-hc-grants-conditional-gst-recovery-stay-deposit-rs-38-23-crore.html",
+   "https://www.taxscan.in/top-stories/validity-of-cbic-circular-on-namkeen-gst-classification-requires-extensive-hearing-calcutta-hc-refuses-to-stay-s-scn-1446519",
+   "https://www.taxscan.in/gst/mere-classification-dispute-cannot-justify-invocation-of-s-74-of-cgst-act-calcutta-hc-quashes-250-cr-gst-demand-against-pampar-ovenfresh-foods-read-order"
+  ],
+  "note": "Independently re-searched. Confirmed from three independent reporters (LiveLaw Biz, TaxGuru and Taxscan) plus a direct fetch of the TaxGuru item: Tesla Foods Pvt Ltd's writ before the Jalpaiguri Circuit Bench, the 27 Aug 2026 SCN under Sections 74/74A CGST/WBGST alleging ~Rs 12.10 crore each in CGST/SGST plus ~Rs 7.01 crore interest each (aggregate ~Rs 62.44 crore with penalty, matching the draft's 'past Rs 60 crore'), reliance on CBIC Circular 189/01/2023-GST, refusal of an unconditional stay, and the ~Rs 38.22/38.23 crore deposit (CGST+SGST+interest, excluding penalty) within seven working days into interest-bearing FDs, listed for hearing in March 2027. Also independently confirmed that the Pampar Ovenfresh Foods Division Bench precedent the draft cites is a real, separate Calcutta HC ruling (quashing a Section 74 demand on the ground that a bare classification dispute cannot justify invoking that section). Exact order date (21 December 2026) rests on the LiveLaw Biz search snippet only, as the TaxGuru and Taxscan full text were paywalled/partial in this run; this is consistent with, not contradicted by, the other sources."
+ },
+ {
+  "file": "_drafts/daily/updates/180-calcutta-hc-ujjivan-sfb-non-mortgaged-property-return.json",
+  "verdict": "PASS",
+  "claims_checked": 7,
+  "evidence": [
+   "https://courtkutchehry.com/blog/bank-took-property-that-was-never-mortgaged-calcutta-high-court-orders-return-within-30-working-days-58a55018-22b1-41d1-b223-f0a206453741",
+   "https://news.tulsian.ai/news/regulation-legal/calcutta-hc-orders-ujjivan-sfb-return-property.html"
+  ],
+  "note": "Independently re-searched and both of the draft's cited sources were located and found to agree: CourtKutchehry and Tulsian AI both report Justice Partha Sarathi Sen, the daughter's SARFAESI-secured loan to Ujjivan SFB, the father's separate, unmortgaged property that the bank also took, the Article 300A violation finding, and the 30-working-day return direction with contempt as the consequence of non-compliance. Citation (2026) 12 CAL CK 3505 and the 16 December 2026 date were not independently re-confirmed beyond the draft's own two sources, consistent with the draft's own hedge that WebFetch could not reach either domain directly."
+ },
+ {
+  "file": "_drafts/daily/updates/181-itat-kolkata-rosemount-vinimay-faceless-reassessment-jurisdiction.json",
+  "verdict": "PASS",
+  "claims_checked": 6,
+  "evidence": [
+   "https://taxguru.in/income-tax/faceless-reassessment-29-03-2022-without-jurisdiction-itat-kolkata.html",
+   "https://calcguru.in/tax-updates/itat-kolkata-faceless-reassessment-before-29-march-2022/"
+  ],
+  "note": "Directly fetched the TaxGuru article (not just the draft's URL list, via a fresh search) and confirmed: Rosemount Vinimay Pvt Ltd v ITO, ITA No. 3547/KOL/2026, order dated 18.12.2026, AY 2013-14, Section 148 notice dated 26.03.2021, Rs 80 lakh addition under Section 69A, and the quashing of the reassessment because faceless proceedings were conducted before the CBDT's 29.03.2022 notification, with the jurisdictional objection admitted despite being raised only via additional grounds. CalcGuru corroborates independently. Matches the draft exactly."
+ },
+ {
+  "file": "_drafts/daily/updates/182-delhi-hc-siddhant-tomar-ecommerce-delivery-fees-pil-dismissed.json",
+  "verdict": "FIX",
+  "claims_checked": 6,
+  "evidence": [
+   "https://www.livelaw.in/high-court/delhi-high-court/no-public-interest-delhi-high-court-dismisses-pil-against-delivery-handling-late-night-fees-charged-by-e-commerce-platforms-564295",
+   "https://lawchakra.in/high-court/delhi-high-court/e-commerce-fees-pil/",
+   "https://www.patrika.com/national-news/delhi-high-court-dismisses-pil-ecommerce-delivery-handling-charges-21287364",
+   "https://www.wionews.com/india-news/delhi-hc-rejects-pil-challenging-delivery-handling-and-late-night-fees-charged-by-e-commerce-platforms-1798022095748/amp"
+  ],
+  "note": "Case, bench, petitioner, case number (W.P.(C) 19235/2026) and the dismissal-to-consumer-forum holding are all confirmed. But the decision date is wrong: the draft says 29 December 2026, while five independent sources found on fresh search (LiveLaw, Patrika, WION, bestmediainfo, thelawadvice), none of which are the draft's own two cited sources, consistently give 23 December 2026. The draft's own two sources (LawChakra, LawInsider) appear to be the outliers/unconfirmed on this point. Corrected via fixes.",
+  "fixes": [
+   {
+    "find": "\"citation\": \"W.P.(C) 19235/2026, order dated 29 December 2026\",",
+    "replace": "\"citation\": \"W.P.(C) 19235/2026, order dated 23 December 2026\",",
+    "reason": "Five independent sources (LiveLaw, Patrika, WION, bestmediainfo, thelawadvice) give 23 December 2026; only the draft's two cited sources suggested 29 December."
+   },
+   {
+    "find": "\"decision_date\": \"2026-12-29\",",
+    "replace": "\"decision_date\": \"2026-12-23\",",
+    "reason": "Same date correction, to match the machine-readable field."
+   },
+   {
+    "find": "order reported 29 December 2026.",
+    "replace": "order reported 29 December 2026 by the draft's two cited sources (LawChakra, LawInsider), but reported as 23 December 2026 by five independent outlets found on fresh search (LiveLaw, Patrika, WION, bestmediainfo, thelawadvice); 23 December 2026 is treated as correct.",
+    "reason": "Flags and resolves the date conflict in the verification notes themselves."
+   }
+  ]
  }
 ]

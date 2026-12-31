@@ -4323,5 +4323,17 @@
     "reason": "Sources agree assent and commencement were the same date, 20 December 2025."
    }
   ]
+ },
+ {
+  "file": "_drafts/articles/230-nri-oci-surrogacy-india-citizenship-bar-article.json",
+  "verdict": "PASS",
+  "claims_checked": 12,
+  "evidence": [
+   "https://www.advocatekhoj.com/library/bareacts/surrogacyregulationact2021/2.php",
+   "https://thelegalquorum.com/case-summary-baby-manji-yamada-v-union-of-india-2008-13-scc-518/",
+   "https://egazette.gov.in/WriteReadData/2024/252270.pdf",
+   "https://www.scconline.com/blog/post/2025/10/11/sc-retrospective-application-of-age-limit-under-surrogacy-act/"
+  ],
+  "note": "Independently re-searched. Confirmed: Section 2(1)(h)'s couple definition (legally married Indian man and woman); the Act's assent on 25 Dec 2021 and commencement 25 Jan 2022; the Baby Manji Yamada v Union of India, (2008) 13 SCC 518 facts and outcome (Jaipur identity certificate issued 1 Nov 2008, not a passport); the Surrogacy (Regulation) Amendment Rules 2024 notified 21 Feb 2024 (G.S.R. 119(E)) allowing a donor gamete on District Medical Board certification, at least one gamete still from the couple; and the Arun Muthuvel v Union of India litigation (SC diary/SLP 26590/2022), which independently checks out as one real, ongoing matter producing orders in Oct 2023, Feb 2024 and May 2024 and the final 9 Oct 2025 judgment (2025 INSC 1209, Nagarathna and Viswanathan JJ) holding Section 4(iii)(c)(I)'s age bar non-retrospective -- this corroborates the draft's own appropriately hedged treatment of that case name. The 2015 MHA exit-permission circular's core rule (no exit for a surrogacy-born child of a foreign national/OCI cardholder) is confirmed from multiple Indian-mission sources, though the exact circular reference number varies slightly across secondary sources (as the draft itself flags) and could not be checked against the primary MHA text (network-blocked in this run too). Structural compliance with LONGFORM_22DEC verified: ~5,411 words, 13 sections, 8 FAQs, 17 references. All five related_pages paths confirmed to exist in origin/main:assets/search-index.json. No BCI Rule 36 issues (no claim of firm results/clients/experience)."
  }
 ]
