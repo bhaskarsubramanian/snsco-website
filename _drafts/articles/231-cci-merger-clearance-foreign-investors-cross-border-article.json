@@ -1,0 +1,221 @@
+{
+  "slug": "cci-merger-clearance-foreign-investors-cross-border-article",
+  "title": "CCI Merger Clearance for Foreign Investors: The Deal Value Threshold and Cross-Border M&A in India",
+  "subtitle": "A foreign fund closing a deal outside India, or a foreign company buying into an Indian target, can still need clearance from the Competition Commission of India, even where the target's own balance sheet looks too small to matter. Here is when that happens, what the 2024 Combination Regulations changed, and what the Supreme Court's 2026 ruling in the Amazon-Future Coupons case means for how final a CCI approval really is.",
+  "meta_description": "When a foreign investor's India deal needs CCI approval under Section 5's Deal Value Threshold, and how the 2024 Combination Regulations treat gun-jumping.",
+  "practice_area": "Corporate Law & M&A",
+  "authors": [
+    {
+      "name": "Bhaskar Subramanian",
+      "role": "Partner, S&S Co. Advocates & Solicitors"
+    },
+    {
+      "name": "Adv. Anupam",
+      "role": "Senior Associate, S&S Co. Advocates & Solicitors"
+    }
+  ],
+  "author": "Bhaskar Subramanian, Adv. Anupam",
+  "author_role": "Partner, S&S Co. Advocates & Solicitors; Senior Associate, S&S Co. Advocates & Solicitors",
+  "as_on_date": "2027-01-02",
+  "seo_title": "CCI Merger Clearance for Foreign Investors",
+  "standfirst": "Closing a deal outside India does not, by itself, keep it outside the reach of the Competition Commission of India. A transaction can owe the Commission a notice because of the size of the parties' balance sheets, or, since 2023, purely because of what was paid for a target with meaningful business in India, whatever the target's own revenue happens to be. Foreign acquirers, private equity funds and the counsel advising them now have to run two separate jurisdictional tests, check whether an exemption actually applies once a deal crosses either one, and fit the answer into a review timeline that changed twice in three years. This piece sets out the current rules in the order a deal team actually has to apply them, and closes with what the Supreme Court said in May 2026 about how firmly a CCI approval, once given, can be relied upon.",
+  "key_points": [
+    "The Competition (Amendment) Act, 2023 added a Deal Value Threshold under Section 5(d): a transaction worth more than Rs 2,000 crore needs CCI notice if the target has ‘substantial business operations in India,’ regardless of the target's own asset or turnover size.",
+    "The Competition Commission of India (Combinations) Regulations, 2024, effective 10 September 2024, replaced the 2011 regulations and now set the Form I filing fee at Rs 30 lakh and the Form II fee at Rs 90 lakh.",
+    "A transaction that crosses the Deal Value Threshold cannot fall back on the de minimis target exemption, even where the target's India assets sit below Rs 450 crore or its turnover below Rs 1,250 crore.",
+    "Section 32 lets the Commission examine an arrangement made entirely outside India if it has an appreciable adverse effect on competition within India, so signing and closing abroad does not by itself take a deal out of CCI's reach.",
+    "The outer limit for the Commission to clear or block a combination fell from 210 to 150 days under the 2023 amendment, and the Commission must now form its prima facie opinion within 30 calendar days of a complete notice rather than 30 working days.",
+    "Gun-jumping, implementing a notifiable combination before clearance, can be penalised under Section 43A up to 1 percent of the parties' turnover, assets or the transaction value, whichever is higher, and that exposure does not depend on whether the underlying deal is later cleared on the merits.",
+    "The Supreme Court's 27 May 2026 ruling in Amazon.com NV Investment Holdings LLC v. Competition Commission of India & Ors. (2026 INSC 576) held that once the Commission approves a combination under Section 31(1), it cannot later keep that approval ‘in abeyance’ or reopen it outside the Act's own review window.",
+    "A foreign acquirer's CCI filing runs on a separate statutory clock from any sectoral FDI approval and the Press Note 3 land-border screening that may also apply, and the two processes need to be sequenced rather than assumed to move together."
+  ],
+  "sections": [
+    {
+      "heading": "The Short Answer",
+      "paragraphs": [
+        "A foreign investor's acquisition, merger or joint venture needs prior approval from the Competition Commission of India whenever it qualifies as a ‘combination’ under Section 5 of the Competition Act, 2002, whether that threshold is crossed on the parties' asset or turnover size under the older clauses of Section 5, or, since the Competition (Amendment) Act, 2023, on the separate Deal Value Threshold added as Section 5(d). Where the deal is signed or where it closes does not settle the question on its own: Section 32 lets the Commission reach an arrangement made wholly outside India if it has an appreciable adverse effect on competition within the country. A small Indian target carrying a large price tag, a platform business with little revenue but a wide user base, or a foreign-to-foreign merger between two groups that each sell into India, can all fall within the Commission's jurisdiction even though nothing about the paperwork looks, at first glance, like an Indian transaction.",
+        "Three separate questions decide whether a specific cross-border deal owes the Commission a filing: whether it meets the ordinary asset or turnover thresholds in Section 5, whether it meets the newer Deal Value Threshold, and whether an exemption, the de minimis target exemption or Green Channel eligibility, takes it back out again once it has crossed one of those gates. Each of those three questions has moved since 2023, and a deal team working from an old internal memo is about as likely to miss a filing obligation as it is to over-notify a transaction that never needed one.",
+        "What follows works through each question in the order a deal team actually applies it, then looks at how a CCI filing sits alongside the separate approval a foreign investor may also need under India's foreign exchange law, and closes with what the Supreme Court said in May 2026 about how final a CCI approval, once granted, can really be treated."
+      ]
+    },
+    {
+      "heading": "What Counts as a 'Combination' and Who Has to Notify",
+      "paragraphs": [
+        "Section 5 of the Competition Act, 2002 defines a ‘combination’ to cover the acquisition of shares, voting rights, control or assets, and certain mergers and amalgamations, once the parties cross specified financial thresholds measured on a standalone and group basis, in India and worldwide. Those thresholds are periodically revised by the Ministry of Corporate Affairs and were last raised in March 2024 alongside the de minimis exemption discussed below; a deal team should check the current figures on the Commission's own notifications page rather than rely on a number carried over from an earlier transaction, since even a modest revision can pull a deal in or push it out.",
+        "The duty to notify sits with the acquirer in a share or asset acquisition, and jointly with the merging or amalgamating entities where the combination takes that form. For a foreign acquirer, this usually means the foreign parent or the fund entity making the investment, and not its Indian subsidiary alone, has to be named as the notifying party and has to be in a position to certify the information the notice requires, including group turnover and asset figures that the fund's own compliance team, rather than Indian counsel alone, will need to pull together.",
+        "A transaction cannot be ‘given effect’ before the Commission clears it or the statutory waiting period lapses, which means signing a binding agreement is ordinarily fine, but completing the transfer of shares, assets or control, or taking steps that amount to early integration, is not. That distinction between signing and closing is where most of the practical risk in this area sits, and it is the subject of its own section below."
+      ]
+    },
+    {
+      "heading": "The Deal Value Threshold: Why It Was Added and How the Test Works",
+      "paragraphs": [
+        "The Competition (Amendment) Act, 2023 inserted a Deal Value Threshold as Section 5(d), aimed squarely at a gap the older asset and turnover thresholds left open: an acquirer paying a large sum for a target that is asset-light, data-rich or still pre-revenue could close the deal without any CCI filing, simply because the target's own balance sheet sat well under the traditional thresholds. The Ministry of Corporate Affairs notified the threshold figure, and the Commission brought in the accompanying Combination Regulations, 2024, together on 9 and 10 September 2024.",
+        "The test has two parts, and both have to be satisfied. First, the value of the transaction, counting direct and indirect consideration and any deferred component, has to exceed Rs 2,000 crore. Second, the target has to have ‘substantial business operations in India.’ Commentary on the 2024 rules describes the second limb as running on different measures depending on the sector: for a digital business, a target meets the test if 10 percent or more of its global end users or business users, or 10 percent or more of its global gross merchandise value, sits in India; for a business outside that digital category, the test looks instead at whether 10 percent or more of the target's global turnover is generated in India and that Indian turnover itself exceeds Rs 500 crore.",
+        "Both limbs of the test matter for a foreign acquirer evaluating a technology, platform or consumer-internet target in particular, since a company with a modest balance sheet and a large Indian user base is exactly the profile this threshold was built to catch. A target with no real India footprint at all, measured against either the user-base or turnover tests, falls outside Section 5(d) even at a very high deal value, which keeps the provision from reaching every large global transaction that merely happens to involve an Indian seller or an Indian-incorporated holding entity somewhere in the structure."
+      ]
+    },
+    {
+      "heading": "The De Minimis Target Exemption, and Why It Does Not Rescue a Deal Value Threshold Filing",
+      "paragraphs": [
+        "Separately from the Deal Value Threshold, Indian merger control has long carried a de minimis exemption for small targets: where the target being acquired has assets in India below a notified figure, or turnover in India below a notified figure, the transaction is exempt from notification under Section 5 even if the acquirer itself is large. Notifications dated 7 March 2024 raised those figures to Rs 450 crore in assets and Rs 1,250 crore in turnover, up from the Rs 350 crore and Rs 1,000 crore levels that had applied before.",
+        "A foreign acquirer buying a genuinely small Indian company, one that clears neither the raised de minimis figures nor, separately, a Rs 2,000 crore deal value, is likely to be able to close without a CCI filing at all. Where the two tests point in different directions, however, the exemption does not help: a transaction that meets the Deal Value Threshold cannot rely on the de minimis exemption merely because the target's own assets or turnover sit below the de minimis figures. The two gates are deliberately independent, and a deal team that checks only the de minimis numbers, on the reasoning that the target looks small, can miss a filing obligation that the deal's price alone has already triggered."
+      ]
+    },
+    {
+      "heading": "Foreign-to-Foreign Deals and the Reach of Section 32",
+      "paragraphs": [
+        "A combination between two foreign groups, signed and completed entirely outside India, is not automatically outside the Commission's jurisdiction. Section 32 of the Act gives the Commission the power to inquire into an acquisition, merger or amalgamation taking place outside India if it has, or is likely to have, an appreciable adverse effect on competition within the relevant market in India. Commentators read this provision broadly: it is not limited by where an entity is incorporated or where the underlying agreement was executed, only by the effect the arrangement has on competition inside the country.",
+        "In practice, a foreign-to-foreign deal that crosses the ordinary Section 5 thresholds, applied on a worldwide and India basis as those thresholds require, has to notify the Commission regardless of its connection to an Indian business beyond meeting those figures. The harder question, and the one that remains less settled, is what happens to an offshore deal that does not cross the Section 5 thresholds at all but still has some effect on an Indian market: the Commission's power under Section 32 to reach such a transaction exists on the statute, but exercising it calls for the Commission to establish jurisdiction on its own facts each time, rather than applying an automatic numerical trigger the way Section 5 does. A foreign acquirer with no intention of selling into India, and no Indian subsidiary, joint venture or distribution arrangement of its own, is in a materially different position from one whose target, supplier or customer base touches the Indian market even indirectly, and that difference is worth running past competition counsel before assuming a deal is too far offshore to matter."
+      ]
+    },
+    {
+      "heading": "Form I and Form II: Filing the Right Notice",
+      "paragraphs": [
+        "The Competition Commission of India (Combinations) Regulations, 2024 set out two forms for a combination notice. Form I is the default and shorter filing, used for the great majority of transactions that present little overlap risk between the parties. Form II calls for considerably more detail and is reserved for transactions the Commission or the notifying parties themselves assess as carrying a meaningful risk to competition, typically because the parties compete directly in the same market or sit in a supplier and customer relationship with each other in India. The Commission retains the power to require a Form I filing to be converted to Form II if the information first submitted does not let it form a view.",
+        "The filing fee payable to the Commission, as set out in the current regulations, is Rs 30 lakh for a Form I notice and Rs 90 lakh for a Form II notice, both increased from the Rs 20 lakh and Rs 65 lakh figures that applied under the earlier fee schedule. Where a Form I filing is later converted to Form II, the fee already paid is adjusted against the higher fee rather than charged again in full. For a foreign acquirer budgeting a deal timetable, the choice between the two forms affects both the fee and the depth of competitive-overlap analysis, including market-share data the fund may not have readily available for an India-specific market definition, that the notice has to contain."
+      ]
+    },
+    {
+      "heading": "The Green Channel Route",
+      "paragraphs": [
+        "Where a transaction genuinely presents no horizontal overlap, no vertical supply relationship and no complementary business connection between the parties in India, the Combination Regulations let the parties file under the Green Channel and treat the combination as approved on filing itself, without waiting for the Commission to complete its ordinary review. This route suits a foreign fund making a purely financial investment in an Indian business that has nothing to do with the fund's other portfolio holdings, and it can materially shorten the time between signing and closing where it genuinely applies.",
+        "The word ‘genuinely’ carries real weight here. Green Channel approval is deemed on filing, but it remains open to the Commission to review the underlying facts afterward, and an incorrect self-assessment, for instance because a fund's other portfolio company turns out to compete with the target after all, can unwind the deemed approval and expose the parties to the ordinary consequences of an unnotified or wrongly notified combination. A foreign investor with a broad existing India portfolio, rather than a single clean first investment, should treat a Green Channel self-assessment as something to document carefully rather than a box to tick quickly to save time."
+      ]
+    },
+    {
+      "heading": "How Long Review Actually Takes, After the 2023 Amendment",
+      "paragraphs": [
+        "Before the 2023 amendment, a notified combination could not be given effect for 210 days from the date of notice, the outer limit within which the Commission had to complete its review under the unamended Section 6(2A). The Competition (Amendment) Act, 2023 cut that outer limit to 150 days, and shortened several of the intermediate steps to match: the period for the Commission to respond to a show-cause notice fell from 30 days to 15 days, and several publication, objection and information periods that had run in working days were recast in calendar days.",
+        "The same 2023 amendment inserted a new sub-section, Section 29(1B), requiring the Commission to form its prima facie opinion on whether a notified combination is likely to cause an appreciable adverse effect on competition within 30 days of the notice, running in calendar days rather than the 30 working days the Commission had previously been allowed. A combination is treated as approved if the Commission does not form that opinion within the window, which gives a foreign acquirer a real, if tight, outer date by which to expect at least a first signal on a straightforward deal.",
+        "None of this removes the practical reality that a deal referred for a Form II filing, or one where the Commission issues information requests that stop the clock, takes materially longer than a clean Form I matter. A closing timetable built around the statutory minimum, rather than around what a comparable deal actually took in recent practice, is the single most common scheduling mistake foreign deal teams make on an India-facing transaction."
+      ]
+    },
+    {
+      "heading": "Gun-Jumping: What It Costs, and What a Foreign Acquirer Gets Wrong",
+      "paragraphs": [
+        "Section 43A of the Act penalises a party that gives effect to a notifiable combination before the Commission clears it or the statutory waiting period lapses, a practice generally described as gun-jumping. The penalty can extend to 1 percent of the total turnover or assets of the parties, or the value of the transaction, whichever is higher, and that exposure arises from the act of closing or integrating early, independent of whether the underlying combination would later have been cleared on its merits. For an acquisition, the penalty falls on the acquiring party; for a merger or amalgamation, it can fall on every merging party.",
+        "Gun-jumping is not limited to a party simply closing the transaction without waiting. It also covers exchanging competitively sensitive information between the parties, or beginning to integrate operations, sales teams or pricing, before clearance. Foreign acquirers running a global integration-planning process on a standard post-signing timeline, the kind built for jurisdictions with no suspensory merger control, are a recurring source of gun-jumping risk in India precisely because the planning template assumes a freedom to start integrating that the Indian clock does not actually give them.",
+        "Separately from Section 43A, the Act also penalises a false statement or a material omission in the information furnished to the Commission under Section 44, a provision distinct from gun-jumping since it concerns the accuracy of what was disclosed rather than the timing of closing. The two provisions address different conduct and carry different consequences, and confusing one for the other, as the case discussed next illustrates, is itself a source of real legal uncertainty."
+      ]
+    },
+    {
+      "heading": "The Amazon-Future Coupons Ruling and the Limits of Reopening an Approval",
+      "paragraphs": [
+        "On 27 May 2026, a Bench of Justices Vikram Nath and Sandeep Mehta delivered the Supreme Court's judgment in Amazon.com NV Investment Holdings LLC v. Competition Commission of India & Ors. (2026 INSC 576), setting aside both the Commission's 2021 order and the National Company Law Appellate Tribunal's 2022 order. The Commission had imposed a Rs 202 crore penalty and purported to hold Amazon's already-approved 2019 investment in Future Coupons Private Limited ‘in abeyance,’ on the basis that Amazon had not fully disclosed its strategic intent behind the investment when it first sought approval.",
+        "The Supreme Court held that once the Commission approves a combination under Section 31(1), it has no statutory power to keep that approval in abeyance, or to compel a fresh filing, after the period allowed for reviewing the combination has run out: a final approval, once granted, cannot be reopened by administrative action outside the review mechanism the Act itself sets up. The Court is reported to have described Section 43A as a penal provision of limited jurisdictional scope, reading it as directed at non-notification rather than at reopening an approval already given on an allegation of incomplete disclosure. The Commission was directed to refund the penalty with 6 percent simple annual interest.",
+        "For a foreign investor, the practical effect is an added degree of closing certainty: a combination cleared by the Commission is not something a later change of regulatory mood, or a later dispute between the parties themselves over the strategic purpose of the investment, can unwind outside the Act's own review window. That certainty is not, however, a license to treat the initial disclosure in a notice loosely. The ruling turns on the Commission's lack of power to reopen a final approval after the fact, not on any finding that incomplete disclosure at the time of filing carries no consequence at all; a notice that misstates or omits material information remains exposed to scrutiny and to penalty under Section 44 while the Commission's own review period is still running."
+      ]
+    },
+    {
+      "heading": "Sequencing CCI Clearance Against FDI Approval and Press Note 3",
+      "paragraphs": [
+        "A CCI filing is not the only regulatory clock a foreign investor has to watch. Where the investment also requires government approval under the Foreign Exchange Management (Non-Debt Instruments) Rules, 2019, because the sector sits outside the automatic route or because the investor is based in, or has a beneficial owner based in, a country sharing a land border with India, that approval under Press Note 3 of 2020 runs on its own timeline before the Department for Promotion of Industry and Internal Trade and the concerned ministry, entirely separate from the Commission's review.",
+        "The two processes are not substitutes for each other, and clearing one says nothing about the other. A transaction can receive CCI approval well before FDI approval comes through, or the reverse, and a transaction document that treats ‘regulatory approval’ as a single condition precedent, rather than naming both approvals separately with their own long-stop dates, tends to create avoidable disputes between the parties about whose condition has actually been satisfied and when. Foreign investors accustomed to a single merger-control gate in their home jurisdiction should expect an India-facing deal in a restricted sector to carry at least two separate gates, sometimes three once sectoral regulators such as the Reserve Bank of India or the insurance or telecom regulator are added to the mix."
+      ]
+    },
+    {
+      "heading": "What the Commission Can Actually Order",
+      "paragraphs": [
+        "Section 31 of the Act gives the Commission three broad outcomes once it completes its review of a notified combination: it can approve the combination as notified, approve it subject to modifications the parties agree to carry out, typically a structural remedy such as divesting an overlapping business line, or, where it is satisfied the combination is likely to cause an appreciable adverse effect on competition and no acceptable modification resolves that concern, disapprove it. Outright disapproval remains rare in practice for most foreign-investor transactions, since the typical cross-border deal reaching CCI's desk involves a financial or strategic investor with limited existing India overlap rather than a head-to-head combination between direct competitors.",
+        "Where the Commission does flag a concern, the more common outcome is a negotiated modification, often agreed through an informal pre-filing consultation before the formal notice is even submitted. A foreign acquirer planning a deal in a concentrated Indian sector, logistics, healthcare platforms and digital commerce have all drawn Commission attention in recent combination orders, gains real value from engaging competition counsel early enough to have that conversation with the Commission before the statutory clock starts running, rather than discovering a modification requirement only after a formal Form I or Form II notice has already been filed."
+      ]
+    },
+    {
+      "heading": "A Worked Example: A Singapore Fund Acquiring an Indian Logistics Platform",
+      "paragraphs": [
+        "A Singapore-incorporated private equity fund agrees to acquire a 40 percent stake in an Indian logistics technology platform for the rupee equivalent of Rs 2,400 crore. The platform itself reports Indian turnover of roughly Rs 180 crore, well under both the traditional Section 5 turnover thresholds and the de minimis figure of Rs 1,250 crore. On the older test alone, the deal would likely have escaped CCI notification entirely. Because the transaction value exceeds Rs 2,000 crore, however, the fund has to test the target against the substantial business operations limb of Section 5(d): if the platform's user base, drivers and business customers together, draws 10 percent or more of its activity from India, or its India revenue alone exceeds Rs 500 crore and represents 10 percent or more of a relevant global figure, the Deal Value Threshold is triggered regardless of how small the target's balance sheet looks.",
+        "Assuming the threshold is triggered, the fund checks whether the platform's business overlaps with any other portfolio company the fund already holds in India; finding none, it files under the Green Channel and treats the combination as approved on filing. Separately, because the fund's ultimate beneficial ownership sits with investors who are not from a land-border country and the sector carries no sectoral FDI restriction, no Press Note 3 or government-route approval is needed, and the only other approval the deal requires is the routine FEMA reporting, Form FC-GPR, once the shares are actually allotted. The CCI filing and the FEMA reporting therefore run on genuinely independent tracks in this example, but the transaction agreement still names both as separate conditions with their own long-stop dates, since the fund has no certainty at signing that either the overlap assessment or the sectoral position will come out the way the deal team expects."
+      ]
+    },
+    {
+      "heading": "Common Mistakes, and Where This Area of Law Still Moves",
+      "paragraphs": [
+        "The recurring errors in this area are less about misunderstanding the law than about applying an outdated or an imported version of it. A deal team relying on pre-2023 figures for the review timeline, or assuming the older asset and turnover thresholds are the only gate a transaction has to clear, is the most common mistake, since the Deal Value Threshold catches exactly the asset-light, high-value targets that a balance-sheet-only test would have waved through.",
+        "A second, closely related error is treating the de minimis exemption and the Deal Value Threshold as interchangeable small-deal carve-outs, when the two operate on entirely separate logic and the second overrides the first wherever both are in play. A third is building a global integration timeline that assumes the freedom to begin combining operations once signing is complete, an assumption that holds in jurisdictions without a suspensory regime but exposes the parties to Section 43A liability in India. A fourth, and perhaps the most avoidable, is treating CCI clearance and FDI or Press Note 3 approval as a single regulatory step in the closing mechanics, when the transaction document needs to track each separately to avoid a genuine dispute about whether closing conditions have actually been met.",
+        "Indian merger control has changed twice in three years, first through the 2023 amendment and then through the 2024 regulations that operationalised it, and there is no reason to expect the pace to slow. The precise reach of Section 32 over an offshore deal that falls short of the Section 5 thresholds altogether remains less settled than the statutory language alone suggests, and the Commission's own approach to Green Channel eligibility, particularly what counts as an ‘affiliate’ for the purpose of assessing overlap, continues to be refined through the Commission's rules and its combination orders. A jurisdictional analysis done even a year ago deserves a fresh look before the next transaction, particularly where the earlier deal predates the 2024 Combination Regulations or the Supreme Court's 2026 ruling on how final an approval actually is. Competition counsel retained early, before the structure of the deal is locked and certainly before signing, remains the most reliable way to avoid discovering a filing obligation, or a gun-jumping exposure, only after the transaction has already closed."
+      ]
+    }
+  ],
+  "conclusion": [
+    "Merger control for a foreign investor in India now turns on more than one gate, and the gates do not move together. The Deal Value Threshold added in 2023 catches deals the older asset and turnover tests would have missed, the de minimis exemption does not rescue a transaction that threshold has already caught, and closing outside India does not by itself put a deal beyond the Commission's reach under Section 32. The 2024 regulations shortened the review clock and widened the Green Channel, and the Supreme Court's 2026 ruling in the Amazon-Future Coupons matter gave deal parties real assurance that a final approval, once granted, stays final.",
+    "None of that removes the underlying discipline a cross-border deal still needs: run both jurisdictional tests on current figures, check whether an exemption genuinely applies rather than assuming it does, build a closing timetable around how long review actually takes in current practice rather than the statutory minimum, and treat CCI clearance and any separate FDI or Press Note 3 approval as two conditions to track, not one."
+  ],
+  "faqs": [
+    {
+      "q": "Does a foreign company need CCI approval for a deal signed and completed entirely outside India?",
+      "a": "It can, even though neither signing nor closing happens in India. Section 32 of the Competition Act, 2002 lets the Commission examine an arrangement made wholly outside the country if it has an appreciable adverse effect on competition within India, and a foreign-to-foreign deal that crosses the ordinary Section 5 thresholds has to notify the Commission regardless of where it is executed."
+    },
+    {
+      "q": "What is the Deal Value Threshold, and when does it apply instead of the usual asset or turnover test?",
+      "a": "The Deal Value Threshold, added as Section 5(d) by the Competition (Amendment) Act, 2023, requires CCI notice for any transaction worth more than Rs 2,000 crore where the target has substantial business operations in India, measured by India user base, gross merchandise value or turnover depending on the sector. It applies on top of, not instead of, the older asset and turnover thresholds, so a deal can trigger either test independently."
+    },
+    {
+      "q": "Can a foreign acquirer use the Green Channel to avoid the usual waiting period?",
+      "a": "Yes, where the transaction genuinely has no horizontal overlap, vertical relationship or complementary connection between the parties in India. A Green Channel filing is deemed approved on submission, but the deemed approval can be unwound if the Commission later finds the self-assessment was wrong, so it needs to be documented carefully rather than used as a routine shortcut."
+    },
+    {
+      "q": "How long does CCI merger review actually take now?",
+      "a": "The outer statutory limit fell from 210 to 150 days under the Competition (Amendment) Act, 2023, and the Commission must form its prima facie opinion within 30 calendar days of a complete notice. A straightforward Form I filing with no information gaps can clear well inside that window, while a Form II filing or one met with information requests takes materially longer."
+    },
+    {
+      "q": "Does the de minimis exemption protect a small Indian target from a Deal Value Threshold filing?",
+      "a": "No. The de minimis exemption, currently set at Rs 450 crore in assets or Rs 1,250 crore in turnover in India, operates independently of the Deal Value Threshold. A transaction that crosses the Rs 2,000 crore deal value and the substantial-business-operations test still needs notification even where the target's own assets or turnover sit comfortably below the de minimis figures."
+    },
+    {
+      "q": "What counts as gun-jumping, and how much can the CCI fine for it?",
+      "a": "Gun-jumping means giving effect to a notifiable combination, by closing, exchanging competitively sensitive information or beginning operational integration, before CCI clearance or the expiry of the statutory waiting period. Section 43A allows a penalty of up to 1 percent of the parties' turnover, assets or the transaction value, whichever is higher, regardless of whether the deal is eventually cleared."
+    },
+    {
+      "q": "What did the Supreme Court decide in the Amazon-Future Coupons case, and does it change merger control practice?",
+      "a": "In its 27 May 2026 judgment (2026 INSC 576), the Supreme Court held that once the Commission approves a combination under Section 31(1), it cannot later keep that approval in abeyance or reopen it outside the Act's own review window, even on an allegation of incomplete disclosure. The ruling strengthens closing certainty for cleared deals, though a notice that misstates material information remains exposed to scrutiny and penalty under Section 44 while the Commission's review period is still running."
+    },
+    {
+      "q": "Does CCI clearance replace the separate FDI or Press Note 3 approval a foreign investor may need?",
+      "a": "No. CCI clearance and any government approval required under the Foreign Exchange Management (Non-Debt Instruments) Rules, 2019, including Press Note 3 screening for investors connected to a land-border country, run on entirely separate tracks before different authorities. A transaction document should name both as distinct conditions precedent with their own long-stop dates rather than treat regulatory approval as a single step."
+    }
+  ],
+  "references": [
+    "Competition Act, 2002, Sections 5, 6, 29, 30, 31, 32, 43A and 44",
+    "Competition (Amendment) Act, 2023 (received presidential assent 11 April 2023)",
+    "Competition (Amendment) Act, 2023, amending Section 6(2A) to reduce the outer combination-review timeline from 210 to 150 days",
+    "Competition (Amendment) Act, 2023, inserting Section 29(1B) setting a 30-calendar-day window for the Commission's prima facie opinion",
+    "Ministry of Corporate Affairs notification dated 9 September 2024 notifying the Deal Value Threshold under Section 5(d)",
+    "Competition Commission of India (Combinations) Regulations, 2024 (effective 10 September 2024)",
+    "Competition (Criteria for Exemption of Combinations) Rules, 2024 (Green Channel eligibility criteria)",
+    "Ministry of Corporate Affairs notifications dated 7 March 2024 revising the de minimis target exemption to Rs 450 crore in assets and Rs 1,250 crore in turnover",
+    "Schedule I to the Competition Commission of India (Combinations) Regulations, 2024 (Form I fee of Rs 30 lakh, Form II fee of Rs 90 lakh)",
+    "Competition Commission of India, combination notice filing fee schedule, cci.gov.in",
+    "Amazon.com NV Investment Holdings LLC v. Competition Commission of India & Ors., 2026 INSC 576 (Supreme Court, 27 May 2026)",
+    "Competition Commission of India order dated 17 December 2021 in the Amazon/Future Coupons matter (set aside by the Supreme Court)",
+    "National Company Law Appellate Tribunal judgment dated 13 June 2022 in the Amazon/Future Coupons matter (set aside by the Supreme Court)",
+    "Foreign Exchange Management (Non-Debt Instruments) Rules, 2019",
+    "Press Note 3 (2020 Series), Department for Promotion of Industry and Internal Trade",
+    "Competition Commission of India, 'Notes to Form I', cci.gov.in"
+  ],
+  "related_pages": [
+    "/blog/cci-merger-notification-combination-requirements-guide.html",
+    "/legal-news/amazon-cci-future-coupons-merger-approval-abeyance.html",
+    "/blog/press-note-3-fdi-land-border-country-guide.html",
+    "/blog/fema-fdi-reporting-fcgpr-fctrs-guide.html",
+    "/articles/cross-border-merger-india-section-234-fema-article.html"
+  ],
+  "sources": [
+    "https://barandbench.com/news/mca-notifies-2000-crore-deal-value-threshold-mergers-combinations",
+    "https://www.morganlewis.com/pubs/2024/09/competition-commission-of-india-provides-updated-deal-value-threshold",
+    "https://www.taxmann.com/post/blog/analysis-decoding-the-cci-combinations-regulations",
+    "https://www.taxmann.com/post/blog/combination-under-competition-act",
+    "https://blog.ipleaders.in/cci-merger-control-deal-value-threshold-green-channel/",
+    "https://chambers.com/practice-guides/guides/merger-control-2026/india/trends-and-developments",
+    "https://www.azbpartners.com/wp-content/uploads/2024/09/Client-Alert-_-CCI-New-Combination-Regulations.pdf",
+    "https://nishithdesai.com/research-and-articles/hotline/competition-law-hotline/the-competition-amendment-act-2023-9599",
+    "https://elplaw.in/leadership/mca-modifies-the-financial-thresholds-applicable-to-combinations-and-de-minimis-exemption/",
+    "https://khaitanco.com/thought-leaderships/Indian-Merger-Control-Thresholds-Increased",
+    "https://www.barandbench.com/news/litigation/supreme-court-sets-aside-ccis-202-crore-penalty-on-amazon-in-future-coupons-deal-case",
+    "https://www.livelaw.in/articles/supreme-court-amazon-cci-judgment-green-channel-route-merger-control-reforms-536994",
+    "https://www.azbpartners.com/bank/sc-sets-aside-ccis-penalties-on-amazon/",
+    "https://www.mondaq.com/india/antitrust-eu-competition/864344/Halloween-Surprise-CCI-Hikes-Merger-Filing-Fees",
+    "https://cci.gov.in/combination/combination/filing-of-combination-notice/form",
+    "https://www.advocatekhoj.com/library/bareacts/competitionact/45.php"
+  ],
+  "verification_notes": "AUDIENCE: foreign company / foreign investor (primary), HNI and promoter counterparties to a foreign-led deal (secondary). TARGET QUERY: does CCI approval apply to a foreign company merger in india, cci deal value threshold, cci approval for foreign investment deal, green channel cci foreign investor. DEMAND EVIDENCE: no measured search-volume figure seen. Multiple 2024-2026 law-firm hotlines and merger-control practice guides (Morgan Lewis, AZB Partners, Nishith Desai, Taxmann, Chambers Merger Control 2025 and 2026 guides, iPleaders) treat the Deal Value Threshold and the Amazon-Future Coupons Supreme Court ruling as the two most-discussed current developments in Indian merger control for cross-border deals; no People-also-ask screenshot captured. SEARCHES RUN: RBI circular December 2026 NRI FEMA notification; SEBI notification December 2026 foreign investor India; CCI Deal Value Threshold Section 5 Competition Act 2023 amendment; CCI Combination Regulations 2024 Green Channel timelines; CCI de minimis target exemption threshold 2024; CCI gun jumping penalty order Section 43A; Competition Act Section 32 extraterritorial jurisdiction; Competition Amendment Act 2023 210 to 150 days; Amazon Future Coupons Supreme Court ruling citation; CCI combination notice filing fee Form I Form II 2024; Competition Act Section 44 false statement material information. DUPLICATE SUBJECT CHECK: closest existing pages read in full were /blog/cci-merger-notification-combination-requirements-guide.html (25 September 2026 guide by Bhaskar Subramanian and Souvik Bose, explaining the combination definition, the Deal Value Threshold and gun-jumping at general guide length for a domestic deal team) and /legal-news/amazon-cci-future-coupons-merger-approval-abeyance.html (27 May 2026 news item on the same Supreme Court ruling). Neither covers the foreign-to-foreign and Section 32 extraterritorial question, the precise substantial-business-operations test parameters, the interaction between a Deal Value Threshold filing and the de minimis exemption, the current Form I/II fee schedule read against the 2023-amendment review timeline, or how CCI clearance sequences against FDI and Press Note 3 approval, all of which this article covers for a foreign-investor audience. No other article draft on research-articles, research-daily or research-batch-13, and no page on main or stage-final, was found to address merger control for foreign or cross-border acquirers specifically. Figures that could not be confirmed from two independent sources in this run, including exact recent gun-jumping penalty amounts, precise Form I/II conversion market-share triggers, and the current status of the Section 5(a)-(c) asset/turnover thresholds after their 2024 revision, have been left out or described only in general terms rather than stated as specific figures."
+}
